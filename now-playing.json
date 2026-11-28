@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T14:50:52-04:00",
+ "generated_at": "2026-11-28T14:57:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-11-28 14:50:50"
+  "title": "Glaze On The Meat",
+  "started": "2026-11-28 14:57:07"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-11-28 14:50:50"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-11-28 14:45:02"
@@ -21,10 +25,6 @@
   {
    "title": "Feel Alright",
    "started": "2026-11-28 14:32:58"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-11-28 14:29:29"
   }
  ]
 }
