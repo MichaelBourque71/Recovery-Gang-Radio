@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T13:44:14-04:00",
+ "generated_at": "2026-11-28T13:48:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-11-28 13:44:10"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-11-28 13:48:42"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-11-28 13:44:10"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-11-28 13:40:37"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-11-28 13:27:57"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-11-28 13:25:16"
   }
  ]
 }
