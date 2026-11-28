@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:39:07-04:00",
+ "generated_at": "2026-11-28T18:43:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-11-28 18:39:03"
+  "title": "When the Wind Shifts",
+  "started": "2026-11-28 18:43:08"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-11-28 18:39:03"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-11-28 18:34:46"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-11-28 18:21:36"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-11-28 18:17:50"
   }
  ]
 }
