@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T15:17:53-04:00",
+ "generated_at": "2026-11-28T15:22:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-11-28 15:17:48"
+  "title": "Fuck Winter",
+  "started": "2026-11-28 15:22:03"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-11-28 15:17:48"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-11-28 15:13:36"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-11-28 15:00:54"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-11-28 14:57:07"
   }
  ]
 }
