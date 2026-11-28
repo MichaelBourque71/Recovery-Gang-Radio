@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:51:58-04:00",
+ "generated_at": "2026-11-28T18:56:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Keyboard Courage",
-  "started": "2026-11-28 18:51:57"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-11-28 18:56:42"
  },
  "previous": [
+  {
+   "title": "Keyboard Courage",
+   "started": "2026-11-28 18:51:57"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-11-28 18:46:31"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-11-28 18:34:46"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-11-28 18:32:10"
   }
  ]
 }
