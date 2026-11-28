@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T14:38:41-04:00",
+ "generated_at": "2026-11-28T14:42:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-11-28 14:38:38"
+  "title": "Running With Scissors",
+  "started": "2026-11-28 14:42:10"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-11-28 14:38:38"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-11-28 14:32:58"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-11-28 14:21:48"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-11-28 14:18:59"
   }
  ]
 }
