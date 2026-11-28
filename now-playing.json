@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T19:41:40-04:00",
+ "generated_at": "2026-11-28T19:46:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can (Alt version)",
-  "started": "2026-11-28 19:41:37"
+  "title": "One Brain Cell",
+  "started": "2026-11-28 19:46:16"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can (Alt version)",
+   "started": "2026-11-28 19:41:37"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-11-28 19:38:46"
@@ -21,10 +25,6 @@
   {
    "title": "Burn It Slow",
    "started": "2026-11-28 19:27:28"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-11-28 19:23:21"
   }
  ]
 }
