@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T15:43:47-04:00",
+ "generated_at": "2026-11-28T15:45:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-11-28 15:43:46"
+  "title": "If You Keep on Complyin’",
+  "started": "2026-11-28 15:45:33"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-11-28 15:43:46"
+  },
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-11-28 15:40:09"
@@ -21,10 +25,6 @@
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-11-28 15:27:13"
-  },
-  {
-   "title": "Fuck Winter",
-   "started": "2026-11-28 15:22:03"
   }
  ]
 }
