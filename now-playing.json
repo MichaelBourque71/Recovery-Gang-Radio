@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T16:40:38-04:00",
+ "generated_at": "2026-11-28T16:44:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greatest Hits",
-  "started": "2026-11-28 16:40:38"
+  "title": "Roadside Puddles",
+  "started": "2026-11-28 16:44:13"
  },
  "previous": [
+  {
+   "title": "Greatest Hits",
+   "started": "2026-11-28 16:40:38"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-11-28 16:36:24"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-11-28 16:19:48"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-11-28 16:16:17"
   }
  ]
 }
