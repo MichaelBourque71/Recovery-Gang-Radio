@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T15:40:12-04:00",
+ "generated_at": "2026-11-28T15:43:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-11-28 15:40:09"
+  "title": "Doughnut Doug",
+  "started": "2026-11-28 15:43:46"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-11-28 15:40:09"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-11-28 15:36:23"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-11-28 15:22:03"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-11-28 15:17:48"
   }
  ]
 }
