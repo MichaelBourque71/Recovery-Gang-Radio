@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T17:38:55-04:00",
+ "generated_at": "2026-11-28T17:43:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-11-28 17:38:52"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-11-28 17:43:12"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-11-28 17:38:52"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-11-28 17:36:05"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-11-28 17:20:35"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-11-28 17:17:31"
   }
  ]
 }
