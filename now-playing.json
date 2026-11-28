@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T19:01:15-04:00",
+ "generated_at": "2026-11-28T19:05:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-11-28 19:01:14"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-11-28 19:05:37"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-11-28 19:01:14"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-11-28 18:56:42"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-11-28 18:43:08"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-11-28 18:39:03"
   }
  ]
 }
