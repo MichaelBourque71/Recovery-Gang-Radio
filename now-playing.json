@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T19:49:18-04:00",
+ "generated_at": "2026-11-28T19:53:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-11-28 19:49:13"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-11-28 19:53:18"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-11-28 19:49:13"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-11-28 19:46:16"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-11-28 19:35:26"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-11-28 19:31:58"
   }
  ]
 }
