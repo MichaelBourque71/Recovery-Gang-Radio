@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-11-28T15:27:15-04:00",
+ "generated_at": "2026-11-28T15:36:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-11-28 15:27:13"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-11-28 15:36:23"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-11-28 15:30:32"
+  },
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-11-28 15:27:13"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-11-28 15:22:03"
@@ -17,14 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-11-28 15:13:36"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-11-28 15:09:25"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-11-28 15:05:30"
   }
  ]
 }
