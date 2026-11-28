@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T13:52:54-04:00",
+ "generated_at": "2026-11-28T13:57:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-11-28 13:52:50"
+  "title": "History Collects",
+  "started": "2026-11-28 13:57:45"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-11-28 13:52:50"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-11-28 13:48:42"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-11-28 13:35:35"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-11-28 13:32:08"
   }
  ]
 }
