@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:17:53-04:00",
+ "generated_at": "2026-11-28T18:21:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-11-28 18:17:50"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-11-28 18:21:36"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-11-28 18:17:50"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-11-28 18:12:27"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-11-28 17:57:54"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-11-28 17:54:08"
   }
  ]
 }
