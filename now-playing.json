@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:46:36-04:00",
+ "generated_at": "2026-11-28T18:51:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-11-28 18:46:31"
+  "title": "Keyboard Courage",
+  "started": "2026-11-28 18:51:57"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-11-28 18:46:31"
+  },
   {
    "title": "When the Wind Shifts",
    "started": "2026-11-28 18:43:08"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-11-28 18:32:10"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-11-28 18:26:25"
   }
  ]
 }
