@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:56:45-04:00",
+ "generated_at": "2026-11-28T19:01:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Delaware Sniff (Part 2)",
-  "started": "2026-11-28 18:56:42"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-11-28 19:01:14"
  },
  "previous": [
+  {
+   "title": "The Delaware Sniff (Part 2)",
+   "started": "2026-11-28 18:56:42"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-11-28 18:51:57"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-11-28 18:39:03"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-11-28 18:34:46"
   }
  ]
 }
