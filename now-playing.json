@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T16:10:05-04:00",
+ "generated_at": "2026-11-28T16:14:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-11-28 16:10:03"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-11-28 16:14:16"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-11-28 16:10:03"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-11-28 16:04:43"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-11-28 15:51:34"
-  },
-  {
-   "title": "Unstoppable Force",
-   "started": "2026-11-28 15:48:08"
   }
  ]
 }
