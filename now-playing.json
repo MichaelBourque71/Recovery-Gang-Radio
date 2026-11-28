@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T17:46:50-04:00",
+ "generated_at": "2026-11-28T17:49:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-11-28 17:46:47"
+  "title": "People Think I’m Crazy",
+  "started": "2026-11-28 17:49:19"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-11-28 17:46:47"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-11-28 17:43:12"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-11-28 17:31:53"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-11-28 17:27:10"
   }
  ]
 }
