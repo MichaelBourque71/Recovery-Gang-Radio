@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T14:25:36-04:00",
+ "generated_at": "2026-11-28T14:29:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Taste Your Honey",
-  "started": "2026-11-28 14:25:32"
+  "title": "Won't Stop Being Me",
+  "started": "2026-11-28 14:29:29"
  },
  "previous": [
+  {
+   "title": "Taste Your Honey",
+   "started": "2026-11-28 14:25:32"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-11-28 14:21:48"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-11-28 14:10:13"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-11-28 14:05:44"
   }
  ]
 }
