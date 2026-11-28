@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:26:28-04:00",
+ "generated_at": "2026-11-28T18:32:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Have Something to Say",
-  "started": "2026-11-28 18:26:25"
+  "title": "City of Fading Shadows",
+  "started": "2026-11-28 18:32:10"
  },
  "previous": [
+  {
+   "title": "I Have Something to Say",
+   "started": "2026-11-28 18:26:25"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-11-28 18:21:36"
@@ -21,10 +25,6 @@
   {
    "title": "Southbound 737",
    "started": "2026-11-28 18:08:46"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-11-28 18:02:23"
   }
  ]
 }
