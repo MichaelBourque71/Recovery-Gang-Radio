@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:02:27-04:00",
+ "generated_at": "2026-11-28T18:08:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-11-28 18:02:23"
+  "title": "Southbound 737",
+  "started": "2026-11-28 18:08:46"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-11-28 18:02:23"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-11-28 17:57:54"
@@ -21,10 +25,6 @@
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-11-28 17:46:47"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-11-28 17:43:12"
   }
  ]
 }
