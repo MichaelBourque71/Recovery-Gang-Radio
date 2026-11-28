@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T14:29:33-04:00",
+ "generated_at": "2026-11-28T14:33:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Won't Stop Being Me",
-  "started": "2026-11-28 14:29:29"
+  "title": "Feel Alright",
+  "started": "2026-11-28 14:32:58"
  },
  "previous": [
+  {
+   "title": "Won't Stop Being Me",
+   "started": "2026-11-28 14:29:29"
+  },
   {
    "title": "Taste Your Honey",
    "started": "2026-11-28 14:25:32"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-11-28 14:15:31"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-11-28 14:10:13"
   }
  ]
 }
