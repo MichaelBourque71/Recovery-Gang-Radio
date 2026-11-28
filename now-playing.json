@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:08:46-04:00",
+ "generated_at": "2026-11-28T18:12:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-11-28 18:08:46"
+  "title": "My Harley Waits",
+  "started": "2026-11-28 18:12:27"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-11-28 18:08:46"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-11-28 18:02:23"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-11-28 17:49:19"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-11-28 17:46:47"
   }
  ]
 }
