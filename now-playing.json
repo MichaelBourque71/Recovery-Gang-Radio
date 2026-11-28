@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T19:11:04-04:00",
+ "generated_at": "2026-11-28T19:15:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-11-28 19:11:01"
+  "title": "Stand for Freedom",
+  "started": "2026-11-28 19:15:04"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-11-28 19:11:01"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-11-28 19:05:37"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-11-28 18:51:57"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-11-28 18:46:31"
   }
  ]
 }
