@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T17:36:05-04:00",
+ "generated_at": "2026-11-28T17:38:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Orange Rage (TDS)",
-  "started": "2026-11-28 17:36:05"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-11-28 17:38:52"
  },
  "previous": [
+  {
+   "title": "Orange Rage (TDS)",
+   "started": "2026-11-28 17:36:05"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-11-28 17:31:53"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-11-28 17:17:31"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-11-28 17:11:40"
   }
  ]
 }
