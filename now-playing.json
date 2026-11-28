@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:12:31-04:00",
+ "generated_at": "2026-11-28T18:17:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-11-28 18:12:27"
+  "title": "GUMMERS",
+  "started": "2026-11-28 18:17:50"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-11-28 18:12:27"
+  },
   {
    "title": "Southbound 737",
    "started": "2026-11-28 18:08:46"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-11-28 17:54:08"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-11-28 17:49:19"
   }
  ]
 }
