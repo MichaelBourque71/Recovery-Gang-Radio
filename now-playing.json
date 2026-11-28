@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T19:27:29-04:00",
+ "generated_at": "2026-11-28T19:31:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-11-28 19:27:28"
+  "title": "Yes",
+  "started": "2026-11-28 19:31:58"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-11-28 19:27:28"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-11-28 19:23:21"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-11-28 19:11:01"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-11-28 19:05:37"
   }
  ]
 }
