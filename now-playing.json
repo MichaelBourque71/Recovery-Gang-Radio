@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T19:15:08-04:00",
+ "generated_at": "2026-11-28T19:18:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-11-28 19:15:04"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-11-28 19:18:54"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-11-28 19:15:04"
+  },
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-11-28 19:11:01"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-11-28 18:56:42"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-11-28 18:51:57"
   }
  ]
 }
