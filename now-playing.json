@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T15:45:38-04:00",
+ "generated_at": "2026-11-28T15:48:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Keep on Complyin’",
-  "started": "2026-11-28 15:45:33"
+  "title": "Unstoppable Force",
+  "started": "2026-11-28 15:48:08"
  },
  "previous": [
+  {
+   "title": "If You Keep on Complyin’",
+   "started": "2026-11-28 15:45:33"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-11-28 15:43:46"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-11-28 15:30:32"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-11-28 15:27:13"
   }
  ]
 }
