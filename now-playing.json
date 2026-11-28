@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T15:36:25-04:00",
+ "generated_at": "2026-11-28T15:40:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-11-28 15:36:23"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-11-28 15:40:09"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-11-28 15:36:23"
+  },
   {
    "title": "Built To Love",
    "started": "2026-11-28 15:30:32"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-11-28 15:17:48"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-11-28 15:13:36"
   }
  ]
 }
