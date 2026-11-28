@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:43:12-04:00",
+ "generated_at": "2026-11-28T18:46:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-11-28 18:43:08"
+  "title": "Stop Killing Babies",
+  "started": "2026-11-28 18:46:31"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-11-28 18:43:08"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-11-28 18:39:03"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-11-28 18:26:25"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-11-28 18:21:36"
   }
  ]
 }
