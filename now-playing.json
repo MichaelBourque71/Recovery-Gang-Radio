@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T18:21:37-04:00",
+ "generated_at": "2026-11-28T18:26:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-11-28 18:21:36"
+  "title": "I Have Something to Say",
+  "started": "2026-11-28 18:26:25"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-11-28 18:21:36"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-11-28 18:17:50"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-11-28 18:02:23"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-11-28 17:57:54"
   }
  ]
 }
