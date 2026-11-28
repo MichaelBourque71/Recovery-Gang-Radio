@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T17:17:34-04:00",
+ "generated_at": "2026-11-28T17:20:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-11-28 17:17:31"
+  "title": "There's Still Hope",
+  "started": "2026-11-28 17:20:35"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-11-28 17:17:31"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-11-28 17:11:40"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-11-28 16:58:57"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-11-28 16:55:19"
   }
  ]
 }
