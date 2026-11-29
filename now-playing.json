@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T09:06:55-04:00",
+ "generated_at": "2026-11-29T09:09:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-11-29 09:06:53"
+  "title": "Nature Is Talking",
+  "started": "2026-11-29 09:09:45"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-11-29 09:06:53"
+  },
   {
    "title": "We Are Done Being Silent",
    "started": "2026-11-29 09:01:01"
@@ -21,10 +25,6 @@
   {
    "title": "There Was A Time",
    "started": "2026-11-29 08:48:10"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-11-29 08:42:26"
   }
  ]
 }
