@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T01:22:41-04:00",
+ "generated_at": "2026-11-29T01:28:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-11-29 01:22:39"
+  "title": "One Brain Cell",
+  "started": "2026-11-29 01:28:18"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-11-29 01:22:39"
+  },
   {
    "title": "Day And Night",
    "started": "2026-11-29 01:18:04"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-11-29 01:04:27"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-11-29 01:01:04"
   }
  ]
 }
