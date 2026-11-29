@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T12:48:39-04:00",
+ "generated_at": "2026-11-29T12:53:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-11-29 12:48:35"
+  "title": "Time For Talking",
+  "started": "2026-11-29 12:53:17"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-11-29 12:48:35"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-11-29 12:43:15"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-11-29 12:31:12"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-11-29 12:27:03"
   }
  ]
 }
