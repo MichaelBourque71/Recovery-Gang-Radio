@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T09:44:42-04:00",
+ "generated_at": "2026-11-29T09:48:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-11-29 09:44:39"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-11-29 09:48:11"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-11-29 09:44:39"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-11-29 09:40:24"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-11-29 09:27:34"
-  },
-  {
-   "title": "Lines In Stone",
-   "started": "2026-11-29 09:24:37"
   }
  ]
 }
