@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T16:10:46-04:00",
+ "generated_at": "2026-11-29T16:14:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-11-29 16:10:41"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-11-29 16:14:52"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-11-29 16:10:41"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-11-29 16:05:54"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-11-29 15:55:11"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-11-29 15:49:10"
   }
  ]
 }
