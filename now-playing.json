@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T16:48:20-04:00",
+ "generated_at": "2026-11-29T16:52:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Straight Ahead Jed",
-  "started": "2026-11-29 16:48:14"
+  "title": "SKY ON FIRE",
+  "started": "2026-11-29 16:52:49"
  },
  "previous": [
+  {
+   "title": "Straight Ahead Jed",
+   "started": "2026-11-29 16:48:14"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-11-29 16:44:40"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-11-29 16:33:43"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-11-29 16:29:40"
   }
  ]
 }
