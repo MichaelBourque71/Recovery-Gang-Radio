@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T21:21:20-04:00",
+ "generated_at": "2026-11-28T21:25:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-11-28 21:21:18"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-11-28 21:24:58"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-11-28 21:21:18"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-11-28 21:16:49"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-11-28 21:06:41"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-11-28 21:02:13"
   }
  ]
 }
