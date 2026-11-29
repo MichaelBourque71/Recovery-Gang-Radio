@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T19:08:44-04:00",
+ "generated_at": "2026-11-29T19:11:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-11-29 19:07:45"
+  "title": "Keyboard Courage",
+  "started": "2026-11-29 19:10:18"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-11-29 19:07:45"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-11-29 19:01:46"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-11-29 18:50:48"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-11-29 18:46:42"
   }
  ]
 }
