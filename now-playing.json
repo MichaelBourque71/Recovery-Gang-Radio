@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T03:38:07-04:00",
+ "generated_at": "2026-11-29T03:41:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-11-29 03:38:03"
+  "title": "Built To Love",
+  "started": "2026-11-29 03:40:59"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-11-29 03:38:03"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-11-29 03:33:36"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-11-29 03:19:40"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-11-29 03:16:30"
   }
  ]
 }
