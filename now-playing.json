@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T16:33:44-04:00",
+ "generated_at": "2026-11-29T16:36:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-11-29 16:33:43"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-11-29 16:36:45"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-11-29 16:33:43"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-11-29 16:29:40"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-11-29 16:18:07"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-11-29 16:14:52"
   }
  ]
 }
