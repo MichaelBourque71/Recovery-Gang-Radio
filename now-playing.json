@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T15:37:13-04:00",
+ "generated_at": "2026-11-29T15:39:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-11-29 15:37:13"
+  "title": "Stop Killing Babies",
+  "started": "2026-11-29 15:39:40"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-11-29 15:37:13"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-11-29 15:32:43"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-11-29 15:21:23"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-11-29 15:18:47"
   }
  ]
 }
