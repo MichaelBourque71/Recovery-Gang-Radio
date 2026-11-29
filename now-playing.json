@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T18:40:11-04:00",
+ "generated_at": "2026-11-29T18:44:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-11-29 18:40:04"
+  "title": "When the Wind Shifts",
+  "started": "2026-11-29 18:43:03"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-11-29 18:40:04"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-11-29 18:35:53"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-11-29 18:22:58"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-11-29 18:19:57"
   }
  ]
 }
