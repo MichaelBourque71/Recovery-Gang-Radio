@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T11:31:37-04:00",
+ "generated_at": "2026-11-29T11:35:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-11-29 11:31:32"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-11-29 11:35:40"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-11-29 11:31:32"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-11-29 11:26:53"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-11-29 11:12:51"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-11-29 11:07:52"
   }
  ]
 }
