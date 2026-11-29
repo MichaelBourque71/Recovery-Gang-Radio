@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T21:51:58-04:00",
+ "generated_at": "2026-11-28T21:57:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-11-28 21:51:53"
+  "title": "Democracy on Life Support",
+  "started": "2026-11-28 21:57:44"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-11-28 21:51:53"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-11-28 21:48:19"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-11-28 21:37:25"
-  },
-  {
-   "title": "Day And Night",
-   "started": "2026-11-28 21:32:50"
   }
  ]
 }
