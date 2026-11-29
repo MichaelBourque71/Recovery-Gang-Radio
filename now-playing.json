@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T10:21:22-04:00",
+ "generated_at": "2026-11-29T10:27:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-11-29 10:21:19"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-11-29 10:27:32"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-11-29 10:21:19"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-11-29 10:17:01"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-11-29 10:04:42"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-11-29 10:02:20"
   }
  ]
 }
