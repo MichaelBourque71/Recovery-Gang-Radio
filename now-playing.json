@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T22:46:20-04:00",
+ "generated_at": "2026-11-28T22:51:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-11-28 22:46:19"
+  "title": "Intolerant Tolerance",
+  "started": "2026-11-28 22:51:39"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-11-28 22:46:19"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-11-28 22:42:42"
@@ -21,10 +25,6 @@
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-11-28 22:31:25"
-  },
-  {
-   "title": "Man With the Backbone",
-   "started": "2026-11-28 22:26:53"
   }
  ]
 }
