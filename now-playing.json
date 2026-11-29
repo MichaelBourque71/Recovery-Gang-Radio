@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T06:06:38-04:00",
+ "generated_at": "2026-11-29T06:10:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-11-29 06:06:35"
+  "title": "Greedy Bitch",
+  "started": "2026-11-29 06:10:30"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-11-29 06:06:35"
+  },
   {
    "title": "Some People",
    "started": "2026-11-29 06:03:21"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-11-29 05:50:12"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-11-29 05:48:12"
   }
  ]
 }
