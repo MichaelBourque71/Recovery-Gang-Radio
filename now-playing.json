@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T22:55:32-04:00",
+ "generated_at": "2026-11-28T22:59:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-11-28 22:55:32"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-11-28 22:59:50"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-11-28 22:55:32"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-11-28 22:51:39"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-11-28 22:39:44"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-11-28 22:36:10"
   }
  ]
 }
