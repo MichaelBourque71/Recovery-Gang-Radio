@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T22:31:25-04:00",
+ "generated_at": "2026-11-28T22:36:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Puma-Beaver On The Prowl",
-  "started": "2026-11-28 22:31:25"
+  "title": "Upgraded",
+  "started": "2026-11-28 22:36:10"
  },
  "previous": [
+  {
+   "title": "Puma-Beaver On The Prowl",
+   "started": "2026-11-28 22:31:25"
+  },
   {
    "title": "Man With the Backbone",
    "started": "2026-11-28 22:26:53"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-11-28 22:17:19"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-11-28 22:12:24"
   }
  ]
 }
