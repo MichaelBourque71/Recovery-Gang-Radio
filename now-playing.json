@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T15:39:46-04:00",
+ "generated_at": "2026-11-29T15:45:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-11-29 15:39:40"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-11-29 15:45:01"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-11-29 15:39:40"
+  },
   {
    "title": "What They Want…",
    "started": "2026-11-29 15:37:13"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-11-29 15:24:58"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-11-29 15:21:23"
   }
  ]
 }
