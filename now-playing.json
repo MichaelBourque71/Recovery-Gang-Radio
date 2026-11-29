@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T06:14:58-04:00",
+ "generated_at": "2026-11-29T06:20:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-11-29 06:14:56"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-11-29 06:20:47"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-11-29 06:14:56"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-11-29 06:10:30"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-11-29 05:58:23"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-11-29 05:53:26"
   }
  ]
 }
