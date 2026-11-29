@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T10:34:34-04:00",
+ "generated_at": "2026-11-29T10:39:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-11-29 10:34:31"
+  "title": "I’m Done Pretending ",
+  "started": "2026-11-29 10:39:18"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-11-29 10:34:31"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-11-29 10:30:55"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-11-29 10:17:01"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-11-29 10:13:57"
   }
  ]
 }
