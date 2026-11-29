@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T18:10:03-04:00",
+ "generated_at": "2026-11-29T18:15:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Breath Of Policy",
-  "started": "2026-11-29 18:10:01"
+  "title": "Follow The Trail",
+  "started": "2026-11-29 18:15:06"
  },
  "previous": [
+  {
+   "title": "Breath Of Policy",
+   "started": "2026-11-29 18:10:01"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-11-29 18:06:28"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-11-29 17:57:04"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-11-29 17:52:45"
   }
  ]
 }
