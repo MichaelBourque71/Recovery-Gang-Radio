@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T10:49:25-04:00",
+ "generated_at": "2026-11-29T10:54:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-11-29 10:49:22"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-11-29 10:54:16"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-11-29 10:49:22"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-11-29 10:46:09"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-11-29 10:34:31"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-11-29 10:30:55"
   }
  ]
 }
