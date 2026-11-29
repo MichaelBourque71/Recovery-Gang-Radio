@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T13:01:04-04:00",
+ "generated_at": "2026-11-29T13:04:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-11-29 13:00:59"
+  "title": "Torches And Pitchforks",
+  "started": "2026-11-29 13:04:33"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-11-29 13:00:59"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-11-29 12:56:28"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-11-29 12:43:15"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-11-29 12:38:40"
   }
  ]
 }
