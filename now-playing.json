@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T23:53:20-04:00",
+ "generated_at": "2026-11-28T23:56:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-11-28 23:53:17"
+  "title": "The Left Lies",
+  "started": "2026-11-28 23:56:54"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-11-28 23:53:17"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-11-28 23:49:04"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-11-28 23:37:34"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-11-28 23:32:37"
   }
  ]
 }
