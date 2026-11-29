@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T07:18:04-04:00",
+ "generated_at": "2026-11-29T07:22:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-11-29 07:18:01"
+  "title": "Hack It Or Slash It",
+  "started": "2026-11-29 07:22:22"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-11-29 07:18:01"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-11-29 07:13:38"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-11-29 07:01:20"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-11-29 06:56:22"
   }
  ]
 }
