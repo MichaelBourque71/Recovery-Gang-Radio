@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T18:46:49-04:00",
+ "generated_at": "2026-11-29T18:51:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-11-29 18:46:42"
+  "title": "Dead Ideology ",
+  "started": "2026-11-29 18:50:48"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-11-29 18:46:42"
+  },
   {
    "title": "When the Wind Shifts",
    "started": "2026-11-29 18:43:03"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-11-29 18:30:17"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-11-29 18:26:46"
   }
  ]
 }
