@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T17:30:45-04:00",
+ "generated_at": "2026-11-29T17:35:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-11-29 17:30:42"
+  "title": "The Truth Walks Slow",
+  "started": "2026-11-29 17:35:34"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-11-29 17:30:42"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-11-29 17:26:55"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-11-29 17:12:02"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-11-29 17:08:08"
   }
  ]
 }
