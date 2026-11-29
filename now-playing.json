@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T15:29:28-04:00",
+ "generated_at": "2026-11-29T15:32:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Won't Stop Being Me",
-  "started": "2026-11-29 15:29:25"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-11-29 15:32:43"
  },
  "previous": [
+  {
+   "title": "Won't Stop Being Me",
+   "started": "2026-11-29 15:29:25"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-11-29 15:24:58"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-11-29 15:15:33"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-11-29 15:11:11"
   }
  ]
 }
