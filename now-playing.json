@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T00:57:03-04:00",
+ "generated_at": "2026-11-29T01:01:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-11-29 00:57:00"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-11-29 01:01:04"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-11-29 00:57:00"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-11-29 00:53:42"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-11-29 00:44:28"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-11-29 00:39:53"
   }
  ]
 }
