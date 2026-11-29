@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T01:54:40-04:00",
+ "generated_at": "2026-11-29T01:58:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-11-29 01:54:38"
+  "title": "Your Feet on Steady Ground",
+  "started": "2026-11-29 01:58:41"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-11-29 01:54:38"
+  },
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-11-29 01:49:34"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-11-29 01:34:48"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-11-29 01:31:19"
   }
  ]
 }
