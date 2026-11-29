@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T05:50:13-04:00",
+ "generated_at": "2026-11-29T05:53:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-11-29 05:50:12"
+  "title": "Her Beaver Is Full of Ticks (Funk Version)",
+  "started": "2026-11-29 05:53:26"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-11-29 05:50:12"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-11-29 05:48:12"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-11-29 05:37:19"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-11-29 05:32:51"
   }
  ]
 }
