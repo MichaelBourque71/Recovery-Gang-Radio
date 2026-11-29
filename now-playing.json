@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T08:09:33-04:00",
+ "generated_at": "2026-11-29T08:12:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-11-29 08:09:29"
+  "title": "There's Still Hope",
+  "started": "2026-11-29 08:12:20"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-11-29 08:09:29"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-11-29 08:02:53"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-11-29 07:49:12"
-  },
-  {
-   "title": "Killdozer Army",
-   "started": "2026-11-29 07:45:08"
   }
  ]
 }
