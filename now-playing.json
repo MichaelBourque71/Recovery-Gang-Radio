@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T18:06:29-04:00",
+ "generated_at": "2026-11-29T18:10:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-11-29 18:06:28"
+  "title": "Breath Of Policy",
+  "started": "2026-11-29 18:10:01"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-11-29 18:06:28"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-11-29 18:02:48"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-11-29 17:52:45"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-11-29 17:48:20"
   }
  ]
 }
