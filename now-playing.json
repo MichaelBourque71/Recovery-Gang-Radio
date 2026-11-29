@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T20:18:40-04:00",
+ "generated_at": "2026-11-28T20:22:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-11-28 20:18:36"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-11-28 20:22:16"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-11-28 20:18:36"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-11-28 20:14:51"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-11-28 20:01:58"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-11-28 19:57:50"
   }
  ]
 }
