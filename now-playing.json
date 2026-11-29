@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T09:40:28-04:00",
+ "generated_at": "2026-11-29T09:44:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Vagitarian",
-  "started": "2026-11-29 09:40:24"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-11-29 09:44:39"
  },
  "previous": [
+  {
+   "title": "I’m A Vagitarian",
+   "started": "2026-11-29 09:40:24"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-11-29 09:35:13"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-11-29 09:24:37"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-11-29 09:20:06"
   }
  ]
 }
