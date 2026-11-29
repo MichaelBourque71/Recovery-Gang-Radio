@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T02:11:16-04:00",
+ "generated_at": "2026-11-29T02:14:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-11-29 02:11:15"
+  "title": "Delaware Sniff",
+  "started": "2026-11-29 02:14:37"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-11-29 02:11:15"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-11-29 02:07:10"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-11-29 01:54:38"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-11-29 01:49:34"
   }
  ]
 }
