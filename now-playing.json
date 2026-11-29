@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T23:49:05-04:00",
+ "generated_at": "2026-11-28T23:53:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-11-28 23:49:04"
+  "title": "Painted Signals",
+  "started": "2026-11-28 23:53:17"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-11-28 23:49:04"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-11-28 23:44:42"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-11-28 23:32:37"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-11-28 23:30:09"
   }
  ]
 }
