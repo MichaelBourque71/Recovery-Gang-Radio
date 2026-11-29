@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T13:34:20-04:00",
+ "generated_at": "2026-11-29T13:37:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-11-29 13:34:19"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-11-29 13:37:11"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-11-29 13:34:19"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-11-29 13:30:31"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-11-29 13:17:25"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-11-29 13:13:33"
   }
  ]
 }
