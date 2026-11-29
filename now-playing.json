@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T03:51:29-04:00",
+ "generated_at": "2026-11-29T03:54:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-11-29 03:51:29"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-11-29 03:54:49"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-11-29 03:51:29"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-11-29 03:46:50"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-11-29 03:33:36"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-11-29 03:29:07"
   }
  ]
 }
