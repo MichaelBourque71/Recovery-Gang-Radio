@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T00:24:26-04:00",
+ "generated_at": "2026-11-29T00:29:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-11-29 00:24:22"
+  "title": "Blurred Meridian Lines",
+  "started": "2026-11-29 00:29:10"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-11-29 00:24:22"
+  },
   {
    "title": "Taste Your Honey",
    "started": "2026-11-29 00:19:50"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-11-29 00:07:47"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-11-29 00:04:07"
   }
  ]
 }
