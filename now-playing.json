@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T06:36:32-04:00",
+ "generated_at": "2026-11-29T06:41:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-11-29 06:36:30"
+  "title": "Here’s a Stack",
+  "started": "2026-11-29 06:41:06"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-11-29 06:36:30"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-11-29 06:32:42"
@@ -21,10 +25,6 @@
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-11-29 06:20:47"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-11-29 06:14:56"
   }
  ]
 }
