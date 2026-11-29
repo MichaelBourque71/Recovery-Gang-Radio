@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T13:37:13-04:00",
+ "generated_at": "2026-11-29T13:40:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-11-29 13:37:11"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-11-29 13:40:48"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-11-29 13:37:11"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-11-29 13:34:19"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-11-29 13:20:29"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-11-29 13:17:25"
   }
  ]
 }
