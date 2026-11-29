@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T18:56:57-04:00",
+ "generated_at": "2026-11-29T18:59:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Muscle Cars & Motorcycles",
-  "started": "2026-11-29 18:54:13"
+  "title": "Intolerant Tolerance",
+  "started": "2026-11-29 18:57:59"
  },
  "previous": [
+  {
+   "title": "Muscle Cars & Motorcycles",
+   "started": "2026-11-29 18:54:13"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-11-29 18:50:48"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-11-29 18:40:04"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-11-29 18:35:53"
   }
  ]
 }
