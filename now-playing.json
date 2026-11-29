@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T16:29:43-04:00",
+ "generated_at": "2026-11-29T16:33:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-11-29 16:29:40"
+  "title": "Democracy on Life Support",
+  "started": "2026-11-29 16:33:43"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-11-29 16:29:40"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-11-29 16:26:16"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-11-29 16:14:52"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-11-29 16:10:41"
   }
  ]
 }
