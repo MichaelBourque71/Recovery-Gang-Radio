@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T03:41:00-04:00",
+ "generated_at": "2026-11-29T03:46:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-11-29 03:40:59"
+  "title": "Weed Coughs",
+  "started": "2026-11-29 03:46:50"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-11-29 03:40:59"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-11-29 03:38:03"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-11-29 03:24:54"
-  },
-  {
-   "title": "Hard Land, Free People",
-   "started": "2026-11-29 03:19:40"
   }
  ]
 }
