@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T08:56:03-04:00",
+ "generated_at": "2026-11-29T09:01:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-11-29 08:55:58"
+  "title": "We Are Done Being Silent",
+  "started": "2026-11-29 09:01:01"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-11-29 08:55:58"
+  },
   {
    "title": "One More Night",
    "started": "2026-11-29 08:52:23"
@@ -21,10 +25,6 @@
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-11-29 08:40:26"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-11-29 08:36:55"
   }
  ]
 }
