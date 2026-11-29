@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T19:29:15-04:00",
+ "generated_at": "2026-11-29T19:31:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Here’s a Stack",
-  "started": "2026-11-29 19:27:16"
+  "title": "We Are Done Being Silent",
+  "started": "2026-11-29 19:30:41"
  },
  "previous": [
+  {
+   "title": "Here’s a Stack",
+   "started": "2026-11-29 19:27:16"
+  },
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-11-29 19:22:30"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-11-29 19:10:18"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-11-29 19:07:45"
   }
  ]
 }
