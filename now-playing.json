@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T05:58:28-04:00",
+ "generated_at": "2026-11-29T06:03:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-11-29 05:58:23"
+  "title": "Some People",
+  "started": "2026-11-29 06:03:21"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-11-29 05:58:23"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-11-29 05:53:26"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-11-29 05:43:33"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-11-29 05:40:03"
   }
  ]
 }
