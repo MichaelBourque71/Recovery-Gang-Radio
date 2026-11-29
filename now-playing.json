@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T13:17:30-04:00",
+ "generated_at": "2026-11-29T13:20:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-11-29 13:17:25"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-11-29 13:20:29"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-11-29 13:17:25"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-11-29 13:13:33"
@@ -21,10 +25,6 @@
   {
    "title": "Upgraded",
    "started": "2026-11-29 13:00:59"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-11-29 12:56:28"
   }
  ]
 }
