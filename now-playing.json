@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-11-29T17:35:37-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-11-29 17:35:34"
- },
+ "generated_at": "2026-11-29T17:39:32-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-11-29 17:35:34"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-11-29 17:30:42"
@@ -21,10 +22,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-11-29 17:17:33"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-11-29 17:12:02"
   }
  ]
 }
