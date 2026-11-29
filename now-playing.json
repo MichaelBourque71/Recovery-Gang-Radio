@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T10:04:46-04:00",
+ "generated_at": "2026-11-29T10:10:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-11-29 10:04:42"
+  "title": "You",
+  "started": "2026-11-29 10:10:40"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-11-29 10:04:42"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-11-29 10:02:20"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-11-29 09:48:11"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-11-29 09:44:39"
   }
  ]
 }
