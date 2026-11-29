@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T12:23:11-04:00",
+ "generated_at": "2026-11-29T12:27:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-11-29 12:23:09"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-11-29 12:27:03"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-11-29 12:23:09"
+  },
   {
    "title": "Southbound 737",
    "started": "2026-11-29 12:19:51"
@@ -21,10 +25,6 @@
   {
    "title": "Killdozer Army",
    "started": "2026-11-29 12:07:02"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-11-29 12:03:29"
   }
  ]
 }
