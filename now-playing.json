@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T13:20:33-04:00",
+ "generated_at": "2026-11-29T13:25:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-11-29 13:20:29"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-11-29 13:25:41"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-11-29 13:20:29"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-11-29 13:17:25"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-11-29 13:04:33"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-11-29 13:00:59"
   }
  ]
 }
