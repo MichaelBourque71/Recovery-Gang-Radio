@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T23:11:45-04:00",
+ "generated_at": "2026-11-28T23:17:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-11-28 23:11:42"
+  "title": "SELLIN’ HELL",
+  "started": "2026-11-28 23:17:28"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-11-28 23:11:42"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-11-28 23:06:57"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-11-28 22:55:32"
-  },
-  {
-   "title": "Intolerant Tolerance",
-   "started": "2026-11-28 22:51:39"
   }
  ]
 }
