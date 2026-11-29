@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T15:11:14-04:00",
+ "generated_at": "2026-11-29T15:15:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-11-29 15:11:11"
+  "title": "Freedom Wave",
+  "started": "2026-11-29 15:15:33"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-11-29 15:11:11"
+  },
   {
    "title": "Nature Is Talking",
    "started": "2026-11-29 15:04:53"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-11-29 14:53:39"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-11-29 14:49:37"
   }
  ]
 }
