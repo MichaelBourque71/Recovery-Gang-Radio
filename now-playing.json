@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T01:01:04-04:00",
+ "generated_at": "2026-11-29T01:04:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-11-29 01:01:04"
+  "title": "LGBTQ",
+  "started": "2026-11-29 01:04:27"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-11-29 01:01:04"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-11-29 00:57:00"
@@ -21,10 +25,6 @@
   {
    "title": "Unstoppable Force",
    "started": "2026-11-29 00:48:22"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-11-29 00:44:28"
   }
  ]
 }
