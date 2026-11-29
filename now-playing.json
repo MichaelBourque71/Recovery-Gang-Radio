@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T05:53:31-04:00",
+ "generated_at": "2026-11-29T05:58:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-11-29 05:53:26"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-11-29 05:58:23"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-11-29 05:53:26"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-11-29 05:50:12"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-11-29 05:40:03"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-11-29 05:37:19"
   }
  ]
 }
