@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T22:05:10-04:00",
+ "generated_at": "2026-11-28T22:08:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-11-28 22:05:06"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-11-28 22:08:02"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-11-28 22:05:06"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-11-28 22:00:22"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-11-28 21:48:19"
-  },
-  {
-   "title": "Monopoly Mark",
-   "started": "2026-11-28 21:44:55"
   }
  ]
 }
