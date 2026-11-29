@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T22:42:45-04:00",
+ "generated_at": "2026-11-28T22:46:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-11-28 22:42:42"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-11-28 22:46:19"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-11-28 22:42:42"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-11-28 22:39:44"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-11-28 22:26:53"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-11-28 22:23:59"
   }
  ]
 }
