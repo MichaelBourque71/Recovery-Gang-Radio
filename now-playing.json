@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T16:00:34-04:00",
+ "generated_at": "2026-11-29T16:03:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-11-29 16:00:33"
+  "title": "The Left Lies",
+  "started": "2026-11-29 16:03:40"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-11-29 16:00:33"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-11-29 15:55:11"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-11-29 15:39:40"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-11-29 15:37:13"
   }
  ]
 }
