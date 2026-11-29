@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T06:44:06-04:00",
+ "generated_at": "2026-11-29T06:48:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-11-29 06:44:05"
+  "title": "Show The World My Beaver",
+  "started": "2026-11-29 06:48:32"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-11-29 06:44:05"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-11-29 06:41:06"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-11-29 06:27:39"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-11-29 06:24:11"
   }
  ]
 }
