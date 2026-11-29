@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T14:57:00-04:00",
+ "generated_at": "2026-11-29T15:00:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-11-29 14:56:59"
+  "title": "Honourable, My Ass!! (silentH)",
+  "started": "2026-11-29 15:00:04"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-11-29 14:56:59"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-11-29 14:53:39"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-11-29 14:42:11"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-11-29 14:36:47"
   }
  ]
 }
