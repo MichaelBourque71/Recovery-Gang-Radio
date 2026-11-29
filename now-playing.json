@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T17:02:19-04:00",
+ "generated_at": "2026-11-29T17:08:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-11-29 17:02:17"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-11-29 17:08:08"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-11-29 17:02:17"
+  },
   {
    "title": "People Think I’m Crazy",
    "started": "2026-11-29 16:57:18"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslit By Retards",
    "started": "2026-11-29 16:44:40"
-  },
-  {
-   "title": "I Don’t Care Who You Love",
-   "started": "2026-11-29 16:40:10"
   }
  ]
 }
