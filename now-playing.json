@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T14:07:25-04:00",
+ "generated_at": "2026-11-29T14:14:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-11-29 14:07:23"
+  "title": "Day And Night",
+  "started": "2026-11-29 14:14:07"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-11-29 14:07:23"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-11-29 14:04:35"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-11-29 13:52:47"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-11-29 13:50:07"
   }
  ]
 }
