@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T17:17:33-04:00",
+ "generated_at": "2026-11-29T17:22:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-11-29 17:17:33"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-11-29 17:22:06"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-11-29 17:17:33"
+  },
   {
    "title": "Out There",
    "started": "2026-11-29 17:12:02"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-11-29 16:57:18"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-11-29 16:52:49"
   }
  ]
 }
