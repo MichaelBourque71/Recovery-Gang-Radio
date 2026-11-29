@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T06:52:42-04:00",
+ "generated_at": "2026-11-29T06:56:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feeling Froggy",
-  "started": "2026-11-29 06:52:38"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-11-29 06:56:22"
  },
  "previous": [
+  {
+   "title": "Feeling Froggy",
+   "started": "2026-11-29 06:52:38"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-11-29 06:48:32"
@@ -21,10 +25,6 @@
   {
    "title": "Day And Night",
    "started": "2026-11-29 06:36:30"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-11-29 06:32:42"
   }
  ]
 }
