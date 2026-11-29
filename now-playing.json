@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T09:09:49-04:00",
+ "generated_at": "2026-11-29T09:16:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-11-29 09:09:45"
+  "title": "Two Joints To Fly Right (Reggae version)",
+  "started": "2026-11-29 09:16:26"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-11-29 09:09:45"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-11-29 09:06:53"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-11-29 08:52:23"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-11-29 08:48:10"
   }
  ]
 }
