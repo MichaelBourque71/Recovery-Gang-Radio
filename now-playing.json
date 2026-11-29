@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T00:19:55-04:00",
+ "generated_at": "2026-11-29T00:24:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Taste Your Honey",
-  "started": "2026-11-29 00:19:50"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-11-29 00:24:22"
  },
  "previous": [
+  {
+   "title": "Taste Your Honey",
+   "started": "2026-11-29 00:19:50"
+  },
   {
    "title": "Invisible String",
    "started": "2026-11-29 00:15:48"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-11-29 00:04:07"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-11-28 23:59:22"
   }
  ]
 }
