@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T04:02:16-04:00",
+ "generated_at": "2026-11-29T04:05:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-11-29 04:02:16"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-11-29 04:05:43"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-11-29 04:02:16"
+  },
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-11-29 03:59:06"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-11-29 03:46:50"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-11-29 03:40:59"
   }
  ]
 }
