@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T09:32:04-04:00",
+ "generated_at": "2026-11-29T09:35:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-11-29 09:32:03"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-11-29 09:35:13"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-11-29 09:32:03"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-11-29 09:27:34"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-11-29 09:16:26"
-  },
-  {
-   "title": "Nature Is Talking",
-   "started": "2026-11-29 09:09:45"
   }
  ]
 }
