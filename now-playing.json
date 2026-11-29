@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T04:13:46-04:00",
+ "generated_at": "2026-11-29T04:16:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mailer Demon",
-  "started": "2026-11-29 04:13:46"
+  "title": "Doughnut Doug",
+  "started": "2026-11-29 04:16:50"
  },
  "previous": [
+  {
+   "title": "Mailer Demon",
+   "started": "2026-11-29 04:13:46"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-11-29 04:10:55"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-11-29 03:59:06"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-11-29 03:54:49"
   }
  ]
 }
