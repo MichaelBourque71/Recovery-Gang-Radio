@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T15:45:05-04:00",
+ "generated_at": "2026-11-29T15:49:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-11-29 15:45:01"
+  "title": "SELLIN’ HELL",
+  "started": "2026-11-29 15:49:10"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-11-29 15:45:01"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-11-29 15:39:40"
@@ -21,10 +25,6 @@
   {
    "title": "Won't Stop Being Me",
    "started": "2026-11-29 15:29:25"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-11-29 15:24:58"
   }
  ]
 }
