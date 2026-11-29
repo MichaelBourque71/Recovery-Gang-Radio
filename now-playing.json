@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T19:57:54-04:00",
+ "generated_at": "2026-11-28T20:01:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-11-28 19:57:50"
+  "title": "Alignment",
+  "started": "2026-11-28 20:01:58"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-11-28 19:57:50"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-11-28 19:53:18"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-11-28 19:41:37"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-11-28 19:38:46"
   }
  ]
 }
