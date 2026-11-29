@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T06:32:42-04:00",
+ "generated_at": "2026-11-29T06:36:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-11-29 06:32:42"
+  "title": "Day And Night",
+  "started": "2026-11-29 06:36:30"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-11-29 06:32:42"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-11-29 06:27:39"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-11-29 06:14:56"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-11-29 06:10:30"
   }
  ]
 }
