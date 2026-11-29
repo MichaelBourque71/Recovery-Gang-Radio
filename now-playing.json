@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T21:57:46-04:00",
+ "generated_at": "2026-11-28T22:00:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-11-28 21:57:44"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-11-28 22:00:22"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-11-28 21:57:44"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-11-28 21:51:53"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-11-28 21:41:29"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-11-28 21:37:25"
   }
  ]
 }
