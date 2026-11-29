@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T03:24:54-04:00",
+ "generated_at": "2026-11-29T03:29:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m Done Pretending ",
-  "started": "2026-11-29 03:24:54"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-11-29 03:29:07"
  },
  "previous": [
+  {
+   "title": "I’m Done Pretending ",
+   "started": "2026-11-29 03:24:54"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-11-29 03:19:40"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-11-29 03:07:20"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-11-29 03:03:45"
   }
  ]
 }
