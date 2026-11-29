@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T12:27:07-04:00",
+ "generated_at": "2026-11-29T12:31:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-11-29 12:27:03"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-11-29 12:31:12"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-11-29 12:27:03"
+  },
   {
    "title": "Every Room’s a Lie",
    "started": "2026-11-29 12:23:09"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-11-29 12:11:06"
-  },
-  {
-   "title": "Killdozer Army",
-   "started": "2026-11-29 12:07:02"
   }
  ]
 }
