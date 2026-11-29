@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T18:15:21-04:00",
+ "generated_at": "2026-11-29T18:19:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-11-29 18:15:06"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-11-29 18:17:56"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-11-29 18:15:06"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-11-29 18:10:01"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-11-29 17:59:54"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-11-29 17:57:04"
   }
  ]
 }
