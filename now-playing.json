@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T13:30:36-04:00",
+ "generated_at": "2026-11-29T13:34:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-11-29 13:30:31"
+  "title": "Take Your Laws",
+  "started": "2026-11-29 13:34:19"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-11-29 13:30:31"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-11-29 13:25:41"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-11-29 13:13:33"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-11-29 13:09:25"
   }
  ]
 }
