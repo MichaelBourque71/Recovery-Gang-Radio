@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T16:14:57-04:00",
+ "generated_at": "2026-11-29T16:18:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-11-29 16:14:52"
+  "title": "Duck On The Dash",
+  "started": "2026-11-29 16:18:07"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-11-29 16:14:52"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-11-29 16:10:41"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-11-29 16:00:33"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-11-29 15:55:11"
   }
  ]
 }
