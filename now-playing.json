@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T13:57:27-04:00",
+ "generated_at": "2026-11-29T14:01:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-11-29 13:57:26"
+  "title": "Cognitively Deceased",
+  "started": "2026-11-29 14:01:54"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-11-29 13:57:26"
+  },
   {
    "title": "Man With the Backbone",
    "started": "2026-11-29 13:52:47"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-11-29 13:40:48"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-11-29 13:37:11"
   }
  ]
 }
