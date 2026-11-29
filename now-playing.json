@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T12:56:33-04:00",
+ "generated_at": "2026-11-29T13:01:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-11-29 12:56:28"
+  "title": "Upgraded",
+  "started": "2026-11-29 13:00:59"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-11-29 12:56:28"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-11-29 12:53:17"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-11-29 12:38:40"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-11-29 12:34:32"
   }
  ]
 }
