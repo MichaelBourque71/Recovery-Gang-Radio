@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T14:18:47-04:00",
+ "generated_at": "2026-11-29T14:24:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-11-29 14:18:42"
+  "title": "Mean Francine",
+  "started": "2026-11-29 14:24:28"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-11-29 14:18:42"
+  },
   {
    "title": "Day And Night",
    "started": "2026-11-29 14:14:07"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-11-29 14:01:54"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-11-29 13:57:26"
   }
  ]
 }
