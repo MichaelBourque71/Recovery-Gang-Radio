@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T18:27:16-04:00",
+ "generated_at": "2026-11-29T18:30:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-11-29 18:26:46"
+  "title": "Hard Way",
+  "started": "2026-11-29 18:30:17"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-11-29 18:26:46"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-11-29 18:22:58"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-11-29 18:15:06"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-11-29 18:10:01"
   }
  ]
 }
