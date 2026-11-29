@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T22:59:53-04:00",
+ "generated_at": "2026-11-28T23:02:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-11-28 22:59:50"
+  "title": "No Parade for the Broken",
+  "started": "2026-11-28 23:02:46"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-11-28 22:59:50"
+  },
   {
    "title": "It Was Time",
    "started": "2026-11-28 22:55:32"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-11-28 22:42:42"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-11-28 22:39:44"
   }
  ]
 }
