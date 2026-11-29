@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T03:59:08-04:00",
+ "generated_at": "2026-11-29T04:02:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Have To Hide Your Identity",
-  "started": "2026-11-29 03:59:06"
+  "title": "Dead Ideology ",
+  "started": "2026-11-29 04:02:16"
  },
  "previous": [
+  {
+   "title": "If You Have To Hide Your Identity",
+   "started": "2026-11-29 03:59:06"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-11-29 03:54:49"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-11-29 03:40:59"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-11-29 03:38:03"
   }
  ]
 }
