@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T14:28:57-04:00",
+ "generated_at": "2026-11-29T14:32:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-11-29 14:28:52"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-11-29 14:32:47"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-11-29 14:28:52"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-11-29 14:24:28"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-11-29 14:07:23"
-  },
-  {
-   "title": "Orange Rage (TDS)",
-   "started": "2026-11-29 14:04:35"
   }
  ]
 }
