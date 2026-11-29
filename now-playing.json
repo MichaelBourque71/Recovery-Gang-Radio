@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T03:07:21-04:00",
+ "generated_at": "2026-11-29T03:11:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-11-29 03:07:20"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-11-29 03:11:14"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-11-29 03:07:20"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-11-29 03:03:45"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-11-29 02:52:20"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-11-29 02:48:23"
   }
  ]
 }
