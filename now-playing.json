@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T10:17:02-04:00",
+ "generated_at": "2026-11-29T10:21:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-11-29 10:17:01"
+  "title": "Built To Love",
+  "started": "2026-11-29 10:21:19"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-11-29 10:17:01"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-11-29 10:13:57"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-11-29 10:02:20"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-11-29 09:58:27"
   }
  ]
 }
