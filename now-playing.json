@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T04:25:38-04:00",
+ "generated_at": "2026-11-29T04:29:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-11-29 04:25:36"
+  "title": "Sweetleaf Reminiscence",
+  "started": "2026-11-29 04:29:05"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-11-29 04:25:36"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-11-29 04:21:50"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-11-29 04:13:46"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-11-29 04:10:55"
   }
  ]
 }
