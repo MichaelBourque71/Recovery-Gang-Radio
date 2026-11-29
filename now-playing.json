@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T01:04:28-04:00",
+ "generated_at": "2026-11-29T01:08:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "LGBTQ",
-  "started": "2026-11-29 01:04:27"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-11-29 01:08:39"
  },
  "previous": [
+  {
+   "title": "LGBTQ",
+   "started": "2026-11-29 01:04:27"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-11-29 01:01:04"
@@ -21,10 +25,6 @@
   {
    "title": "420 Twice A Day",
    "started": "2026-11-29 00:51:48"
-  },
-  {
-   "title": "Unstoppable Force",
-   "started": "2026-11-29 00:48:22"
   }
  ]
 }
