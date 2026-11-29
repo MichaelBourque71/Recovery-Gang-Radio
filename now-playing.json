@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T13:09:27-04:00",
+ "generated_at": "2026-11-29T13:13:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-11-29 13:09:25"
+  "title": "Living For Peace",
+  "started": "2026-11-29 13:13:33"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-11-29 13:09:25"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-11-29 13:04:33"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-11-29 12:53:17"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-11-29 12:48:35"
   }
  ]
 }
