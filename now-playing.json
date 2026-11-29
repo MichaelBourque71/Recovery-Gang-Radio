@@ -1,10 +1,7 @@
 {
- "generated_at": "2026-11-29T06:03:24-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Some People",
-  "started": "2026-11-29 06:03:21"
- },
+ "generated_at": "2026-11-29T06:06:22-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
   {
    "title": "He Didn’t Need A Knife",
