@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T04:18:40-04:00",
+ "generated_at": "2026-11-29T04:21:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks",
-  "started": "2026-11-29 04:18:38"
+  "title": "GUMMERS",
+  "started": "2026-11-29 04:21:50"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks",
+   "started": "2026-11-29 04:18:38"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-11-29 04:16:50"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-11-29 04:05:43"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-11-29 04:02:16"
   }
  ]
 }
