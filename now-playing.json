@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T15:32:47-04:00",
+ "generated_at": "2026-11-29T15:37:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-11-29 15:32:43"
+  "title": "What They Want…",
+  "started": "2026-11-29 15:37:13"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-11-29 15:32:43"
+  },
   {
    "title": "Won't Stop Being Me",
    "started": "2026-11-29 15:29:25"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-11-29 15:18:47"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-11-29 15:15:33"
   }
  ]
 }
