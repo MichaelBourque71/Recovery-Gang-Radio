@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T07:37:32-04:00",
+ "generated_at": "2026-11-29T07:40:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-11-29 07:37:30"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-11-29 07:40:52"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-11-29 07:37:30"
+  },
   {
    "title": "It Was Time",
    "started": "2026-11-29 07:33:12"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-11-29 07:22:22"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-11-29 07:18:01"
   }
  ]
 }
