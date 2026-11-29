@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T13:04:38-04:00",
+ "generated_at": "2026-11-29T13:09:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-11-29 13:04:33"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-11-29 13:09:25"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-11-29 13:04:33"
+  },
   {
    "title": "Upgraded",
    "started": "2026-11-29 13:00:59"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-11-29 12:48:35"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-11-29 12:43:15"
   }
  ]
 }
