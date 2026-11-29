@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T00:29:14-04:00",
+ "generated_at": "2026-11-29T00:33:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-11-29 00:29:10"
+  "title": "Reality vs. Delusion",
+  "started": "2026-11-29 00:33:08"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-11-29 00:29:10"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-11-29 00:24:22"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-11-29 00:11:46"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-11-29 00:07:47"
   }
  ]
 }
