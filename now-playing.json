@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T05:48:12-04:00",
+ "generated_at": "2026-11-29T05:50:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Keep on Complyin’",
-  "started": "2026-11-29 05:48:12"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-11-29 05:50:12"
  },
  "previous": [
+  {
+   "title": "If You Keep on Complyin’",
+   "started": "2026-11-29 05:48:12"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-11-29 05:43:33"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-11-29 05:32:51"
-  },
-  {
-   "title": "Corporate Unaccountability ",
-   "started": "2026-11-29 05:27:28"
   }
  ]
 }
