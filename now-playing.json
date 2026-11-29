@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-28T20:10:50-04:00",
+ "generated_at": "2026-11-28T20:14:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-11-28 20:10:47"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-11-28 20:14:51"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-11-28 20:10:47"
+  },
   {
    "title": "SKY ON FIRE",
    "started": "2026-11-28 20:05:53"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-11-28 19:53:18"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-11-28 19:49:13"
   }
  ]
 }
