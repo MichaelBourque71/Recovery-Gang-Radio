@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T12:43:17-04:00",
+ "generated_at": "2026-11-29T12:48:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Breath Of Policy",
-  "started": "2026-11-29 12:43:15"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-11-29 12:48:35"
  },
  "previous": [
+  {
+   "title": "Breath Of Policy",
+   "started": "2026-11-29 12:43:15"
+  },
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-11-29 12:38:40"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-11-29 12:27:03"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-11-29 12:23:09"
   }
  ]
 }
