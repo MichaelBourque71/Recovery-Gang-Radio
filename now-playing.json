@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T19:57:39-04:00",
+ "generated_at": "2026-11-29T20:04:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-11-29 19:56:36"
+  "title": "    Can We Still Save It?",
+  "started": "2026-11-29 20:02:16"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-11-29 19:56:36"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-11-29 19:50:54"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-11-29 19:40:58"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-11-29 19:36:45"
   }
  ]
 }
