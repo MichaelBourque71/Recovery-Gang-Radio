@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T11:42:08-04:00",
+ "generated_at": "2026-11-30T11:45:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-11-30 11:42:03"
+  "title": "Painted Signals",
+  "started": "2026-11-30 11:45:47"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-11-30 11:42:03"
+  },
   {
    "title": "Southbound 737",
    "started": "2026-11-30 11:38:45"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-11-30 11:26:22"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-11-30 11:22:42"
   }
  ]
 }
