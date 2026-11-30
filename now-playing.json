@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T09:39:06-04:00",
+ "generated_at": "2026-11-30T09:43:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-11-30 09:39:05"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-11-30 09:43:18"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-11-30 09:39:05"
+  },
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-11-30 09:34:48"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-11-30 09:21:43"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-11-30 09:14:56"
   }
  ]
 }
