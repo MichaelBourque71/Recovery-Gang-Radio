@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T20:41:49-04:00",
+ "generated_at": "2026-11-29T20:45:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-11-29 20:40:49"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-11-29 20:43:30"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-11-29 20:40:49"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-11-29 20:36:59"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-11-29 20:24:49"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-11-29 20:19:52"
   }
  ]
 }
