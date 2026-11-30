@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T06:29:49-04:00",
+ "generated_at": "2026-11-30T06:32:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-11-30 06:29:44"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-11-30 06:32:50"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-11-30 06:29:44"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-11-30 06:25:49"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-11-30 06:14:02"
-  },
-  {
-   "title": "Pair A - It Was Time + Built To Love",
-   "started": "2026-11-30 06:03:01"
   }
  ]
 }
