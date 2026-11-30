@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T23:32:54-04:00",
+ "generated_at": "2026-11-29T23:38:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-11-29 23:32:53"
+  "title": "Mean Francine",
+  "started": "2026-11-29 23:38:24"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-11-29 23:32:53"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-11-29 23:30:04"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-11-29 23:16:57"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-11-29 23:11:58"
   }
  ]
 }
