@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T11:05:05-04:00",
+ "generated_at": "2026-11-30T11:09:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-11-30 11:05:00"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-11-30 11:09:49"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-11-30 11:05:00"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-11-30 11:01:43"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-11-30 10:51:37"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-11-30 10:47:41"
   }
  ]
 }
