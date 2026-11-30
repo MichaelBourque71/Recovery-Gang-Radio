@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T14:59:24-04:00",
+ "generated_at": "2026-11-30T15:04:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Land, Free People",
-  "started": "2026-11-30 14:59:20"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-11-30 15:04:43"
  },
  "previous": [
+  {
+   "title": "Hard Land, Free People",
+   "started": "2026-11-30 14:59:20"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-11-30 14:53:59"
@@ -21,10 +25,6 @@
   {
    "title": "Upgraded",
    "started": "2026-11-30 14:43:01"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-11-30 14:37:35"
   }
  ]
 }
