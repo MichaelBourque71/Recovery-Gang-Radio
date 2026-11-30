@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T04:19:19-04:00",
+ "generated_at": "2026-11-30T04:24:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-11-30 04:19:17"
+  "title": "Invisible String",
+  "started": "2026-11-30 04:24:25"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-11-30 04:19:17"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-11-30 04:13:26"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-11-30 04:00:15"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-11-30 03:54:42"
   }
  ]
 }
