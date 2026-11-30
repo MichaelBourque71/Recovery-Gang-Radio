@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T03:30:39-04:00",
+ "generated_at": "2026-11-30T03:35:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Allah Abracadabra",
-  "started": "2026-11-30 03:30:37"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-11-30 03:35:05"
  },
  "previous": [
+  {
+   "title": "Allah Abracadabra",
+   "started": "2026-11-30 03:30:37"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-11-30 03:27:43"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-11-30 03:15:20"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-11-30 03:11:24"
   }
  ]
 }
