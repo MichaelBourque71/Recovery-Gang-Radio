@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T06:14:02-04:00",
+ "generated_at": "2026-11-30T06:18:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-11-30 06:14:02"
+  "title": "Glaze On The Meat",
+  "started": "2026-11-30 06:18:01"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-11-30 06:14:02"
+  },
   {
    "title": "Pair A - It Was Time + Built To Love",
    "started": "2026-11-30 06:03:01"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-11-30 05:52:31"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-11-30 05:48:05"
   }
  ]
 }
