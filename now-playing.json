@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T20:37:23-04:00",
+ "generated_at": "2026-11-29T20:41:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-11-29 20:36:59"
+  "title": "You Don’t Own Me",
+  "started": "2026-11-29 20:40:49"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-11-29 20:36:59"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-11-29 20:33:05"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-11-29 20:19:52"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-11-29 20:16:38"
   }
  ]
 }
