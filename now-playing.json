@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T21:36:50-04:00",
+ "generated_at": "2026-11-29T21:40:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-11-29 21:36:49"
+  "title": "One More Night",
+  "started": "2026-11-29 21:40:03"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-11-29 21:36:49"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-11-29 21:33:08"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-11-29 21:22:58"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-11-29 21:17:07"
   }
  ]
 }
