@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T15:04:46-04:00",
+ "generated_at": "2026-11-30T15:07:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-11-30 15:04:43"
+  "title": "Feel Alright",
+  "started": "2026-11-30 15:07:48"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-11-30 15:04:43"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-11-30 14:59:20"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-11-30 14:46:35"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-11-30 14:43:01"
   }
  ]
 }
