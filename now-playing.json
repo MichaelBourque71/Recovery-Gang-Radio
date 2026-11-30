@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T05:06:06-04:00",
+ "generated_at": "2026-11-30T05:10:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-11-30 05:06:03"
+  "title": "There Was A Time",
+  "started": "2026-11-30 05:10:01"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-11-30 05:06:03"
+  },
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-11-30 05:01:56"
@@ -21,10 +25,6 @@
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-11-30 04:49:40"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-11-30 04:43:57"
   }
  ]
 }
