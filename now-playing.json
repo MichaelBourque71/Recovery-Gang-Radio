@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T17:30:53-04:00",
+ "generated_at": "2026-11-30T17:35:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-11-30 17:30:50"
+  "title": "Burn Through The Spin",
+  "started": "2026-11-30 17:35:48"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-11-30 17:30:50"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-11-30 17:26:03"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-11-30 17:15:50"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks",
-   "started": "2026-11-30 17:12:12"
   }
  ]
 }
