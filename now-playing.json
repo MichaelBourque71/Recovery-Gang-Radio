@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T21:33:12-04:00",
+ "generated_at": "2026-11-29T21:36:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-11-29 21:33:08"
+  "title": "Burn Through The Spin",
+  "started": "2026-11-29 21:36:49"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-11-29 21:33:08"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-11-29 21:29:05"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-11-29 21:17:07"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-11-29 21:13:26"
   }
  ]
 }
