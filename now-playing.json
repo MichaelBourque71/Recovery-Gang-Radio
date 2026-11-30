@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T20:49:47-04:00",
+ "generated_at": "2026-11-29T20:53:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-11-29 20:47:39"
+  "title": "So Take a Chance",
+  "started": "2026-11-29 20:51:57"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-11-29 20:47:39"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-11-29 20:43:30"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-11-29 20:33:05"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-11-29 20:28:59"
   }
  ]
 }
