@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T04:13:30-04:00",
+ "generated_at": "2026-11-30T04:19:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-11-30 04:13:26"
+  "title": "Fuck Winter",
+  "started": "2026-11-30 04:19:17"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-11-30 04:13:26"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-11-30 04:10:36"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-11-30 03:54:42"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-11-30 03:51:18"
   }
  ]
 }
