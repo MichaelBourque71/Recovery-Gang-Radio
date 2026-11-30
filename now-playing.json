@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T08:15:16-04:00",
+ "generated_at": "2026-11-30T08:18:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glazed Meat (alternate)",
-  "started": "2026-11-30 08:15:14"
+  "title": "If You Keep on Complyin’",
+  "started": "2026-11-30 08:18:33"
  },
  "previous": [
+  {
+   "title": "Glazed Meat (alternate)",
+   "started": "2026-11-30 08:15:14"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-11-30 08:11:17"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-11-30 07:57:04"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-11-30 07:52:22"
   }
  ]
 }
