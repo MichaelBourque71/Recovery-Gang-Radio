@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T13:27:13-04:00",
+ "generated_at": "2026-11-30T13:30:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-11-30 13:27:13"
+  "title": "Torches And Pitchforks",
+  "started": "2026-11-30 13:30:10"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-11-30 13:27:13"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-11-30 13:23:02"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-11-30 13:11:35"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-11-30 13:07:22"
   }
  ]
 }
