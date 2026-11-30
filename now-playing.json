@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T03:37:49-04:00",
+ "generated_at": "2026-11-30T03:42:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-11-30 03:37:48"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-11-30 03:42:37"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-11-30 03:37:48"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-11-30 03:35:05"
@@ -21,10 +25,6 @@
   {
    "title": "Feeling Froggy",
    "started": "2026-11-30 03:23:49"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-11-30 03:19:30"
   }
  ]
 }
