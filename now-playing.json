@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T17:51:15-04:00",
+ "generated_at": "2026-11-30T17:55:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-11-30 17:51:14"
+  "title": "Weaponized Children",
+  "started": "2026-11-30 17:55:43"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-11-30 17:51:14"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-11-30 17:48:22"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-11-30 17:35:48"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-11-30 17:30:50"
   }
  ]
 }
