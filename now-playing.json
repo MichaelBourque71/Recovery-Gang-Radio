@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T20:33:26-04:00",
+ "generated_at": "2026-11-29T20:37:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-11-29 20:33:05"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-11-29 20:36:59"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-11-29 20:33:05"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-11-29 20:28:59"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-11-29 20:16:38"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-11-29 20:13:05"
   }
  ]
 }
