@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T01:54:39-04:00",
+ "generated_at": "2026-11-30T01:57:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-11-30 01:54:37"
+  "title": "Reality vs. Delusion",
+  "started": "2026-11-30 01:57:51"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-11-30 01:54:37"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-11-30 01:50:54"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-11-30 01:35:50"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-11-30 01:32:27"
   }
  ]
 }
