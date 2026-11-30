@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T21:24:00-04:00",
+ "generated_at": "2026-11-29T21:27:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Save A Motorcycle, Ride A Biker",
-  "started": "2026-11-29 21:22:58"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-11-29 21:25:18"
  },
  "previous": [
+  {
+   "title": "Save A Motorcycle, Ride A Biker",
+   "started": "2026-11-29 21:22:58"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-11-29 21:17:07"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-11-29 21:05:49"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-11-29 21:03:14"
   }
  ]
 }
