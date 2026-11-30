@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T01:18:49-04:00",
+ "generated_at": "2026-11-30T01:23:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-11-30 01:18:49"
+  "title": "Breath Of Policy",
+  "started": "2026-11-30 01:23:47"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-11-30 01:18:49"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-11-30 01:14:59"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-11-30 01:01:17"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-11-30 00:55:35"
   }
  ]
 }
