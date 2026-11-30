@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T15:24:17-04:00",
+ "generated_at": "2026-11-30T15:28:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-11-30 15:24:14"
+  "title": "Glaze On The Meat",
+  "started": "2026-11-30 15:28:29"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-11-30 15:24:14"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-11-30 15:20:38"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-11-30 15:04:43"
-  },
-  {
-   "title": "Hard Land, Free People",
-   "started": "2026-11-30 14:59:20"
   }
  ]
 }
