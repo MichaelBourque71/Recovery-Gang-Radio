@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T09:07:19-04:00",
+ "generated_at": "2026-11-30T09:11:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-11-30 09:07:19"
+  "title": "Dead Ideology ",
+  "started": "2026-11-30 09:11:19"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-11-30 09:07:19"
+  },
   {
    "title": "Some People",
    "started": "2026-11-30 09:04:18"
@@ -21,10 +25,6 @@
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-11-30 08:50:57"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-11-30 08:48:16"
   }
  ]
 }
