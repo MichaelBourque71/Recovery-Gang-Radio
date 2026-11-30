@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T14:43:06-04:00",
+ "generated_at": "2026-11-30T14:46:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-11-30 14:43:01"
+  "title": "One More Night",
+  "started": "2026-11-30 14:46:35"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-11-30 14:43:01"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-11-30 14:37:35"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-11-30 14:25:41"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-11-30 14:20:24"
   }
  ]
 }
