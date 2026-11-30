@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T20:24:53-04:00",
+ "generated_at": "2026-11-29T20:29:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-11-29 20:24:49"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-11-29 20:28:59"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-11-29 20:24:49"
+  },
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-11-29 20:19:52"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-11-29 20:07:52"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-11-29 20:02:16"
   }
  ]
 }
