@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T14:25:46-04:00",
+ "generated_at": "2026-11-30T14:28:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-11-30 14:25:41"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-11-30 14:28:41"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-11-30 14:25:41"
+  },
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-11-30 14:20:24"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-11-30 14:07:24"
-  },
-  {
-   "title": "Clown In A Crown",
-   "started": "2026-11-30 14:03:55"
   }
  ]
 }
