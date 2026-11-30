@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T14:16:03-04:00",
+ "generated_at": "2026-11-30T14:20:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Man With the Backbone",
-  "started": "2026-11-30 14:16:02"
+  "title": "Wrong Hole, Wrong Goal (Reggae version)",
+  "started": "2026-11-30 14:20:24"
  },
  "previous": [
+  {
+   "title": "Man With the Backbone",
+   "started": "2026-11-30 14:16:02"
+  },
   {
    "title": "The Logan Act Blues",
    "started": "2026-11-30 14:12:36"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-11-30 14:00:28"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-11-30 13:58:27"
   }
  ]
 }
