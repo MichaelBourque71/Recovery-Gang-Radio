@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T02:04:07-04:00",
+ "generated_at": "2026-11-30T02:08:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-11-30 02:04:03"
+  "title": "Running With Scissors",
+  "started": "2026-11-30 02:08:43"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-11-30 02:04:03"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-11-30 02:00:25"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-11-30 01:50:54"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-11-30 01:47:30"
   }
  ]
 }
