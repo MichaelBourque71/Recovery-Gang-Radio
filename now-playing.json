@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T18:25:25-04:00",
+ "generated_at": "2026-11-30T18:29:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-11-30 18:25:21"
+  "title": "Puma-Beaver On The Prowl",
+  "started": "2026-11-30 18:29:15"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-11-30 18:25:21"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-11-30 18:19:49"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-11-30 18:06:54"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-11-30 18:03:31"
   }
  ]
 }
