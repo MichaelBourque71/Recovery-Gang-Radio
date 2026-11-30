@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T02:34:07-04:00",
+ "generated_at": "2026-11-30T02:37:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-11-30 02:34:02"
+  "title": "Outlaws And Oddballs",
+  "started": "2026-11-30 02:37:40"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-11-30 02:34:02"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-11-30 02:29:20"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-11-30 02:15:36"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-11-30 02:12:01"
   }
  ]
 }
