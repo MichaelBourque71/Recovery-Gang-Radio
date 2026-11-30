@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T21:55:01-04:00",
+ "generated_at": "2026-11-29T21:58:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-11-29 21:54:57"
+  "title": "Roadside Puddles",
+  "started": "2026-11-29 21:58:57"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-11-29 21:54:57"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-11-29 21:48:34"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-11-29 21:36:49"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-11-29 21:33:08"
   }
  ]
 }
