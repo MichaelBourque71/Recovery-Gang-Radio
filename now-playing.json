@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T07:00:48-04:00",
+ "generated_at": "2026-11-30T07:05:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-11-30 07:00:45"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-11-30 07:05:54"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-11-30 07:00:45"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-11-30 06:54:22"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-11-30 06:40:35"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-11-30 06:36:58"
   }
  ]
 }
