@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T17:12:16-04:00",
+ "generated_at": "2026-11-30T17:15:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks",
-  "started": "2026-11-30 17:12:12"
+  "title": "Monopoly Mark",
+  "started": "2026-11-30 17:15:50"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks",
+   "started": "2026-11-30 17:12:12"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-11-30 17:08:50"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-11-30 16:55:28"
-  },
-  {
-   "title": "I’m Done Pretending ",
-   "started": "2026-11-30 16:51:31"
   }
  ]
 }
