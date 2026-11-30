@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T21:14:23-04:00",
+ "generated_at": "2026-11-29T21:19:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-11-29 21:13:26"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-11-29 21:17:07"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-11-29 21:13:26"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-11-29 21:10:14"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-11-29 20:59:19"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-11-29 20:56:18"
   }
  ]
 }
