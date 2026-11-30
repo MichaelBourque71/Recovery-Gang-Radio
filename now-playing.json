@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T09:51:32-04:00",
+ "generated_at": "2026-11-30T09:55:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-11-30 09:51:28"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-11-30 09:55:46"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-11-30 09:51:28"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-11-30 09:47:06"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-11-30 09:34:48"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-11-30 09:28:35"
   }
  ]
 }
