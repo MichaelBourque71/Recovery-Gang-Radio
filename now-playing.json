@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T19:53:29-04:00",
+ "generated_at": "2026-11-30T19:56:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-11-30 19:53:25"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-11-30 19:56:13"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-11-30 19:53:25"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-11-30 19:50:15"
@@ -21,10 +25,6 @@
   {
    "title": "SKY ON FIRE",
    "started": "2026-11-30 19:39:44"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-11-30 19:35:36"
   }
  ]
 }
