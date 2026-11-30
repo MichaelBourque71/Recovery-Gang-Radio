@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T14:28:44-04:00",
+ "generated_at": "2026-11-30T14:33:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-11-30 14:28:41"
+  "title": "When the Wind Shifts",
+  "started": "2026-11-30 14:33:49"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-11-30 14:28:41"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-11-30 14:25:41"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-11-30 14:12:36"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-11-30 14:07:24"
   }
  ]
 }
