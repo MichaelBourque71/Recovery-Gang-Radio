@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T16:44:30-04:00",
+ "generated_at": "2026-11-30T16:48:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-11-30 16:44:27"
+  "title": "One Brain Cell",
+  "started": "2026-11-30 16:48:41"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-11-30 16:44:27"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-11-30 16:40:50"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-11-30 16:26:56"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-11-30 16:22:08"
   }
  ]
 }
