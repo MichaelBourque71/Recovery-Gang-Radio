@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T12:37:41-04:00",
+ "generated_at": "2026-11-30T12:41:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-11-30 12:37:37"
+  "title": "Monopoly Mark",
+  "started": "2026-11-30 12:41:13"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-11-30 12:37:37"
+  },
   {
    "title": "You",
    "started": "2026-11-30 12:34:20"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-11-30 12:23:38"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-11-30 12:19:14"
   }
  ]
 }
