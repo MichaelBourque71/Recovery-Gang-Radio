@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T03:11:26-04:00",
+ "generated_at": "2026-11-30T03:15:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-11-30 03:11:24"
+  "title": "So Take a Chance",
+  "started": "2026-11-30 03:15:20"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-11-30 03:11:24"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-11-30 03:09:02"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-11-30 02:55:53"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-11-30 02:50:55"
   }
  ]
 }
