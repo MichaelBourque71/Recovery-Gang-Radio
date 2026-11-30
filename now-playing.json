@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T19:09:31-04:00",
+ "generated_at": "2026-11-30T19:12:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-11-30 19:09:30"
+  "title": "Unstoppable Force",
+  "started": "2026-11-30 19:12:47"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-11-30 19:09:30"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-11-30 19:05:30"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-11-30 18:51:35"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-11-30 18:47:04"
   }
  ]
 }
