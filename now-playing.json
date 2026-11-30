@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T15:58:58-04:00",
+ "generated_at": "2026-11-30T16:01:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Not Enough Hours",
-  "started": "2026-11-30 15:58:57"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-11-30 16:01:56"
  },
  "previous": [
+  {
+   "title": "Not Enough Hours",
+   "started": "2026-11-30 15:58:57"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-11-30 15:55:54"
@@ -21,10 +25,6 @@
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-11-30 15:44:29"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-11-30 15:39:05"
   }
  ]
 }
