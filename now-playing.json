@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T12:14:31-04:00",
+ "generated_at": "2026-11-30T12:19:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-11-30 12:14:28"
+  "title": "LGBTQ",
+  "started": "2026-11-30 12:19:14"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-11-30 12:14:28"
+  },
   {
    "title": "People Think I’m Crazy",
    "started": "2026-11-30 12:09:50"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-11-30 11:58:32"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-11-30 11:53:05"
   }
  ]
 }
