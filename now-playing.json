@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T15:07:52-04:00",
+ "generated_at": "2026-11-30T15:13:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-11-30 15:07:48"
+  "title": "There's Still Hope",
+  "started": "2026-11-30 15:13:11"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-11-30 15:07:48"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-11-30 15:04:43"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-11-30 14:50:34"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-11-30 14:46:35"
   }
  ]
 }
