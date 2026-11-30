@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T21:29:20-04:00",
+ "generated_at": "2026-11-29T21:33:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-11-29 21:29:05"
+  "title": "Putz in a Suit",
+  "started": "2026-11-29 21:33:08"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-11-29 21:29:05"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-11-29 21:25:18"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-11-29 21:13:26"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-11-29 21:10:14"
   }
  ]
 }
