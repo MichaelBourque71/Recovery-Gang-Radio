@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T02:15:40-04:00",
+ "generated_at": "2026-11-30T02:19:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-11-30 02:15:36"
+  "title": "My Harley Waits",
+  "started": "2026-11-30 02:19:50"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-11-30 02:15:36"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-11-30 02:12:01"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-11-30 02:00:25"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-11-30 01:57:51"
   }
  ]
 }
