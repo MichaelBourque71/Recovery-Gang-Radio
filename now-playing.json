@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T06:48:36-04:00",
+ "generated_at": "2026-11-30T06:54:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corporate Unaccountability ",
-  "started": "2026-11-30 06:48:35"
+  "title": "Money & Fame",
+  "started": "2026-11-30 06:54:22"
  },
  "previous": [
+  {
+   "title": "Corporate Unaccountability ",
+   "started": "2026-11-30 06:48:35"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-11-30 06:44:20"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-11-30 06:32:50"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-11-30 06:29:44"
   }
  ]
 }
