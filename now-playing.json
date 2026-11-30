@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T20:45:17-04:00",
+ "generated_at": "2026-11-29T20:49:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-11-29 20:43:30"
+  "title": "It Was Time",
+  "started": "2026-11-29 20:47:39"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-11-29 20:43:30"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-11-29 20:40:49"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-11-29 20:28:59"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-11-29 20:24:49"
   }
  ]
 }
