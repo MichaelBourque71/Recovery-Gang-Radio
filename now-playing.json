@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T02:46:41-04:00",
+ "generated_at": "2026-11-30T02:50:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-11-30 02:46:38"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-11-30 02:50:55"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-11-30 02:46:38"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-11-30 02:42:07"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-11-30 02:29:20"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-11-30 02:25:13"
   }
  ]
 }
