@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T03:23:49-04:00",
+ "generated_at": "2026-11-30T03:27:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feeling Froggy",
-  "started": "2026-11-30 03:23:49"
+  "title": "Stand for Freedom",
+  "started": "2026-11-30 03:27:43"
  },
  "previous": [
+  {
+   "title": "Feeling Froggy",
+   "started": "2026-11-30 03:23:49"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-11-30 03:19:30"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-11-30 03:09:02"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-11-30 03:04:10"
   }
  ]
 }
