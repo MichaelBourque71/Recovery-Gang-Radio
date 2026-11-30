@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T13:11:38-04:00",
+ "generated_at": "2026-11-30T13:17:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-11-30 13:11:35"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-11-30 13:17:08"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-11-30 13:11:35"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-11-30 13:07:22"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-11-30 12:53:36"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-11-30 12:51:08"
   }
  ]
 }
