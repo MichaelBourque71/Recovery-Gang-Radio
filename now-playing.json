@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T13:34:53-04:00",
+ "generated_at": "2026-11-30T13:38:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-11-30 13:34:52"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-11-30 13:38:56"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-11-30 13:34:52"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-11-30 13:30:10"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-11-30 13:19:28"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-11-30 13:17:08"
   }
  ]
 }
