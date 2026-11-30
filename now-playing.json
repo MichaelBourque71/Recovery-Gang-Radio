@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T10:51:40-04:00",
+ "generated_at": "2026-11-30T10:55:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-11-30 10:51:37"
+  "title": "Democracy on Life Support",
+  "started": "2026-11-30 10:55:34"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-11-30 10:51:37"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-11-30 10:47:41"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-11-30 10:33:06"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-11-30 10:27:22"
   }
  ]
 }
