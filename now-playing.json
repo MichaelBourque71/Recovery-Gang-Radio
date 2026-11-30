@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T06:18:05-04:00",
+ "generated_at": "2026-11-30T06:21:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-11-30 06:18:01"
+  "title": "My Duty Is To My Heart",
+  "started": "2026-11-30 06:21:37"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-11-30 06:18:01"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-11-30 06:14:02"
@@ -21,10 +25,6 @@
   {
    "title": "Won't Stop Being Me",
    "started": "2026-11-30 05:55:55"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-11-30 05:52:31"
   }
  ]
 }
