@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T05:48:06-04:00",
+ "generated_at": "2026-11-30T05:52:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-11-30 05:48:05"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-11-30 05:52:31"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-11-30 05:48:05"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-11-30 05:45:09"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-11-30 05:31:21"
-  },
-  {
-   "title": "Lines In Stone",
-   "started": "2026-11-30 05:27:51"
   }
  ]
 }
