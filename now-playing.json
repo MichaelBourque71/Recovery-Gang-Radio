@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T22:51:32-04:00",
+ "generated_at": "2026-11-29T22:56:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-11-29 22:51:28"
+  "title": "Glaze On The Meat",
+  "started": "2026-11-29 22:56:30"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-11-29 22:51:28"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-11-29 22:46:40"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-11-29 22:33:13"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-11-29 22:26:22"
   }
  ]
 }
