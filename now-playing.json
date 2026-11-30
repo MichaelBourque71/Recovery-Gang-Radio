@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T23:46:38-04:00",
+ "generated_at": "2026-11-29T23:51:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-11-29 23:46:38"
+  "title": "Delaware Sniff",
+  "started": "2026-11-29 23:51:22"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-11-29 23:46:38"
+  },
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-11-29 23:42:39"
@@ -21,10 +25,6 @@
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-11-29 23:30:04"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-11-29 23:24:00"
   }
  ]
 }
