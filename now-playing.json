@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T10:47:42-04:00",
+ "generated_at": "2026-11-30T10:51:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-11-30 10:47:41"
+  "title": "Yes",
+  "started": "2026-11-30 10:51:37"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-11-30 10:47:41"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-11-30 10:41:59"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-11-30 10:27:22"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-11-30 10:23:05"
   }
  ]
 }
