@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T21:00:16-04:00",
+ "generated_at": "2026-11-29T21:04:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-11-29 20:59:19"
+  "title": "Reality vs. Delusion",
+  "started": "2026-11-29 21:03:14"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-11-29 20:59:19"
+  },
   {
    "title": "Some People",
    "started": "2026-11-29 20:56:18"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-11-29 20:43:30"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-11-29 20:40:49"
   }
  ]
 }
