@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T04:36:45-04:00",
+ "generated_at": "2026-11-30T04:40:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-11-30 04:36:43"
+  "title": "I'm Ready For This",
+  "started": "2026-11-30 04:40:10"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-11-30 04:36:43"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-11-30 04:32:03"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-11-30 04:19:17"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-11-30 04:13:26"
   }
  ]
 }
