@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T08:20:36-04:00",
+ "generated_at": "2026-11-30T08:24:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-11-30 08:20:33"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-11-30 08:24:19"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-11-30 08:20:33"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-11-30 08:18:33"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-11-30 08:06:50"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-11-30 08:01:36"
   }
  ]
 }
