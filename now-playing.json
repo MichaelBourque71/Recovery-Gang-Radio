@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T17:15:53-04:00",
+ "generated_at": "2026-11-30T17:18:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-11-30 17:15:50"
+  "title": "Some People",
+  "started": "2026-11-30 17:18:48"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-11-30 17:15:50"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-11-30 17:12:12"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-11-30 16:59:21"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-11-30 16:55:28"
   }
  ]
 }
