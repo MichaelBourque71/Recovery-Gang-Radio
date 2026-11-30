@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T08:06:51-04:00",
+ "generated_at": "2026-11-30T08:11:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-11-30 08:06:50"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-11-30 08:11:17"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-11-30 08:06:50"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-11-30 08:01:36"
@@ -21,10 +25,6 @@
   {
    "title": "Straight Ahead Jed",
    "started": "2026-11-30 07:48:22"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-11-30 07:43:22"
   }
  ]
 }
