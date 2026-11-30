@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T23:42:43-04:00",
+ "generated_at": "2026-11-29T23:46:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-11-29 23:42:39"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-11-29 23:46:38"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-11-29 23:42:39"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-11-29 23:38:24"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-11-29 23:24:00"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks",
-   "started": "2026-11-29 23:20:14"
   }
  ]
 }
