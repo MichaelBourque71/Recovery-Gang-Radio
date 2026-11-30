@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T18:12:12-04:00",
+ "generated_at": "2026-11-30T18:16:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-11-30 18:12:08"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-11-30 18:16:25"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-11-30 18:12:08"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-11-30 18:06:54"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-11-30 17:55:43"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-11-30 17:51:14"
   }
  ]
 }
