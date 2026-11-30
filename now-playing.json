@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T13:30:12-04:00",
+ "generated_at": "2026-11-30T13:34:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-11-30 13:30:10"
+  "title": "Burn It Slow",
+  "started": "2026-11-30 13:34:52"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-11-30 13:30:10"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-11-30 13:27:13"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-11-30 13:17:08"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-11-30 13:11:35"
   }
  ]
 }
