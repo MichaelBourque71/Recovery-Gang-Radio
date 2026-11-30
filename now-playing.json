@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T21:07:28-04:00",
+ "generated_at": "2026-11-29T21:12:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-11-29 21:05:49"
+  "title": "Running With Scissors",
+  "started": "2026-11-29 21:10:14"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-11-29 21:05:49"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-11-29 21:03:14"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-11-29 20:51:57"
-  },
-  {
-   "title": "It Was Time",
-   "started": "2026-11-29 20:47:39"
   }
  ]
 }
