@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T09:43:22-04:00",
+ "generated_at": "2026-11-30T09:47:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-11-30 09:43:18"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-11-30 09:47:06"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-11-30 09:43:18"
+  },
   {
    "title": "Invisible String",
    "started": "2026-11-30 09:39:05"
@@ -21,10 +25,6 @@
   {
    "title": "Mushroom Parade",
    "started": "2026-11-30 09:25:46"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-11-30 09:21:43"
   }
  ]
 }
