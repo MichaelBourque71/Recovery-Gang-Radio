@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T12:30:29-04:00",
+ "generated_at": "2026-11-30T12:34:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-11-30 12:30:25"
+  "title": "You",
+  "started": "2026-11-30 12:34:20"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-11-30 12:30:25"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-11-30 12:27:41"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-11-30 12:14:28"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-11-30 12:09:50"
   }
  ]
 }
