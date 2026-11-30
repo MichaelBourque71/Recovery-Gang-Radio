@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T16:40:51-04:00",
+ "generated_at": "2026-11-30T16:44:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-11-30 16:40:50"
+  "title": "Killdozer Army",
+  "started": "2026-11-30 16:44:27"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-11-30 16:40:50"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-11-30 16:35:29"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-11-30 16:22:08"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-11-30 16:16:17"
   }
  ]
 }
