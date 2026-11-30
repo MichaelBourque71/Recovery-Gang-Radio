@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-29T21:19:36-04:00",
+ "generated_at": "2026-11-29T21:24:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-11-29 21:17:07"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-11-29 21:22:58"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-11-29 21:17:07"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-11-29 21:13:26"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-11-29 21:03:14"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-11-29 20:59:19"
   }
  ]
 }
