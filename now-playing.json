@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T05:10:01-04:00",
+ "generated_at": "2026-11-30T05:14:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-11-30 05:10:01"
+  "title": "Low-End Disorder",
+  "started": "2026-11-30 05:14:14"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-11-30 05:10:01"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-11-30 05:06:03"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-11-30 04:53:47"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-11-30 04:49:40"
   }
  ]
 }
