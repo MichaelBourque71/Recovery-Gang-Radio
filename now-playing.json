@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T19:46:52-04:00",
+ "generated_at": "2026-11-30T19:50:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-11-30 19:46:47"
+  "title": "Time For Talking",
+  "started": "2026-11-30 19:50:15"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-11-30 19:46:47"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-11-30 19:44:36"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-11-30 19:33:04"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-11-30 19:29:45"
   }
  ]
 }
