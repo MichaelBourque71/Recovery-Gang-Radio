@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T17:33:38-04:00",
+ "generated_at": "2026-12-01T17:37:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-12-01 17:33:34"
+  "title": "Dead Ideology ",
+  "started": "2026-12-01 17:37:36"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-12-01 17:33:34"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-01 17:29:31"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-01 17:15:41"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-12-01 17:10:03"
   }
  ]
 }
