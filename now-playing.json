@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T03:18:46-04:00",
+ "generated_at": "2026-12-01T03:22:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-01 03:18:44"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-01 03:22:34"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-01 03:18:44"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-01 03:14:15"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-01 02:57:12"
-  },
-  {
-   "title": "I Ain't No Saint (But I Love Jesus)",
-   "started": "2026-12-01 02:52:11"
   }
  ]
 }
