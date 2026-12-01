@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T10:33:36-04:00",
+ "generated_at": "2026-12-01T10:35:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-01 10:33:32"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-01 10:35:54"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-01 10:33:32"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-01 10:30:36"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-01 10:21:04"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-01 10:16:56"
   }
  ]
 }
