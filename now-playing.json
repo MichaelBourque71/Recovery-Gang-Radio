@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T03:08:44-04:00",
+ "generated_at": "2026-12-01T03:14:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-01 03:08:42"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-01 03:14:15"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-01 03:08:42"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-01 03:03:02"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-01 02:47:24"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-01 02:42:52"
   }
  ]
 }
