@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T20:11:46-04:00",
+ "generated_at": "2026-11-30T20:17:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-11-30 20:11:42"
+  "title": "Greedy Bitch",
+  "started": "2026-11-30 20:17:05"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-11-30 20:11:42"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-11-30 20:05:41"
@@ -21,10 +25,6 @@
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-11-30 19:56:13"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-11-30 19:53:25"
   }
  ]
 }
