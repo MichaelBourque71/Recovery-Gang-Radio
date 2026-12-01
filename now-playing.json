@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T23:20:23-04:00",
+ "generated_at": "2026-11-30T23:26:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-11-30 23:20:20"
+  "title": "Here’s a Stack",
+  "started": "2026-11-30 23:26:08"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-11-30 23:20:20"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-11-30 23:16:54"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-11-30 23:02:45"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-11-30 22:58:10"
   }
  ]
 }
