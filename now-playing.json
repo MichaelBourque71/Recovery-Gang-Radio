@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T14:24:16-04:00",
+ "generated_at": "2026-12-01T14:29:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-01 14:24:14"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-01 14:29:52"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-01 14:24:14"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-01 14:21:14"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-01 14:11:33"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-01 14:08:36"
   }
  ]
 }
