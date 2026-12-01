@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T17:05:49-04:00",
+ "generated_at": "2026-12-01T17:10:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-01 17:05:47"
+  "title": "Out There",
+  "started": "2026-12-01 17:10:03"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-01 17:05:47"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-01 17:03:09"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-01 16:51:22"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-01 16:48:40"
   }
  ]
 }
