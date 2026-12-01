@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T12:27:28-04:00",
+ "generated_at": "2026-12-01T12:31:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-01 12:27:24"
+  "title": "Monopoly Mark",
+  "started": "2026-12-01 12:31:13"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-01 12:27:24"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-01 12:21:41"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-01 12:10:36"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-01 12:07:07"
   }
  ]
 }
