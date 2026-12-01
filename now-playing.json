@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T18:30:47-04:00",
+ "generated_at": "2026-12-01T18:34:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-01 18:30:43"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-01 18:34:24"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-01 18:30:43"
+  },
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-01 18:25:53"
@@ -21,10 +25,6 @@
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-01 18:12:54"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-01 18:09:30"
   }
  ]
 }
