@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T19:41:16-04:00",
+ "generated_at": "2026-12-01T19:46:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-01 19:41:12"
+  "title": "Glazed Meat (alternate)",
+  "started": "2026-12-01 19:46:11"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-01 19:41:12"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-01 19:36:16"
@@ -21,10 +25,6 @@
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-01 19:22:43"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-01 19:18:06"
   }
  ]
 }
