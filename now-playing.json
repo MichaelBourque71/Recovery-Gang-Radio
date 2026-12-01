@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T08:58:10-04:00",
+ "generated_at": "2026-12-01T09:03:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-01 08:58:09"
+  "title": "Mailer Demon",
+  "started": "2026-12-01 09:03:19"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-01 08:58:09"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-01 08:53:41"
@@ -21,10 +25,6 @@
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-01 08:40:25"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-01 08:36:42"
   }
  ]
 }
