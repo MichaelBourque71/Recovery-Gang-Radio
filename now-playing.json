@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T15:51:40-04:00",
+ "generated_at": "2026-12-01T15:58:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-01 15:51:38"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-01 15:58:16"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-01 15:51:38"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-01 15:48:37"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-01 15:35:29"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-01 15:29:06"
   }
  ]
 }
