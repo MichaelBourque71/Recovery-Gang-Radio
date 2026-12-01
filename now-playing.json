@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T15:38:32-04:00",
+ "generated_at": "2026-12-01T15:44:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-01 15:38:29"
+  "title": "Written By The Victors",
+  "started": "2026-12-01 15:44:26"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-01 15:38:29"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-01 15:35:29"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-01 15:19:35"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-01 15:16:52"
   }
  ]
 }
