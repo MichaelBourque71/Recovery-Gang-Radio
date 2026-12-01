@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T06:07:54-04:00",
+ "generated_at": "2026-12-01T06:11:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-01 06:07:51"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-01 06:11:02"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-01 06:07:51"
+  },
   {
    "title": "Pair B - Living For Peace + You",
    "started": "2026-12-01 06:00:49"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-01 05:48:14"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-01 05:44:57"
   }
  ]
 }
