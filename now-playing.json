@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T03:03:07-04:00",
+ "generated_at": "2026-12-01T03:08:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-01 03:03:02"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-01 03:08:42"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-01 03:03:02"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-01 02:57:12"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-01 02:42:52"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-01 02:38:22"
   }
  ]
 }
