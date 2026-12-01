@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T06:35:35-04:00",
+ "generated_at": "2026-12-01T06:40:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-12-01 06:35:33"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-01 06:40:59"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-12-01 06:35:33"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-01 06:30:58"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-01 06:20:07"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-01 06:17:20"
   }
  ]
 }
