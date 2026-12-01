@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T03:30:58-04:00",
+ "generated_at": "2026-12-01T03:34:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-01 03:30:53"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-01 03:34:16"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-01 03:30:53"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-01 03:27:34"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-01 03:14:15"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-01 03:08:42"
   }
  ]
 }
