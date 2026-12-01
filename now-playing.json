@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T05:48:18-04:00",
+ "generated_at": "2026-12-01T05:51:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Duty Is To My Heart",
-  "started": "2026-12-01 05:48:14"
+  "title": "Your Feet on Steady Ground",
+  "started": "2026-12-01 05:51:55"
  },
  "previous": [
+  {
+   "title": "My Duty Is To My Heart",
+   "started": "2026-12-01 05:48:14"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-01 05:44:57"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-01 05:29:49"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-12-01 05:26:16"
   }
  ]
 }
