@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T11:22:09-04:00",
+ "generated_at": "2026-12-01T11:27:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Breath Of Policy",
-  "started": "2026-12-01 11:22:07"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-01 11:27:11"
  },
  "previous": [
+  {
+   "title": "Breath Of Policy",
+   "started": "2026-12-01 11:22:07"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-01 11:17:15"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-01 11:05:06"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-01 11:03:19"
   }
  ]
 }
