@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T00:34:48-04:00",
+ "generated_at": "2026-12-01T00:38:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-01 00:34:46"
+  "title": "Not Enough Hours",
+  "started": "2026-12-01 00:38:01"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-01 00:34:46"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-01 00:31:22"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-01 00:18:19"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-01 00:13:08"
   }
  ]
 }
