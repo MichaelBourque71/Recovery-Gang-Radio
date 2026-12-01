@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T20:17:10-04:00",
+ "generated_at": "2026-11-30T20:21:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-11-30 20:17:05"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-11-30 20:21:31"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-11-30 20:17:05"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-11-30 20:11:42"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-11-30 19:59:18"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-11-30 19:56:13"
   }
  ]
 }
