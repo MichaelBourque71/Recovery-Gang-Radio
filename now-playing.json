@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T11:49:34-04:00",
+ "generated_at": "2026-12-01T11:53:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-01 11:49:33"
+  "title": "The Storm Rolls In",
+  "started": "2026-12-01 11:53:41"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-01 11:49:33"
+  },
   {
    "title": "SKY ON FIRE",
    "started": "2026-12-01 11:44:42"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-01 11:31:10"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-01 11:27:11"
   }
  ]
 }
