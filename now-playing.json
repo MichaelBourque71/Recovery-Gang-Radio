@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T16:48:41-04:00",
+ "generated_at": "2026-12-01T16:51:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-01 16:48:40"
+  "title": "Putz in a Suit",
+  "started": "2026-12-01 16:51:22"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-01 16:48:40"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-01 16:44:18"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-01 16:34:48"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-01 16:30:56"
   }
  ]
 }
