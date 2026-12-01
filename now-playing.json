@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T08:49:20-04:00",
+ "generated_at": "2026-12-01T08:53:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-01 08:49:19"
+  "title": "Outlaws And Oddballs",
+  "started": "2026-12-01 08:53:41"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-01 08:49:19"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-01 08:44:28"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-01 08:33:11"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-01 08:28:39"
   }
  ]
 }
