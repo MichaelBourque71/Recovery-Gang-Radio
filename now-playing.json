@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T12:38:44-04:00",
+ "generated_at": "2026-12-01T12:42:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-01 12:38:40"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-01 12:42:11"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-01 12:38:40"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-01 12:34:25"
@@ -21,10 +25,6 @@
   {
    "title": "Feel Alright",
    "started": "2026-12-01 12:21:41"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-01 12:17:45"
   }
  ]
 }
