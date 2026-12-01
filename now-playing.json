@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T14:21:15-04:00",
+ "generated_at": "2026-12-01T14:24:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-01 14:21:14"
+  "title": "Take Our Country Back",
+  "started": "2026-12-01 14:24:14"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-01 14:21:14"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-01 14:17:28"
@@ -21,10 +25,6 @@
   {
    "title": "Mushroom Parade",
    "started": "2026-12-01 14:08:36"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-01 14:02:24"
   }
  ]
 }
