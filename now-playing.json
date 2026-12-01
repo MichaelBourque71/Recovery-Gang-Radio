@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T18:12:57-04:00",
+ "generated_at": "2026-12-01T18:17:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-01 18:12:54"
+  "title": "GUMMERS",
+  "started": "2026-12-01 18:17:07"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-01 18:12:54"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-01 18:09:30"
@@ -21,10 +25,6 @@
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-01 18:01:09"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-01 17:56:36"
   }
  ]
 }
