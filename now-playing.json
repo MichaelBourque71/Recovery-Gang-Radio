@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T02:30:49-04:00",
+ "generated_at": "2026-12-01T02:34:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-01 02:30:46"
+  "title": "Clown In A Crown",
+  "started": "2026-12-01 02:34:28"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-01 02:30:46"
+  },
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-01 02:28:09"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-01 02:15:35"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-12-01 02:11:22"
   }
  ]
 }
