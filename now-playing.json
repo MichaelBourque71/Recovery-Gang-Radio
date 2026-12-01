@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T16:01:56-04:00",
+ "generated_at": "2026-12-01T16:05:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-01 16:01:54"
+  "title": "Upgraded",
+  "started": "2026-12-01 16:05:41"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-01 16:01:54"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-01 15:58:16"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-01 15:44:26"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-01 15:38:29"
   }
  ]
 }
