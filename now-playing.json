@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T07:07:42-04:00",
+ "generated_at": "2026-12-01T07:11:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-01 07:07:40"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-01 07:11:53"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-01 07:07:40"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-01 07:03:37"
@@ -21,10 +25,6 @@
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-01 06:51:57"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-01 06:47:32"
   }
  ]
 }
