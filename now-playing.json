@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T05:57:26-04:00",
+ "generated_at": "2026-12-01T06:00:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-01 05:57:26"
+  "title": "Pair B - Living For Peace + You",
+  "started": "2026-12-01 06:00:49"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-01 05:57:26"
+  },
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-01 05:51:55"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-01 05:38:58"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-01 05:33:44"
   }
  ]
 }
