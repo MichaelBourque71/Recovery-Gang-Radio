@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T19:06:41-04:00",
+ "generated_at": "2026-12-01T19:09:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-01 19:06:37"
+  "title": "Balls Intact",
+  "started": "2026-12-01 19:09:30"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-01 19:06:37"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-01 19:03:57"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-01 18:53:54"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-01 18:50:04"
   }
  ]
 }
