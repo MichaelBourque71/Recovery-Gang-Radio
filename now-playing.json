@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T00:13:09-04:00",
+ "generated_at": "2026-12-01T00:18:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-01 00:13:08"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-01 00:18:19"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-01 00:13:08"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-12-01 00:10:19"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-11-30 23:58:53"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-11-30 23:53:36"
   }
  ]
 }
