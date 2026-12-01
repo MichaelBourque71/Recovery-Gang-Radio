@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T13:00:45-04:00",
+ "generated_at": "2026-12-01T13:04:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-01 13:00:42"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-01 13:04:08"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-01 13:00:42"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-01 12:56:52"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-01 12:45:42"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-01 12:42:11"
   }
  ]
 }
