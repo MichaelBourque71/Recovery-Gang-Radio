@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T10:00:23-04:00",
+ "generated_at": "2026-12-01T10:03:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-01 10:00:23"
+  "title": "Two Joints To Fly Right (Reggae version)",
+  "started": "2026-12-01 10:03:40"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-01 10:00:23"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-01 09:57:33"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-01 09:43:36"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-01 09:39:07"
   }
  ]
 }
