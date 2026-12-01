@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T16:55:00-04:00",
+ "generated_at": "2026-12-01T16:59:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-01 16:54:55"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-01 16:58:58"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-01 16:54:55"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-01 16:51:22"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-01 16:40:52"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-01 16:37:32"
   }
  ]
 }
