@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T15:58:19-04:00",
+ "generated_at": "2026-12-01T16:01:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-01 15:58:16"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-01 16:01:54"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-01 15:58:16"
+  },
   {
    "title": "Nature Is Talking",
    "started": "2026-12-01 15:51:38"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-01 15:38:29"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-01 15:35:29"
   }
  ]
 }
