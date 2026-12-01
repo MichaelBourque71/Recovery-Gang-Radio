@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T08:36:46-04:00",
+ "generated_at": "2026-12-01T08:40:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-01 08:36:42"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-01 08:40:25"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-01 08:36:42"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-01 08:33:11"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-01 08:20:44"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-01 08:15:34"
   }
  ]
 }
