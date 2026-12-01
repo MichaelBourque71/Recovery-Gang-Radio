@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T15:25:09-04:00",
+ "generated_at": "2026-12-01T15:29:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-01 15:25:08"
+  "title": "Money & Fame",
+  "started": "2026-12-01 15:29:06"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-01 15:25:08"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-01 15:19:35"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-01 15:08:39"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-12-01 15:04:54"
   }
  ]
 }
