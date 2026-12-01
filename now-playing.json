@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T11:58:52-04:00",
+ "generated_at": "2026-12-01T12:03:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-01 11:58:48"
+  "title": "Feeling Froggy",
+  "started": "2026-12-01 12:03:30"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-01 11:58:48"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-01 11:53:41"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-01 11:39:30"
-  },
-  {
-   "title": "Hack It Or Slash It",
-   "started": "2026-12-01 11:35:57"
   }
  ]
 }
