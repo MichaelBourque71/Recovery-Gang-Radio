@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T07:57:29-04:00",
+ "generated_at": "2026-12-01T08:01:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-12-01 07:57:25"
+  "title": "Her Beaver Is Full of Ticks (Funk Version)",
+  "started": "2026-12-01 08:01:30"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-12-01 07:57:25"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-01 07:53:09"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-01 07:42:09"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-01 07:37:10"
   }
  ]
 }
