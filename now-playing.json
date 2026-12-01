@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T08:40:27-04:00",
+ "generated_at": "2026-12-01T08:44:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-01 08:40:25"
+  "title": "Greedy Bitch",
+  "started": "2026-12-01 08:44:28"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-01 08:40:25"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-01 08:36:42"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-01 08:24:18"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-01 08:20:44"
   }
  ]
 }
