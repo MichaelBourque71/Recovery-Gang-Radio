@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T09:29:07-04:00",
+ "generated_at": "2026-12-01T09:32:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Puma-Beaver On The Prowl",
-  "started": "2026-12-01 09:24:16"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-01 09:29:23"
  },
  "previous": [
+  {
+   "title": "Puma-Beaver On The Prowl",
+   "started": "2026-12-01 09:24:16"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-01 09:19:41"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-01 09:09:41"
-  },
-  {
-   "title": "Youth In Asia",
-   "started": "2026-12-01 09:06:24"
   }
  ]
 }
