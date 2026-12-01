@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T02:38:26-04:00",
+ "generated_at": "2026-12-01T02:42:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Do What I Want",
-  "started": "2026-12-01 02:38:22"
+  "title": "So Take a Chance",
+  "started": "2026-12-01 02:42:52"
  },
  "previous": [
+  {
+   "title": "I Do What I Want",
+   "started": "2026-12-01 02:38:22"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-01 02:34:28"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-01 02:24:29"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-12-01 02:21:26"
   }
  ]
 }
