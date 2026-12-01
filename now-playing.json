@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T19:36:17-04:00",
+ "generated_at": "2026-12-01T19:41:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can",
-  "started": "2026-12-01 19:36:16"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-01 19:41:12"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can",
+   "started": "2026-12-01 19:36:16"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-01 19:31:17"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-01 19:18:06"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-01 19:13:47"
   }
  ]
 }
