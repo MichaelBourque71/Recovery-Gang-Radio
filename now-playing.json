@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T04:04:42-04:00",
+ "generated_at": "2026-12-01T04:08:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-01 04:04:42"
+  "title": "Yes",
+  "started": "2026-12-01 04:08:03"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-01 04:04:42"
+  },
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-01 04:01:36"
@@ -21,10 +25,6 @@
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-01 03:50:48"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-01 03:48:17"
   }
  ]
 }
