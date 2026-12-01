@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T11:05:08-04:00",
+ "generated_at": "2026-12-01T11:08:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Orange Rage (TDS)",
-  "started": "2026-12-01 11:05:06"
+  "title": "LGBTQ",
+  "started": "2026-12-01 11:08:15"
  },
  "previous": [
+  {
+   "title": "Orange Rage (TDS)",
+   "started": "2026-12-01 11:05:06"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-12-01 11:03:19"
@@ -21,10 +25,6 @@
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-01 10:51:52"
-  },
-  {
-   "title": "Fuck Winter",
-   "started": "2026-12-01 10:46:03"
   }
  ]
 }
