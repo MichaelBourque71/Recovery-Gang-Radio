@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T03:48:21-04:00",
+ "generated_at": "2026-12-01T03:50:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Save A Motorcycle, Ride A Biker",
-  "started": "2026-12-01 03:48:17"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-01 03:50:48"
  },
  "previous": [
+  {
+   "title": "Save A Motorcycle, Ride A Biker",
+   "started": "2026-12-01 03:48:17"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-01 03:44:42"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-01 03:34:16"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-01 03:30:53"
   }
  ]
 }
