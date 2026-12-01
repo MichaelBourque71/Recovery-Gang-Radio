@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T08:44:33-04:00",
+ "generated_at": "2026-12-01T08:49:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-01 08:44:28"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-01 08:49:19"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-01 08:44:28"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-01 08:40:25"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-01 08:28:39"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-01 08:24:18"
   }
  ]
 }
