@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T21:37:13-04:00",
+ "generated_at": "2026-11-30T21:40:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-11-30 21:37:08"
+  "title": "Low-End Disorder",
+  "started": "2026-11-30 21:40:51"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-11-30 21:37:08"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-11-30 21:35:07"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-11-30 21:23:19"
-  },
-  {
-   "title": "The Storm Rolls In",
-   "started": "2026-11-30 21:17:51"
   }
  ]
 }
