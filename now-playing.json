@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T04:31:32-04:00",
+ "generated_at": "2026-12-01T04:37:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-01 04:31:29"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-01 04:37:41"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-01 04:31:29"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-01 04:27:07"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-01 04:14:38"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-01 04:11:46"
   }
  ]
 }
