@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T11:44:46-04:00",
+ "generated_at": "2026-12-01T11:49:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-01 11:44:42"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-01 11:49:33"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-01 11:44:42"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-01 11:39:30"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-01 11:27:11"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-01 11:22:07"
   }
  ]
 }
