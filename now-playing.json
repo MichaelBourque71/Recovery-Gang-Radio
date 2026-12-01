@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T10:42:08-04:00",
+ "generated_at": "2026-12-01T10:46:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-01 10:42:05"
+  "title": "Fuck Winter",
+  "started": "2026-12-01 10:46:03"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-01 10:42:05"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-01 10:35:54"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-01 10:26:30"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-01 10:23:50"
   }
  ]
 }
