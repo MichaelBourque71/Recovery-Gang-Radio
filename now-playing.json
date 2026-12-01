@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T18:50:09-04:00",
+ "generated_at": "2026-12-01T18:53:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-01 18:50:04"
+  "title": "One Brain Cell",
+  "started": "2026-12-01 18:53:54"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-01 18:50:04"
+  },
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-01 18:47:03"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-01 18:34:24"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-01 18:30:43"
   }
  ]
 }
