@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T14:02:29-04:00",
+ "generated_at": "2026-12-01T14:08:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-01 14:02:24"
+  "title": "Mushroom Parade",
+  "started": "2026-12-01 14:08:36"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-01 14:02:24"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-01 13:57:49"
@@ -21,10 +25,6 @@
   {
    "title": "Southbound 737",
    "started": "2026-12-01 13:45:54"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-01 13:42:09"
   }
  ]
 }
