@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T23:53:39-04:00",
+ "generated_at": "2026-11-30T23:58:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-11-30 23:53:36"
+  "title": "Acid Freak",
+  "started": "2026-11-30 23:58:53"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-11-30 23:53:36"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-11-30 23:48:08"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-11-30 23:35:22"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-11-30 23:30:54"
   }
  ]
 }
