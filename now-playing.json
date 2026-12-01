@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T02:28:09-04:00",
+ "generated_at": "2026-12-01T02:30:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-01 02:28:09"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-01 02:30:46"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-01 02:28:09"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-01 02:24:29"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-01 02:11:22"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-01 02:07:04"
   }
  ]
 }
