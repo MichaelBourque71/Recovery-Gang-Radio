@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T10:51:53-04:00",
+ "generated_at": "2026-12-01T10:55:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-01 10:51:52"
+  "title": "History Collects",
+  "started": "2026-12-01 10:55:36"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-01 10:51:52"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-01 10:46:03"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-12-01 10:33:32"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-01 10:30:36"
   }
  ]
 }
