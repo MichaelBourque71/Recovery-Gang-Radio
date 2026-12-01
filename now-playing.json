@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T18:25:53-04:00",
+ "generated_at": "2026-12-01T18:30:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-01 18:25:53"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-01 18:30:43"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-01 18:25:53"
+  },
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-01 18:20:53"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-01 18:09:30"
-  },
-  {
-   "title": "Not Enough Hours",
-   "started": "2026-12-01 18:06:32"
   }
  ]
 }
