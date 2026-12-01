@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T11:53:45-04:00",
+ "generated_at": "2026-12-01T11:58:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-01 11:53:41"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-01 11:58:48"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-01 11:53:41"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-01 11:49:33"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-01 11:35:57"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-01 11:31:10"
   }
  ]
 }
