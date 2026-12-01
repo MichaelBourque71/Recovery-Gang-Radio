@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T04:11:47-04:00",
+ "generated_at": "2026-12-01T04:14:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-01 04:11:46"
+  "title": "Back Down While You Still Can",
+  "started": "2026-12-01 04:14:38"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-01 04:11:46"
+  },
   {
    "title": "Yes",
    "started": "2026-12-01 04:08:03"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-01 03:57:46"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-01 03:53:43"
   }
  ]
 }
