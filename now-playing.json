@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T05:51:58-04:00",
+ "generated_at": "2026-12-01T05:57:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Your Feet on Steady Ground",
-  "started": "2026-12-01 05:51:55"
+  "title": "When the Wind Shifts",
+  "started": "2026-12-01 05:57:26"
  },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-01 05:51:55"
+  },
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-01 05:48:14"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-01 05:33:44"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-01 05:29:49"
   }
  ]
 }
