@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T15:08:40-04:00",
+ "generated_at": "2026-12-01T15:12:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-01 15:08:39"
+  "title": "Killdozer Army",
+  "started": "2026-12-01 15:12:26"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-01 15:08:39"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-01 15:04:54"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-01 14:52:55"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-01 14:48:47"
   }
  ]
 }
