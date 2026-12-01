@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T10:46:04-04:00",
+ "generated_at": "2026-12-01T10:51:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-01 10:46:03"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-01 10:51:52"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-01 10:46:03"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-01 10:42:05"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-01 10:30:36"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-01 10:26:30"
   }
  ]
 }
