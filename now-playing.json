@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T05:33:46-04:00",
+ "generated_at": "2026-12-01T05:39:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-01 05:33:44"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-01 05:38:58"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-01 05:33:44"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-01 05:29:49"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-01 05:17:35"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-01 05:12:46"
   }
  ]
 }
