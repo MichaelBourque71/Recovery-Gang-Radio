@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T07:49:42-04:00",
+ "generated_at": "2026-12-01T07:53:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-01 07:49:42"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-01 07:53:09"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-01 07:49:42"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-01 07:45:03"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-01 07:31:13"
-  },
-  {
-   "title": "Low-End Disorder",
-   "started": "2026-12-01 07:27:08"
   }
  ]
 }
