@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T13:36:25-04:00",
+ "generated_at": "2026-12-01T13:42:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-01 13:36:23"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-01 13:42:09"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-01 13:36:23"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-01 13:33:01"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-01 13:21:17"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-01 13:17:20"
   }
  ]
 }
