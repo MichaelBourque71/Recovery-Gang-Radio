@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T12:31:18-04:00",
+ "generated_at": "2026-12-01T12:34:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-01 12:31:13"
+  "title": "Mean Francine",
+  "started": "2026-12-01 12:34:25"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-01 12:31:13"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-01 12:27:24"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-01 12:15:07"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-01 12:10:36"
   }
  ]
 }
