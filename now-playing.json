@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T15:16:57-04:00",
+ "generated_at": "2026-12-01T15:19:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-01 15:16:52"
+  "title": "I Have Something to Say",
+  "started": "2026-12-01 15:19:35"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-01 15:16:52"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-01 15:12:26"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-01 15:02:00"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-01 14:57:21"
   }
  ]
 }
