@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T00:01:28-04:00",
+ "generated_at": "2026-12-01T00:06:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-01 00:01:25"
+  "title": "My Duty Is To My Heart",
+  "started": "2026-12-01 00:06:46"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-01 00:01:25"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-11-30 23:58:53"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-11-30 23:42:37"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-11-30 23:39:56"
   }
  ]
 }
