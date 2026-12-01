@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T08:01:35-04:00",
+ "generated_at": "2026-12-01T08:06:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-01 08:01:30"
+  "title": "Hard Way",
+  "started": "2026-12-01 08:06:08"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-01 08:01:30"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-01 07:57:25"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-01 07:45:03"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-01 07:42:09"
   }
  ]
 }
