@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T08:28:43-04:00",
+ "generated_at": "2026-12-01T08:33:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Delaware Sniff (Part 2)",
-  "started": "2026-12-01 08:28:39"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-01 08:33:11"
  },
  "previous": [
+  {
+   "title": "The Delaware Sniff (Part 2)",
+   "started": "2026-12-01 08:28:39"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-01 08:24:18"
@@ -21,10 +25,6 @@
   {
    "title": "Feeling Froggy",
    "started": "2026-12-01 08:11:25"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-01 08:06:08"
   }
  ]
 }
