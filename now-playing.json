@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T07:53:10-04:00",
+ "generated_at": "2026-12-01T07:57:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-01 07:53:09"
+  "title": "Slow Down, Rider",
+  "started": "2026-12-01 07:57:25"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-01 07:53:09"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-01 07:49:42"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-01 07:37:10"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-01 07:31:13"
   }
  ]
 }
