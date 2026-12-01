@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T07:42:14-04:00",
+ "generated_at": "2026-12-01T07:45:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-01 07:42:09"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-01 07:45:03"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-01 07:42:09"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-01 07:37:10"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-01 07:22:35"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-01 07:16:21"
   }
  ]
 }
