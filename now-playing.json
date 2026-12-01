@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T06:56:00-04:00",
+ "generated_at": "2026-12-01T06:58:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-01 06:55:55"
+  "title": "Mainstream Media",
+  "started": "2026-12-01 06:58:31"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-01 06:55:55"
+  },
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-01 06:51:57"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-01 06:40:59"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-01 06:35:33"
   }
  ]
 }
