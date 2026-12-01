@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T13:26:18-04:00",
+ "generated_at": "2026-12-01T13:29:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Think My Ex Rides A Broom",
-  "started": "2026-12-01 13:26:14"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-12-01 13:29:25"
  },
  "previous": [
+  {
+   "title": "I Think My Ex Rides A Broom",
+   "started": "2026-12-01 13:26:14"
+  },
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-01 13:21:17"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-01 13:08:31"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-01 13:04:08"
   }
  ]
 }
