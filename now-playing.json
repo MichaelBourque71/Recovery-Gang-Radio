@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-01T09:19:45-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Keyboard Courage",
-  "started": "2026-12-01 09:19:41"
- },
+ "generated_at": "2026-12-01T09:24:34-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Keyboard Courage",
+   "started": "2026-12-01 09:19:41"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-01 09:16:07"
@@ -21,10 +22,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-01 09:06:24"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-01 09:03:19"
   }
  ]
 }
