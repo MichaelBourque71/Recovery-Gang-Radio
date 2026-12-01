@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T21:56:47-04:00",
+ "generated_at": "2026-11-30T22:00:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-11-30 21:56:44"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-11-30 22:00:39"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-11-30 21:56:44"
+  },
   {
    "title": "It Was Time",
    "started": "2026-11-30 21:52:26"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-11-30 21:40:51"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-11-30 21:37:08"
   }
  ]
 }
