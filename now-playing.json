@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T07:27:09-04:00",
+ "generated_at": "2026-12-01T07:31:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Low-End Disorder",
-  "started": "2026-12-01 07:27:08"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-01 07:31:13"
  },
  "previous": [
+  {
+   "title": "Low-End Disorder",
+   "started": "2026-12-01 07:27:08"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-01 07:22:35"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-01 07:07:40"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-01 07:03:37"
   }
  ]
 }
