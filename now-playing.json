@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T16:51:24-04:00",
+ "generated_at": "2026-12-01T16:55:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-01 16:51:22"
+  "title": "Honourable, My Ass!! (silentH)",
+  "started": "2026-12-01 16:54:55"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-01 16:51:22"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-01 16:48:40"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-01 16:37:32"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-01 16:34:48"
   }
  ]
 }
