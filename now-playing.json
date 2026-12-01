@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-01T09:16:07-04:00",
+ "generated_at": "2026-12-01T09:19:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-01 09:12:45"
+  "title": "Keyboard Courage",
+  "started": "2026-12-01 09:19:41"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-01 09:16:07"
+  },
+  {
+   "title": "Some People",
+   "started": "2026-12-01 09:12:45"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-01 09:09:41"
@@ -17,14 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-01 09:03:19"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-01 08:58:09"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-01 08:53:41"
   }
  ]
 }
