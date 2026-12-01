@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T18:34:25-04:00",
+ "generated_at": "2026-12-01T18:38:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-01 18:34:24"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-01 18:38:19"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-01 18:34:24"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-01 18:30:43"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-01 18:17:07"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-01 18:12:54"
   }
  ]
 }
