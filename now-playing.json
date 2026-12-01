@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T10:55:42-04:00",
+ "generated_at": "2026-12-01T10:59:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-01 10:55:36"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-01 10:59:21"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-01 10:55:36"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-01 10:51:52"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-01 10:35:54"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-01 10:33:32"
   }
  ]
 }
