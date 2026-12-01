@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T00:46:40-04:00",
+ "generated_at": "2026-12-01T00:50:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-01 00:46:39"
+  "title": "Dead Ideology ",
+  "started": "2026-12-01 00:50:16"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-01 00:46:39"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-01 00:40:59"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-01 00:31:22"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-01 00:27:28"
   }
  ]
 }
