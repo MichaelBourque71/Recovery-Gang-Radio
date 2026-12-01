@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T02:42:54-04:00",
+ "generated_at": "2026-12-01T02:47:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-01 02:42:52"
+  "title": "Heavy Denim",
+  "started": "2026-12-01 02:47:24"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-01 02:42:52"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-01 02:38:22"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-01 02:28:09"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-01 02:24:29"
   }
  ]
 }
