@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T00:41:00-04:00",
+ "generated_at": "2026-12-01T00:46:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-01 00:40:59"
+  "title": "Upgraded",
+  "started": "2026-12-01 00:46:39"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-01 00:40:59"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-01 00:38:01"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-01 00:27:28"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-01 00:22:57"
   }
  ]
 }
