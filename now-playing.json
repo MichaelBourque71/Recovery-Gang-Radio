@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T03:27:37-04:00",
+ "generated_at": "2026-12-01T03:30:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-01 03:27:34"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-01 03:30:53"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-01 03:27:34"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-01 03:22:34"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-01 03:08:42"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-01 03:03:02"
   }
  ]
 }
