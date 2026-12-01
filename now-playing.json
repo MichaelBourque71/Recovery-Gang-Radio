@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T11:35:58-04:00",
+ "generated_at": "2026-12-01T11:39:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-01 11:35:57"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-01 11:39:30"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-01 11:35:57"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-01 11:31:10"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-01 11:17:15"
-  },
-  {
-   "title": "Man With the Backbone",
-   "started": "2026-12-01 11:12:27"
   }
  ]
 }
