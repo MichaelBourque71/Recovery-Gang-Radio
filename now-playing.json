@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T13:17:20-04:00",
+ "generated_at": "2026-12-01T13:21:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-01 13:17:20"
+  "title": "Wrong Hole, Wrong Goal (Reggae version)",
+  "started": "2026-12-01 13:21:17"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-01 13:17:20"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-01 13:13:00"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-01 13:00:42"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-01 12:56:52"
   }
  ]
 }
