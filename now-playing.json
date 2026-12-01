@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T19:09:35-04:00",
+ "generated_at": "2026-12-01T19:13:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-01 19:09:30"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-01 19:13:47"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-01 19:09:30"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-01 19:06:37"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-01 18:56:44"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-01 18:53:54"
   }
  ]
 }
