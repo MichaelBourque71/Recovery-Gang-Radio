@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T20:55:11-04:00",
+ "generated_at": "2026-11-30T20:58:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-11-30 20:55:09"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-11-30 20:58:36"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-11-30 20:55:09"
+  },
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-11-30 20:50:33"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-11-30 20:40:24"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-11-30 20:36:00"
   }
  ]
 }
