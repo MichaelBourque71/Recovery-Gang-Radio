@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T14:43:32-04:00",
+ "generated_at": "2026-12-01T14:48:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Allah Abracadabra",
-  "started": "2026-12-01 14:43:27"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-01 14:48:47"
  },
  "previous": [
+  {
+   "title": "Allah Abracadabra",
+   "started": "2026-12-01 14:43:27"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-01 14:39:30"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-01 14:24:14"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-01 14:21:14"
   }
  ]
 }
