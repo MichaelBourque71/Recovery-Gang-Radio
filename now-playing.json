@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T04:27:08-04:00",
+ "generated_at": "2026-12-01T04:31:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-01 04:27:07"
+  "title": "Built To Love",
+  "started": "2026-12-01 04:31:29"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-01 04:27:07"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-01 04:23:11"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-01 04:11:46"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-01 04:08:03"
   }
  ]
 }
