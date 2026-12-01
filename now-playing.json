@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T06:40:59-04:00",
+ "generated_at": "2026-12-01T06:44:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-01 06:40:59"
+  "title": "Neurotic Kitty",
+  "started": "2026-12-01 06:44:22"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-01 06:40:59"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-01 06:35:33"
@@ -21,10 +25,6 @@
   {
    "title": "Painted Signals",
    "started": "2026-12-01 06:25:27"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-01 06:20:07"
   }
  ]
 }
