@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T01:47:03-04:00",
+ "generated_at": "2026-12-01T01:51:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-01 01:47:03"
+  "title": "Invisible String",
+  "started": "2026-12-01 01:51:31"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-01 01:47:03"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-01 01:45:02"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-01 01:34:18"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-01 01:28:41"
   }
  ]
 }
