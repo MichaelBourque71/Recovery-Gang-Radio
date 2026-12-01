@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T04:41:29-04:00",
+ "generated_at": "2026-12-01T04:45:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-01 04:41:27"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-01 04:45:13"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-01 04:41:27"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-01 04:37:41"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-01 04:23:11"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-01 04:19:34"
   }
  ]
 }
