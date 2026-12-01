@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T08:20:45-04:00",
+ "generated_at": "2026-12-01T08:24:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right",
-  "started": "2026-12-01 08:20:44"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-01 08:24:18"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right",
+   "started": "2026-12-01 08:20:44"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-01 08:15:34"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-01 08:01:30"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-12-01 07:57:25"
   }
  ]
 }
