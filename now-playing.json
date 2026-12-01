@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T13:52:23-04:00",
+ "generated_at": "2026-12-01T13:57:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corporate Unaccountability ",
-  "started": "2026-12-01 13:52:23"
+  "title": "Day And Night",
+  "started": "2026-12-01 13:57:49"
  },
  "previous": [
+  {
+   "title": "Corporate Unaccountability ",
+   "started": "2026-12-01 13:52:23"
+  },
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-01 13:49:13"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-01 13:36:23"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-01 13:33:01"
   }
  ]
 }
