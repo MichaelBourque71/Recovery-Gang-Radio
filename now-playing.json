@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T12:42:13-04:00",
+ "generated_at": "2026-12-01T12:45:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-01 12:42:11"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-01 12:45:42"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-01 12:42:11"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-12-01 12:38:40"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-01 12:27:24"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-01 12:21:41"
   }
  ]
 }
