@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-11-30T20:25:44-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-11-30T20:25:52-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "I Ain't No Saint (But I Love Jesus)",
+  "started": "2026-11-30 20:25:49"
+ },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-11-30 20:21:31"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-11-30 20:17:05"
@@ -18,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-11-30 20:02:32"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-11-30 19:59:18"
   }
  ]
 }
