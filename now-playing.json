@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T03:57:47-04:00",
+ "generated_at": "2026-12-01T04:01:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-01 03:57:46"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-01 04:01:36"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-01 03:57:46"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-01 03:53:43"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-01 03:44:42"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-01 03:42:28"
   }
  ]
 }
