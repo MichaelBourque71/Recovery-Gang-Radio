@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T20:58:37-04:00",
+ "generated_at": "2026-11-30T21:04:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-11-30 20:58:36"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-11-30 21:04:00"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-11-30 20:58:36"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-11-30 20:55:09"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-11-30 20:43:39"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-11-30 20:40:24"
   }
  ]
 }
