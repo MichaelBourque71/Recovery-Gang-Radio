@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T04:37:42-04:00",
+ "generated_at": "2026-12-01T04:41:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-01 04:37:41"
+  "title": "GUMMERS",
+  "started": "2026-12-01 04:41:27"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-01 04:37:41"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-01 04:31:29"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-01 04:19:34"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-01 04:14:38"
   }
  ]
 }
