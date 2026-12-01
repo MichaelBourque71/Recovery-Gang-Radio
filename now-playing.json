@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T10:21:08-04:00",
+ "generated_at": "2026-12-01T10:23:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-01 10:21:04"
+  "title": "Cognitively Deceased",
+  "started": "2026-12-01 10:23:50"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-01 10:21:04"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-01 10:16:56"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-01 10:03:40"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-01 10:00:23"
   }
  ]
 }
