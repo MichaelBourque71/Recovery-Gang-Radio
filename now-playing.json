@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T10:30:38-04:00",
+ "generated_at": "2026-12-01T10:33:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-01 10:30:36"
+  "title": "Acid Freak",
+  "started": "2026-12-01 10:33:32"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-01 10:30:36"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-01 10:26:30"
@@ -21,10 +25,6 @@
   {
    "title": "Delaware Sniff",
    "started": "2026-12-01 10:16:56"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-01 10:13:12"
   }
  ]
 }
