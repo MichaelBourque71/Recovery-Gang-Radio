@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T19:49:36-04:00",
+ "generated_at": "2026-12-01T19:52:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-01 19:49:33"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-01 19:52:48"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-01 19:49:33"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-01 19:46:11"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-01 19:31:17"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-01 19:27:41"
   }
  ]
 }
