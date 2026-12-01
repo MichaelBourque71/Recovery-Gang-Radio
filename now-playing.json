@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T01:59:59-04:00",
+ "generated_at": "2026-12-01T02:02:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-01 01:59:56"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-01 02:02:46"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-01 01:59:56"
+  },
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-01 01:55:53"
@@ -21,10 +25,6 @@
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-01 01:45:02"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-01 01:41:50"
   }
  ]
 }
