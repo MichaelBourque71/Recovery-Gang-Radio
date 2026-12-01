@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T11:03:22-04:00",
+ "generated_at": "2026-12-01T11:05:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-01 11:03:19"
+  "title": "Orange Rage (TDS)",
+  "started": "2026-12-01 11:05:06"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-01 11:03:19"
+  },
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-01 10:59:21"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-01 10:46:03"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-01 10:42:05"
   }
  ]
 }
