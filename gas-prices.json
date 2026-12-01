@@ -1,21 +1,21 @@
 {
- "asof": "2026-11-30",
+ "asof": "2026-12-01",
  "regions": {
   "US-AL": {
    "label": "Alabama",
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.187,
-     "high": 3.187
+     "low": 3.1797,
+     "high": 3.1797
     },
     "mid": {
-     "low": 3.6416,
-     "high": 3.6416
+     "low": 3.6503,
+     "high": 3.6503
     },
     "premium": {
-     "low": 4.0618,
-     "high": 4.0618
+     "low": 4.0654,
+     "high": 4.0654
     }
    }
   },
@@ -24,16 +24,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 4.1299,
-     "high": 4.1299
+     "low": 4.1114,
+     "high": 4.1114
     },
     "mid": {
-     "low": 4.3222,
-     "high": 4.3222
+     "low": 4.2896,
+     "high": 4.2896
     },
     "premium": {
-     "low": 4.6147,
-     "high": 4.6147
+     "low": 4.5713,
+     "high": 4.5713
     }
    }
   },
@@ -42,16 +42,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.7458,
-     "high": 3.7458
+     "low": 3.7585,
+     "high": 3.7585
     },
     "mid": {
-     "low": 4.0944,
-     "high": 4.0944
+     "low": 4.1142,
+     "high": 4.1142
     },
     "premium": {
-     "low": 4.442,
-     "high": 4.442
+     "low": 4.4545,
+     "high": 4.4545
     }
    }
   },
@@ -60,16 +60,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.1096,
-     "high": 3.1096
+     "low": 3.0931,
+     "high": 3.0931
     },
     "mid": {
-     "low": 3.5707,
-     "high": 3.5707
+     "low": 3.5862,
+     "high": 3.5862
     },
     "premium": {
-     "low": 3.9727,
-     "high": 3.9727
+     "low": 3.9756,
+     "high": 3.9756
     }
    }
   },
@@ -78,16 +78,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 5.365,
-     "high": 5.365
+     "low": 5.3409,
+     "high": 5.3409
     },
     "mid": {
-     "low": 5.5864,
-     "high": 5.5864
+     "low": 5.5744,
+     "high": 5.5744
     },
     "premium": {
-     "low": 5.7946,
-     "high": 5.7946
+     "low": 5.7749,
+     "high": 5.7749
     }
    }
   },
@@ -96,16 +96,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.2222,
-     "high": 3.2222
+     "low": 3.1937,
+     "high": 3.1937
     },
     "mid": {
-     "low": 3.5757,
-     "high": 3.5757
+     "low": 3.5563,
+     "high": 3.5563
     },
     "premium": {
-     "low": 3.8917,
-     "high": 3.8917
+     "low": 3.8735,
+     "high": 3.8735
     }
    }
   },
@@ -114,16 +114,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.8007,
-     "high": 3.8007
+     "low": 3.7826,
+     "high": 3.7826
     },
     "mid": {
-     "low": 4.4757,
-     "high": 4.4757
+     "low": 4.4776,
+     "high": 4.4776
     },
     "premium": {
-     "low": 4.8912,
-     "high": 4.8912
+     "low": 4.8881,
+     "high": 4.8881
     }
    }
   },
@@ -132,16 +132,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.5085,
-     "high": 3.5085
+     "low": 3.4458,
+     "high": 3.4458
     },
     "mid": {
-     "low": 4.1054,
-     "high": 4.1054
+     "low": 4.0679,
+     "high": 4.0679
     },
     "premium": {
-     "low": 4.3745,
-     "high": 4.3745
+     "low": 4.3288,
+     "high": 4.3288
     }
    }
   },
@@ -150,16 +150,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 4.0204,
-     "high": 4.0204
+     "low": 3.9833,
+     "high": 3.9833
     },
     "mid": {
-     "low": 4.7251,
-     "high": 4.7251
+     "low": 4.6573,
+     "high": 4.6573
     },
     "premium": {
-     "low": 5.0353,
-     "high": 5.0353
+     "low": 5.0605,
+     "high": 5.0605
     }
    }
   },
@@ -168,16 +168,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.3271,
-     "high": 3.3271
+     "low": 3.3054,
+     "high": 3.3054
     },
     "mid": {
-     "low": 3.7848,
-     "high": 3.7848
+     "low": 3.7702,
+     "high": 3.7702
     },
     "premium": {
-     "low": 4.1297,
-     "high": 4.1297
+     "low": 4.1141,
+     "high": 4.1141
     }
    }
   },
@@ -186,16 +186,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.0194,
-     "high": 3.0194
+     "low": 3.0152,
+     "high": 3.0152
     },
     "mid": {
-     "low": 3.4831,
-     "high": 3.4831
+     "low": 3.4965,
+     "high": 3.4965
     },
     "premium": {
-     "low": 3.9242,
-     "high": 3.9242
+     "low": 3.9351,
+     "high": 3.9351
     }
    }
   },
@@ -204,16 +204,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 5.5655,
-     "high": 5.5655
+     "low": 5.5715,
+     "high": 5.5715
     },
     "mid": {
-     "low": 5.8501,
-     "high": 5.8501
+     "low": 5.8349,
+     "high": 5.8349
     },
     "premium": {
-     "low": 6.0913,
-     "high": 6.0913
+     "low": 6.1089,
+     "high": 6.1089
     }
    }
   },
@@ -222,16 +222,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.6841,
-     "high": 3.6841
+     "low": 3.6532,
+     "high": 3.6532
     },
     "mid": {
-     "low": 3.9901,
-     "high": 3.9901
+     "low": 3.9695,
+     "high": 3.9695
     },
     "premium": {
-     "low": 4.2443,
-     "high": 4.2443
+     "low": 4.2222,
+     "high": 4.2222
     }
    }
   },
@@ -240,16 +240,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.6694,
-     "high": 3.6694
+     "low": 3.6722,
+     "high": 3.6722
     },
     "mid": {
-     "low": 4.2445,
-     "high": 4.2445
+     "low": 4.2717,
+     "high": 4.2717
     },
     "premium": {
-     "low": 4.8138,
-     "high": 4.8138
+     "low": 4.8429,
+     "high": 4.8429
     }
    }
   },
@@ -258,16 +258,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 2.7956,
-     "high": 2.7956
+     "low": 2.7664,
+     "high": 2.7664
     },
     "mid": {
-     "low": 3.4083,
-     "high": 3.4083
+     "low": 3.3877,
+     "high": 3.3877
     },
     "premium": {
-     "low": 3.921,
-     "high": 3.921
+     "low": 3.9045,
+     "high": 3.9045
     }
    }
   },
@@ -276,16 +276,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.1854,
-     "high": 3.1854
+     "low": 3.1485,
+     "high": 3.1485
     },
     "mid": {
-     "low": 3.5894,
-     "high": 3.5894
+     "low": 3.5245,
+     "high": 3.5245
     },
     "premium": {
-     "low": 4.0661,
-     "high": 4.0661
+     "low": 4.0414,
+     "high": 4.0414
     }
    }
   },
@@ -294,16 +294,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.255,
-     "high": 3.255
+     "low": 3.2377,
+     "high": 3.2377
     },
     "mid": {
-     "low": 3.617,
-     "high": 3.617
+     "low": 3.5914,
+     "high": 3.5914
     },
     "premium": {
-     "low": 3.9981,
-     "high": 3.9981
+     "low": 3.9836,
+     "high": 3.9836
     }
    }
   },
@@ -312,16 +312,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.1507,
-     "high": 3.1507
+     "low": 3.1515,
+     "high": 3.1515
     },
     "mid": {
-     "low": 3.679,
-     "high": 3.679
+     "low": 3.7273,
+     "high": 3.7273
     },
     "premium": {
-     "low": 4.1225,
-     "high": 4.1225
+     "low": 4.1754,
+     "high": 4.1754
     }
    }
   },
@@ -330,16 +330,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.1399,
-     "high": 3.1399
+     "low": 3.1303,
+     "high": 3.1303
     },
     "mid": {
-     "low": 3.5996,
-     "high": 3.5996
+     "low": 3.6077,
+     "high": 3.6077
     },
     "premium": {
-     "low": 4.0186,
-     "high": 4.0186
+     "low": 4.0137,
+     "high": 4.0137
     }
    }
   },
@@ -348,16 +348,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.7418,
-     "high": 3.7418
+     "low": 3.7214,
+     "high": 3.7214
     },
     "mid": {
-     "low": 4.3091,
-     "high": 4.3091
+     "low": 4.2725,
+     "high": 4.2725
     },
     "premium": {
-     "low": 4.798,
-     "high": 4.798
+     "low": 4.7662,
+     "high": 4.7662
     }
    }
   },
@@ -366,16 +366,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.5377,
-     "high": 3.5377
+     "low": 3.4945,
+     "high": 3.4945
     },
     "mid": {
-     "low": 4.1548,
-     "high": 4.1548
+     "low": 4.1168,
+     "high": 4.1168
     },
     "premium": {
-     "low": 4.4616,
-     "high": 4.4616
+     "low": 4.4195,
+     "high": 4.4195
     }
    }
   },
@@ -384,16 +384,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.6932,
-     "high": 3.6932
+     "low": 3.6723,
+     "high": 3.6723
     },
     "mid": {
-     "low": 4.3641,
-     "high": 4.3641
+     "low": 4.3619,
+     "high": 4.3619
     },
     "premium": {
-     "low": 4.7904,
-     "high": 4.7904
+     "low": 4.7741,
+     "high": 4.7741
     }
    }
   },
@@ -402,16 +402,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.587,
-     "high": 3.587
+     "low": 3.5337,
+     "high": 3.5337
     },
     "mid": {
-     "low": 4.249,
-     "high": 4.249
+     "low": 4.1983,
+     "high": 4.1983
     },
     "premium": {
-     "low": 4.8532,
-     "high": 4.8532
+     "low": 4.8113,
+     "high": 4.8113
     }
    }
   },
@@ -420,16 +420,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.2719,
-     "high": 3.2719
+     "low": 3.2433,
+     "high": 3.2433
     },
     "mid": {
-     "low": 3.7653,
-     "high": 3.7653
+     "low": 3.727,
+     "high": 3.727
     },
     "premium": {
-     "low": 4.2711,
-     "high": 4.2711
+     "low": 4.2431,
+     "high": 4.2431
     }
    }
   },
@@ -438,16 +438,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.2624,
-     "high": 3.2624
+     "low": 3.2524,
+     "high": 3.2524
     },
     "mid": {
-     "low": 3.7191,
-     "high": 3.7191
+     "low": 3.7427,
+     "high": 3.7427
     },
     "premium": {
-     "low": 4.1258,
-     "high": 4.1258
+     "low": 4.1259,
+     "high": 4.1259
     }
    }
   },
@@ -456,16 +456,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.1513,
-     "high": 3.1513
+     "low": 3.1379,
+     "high": 3.1379
     },
     "mid": {
-     "low": 3.5615,
-     "high": 3.5615
+     "low": 3.5443,
+     "high": 3.5443
     },
     "premium": {
-     "low": 3.9037,
-     "high": 3.9037
+     "low": 3.8973,
+     "high": 3.8973
     }
    }
   },
@@ -474,16 +474,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.3672,
-     "high": 3.3672
+     "low": 3.3582,
+     "high": 3.3582
     },
     "mid": {
-     "low": 3.6576,
-     "high": 3.6576
+     "low": 3.6542,
+     "high": 3.6542
     },
     "premium": {
-     "low": 4.0249,
-     "high": 4.0249
+     "low": 4.0112,
+     "high": 4.0112
     }
    }
   },
@@ -492,16 +492,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.3902,
-     "high": 3.3902
+     "low": 3.3757,
+     "high": 3.3757
     },
     "mid": {
-     "low": 3.6695,
-     "high": 3.6695
+     "low": 3.631,
+     "high": 3.631
     },
     "premium": {
-     "low": 4.1512,
-     "high": 4.1512
+     "low": 4.1432,
+     "high": 4.1432
     }
    }
   },
@@ -510,16 +510,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 4.5975,
-     "high": 4.5975
+     "low": 4.5732,
+     "high": 4.5732
     },
     "mid": {
-     "low": 4.8631,
-     "high": 4.8631
+     "low": 4.8613,
+     "high": 4.8613
     },
     "premium": {
-     "low": 5.1898,
-     "high": 5.1898
+     "low": 5.1826,
+     "high": 5.1826
     }
    }
   },
@@ -528,16 +528,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.7168,
-     "high": 3.7168
+     "low": 3.6979,
+     "high": 3.6979
     },
     "mid": {
-     "low": 4.3373,
-     "high": 4.3373
+     "low": 4.321,
+     "high": 4.321
     },
     "premium": {
-     "low": 4.7979,
-     "high": 4.7979
+     "low": 4.7728,
+     "high": 4.7728
     }
    }
   },
@@ -546,16 +546,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.7134,
-     "high": 3.7134
+     "low": 3.6917,
+     "high": 3.6917
     },
     "mid": {
-     "low": 4.3452,
-     "high": 4.3452
+     "low": 4.3283,
+     "high": 4.3283
     },
     "premium": {
-     "low": 4.648,
-     "high": 4.648
+     "low": 4.6497,
+     "high": 4.6497
     }
    }
   },
@@ -564,16 +564,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.3021,
-     "high": 3.3021
+     "low": 3.3197,
+     "high": 3.3197
     },
     "mid": {
-     "low": 3.7403,
-     "high": 3.7403
+     "low": 3.7656,
+     "high": 3.7656
     },
     "premium": {
-     "low": 4.063,
-     "high": 4.063
+     "low": 4.0831,
+     "high": 4.0831
     }
    }
   },
@@ -582,16 +582,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.9079,
-     "high": 3.9079
+     "low": 3.8931,
+     "high": 3.8931
     },
     "mid": {
-     "low": 4.4817,
-     "high": 4.4817
+     "low": 4.4793,
+     "high": 4.4793
     },
     "premium": {
-     "low": 4.874,
-     "high": 4.874
+     "low": 4.8781,
+     "high": 4.8781
     }
    }
   },
@@ -600,16 +600,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 2.8882,
-     "high": 2.8882
+     "low": 2.8859,
+     "high": 2.8859
     },
     "mid": {
-     "low": 3.3357,
-     "high": 3.3357
+     "low": 3.3532,
+     "high": 3.3532
     },
     "premium": {
-     "low": 3.757,
-     "high": 3.757
+     "low": 3.7636,
+     "high": 3.7636
     }
    }
   },
@@ -618,16 +618,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.2968,
-     "high": 3.2968
+     "low": 3.2698,
+     "high": 3.2698
     },
     "mid": {
-     "low": 3.6748,
-     "high": 3.6748
+     "low": 3.6612,
+     "high": 3.6612
     },
     "premium": {
-     "low": 4.0889,
-     "high": 4.0889
+     "low": 4.0266,
+     "high": 4.0266
     }
    }
   },
@@ -636,16 +636,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 2.802,
-     "high": 2.802
+     "low": 2.8681,
+     "high": 2.8681
     },
     "mid": {
-     "low": 3.3241,
-     "high": 3.3241
+     "low": 3.4242,
+     "high": 3.4242
     },
     "premium": {
-     "low": 3.8682,
-     "high": 3.8682
+     "low": 3.9693,
+     "high": 3.9693
     }
    }
   },
@@ -654,16 +654,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 2.9351,
-     "high": 2.9351
+     "low": 2.9656,
+     "high": 2.9656
     },
     "mid": {
-     "low": 3.3475,
-     "high": 3.3475
+     "low": 3.3949,
+     "high": 3.3949
     },
     "premium": {
-     "low": 3.6524,
-     "high": 3.6524
+     "low": 3.7141,
+     "high": 3.7141
     }
    }
   },
@@ -672,16 +672,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 4.1543,
-     "high": 4.1543
+     "low": 4.1264,
+     "high": 4.1264
     },
     "mid": {
-     "low": 4.3898,
-     "high": 4.3898
+     "low": 4.4027,
+     "high": 4.4027
     },
     "premium": {
-     "low": 4.7083,
-     "high": 4.7083
+     "low": 4.6986,
+     "high": 4.6986
     }
    }
   },
@@ -690,16 +690,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.9536,
-     "high": 3.9536
+     "low": 3.9272,
+     "high": 3.9272
     },
     "mid": {
-     "low": 4.4505,
-     "high": 4.4505
+     "low": 4.4251,
+     "high": 4.4251
     },
     "premium": {
-     "low": 4.8363,
-     "high": 4.8363
+     "low": 4.8163,
+     "high": 4.8163
     }
    }
   },
@@ -708,16 +708,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.5899,
-     "high": 3.5899
+     "low": 3.5677,
+     "high": 3.5677
     },
     "mid": {
-     "low": 4.3531,
-     "high": 4.3531
+     "low": 4.3201,
+     "high": 4.3201
     },
     "premium": {
-     "low": 4.7422,
-     "high": 4.7422
+     "low": 4.7212,
+     "high": 4.7212
     }
    }
   },
@@ -726,16 +726,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.0951,
-     "high": 3.0951
+     "low": 3.0921,
+     "high": 3.0921
     },
     "mid": {
-     "low": 3.518,
-     "high": 3.518
+     "low": 3.5306,
+     "high": 3.5306
     },
     "premium": {
-     "low": 3.9464,
-     "high": 3.9464
+     "low": 3.9482,
+     "high": 3.9482
     }
    }
   },
@@ -744,16 +744,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.2577,
-     "high": 3.2577
+     "low": 3.2519,
+     "high": 3.2519
     },
     "mid": {
-     "low": 3.5682,
-     "high": 3.5682
+     "low": 3.5114,
+     "high": 3.5114
     },
     "premium": {
-     "low": 4.0963,
-     "high": 4.0963
+     "low": 4.0225,
+     "high": 4.0225
     }
    }
   },
@@ -762,16 +762,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.1467,
-     "high": 3.1467
+     "low": 3.1495,
+     "high": 3.1495
     },
     "mid": {
-     "low": 3.6013,
-     "high": 3.6013
+     "low": 3.6376,
+     "high": 3.6376
     },
     "premium": {
-     "low": 4.0001,
-     "high": 4.0001
+     "low": 4.035,
+     "high": 4.035
     }
    }
   },
@@ -780,16 +780,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.0411,
-     "high": 3.0411
+     "low": 3.0353,
+     "high": 3.0353
     },
     "mid": {
-     "low": 3.5509,
-     "high": 3.5509
+     "low": 3.5628,
+     "high": 3.5628
     },
     "premium": {
-     "low": 3.9279,
-     "high": 3.9279
+     "low": 3.9367,
+     "high": 3.9367
     }
    }
   },
@@ -798,16 +798,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.6246,
-     "high": 3.6246
+     "low": 3.6269,
+     "high": 3.6269
     },
     "mid": {
-     "low": 3.8972,
-     "high": 3.8972
+     "low": 3.9006,
+     "high": 3.9006
     },
     "premium": {
-     "low": 4.1504,
-     "high": 4.1504
+     "low": 4.1506,
+     "high": 4.1506
     }
    }
   },
@@ -816,16 +816,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.8114,
-     "high": 3.8114
+     "low": 3.8024,
+     "high": 3.8024
     },
     "mid": {
-     "low": 4.4141,
-     "high": 4.4141
+     "low": 4.4267,
+     "high": 4.4267
     },
     "premium": {
-     "low": 4.8754,
-     "high": 4.8754
+     "low": 4.8756,
+     "high": 4.8756
     }
    }
   },
@@ -834,16 +834,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.4769,
-     "high": 3.4769
+     "low": 3.4538,
+     "high": 3.4538
     },
     "mid": {
-     "low": 3.9953,
-     "high": 3.9953
+     "low": 3.99,
+     "high": 3.99
     },
     "premium": {
-     "low": 4.3914,
-     "high": 4.3914
+     "low": 4.386,
+     "high": 4.386
     }
    }
   },
@@ -852,16 +852,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 4.5203,
-     "high": 4.5203
+     "low": 4.4816,
+     "high": 4.4816
     },
     "mid": {
-     "low": 4.7761,
-     "high": 4.7761
+     "low": 4.757,
+     "high": 4.757
     },
     "premium": {
-     "low": 5.0287,
-     "high": 5.0287
+     "low": 5.0146,
+     "high": 5.0146
     }
    }
   },
@@ -870,16 +870,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.5458,
-     "high": 3.5458
+     "low": 3.5261,
+     "high": 3.5261
     },
     "mid": {
-     "low": 3.945,
-     "high": 3.945
+     "low": 3.9388,
+     "high": 3.9388
     },
     "premium": {
-     "low": 4.3851,
-     "high": 4.3851
+     "low": 4.3853,
+     "high": 4.3853
     }
    }
   },
@@ -888,16 +888,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.2034,
-     "high": 3.2034
+     "low": 3.1807,
+     "high": 3.1807
     },
     "mid": {
-     "low": 3.8149,
-     "high": 3.8149
+     "low": 3.8138,
+     "high": 3.8138
     },
     "premium": {
-     "low": 4.3565,
-     "high": 4.3565
+     "low": 4.3763,
+     "high": 4.3763
     }
    }
   },
@@ -906,16 +906,16 @@
    "unit": "usd_gal",
    "grades": {
     "regular": {
-     "low": 3.5747,
-     "high": 3.5747
+     "low": 3.5647,
+     "high": 3.5647
     },
     "mid": {
-     "low": 3.8788,
-     "high": 3.8788
+     "low": 3.8414,
+     "high": 3.8414
     },
     "premium": {
-     "low": 4.1998,
-     "high": 4.1998
+     "low": 4.1451,
+     "high": 4.1451
     }
    }
   },
