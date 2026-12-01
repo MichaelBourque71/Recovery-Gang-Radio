@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T04:54:31-04:00",
+ "generated_at": "2026-12-01T04:57:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-01 04:54:29"
+  "title": "Nature Is Talking",
+  "started": "2026-12-01 04:57:47"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-01 04:54:29"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-01 04:50:11"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-01 04:37:41"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-01 04:31:29"
   }
  ]
 }
