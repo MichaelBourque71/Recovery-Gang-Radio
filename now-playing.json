@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T11:08:16-04:00",
+ "generated_at": "2026-12-01T11:12:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "LGBTQ",
-  "started": "2026-12-01 11:08:15"
+  "title": "Man With the Backbone",
+  "started": "2026-12-01 11:12:27"
  },
  "previous": [
+  {
+   "title": "LGBTQ",
+   "started": "2026-12-01 11:08:15"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-01 11:05:06"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-01 10:55:36"
-  },
-  {
-   "title": "Intolerant Tolerance",
-   "started": "2026-12-01 10:51:52"
   }
  ]
 }
