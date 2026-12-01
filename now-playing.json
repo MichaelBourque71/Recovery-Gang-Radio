@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T09:46:22-04:00",
+ "generated_at": "2026-12-01T09:50:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-01 09:46:20"
+  "title": "There's Still Hope",
+  "started": "2026-12-01 09:50:35"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-01 09:46:20"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-01 09:43:36"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-01 09:32:37"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-01 09:29:23"
   }
  ]
 }
