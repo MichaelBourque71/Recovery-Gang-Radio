@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-11-30T23:58:56-04:00",
+ "generated_at": "2026-12-01T00:01:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-11-30 23:58:53"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-01 00:01:25"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-11-30 23:58:53"
+  },
   {
    "title": "Hard Way",
    "started": "2026-11-30 23:53:36"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-11-30 23:39:56"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-11-30 23:35:22"
   }
  ]
 }
