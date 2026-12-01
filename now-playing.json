@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T09:06:26-04:00",
+ "generated_at": "2026-12-01T09:09:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Youth In Asia",
-  "started": "2026-12-01 09:06:24"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-01 09:09:41"
  },
  "previous": [
+  {
+   "title": "Youth In Asia",
+   "started": "2026-12-01 09:06:24"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-01 09:03:19"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-01 08:49:19"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-01 08:44:28"
   }
  ]
 }
