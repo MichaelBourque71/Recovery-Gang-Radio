@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T06:11:07-04:00",
+ "generated_at": "2026-12-01T06:14:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-01 06:11:02"
+  "title": "Take Your Laws",
+  "started": "2026-12-01 06:14:28"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-01 06:11:02"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-01 06:07:51"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-01 05:51:55"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-01 05:48:14"
   }
  ]
 }
