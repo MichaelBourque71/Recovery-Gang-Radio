@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T13:23:04-04:00",
+ "generated_at": "2026-12-02T13:27:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-02 13:23:00"
+  "title": "I'm Ready For This",
+  "started": "2026-12-02 13:27:29"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-02 13:23:00"
+  },
   {
    "title": "Monopoly Mark",
    "started": "2026-12-02 13:20:02"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-02 13:09:38"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-02 13:05:43"
   }
  ]
 }
