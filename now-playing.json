@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T11:11:05-04:00",
+ "generated_at": "2026-12-02T11:14:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-02 11:11:02"
+  "title": "I Do What I Want",
+  "started": "2026-12-02 11:14:13"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-02 11:11:02"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-02 11:05:11"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-02 10:53:41"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-02 10:47:52"
   }
  ]
 }
