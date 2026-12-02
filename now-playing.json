@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T21:34:58-04:00",
+ "generated_at": "2026-12-01T21:38:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-01 21:34:57"
+  "title": "Hard Land, Free People",
+  "started": "2026-12-01 21:38:16"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-01 21:34:57"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-01 21:30:08"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-01 21:18:30"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-01 21:14:42"
   }
  ]
 }
