@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T05:40:01-04:00",
+ "generated_at": "2026-12-02T05:43:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-02 05:39:57"
+  "title": "Southbound 737",
+  "started": "2026-12-02 05:43:44"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-02 05:39:57"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-02 05:36:30"
@@ -21,10 +25,6 @@
   {
    "title": "420 Twice A Day",
    "started": "2026-12-02 05:26:09"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-02 05:22:52"
   }
  ]
 }
