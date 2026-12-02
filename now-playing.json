@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T10:11:11-04:00",
+ "generated_at": "2026-12-02T10:15:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-02 10:11:06"
+  "title": "Slow Down, Rider",
+  "started": "2026-12-02 10:15:15"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-02 10:11:06"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-02 10:06:50"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-02 09:56:31"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-02 09:53:25"
   }
  ]
 }
