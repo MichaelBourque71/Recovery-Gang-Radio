@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T22:57:45-04:00",
+ "generated_at": "2026-12-01T23:00:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-01 22:57:43"
+  "title": "Written By The Victors",
+  "started": "2026-12-01 23:00:54"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-01 22:57:43"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-01 22:54:32"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-01 22:45:32"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-01 22:42:12"
   }
  ]
 }
