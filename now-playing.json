@@ -1,10 +1,7 @@
 {
- "generated_at": "2026-12-02T09:24:27-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Feeling Froggy",
-  "started": "2026-12-02 09:24:24"
- },
+ "generated_at": "2026-12-02T09:28:01-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
   {
    "title": "Day And Night",
