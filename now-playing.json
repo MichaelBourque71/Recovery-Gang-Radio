@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T06:53:31-04:00",
+ "generated_at": "2026-12-02T06:57:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greatest Hits",
-  "started": "2026-12-02 06:53:27"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-02 06:57:02"
  },
  "previous": [
+  {
+   "title": "Greatest Hits",
+   "started": "2026-12-02 06:53:27"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-02 06:50:46"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-02 06:34:07"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-02 06:29:01"
   }
  ]
 }
