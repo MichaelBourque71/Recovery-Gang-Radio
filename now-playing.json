@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T06:20:29-04:00",
+ "generated_at": "2026-12-02T06:25:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-02 06:20:25"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-12-02 06:24:57"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-02 06:20:25"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-12-02 06:15:20"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-02 05:59:13"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-02 05:55:48"
   }
  ]
 }
