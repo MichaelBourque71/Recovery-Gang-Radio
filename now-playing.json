@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T15:40:07-04:00",
+ "generated_at": "2026-12-02T15:43:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-02 15:40:07"
+  "title": "LGBTQ",
+  "started": "2026-12-02 15:43:13"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-02 15:40:07"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-02 15:35:00"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-02 15:24:50"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-02 15:19:52"
   }
  ]
 }
