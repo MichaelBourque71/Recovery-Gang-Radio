@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T07:23:36-04:00",
+ "generated_at": "2026-12-02T07:26:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-12-02 07:23:33"
+  "title": "Weed Coughs",
+  "started": "2026-12-02 07:26:29"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-12-02 07:23:33"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-02 07:19:48"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-02 07:09:16"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-02 07:05:55"
   }
  ]
 }
