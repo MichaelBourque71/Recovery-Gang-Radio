@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T17:30:13-04:00",
+ "generated_at": "2026-12-02T17:33:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-02 17:30:08"
+  "title": "One Brain Cell",
+  "started": "2026-12-02 17:33:36"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-02 17:30:08"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-02 17:24:52"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-02 17:12:41"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-02 17:09:03"
   }
  ]
 }
