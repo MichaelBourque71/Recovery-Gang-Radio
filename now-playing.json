@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T16:28:08-04:00",
+ "generated_at": "2026-12-02T16:32:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-02 16:28:08"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-12-02 16:31:58"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-02 16:28:08"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-02 16:23:25"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-02 16:11:45"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-02 16:07:09"
   }
  ]
 }
