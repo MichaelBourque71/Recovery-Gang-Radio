@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T07:34:55-04:00",
+ "generated_at": "2026-12-02T07:38:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-02 07:34:52"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-02 07:38:13"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-02 07:34:52"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-02 07:31:30"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-02 07:19:48"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-02 07:15:00"
   }
  ]
 }
