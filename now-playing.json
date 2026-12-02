@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T23:47:53-04:00",
+ "generated_at": "2026-12-01T23:50:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-01 23:47:48"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-01 23:50:26"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-01 23:47:48"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-01 23:43:40"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-01 23:33:03"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-01 23:27:37"
   }
  ]
 }
