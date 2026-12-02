@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T02:38:57-04:00",
+ "generated_at": "2026-12-02T02:42:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-02 02:38:54"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-02 02:42:02"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-02 02:38:54"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-02 02:35:25"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-02 02:25:47"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-02 02:21:17"
   }
  ]
 }
