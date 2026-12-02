@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-02T09:28:01-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-02T09:28:13-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-02 09:28:11"
+ },
  "previous": [
+  {
+   "title": "Feeling Froggy",
+   "started": "2026-12-02 09:24:24"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-02 09:19:49"
@@ -18,10 +25,6 @@
   {
    "title": "Killdozer Army",
    "started": "2026-12-02 09:05:30"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-02 09:02:32"
   }
  ]
 }
