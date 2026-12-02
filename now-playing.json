@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T11:29:31-04:00",
+ "generated_at": "2026-12-02T11:33:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-02 11:29:30"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-02 11:33:29"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-02 11:29:30"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-02 11:24:05"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-02 11:11:02"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-12-02 11:05:11"
   }
  ]
 }
