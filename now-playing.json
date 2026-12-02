@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T03:51:10-04:00",
+ "generated_at": "2026-12-02T03:56:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-02 03:51:09"
+  "title": "Putz in a Suit",
+  "started": "2026-12-02 03:56:32"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-02 03:51:09"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-02 03:46:41"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-02 03:37:42"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-02 03:33:37"
   }
  ]
 }
