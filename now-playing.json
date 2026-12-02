@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T01:05:16-04:00",
+ "generated_at": "2026-12-02T01:10:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-02 01:05:12"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-02 01:10:45"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-02 01:05:12"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-02 00:59:55"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-02 00:48:24"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-12-02 00:44:06"
   }
  ]
 }
