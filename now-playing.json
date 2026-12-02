@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T05:55:50-04:00",
+ "generated_at": "2026-12-02T05:59:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-02 05:55:48"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-02 05:59:13"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-02 05:55:48"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-02 05:51:20"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-02 05:39:57"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-02 05:36:30"
   }
  ]
 }
