@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T12:01:07-04:00",
+ "generated_at": "2026-12-02T12:06:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-02 12:01:03"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-02 12:06:35"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-02 12:01:03"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-02 11:58:29"
@@ -21,10 +25,6 @@
   {
    "title": "Nature Is Talking",
    "started": "2026-12-02 11:43:22"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-02 11:38:40"
   }
  ]
 }
