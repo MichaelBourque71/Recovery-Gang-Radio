@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T02:25:47-04:00",
+ "generated_at": "2026-12-02T02:30:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-12-02 02:25:47"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-02 02:30:13"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-12-02 02:25:47"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-02 02:21:17"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-02 02:07:56"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-02 02:03:20"
   }
  ]
 }
