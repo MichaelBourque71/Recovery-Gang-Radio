@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T01:16:34-04:00",
+ "generated_at": "2026-12-02T01:19:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Youth In Asia",
-  "started": "2026-12-02 01:16:32"
+  "title": "Mushroom Parade",
+  "started": "2026-12-02 01:19:50"
  },
  "previous": [
+  {
+   "title": "Youth In Asia",
+   "started": "2026-12-02 01:16:32"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-02 01:10:45"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-02 00:55:58"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-02 00:52:26"
   }
  ]
 }
