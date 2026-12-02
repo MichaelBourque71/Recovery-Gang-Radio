@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T08:33:29-04:00",
+ "generated_at": "2026-12-02T08:35:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-02 08:33:27"
+  "title": "Living For Peace",
+  "started": "2026-12-02 08:35:14"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-02 08:33:27"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-02 08:29:27"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-02 08:16:24"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-02 08:13:34"
   }
  ]
 }
