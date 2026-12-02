@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T00:48:24-04:00",
+ "generated_at": "2026-12-02T00:52:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-02 00:48:24"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-02 00:52:26"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-02 00:48:24"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-12-02 00:44:06"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-02 00:30:54"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-02 00:26:36"
   }
  ]
 }
