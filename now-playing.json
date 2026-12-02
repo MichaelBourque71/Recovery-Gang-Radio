@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T20:20:16-04:00",
+ "generated_at": "2026-12-01T20:23:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-01 20:20:16"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-01 20:23:54"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-01 20:20:16"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-12-01 20:15:11"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-01 20:02:17"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-12-01 19:58:18"
   }
  ]
 }
