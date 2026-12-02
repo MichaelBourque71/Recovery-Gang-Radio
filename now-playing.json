@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T18:11:26-04:00",
+ "generated_at": "2026-12-02T18:15:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-02 18:11:24"
+  "title": "Money & Fame",
+  "started": "2026-12-02 18:15:34"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-02 18:11:24"
+  },
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-02 18:07:26"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-02 17:55:38"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-02 17:53:02"
   }
  ]
 }
