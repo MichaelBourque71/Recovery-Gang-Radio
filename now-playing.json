@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T08:24:38-04:00",
+ "generated_at": "2026-12-02T08:29:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-02 08:24:34"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-02 08:29:27"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-02 08:24:34"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-02 08:20:22"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-02 08:07:54"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-02 08:04:50"
   }
  ]
 }
