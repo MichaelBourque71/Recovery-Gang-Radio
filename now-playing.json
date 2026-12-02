@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-02T00:26:30-04:00",
+ "generated_at": "2026-12-02T00:30:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-02 00:22:32"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-02 00:30:54"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-02 00:26:36"
+  },
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-02 00:22:32"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-02 00:16:42"
@@ -17,14 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-02 00:07:08"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-02 00:02:38"
-  },
-  {
-   "title": "Hack It Or Slash It",
-   "started": "2026-12-01 23:59:04"
   }
  ]
 }
