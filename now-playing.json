@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T23:36:15-04:00",
+ "generated_at": "2026-12-01T23:40:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-01 23:36:14"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-01 23:40:09"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-01 23:36:14"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-01 23:33:03"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-01 23:18:41"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-01 23:15:08"
   }
  ]
 }
