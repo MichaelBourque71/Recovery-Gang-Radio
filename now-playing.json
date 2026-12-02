@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T20:46:29-04:00",
+ "generated_at": "2026-12-01T20:51:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-01 20:46:28"
+  "title": "You Don’t Own Me",
+  "started": "2026-12-01 20:51:44"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-01 20:46:28"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-01 20:42:44"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-01 20:28:21"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-01 20:23:54"
   }
  ]
 }
