@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T16:56:45-04:00",
+ "generated_at": "2026-12-02T17:00:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-02 16:56:41"
+  "title": "What They Want…",
+  "started": "2026-12-02 17:00:06"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-02 16:56:41"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-02 16:52:37"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-02 16:40:01"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-02 16:35:22"
   }
  ]
 }
