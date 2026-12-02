@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T07:41:59-04:00",
+ "generated_at": "2026-12-02T07:45:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-02 07:41:56"
+  "title": "You",
+  "started": "2026-12-02 07:45:29"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-02 07:41:56"
+  },
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-02 07:38:13"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-02 07:26:29"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-02 07:23:33"
   }
  ]
 }
