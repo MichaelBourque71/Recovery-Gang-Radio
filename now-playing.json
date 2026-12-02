@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T20:42:46-04:00",
+ "generated_at": "2026-12-01T20:46:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-01 20:42:44"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-01 20:46:28"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-01 20:42:44"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-01 20:37:33"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-01 20:23:54"
-  },
-  {
-   "title": "Clown In A Crown",
-   "started": "2026-12-01 20:20:16"
   }
  ]
 }
