@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T01:52:08-04:00",
+ "generated_at": "2026-12-02T01:56:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-02 01:52:05"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-02 01:56:17"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-02 01:52:05"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-02 01:47:52"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-02 01:37:51"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-02 01:33:40"
   }
  ]
 }
