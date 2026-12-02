@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T23:50:27-04:00",
+ "generated_at": "2026-12-01T23:53:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Save A Motorcycle, Ride A Biker",
-  "started": "2026-12-01 23:50:26"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-01 23:53:05"
  },
  "previous": [
+  {
+   "title": "Save A Motorcycle, Ride A Biker",
+   "started": "2026-12-01 23:50:26"
+  },
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-01 23:47:48"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-01 23:36:14"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-01 23:33:03"
   }
  ]
 }
