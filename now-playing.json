@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T06:12:29-04:00",
+ "generated_at": "2026-12-02T06:15:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-02 06:12:28"
+  "title": "Breath Of Policy",
+  "started": "2026-12-02 06:15:20"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-02 06:12:28"
+  },
   {
    "title": "Pair C - I'm Ready For This + My Duty Is To My Heart",
    "started": "2026-12-02 06:04:49"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-02 05:51:20"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-02 05:47:40"
   }
  ]
 }
