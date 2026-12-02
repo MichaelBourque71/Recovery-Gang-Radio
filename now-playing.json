@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T21:25:50-04:00",
+ "generated_at": "2026-12-01T21:30:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-01 21:25:50"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-01 21:30:08"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-01 21:25:50"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-01 21:22:48"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-01 21:10:10"
-  },
-  {
-   "title": "Low-End Disorder",
-   "started": "2026-12-01 21:06:15"
   }
  ]
 }
