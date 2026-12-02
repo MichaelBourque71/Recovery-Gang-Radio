@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T00:59:59-04:00",
+ "generated_at": "2026-12-02T01:05:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-02 00:59:55"
+  "title": "Mystical Journey",
+  "started": "2026-12-02 01:05:12"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-02 00:59:55"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-02 00:55:58"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-02 00:44:06"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-02 00:39:06"
   }
  ]
 }
