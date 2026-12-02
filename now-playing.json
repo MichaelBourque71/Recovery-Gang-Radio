@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T03:13:34-04:00",
+ "generated_at": "2026-12-02T03:16:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Disobey Authority",
-  "started": "2026-12-02 03:13:30"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-02 03:16:29"
  },
  "previous": [
+  {
+   "title": "Disobey Authority",
+   "started": "2026-12-02 03:13:30"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-02 03:09:33"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-02 02:56:34"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-02 02:51:59"
   }
  ]
 }
