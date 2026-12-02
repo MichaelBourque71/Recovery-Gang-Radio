@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T05:36:32-04:00",
+ "generated_at": "2026-12-02T05:40:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-02 05:36:30"
+  "title": "GUMMERS",
+  "started": "2026-12-02 05:39:57"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-02 05:36:30"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-02 05:31:07"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-02 05:22:52"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-02 05:19:03"
   }
  ]
 }
