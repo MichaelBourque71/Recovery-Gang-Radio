@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T05:04:11-04:00",
+ "generated_at": "2026-12-02T05:06:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-02 05:04:08"
+  "title": "Acid Freak",
+  "started": "2026-12-02 05:06:47"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-02 05:04:08"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-02 04:58:51"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-02 04:44:53"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-02 04:41:08"
   }
  ]
 }
