@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T08:16:27-04:00",
+ "generated_at": "2026-12-02T08:20:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-02 08:16:24"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-02 08:20:22"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-02 08:16:24"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-02 08:13:34"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-02 08:00:45"
-  },
-  {
-   "title": "Hack It Or Slash It",
-   "started": "2026-12-02 07:56:39"
   }
  ]
 }
