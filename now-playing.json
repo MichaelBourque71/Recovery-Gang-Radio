@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T19:46:19-04:00",
+ "generated_at": "2026-12-02T19:49:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-02 19:46:15"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-02 19:49:54"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-02 19:46:15"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-02 19:42:35"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-02 19:31:33"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-02 19:26:14"
   }
  ]
 }
