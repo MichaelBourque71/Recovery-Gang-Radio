@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T12:49:38-04:00",
+ "generated_at": "2026-12-02T12:54:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-12-02 12:49:38"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-02 12:54:29"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-12-02 12:49:38"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-02 12:44:48"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-02 12:33:48"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-12-02 12:28:48"
   }
  ]
 }
