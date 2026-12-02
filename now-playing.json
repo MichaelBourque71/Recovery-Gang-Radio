@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-02T04:24:37-04:00",
+ "generated_at": "2026-12-02T04:32:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Taste Your Honey",
-  "started": "2026-12-02 04:24:32"
+  "title": "Fuck Winter",
+  "started": "2026-12-02 04:32:04"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-02 04:28:47"
+  },
+  {
+   "title": "Taste Your Honey",
+   "started": "2026-12-02 04:24:32"
+  },
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-02 04:21:27"
@@ -17,14 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-02 04:14:52"
-  },
-  {
-   "title": "Heavy Denim",
-   "started": "2026-12-02 04:09:28"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-02 04:04:38"
   }
  ]
 }
