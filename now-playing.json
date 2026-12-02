@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T16:43:52-04:00",
+ "generated_at": "2026-12-02T16:48:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-02 16:43:47"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-02 16:48:07"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-02 16:43:47"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-02 16:40:01"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-02 16:28:08"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-02 16:23:25"
   }
  ]
 }
