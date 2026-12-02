@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T23:43:40-04:00",
+ "generated_at": "2026-12-01T23:47:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-01 23:43:40"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-01 23:47:48"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-01 23:43:40"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-01 23:40:09"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-01 23:27:37"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-01 23:23:28"
   }
  ]
 }
