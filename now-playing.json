@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T17:45:41-04:00",
+ "generated_at": "2026-12-02T17:48:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Here’s a Stack",
-  "started": "2026-12-02 17:45:37"
+  "title": "Greedy Bitch",
+  "started": "2026-12-02 17:48:36"
  },
  "previous": [
+  {
+   "title": "Here’s a Stack",
+   "started": "2026-12-02 17:45:37"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-02 17:39:45"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-02 17:30:08"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-02 17:24:52"
   }
  ]
 }
