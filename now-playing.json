@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T17:02:49-04:00",
+ "generated_at": "2026-12-02T17:06:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-02 17:02:48"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-02 17:06:31"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-02 17:02:48"
+  },
   {
    "title": "What They Want…",
    "started": "2026-12-02 17:00:06"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-02 16:48:07"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-02 16:43:47"
   }
  ]
 }
