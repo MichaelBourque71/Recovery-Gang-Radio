@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T03:40:55-04:00",
+ "generated_at": "2026-12-02T03:43:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Think My Ex Rides A Broom",
-  "started": "2026-12-02 03:40:55"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-02 03:43:43"
  },
  "previous": [
+  {
+   "title": "I Think My Ex Rides A Broom",
+   "started": "2026-12-02 03:40:55"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-02 03:37:42"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-02 03:25:51"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-02 03:20:50"
   }
  ]
 }
