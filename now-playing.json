@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T17:09:05-04:00",
+ "generated_at": "2026-12-02T17:12:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-02 17:09:03"
+  "title": "My Duty Is To My Heart",
+  "started": "2026-12-02 17:12:41"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-02 17:09:03"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-02 17:06:31"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-02 16:56:41"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-02 16:52:37"
   }
  ]
 }
