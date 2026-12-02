@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T03:00:43-04:00",
+ "generated_at": "2026-12-02T03:04:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Vagitarian",
-  "started": "2026-12-02 03:00:39"
+  "title": "Delaware Sniff",
+  "started": "2026-12-02 03:04:51"
  },
  "previous": [
+  {
+   "title": "I’m A Vagitarian",
+   "started": "2026-12-02 03:00:39"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-02 02:56:34"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-02 02:42:02"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-02 02:38:54"
   }
  ]
 }
