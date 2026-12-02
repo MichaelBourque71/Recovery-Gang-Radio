@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T13:12:50-04:00",
+ "generated_at": "2026-12-02T13:17:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-02 13:12:49"
+  "title": "Mushroom Parade",
+  "started": "2026-12-02 13:17:13"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-02 13:12:49"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-02 13:09:38"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-02 12:54:29"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-02 12:49:38"
   }
  ]
 }
