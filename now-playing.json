@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T17:53:06-04:00",
+ "generated_at": "2026-12-02T17:55:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-02 17:53:02"
+  "title": "Disobey Authority",
+  "started": "2026-12-02 17:55:38"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-02 17:53:02"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-02 17:48:36"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-02 17:36:33"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-02 17:33:36"
   }
  ]
 }
