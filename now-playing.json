@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T18:55:39-04:00",
+ "generated_at": "2026-12-02T18:59:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-02 18:55:37"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-02 18:59:48"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-02 18:55:37"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-02 18:52:17"
@@ -21,10 +25,6 @@
   {
    "title": "Southbound 737",
    "started": "2026-12-02 18:37:47"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-02 18:34:47"
   }
  ]
 }
