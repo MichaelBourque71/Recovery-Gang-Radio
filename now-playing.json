@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T10:15:18-04:00",
+ "generated_at": "2026-12-02T10:18:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-12-02 10:15:15"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-02 10:18:43"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-12-02 10:15:15"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-02 10:11:06"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-02 10:00:06"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-02 09:56:31"
   }
  ]
 }
