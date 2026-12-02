@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T21:30:12-04:00",
+ "generated_at": "2026-12-01T21:34:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-01 21:30:08"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-01 21:34:57"
  },
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-01 21:30:08"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-01 21:25:50"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-01 21:14:42"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-01 21:10:10"
   }
  ]
 }
