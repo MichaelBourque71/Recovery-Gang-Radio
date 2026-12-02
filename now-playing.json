@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T21:18:32-04:00",
+ "generated_at": "2026-12-01T21:22:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-01 21:18:30"
+  "title": "Follow The Trail",
+  "started": "2026-12-01 21:22:48"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-01 21:18:30"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-01 21:14:42"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-01 21:02:13"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-01 20:57:49"
   }
  ]
 }
