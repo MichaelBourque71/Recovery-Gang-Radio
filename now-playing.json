@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T01:37:53-04:00",
+ "generated_at": "2026-12-02T01:41:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-02 01:37:51"
+  "title": "Two Joints To Fly Right (Reggae version)",
+  "started": "2026-12-02 01:41:30"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-02 01:37:51"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-02 01:33:40"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-02 01:22:39"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-02 01:19:50"
   }
  ]
 }
