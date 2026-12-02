@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T12:38:20-04:00",
+ "generated_at": "2026-12-02T12:40:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-02 12:38:16"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-02 12:40:28"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-02 12:38:16"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-02 12:33:48"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-02 12:20:37"
-  },
-  {
-   "title": "Hard Land, Free People",
-   "started": "2026-12-02 12:15:15"
   }
  ]
 }
