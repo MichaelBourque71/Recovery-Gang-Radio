@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T19:58:24-04:00",
+ "generated_at": "2026-12-01T20:02:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-12-01 19:58:18"
+  "title": "The Left Lies",
+  "started": "2026-12-01 20:02:17"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-01 19:58:18"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-01 19:52:48"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-01 19:41:12"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-01 19:36:16"
   }
  ]
 }
