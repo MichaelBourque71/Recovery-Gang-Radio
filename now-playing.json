@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T00:44:11-04:00",
+ "generated_at": "2026-12-02T00:48:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-12-02 00:44:06"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-02 00:48:24"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-02 00:44:06"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-02 00:39:06"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-02 00:26:36"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-02 00:22:32"
   }
  ]
 }
