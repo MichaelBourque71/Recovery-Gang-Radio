@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T20:51:46-04:00",
+ "generated_at": "2026-12-01T20:54:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-01 20:51:44"
+  "title": "When the Wind Shifts",
+  "started": "2026-12-01 20:54:25"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-01 20:51:44"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-01 20:46:28"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-01 20:32:20"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-01 20:28:21"
   }
  ]
 }
