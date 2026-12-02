@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T08:13:39-04:00",
+ "generated_at": "2026-12-02T08:16:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-02 08:13:34"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-02 08:16:24"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-02 08:13:34"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-02 08:07:54"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-02 07:56:39"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-02 07:52:31"
   }
  ]
 }
