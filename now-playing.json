@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T22:23:08-04:00",
+ "generated_at": "2026-12-01T22:26:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greatest Hits",
-  "started": "2026-12-01 22:23:07"
+  "title": "LGBTQ",
+  "started": "2026-12-01 22:26:42"
  },
  "previous": [
+  {
+   "title": "Greatest Hits",
+   "started": "2026-12-01 22:23:07"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-01 22:19:31"
@@ -21,10 +25,6 @@
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-01 22:08:01"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-01 22:05:09"
   }
  ]
 }
