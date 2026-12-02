@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T03:25:55-04:00",
+ "generated_at": "2026-12-02T03:29:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-02 03:25:51"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-02 03:29:08"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-02 03:25:51"
+  },
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-02 03:20:50"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-02 03:09:33"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-02 03:04:51"
   }
  ]
 }
