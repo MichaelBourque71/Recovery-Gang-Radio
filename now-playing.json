@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T04:09:31-04:00",
+ "generated_at": "2026-12-02T04:14:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-02 04:09:28"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-12-02 04:14:52"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-02 04:09:28"
+  },
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-02 04:04:38"
@@ -21,10 +25,6 @@
   {
    "title": "Feel Alright",
    "started": "2026-12-02 03:51:09"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-02 03:46:41"
   }
  ]
 }
