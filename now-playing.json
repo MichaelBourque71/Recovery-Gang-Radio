@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T10:00:09-04:00",
+ "generated_at": "2026-12-02T10:02:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-02 10:00:06"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-02 10:02:20"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-02 10:00:06"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-02 09:56:31"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-02 09:43:06"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-02 09:39:42"
   }
  ]
 }
