@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T06:44:44-04:00",
+ "generated_at": "2026-12-02T06:50:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-02 06:44:43"
+  "title": "You Don’t Own Me",
+  "started": "2026-12-02 06:50:46"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-02 06:44:43"
+  },
   {
    "title": "There's Still Hope",
    "started": "2026-12-02 06:38:08"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-02 06:24:57"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-02 06:20:25"
   }
  ]
 }
