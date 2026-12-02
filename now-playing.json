@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T07:38:14-04:00",
+ "generated_at": "2026-12-02T07:41:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-02 07:38:13"
+  "title": "Stolen Democracy",
+  "started": "2026-12-02 07:41:56"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-02 07:38:13"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-02 07:34:52"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-02 07:23:33"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-02 07:19:48"
   }
  ]
 }
