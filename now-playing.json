@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T15:24:52-04:00",
+ "generated_at": "2026-12-02T15:28:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-02 15:24:50"
+  "title": "Duck On The Dash",
+  "started": "2026-12-02 15:28:27"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-02 15:24:50"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-02 15:19:52"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-02 15:06:54"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-02 15:02:57"
   }
  ]
 }
