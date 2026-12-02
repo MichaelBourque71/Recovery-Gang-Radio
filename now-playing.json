@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T00:30:57-04:00",
+ "generated_at": "2026-12-02T00:34:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-02 00:30:54"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-02 00:34:44"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-02 00:30:54"
+  },
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-02 00:26:36"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-02 00:10:18"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-02 00:07:08"
   }
  ]
 }
