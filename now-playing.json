@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T07:45:33-04:00",
+ "generated_at": "2026-12-02T07:48:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-02 07:45:29"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-02 07:48:46"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-02 07:45:29"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-02 07:41:56"
@@ -21,10 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-02 07:31:30"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-02 07:26:29"
   }
  ]
 }
