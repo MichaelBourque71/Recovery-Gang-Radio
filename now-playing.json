@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T11:00:43-04:00",
+ "generated_at": "2026-12-02T11:05:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-02 11:00:41"
+  "title": "I Have Something to Say",
+  "started": "2026-12-02 11:05:11"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-02 11:00:41"
+  },
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-02 10:57:05"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-02 10:43:33"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-02 10:40:15"
   }
  ]
 }
