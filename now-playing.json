@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-02T05:30:59-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-02T05:36:32-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Dead Ideology ",
+  "started": "2026-12-02 05:36:30"
+ },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-02 05:31:07"
+  },
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-02 05:28:03"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-02 05:26:09"
@@ -14,14 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-02 05:19:03"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-02 05:15:35"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-02 05:12:43"
   }
  ]
 }
