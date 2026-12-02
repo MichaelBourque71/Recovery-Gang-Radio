@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T00:16:48-04:00",
+ "generated_at": "2026-12-02T00:26:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-02 00:16:42"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-02 00:22:32"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-02 00:16:42"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-02 00:10:18"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-01 23:59:04"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-01 23:53:05"
   }
  ]
 }
