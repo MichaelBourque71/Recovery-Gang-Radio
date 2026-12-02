@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T19:26:19-04:00",
+ "generated_at": "2026-12-02T19:31:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-02 19:26:14"
+  "title": "Dead Ideology ",
+  "started": "2026-12-02 19:31:33"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-02 19:26:14"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-02 19:21:16"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-02 19:07:42"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-02 19:04:07"
   }
  ]
 }
