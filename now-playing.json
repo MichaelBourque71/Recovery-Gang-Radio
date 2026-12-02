@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T05:15:38-04:00",
+ "generated_at": "2026-12-02T05:19:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-02 05:15:35"
+  "title": "Space Cadet",
+  "started": "2026-12-02 05:19:03"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-02 05:15:35"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-02 05:12:43"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-02 05:04:08"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-02 04:58:51"
   }
  ]
 }
