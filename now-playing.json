@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T00:52:26-04:00",
+ "generated_at": "2026-12-02T00:56:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-02 00:52:26"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-02 00:55:58"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-02 00:52:26"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-02 00:48:24"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-02 00:34:44"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-02 00:30:54"
   }
  ]
 }
