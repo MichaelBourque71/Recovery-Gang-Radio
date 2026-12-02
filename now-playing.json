@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T23:33:07-04:00",
+ "generated_at": "2026-12-01T23:36:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-01 23:33:03"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-01 23:36:14"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-01 23:33:03"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-01 23:27:37"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-01 23:15:08"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-01 23:11:54"
   }
  ]
 }
