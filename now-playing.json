@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T00:56:02-04:00",
+ "generated_at": "2026-12-02T00:59:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-02 00:55:58"
+  "title": "Hard Way",
+  "started": "2026-12-02 00:59:55"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-02 00:55:58"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-02 00:52:26"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-02 00:39:06"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-02 00:34:44"
   }
  ]
 }
