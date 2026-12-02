@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T18:22:08-04:00",
+ "generated_at": "2026-12-02T18:25:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-02 18:22:07"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-02 18:25:47"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-02 18:22:07"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-02 18:15:34"
@@ -21,10 +25,6 @@
   {
    "title": "Burn It Slow",
    "started": "2026-12-02 18:03:22"
-  },
-  {
-   "title": "Day And Night",
-   "started": "2026-12-02 17:58:47"
   }
  ]
 }
