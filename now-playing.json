@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T04:04:40-04:00",
+ "generated_at": "2026-12-02T04:09:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-02 04:04:38"
+  "title": "Heavy Denim",
+  "started": "2026-12-02 04:09:28"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-02 04:04:38"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-02 04:00:10"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-02 03:46:41"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-02 03:43:43"
   }
  ]
 }
