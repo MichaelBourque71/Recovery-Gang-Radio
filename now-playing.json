@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T07:01:13-04:00",
+ "generated_at": "2026-12-02T07:05:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-02 07:01:08"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-02 07:05:55"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-02 07:01:08"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-02 06:57:02"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-02 06:44:43"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-02 06:38:08"
   }
  ]
 }
