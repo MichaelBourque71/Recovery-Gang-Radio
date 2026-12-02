@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-02T12:15:01-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-02T12:15:15-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Hard Land, Free People",
+  "started": "2026-12-02 12:15:15"
+ },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-02 12:11:50"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-02 12:09:50"
@@ -18,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-02 11:58:29"
-  },
-  {
-   "title": "Glazed Meat (alternate)",
-   "started": "2026-12-02 11:54:58"
   }
  ]
 }
