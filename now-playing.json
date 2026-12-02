@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T16:32:00-04:00",
+ "generated_at": "2026-12-02T16:35:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right",
-  "started": "2026-12-02 16:31:58"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-02 16:35:22"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right",
+   "started": "2026-12-02 16:31:58"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-02 16:28:08"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-02 16:15:44"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-12-02 16:11:45"
   }
  ]
 }
