@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T15:28:27-04:00",
+ "generated_at": "2026-12-02T15:32:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-02 15:28:27"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-02 15:32:24"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-02 15:28:27"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-02 15:24:50"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-02 15:11:43"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-02 15:06:54"
   }
  ]
 }
