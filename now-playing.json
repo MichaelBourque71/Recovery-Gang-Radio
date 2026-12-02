@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T03:04:52-04:00",
+ "generated_at": "2026-12-02T03:09:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-02 03:04:51"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-02 03:09:33"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-02 03:04:51"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-02 03:00:39"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-02 02:46:44"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-02 02:42:02"
   }
  ]
 }
