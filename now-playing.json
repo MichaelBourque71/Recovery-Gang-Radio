@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T06:25:01-04:00",
+ "generated_at": "2026-12-02T06:29:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-02 06:24:57"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-02 06:29:01"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-02 06:24:57"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-02 06:20:25"
@@ -21,10 +25,6 @@
   {
    "title": "Pair C - I'm Ready For This + My Duty Is To My Heart",
    "started": "2026-12-02 06:04:49"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-02 05:59:13"
   }
  ]
 }
