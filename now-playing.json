@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T09:53:26-04:00",
+ "generated_at": "2026-12-02T09:56:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-02 09:53:25"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-02 09:56:31"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-02 09:53:25"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-02 09:48:52"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-02 09:36:32"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-02 09:32:59"
   }
  ]
 }
