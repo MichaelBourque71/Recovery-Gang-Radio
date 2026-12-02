@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T12:54:34-04:00",
+ "generated_at": "2026-12-02T12:59:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corporate Unaccountability ",
-  "started": "2026-12-02 12:54:29"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-02 12:59:36"
  },
  "previous": [
+  {
+   "title": "Corporate Unaccountability ",
+   "started": "2026-12-02 12:54:29"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-02 12:49:38"
@@ -21,10 +25,6 @@
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-02 12:38:16"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-02 12:33:48"
   }
  ]
 }
