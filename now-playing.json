@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T23:59:05-04:00",
+ "generated_at": "2026-12-02T00:02:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-01 23:59:04"
+  "title": "So Take a Chance",
+  "started": "2026-12-02 00:02:38"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-01 23:59:04"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-01 23:53:05"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-01 23:43:40"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-01 23:40:09"
   }
  ]
 }
