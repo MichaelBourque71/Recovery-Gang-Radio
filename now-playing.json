@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T16:40:06-04:00",
+ "generated_at": "2026-12-02T16:43:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-02 16:40:01"
+  "title": "Delaware Sniff",
+  "started": "2026-12-02 16:43:47"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-02 16:40:01"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-02 16:35:22"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-02 16:23:25"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-02 16:19:21"
   }
  ]
 }
