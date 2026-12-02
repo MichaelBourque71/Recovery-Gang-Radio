@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T18:52:18-04:00",
+ "generated_at": "2026-12-02T18:55:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-02 18:52:17"
+  "title": "So Take a Chance",
+  "started": "2026-12-02 18:55:37"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-02 18:52:17"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-02 18:46:42"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-02 18:34:47"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-02 18:29:45"
   }
  ]
 }
