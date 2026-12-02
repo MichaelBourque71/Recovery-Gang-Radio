@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T20:23:54-04:00",
+ "generated_at": "2026-12-01T20:28:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-01 20:23:54"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-01 20:28:21"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-01 20:23:54"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-01 20:20:16"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-01 20:04:31"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-01 20:02:17"
   }
  ]
 }
