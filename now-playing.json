@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T11:33:31-04:00",
+ "generated_at": "2026-12-02T11:38:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-02 11:33:29"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-02 11:38:40"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-02 11:33:29"
+  },
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-02 11:29:30"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-02 11:14:13"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-02 11:11:02"
   }
  ]
 }
