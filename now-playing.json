@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T00:07:08-04:00",
+ "generated_at": "2026-12-02T00:10:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-02 00:07:08"
+  "title": "Money & Fame",
+  "started": "2026-12-02 00:10:18"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-02 00:07:08"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-02 00:02:38"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-01 23:50:26"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-01 23:47:48"
   }
  ]
 }
