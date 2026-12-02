@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T17:00:12-04:00",
+ "generated_at": "2026-12-02T17:02:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-02 17:00:06"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-02 17:02:48"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-02 17:00:06"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-02 16:56:41"
@@ -21,10 +25,6 @@
   {
    "title": "Delaware Sniff",
    "started": "2026-12-02 16:43:47"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-02 16:40:01"
   }
  ]
 }
