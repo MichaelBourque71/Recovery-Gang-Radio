@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T22:42:12-04:00",
+ "generated_at": "2026-12-01T22:45:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-01 22:42:12"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-01 22:45:32"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-01 22:42:12"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-01 22:38:24"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-01 22:26:42"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-01 22:23:07"
   }
  ]
 }
