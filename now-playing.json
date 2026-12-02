@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T00:10:18-04:00",
+ "generated_at": "2026-12-02T00:16:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-02 00:10:18"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-02 00:16:42"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-02 00:10:18"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-02 00:07:08"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-01 23:53:05"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-01 23:50:26"
   }
  ]
 }
