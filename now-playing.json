@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T06:29:01-04:00",
+ "generated_at": "2026-12-02T06:34:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-02 06:29:01"
+  "title": "Sometimes It Takes A Breakdown",
+  "started": "2026-12-02 06:34:07"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-02 06:29:01"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-02 06:24:57"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-02 06:12:28"
-  },
-  {
-   "title": "Pair C - I'm Ready For This + My Duty Is To My Heart",
-   "started": "2026-12-02 06:04:49"
   }
  ]
 }
