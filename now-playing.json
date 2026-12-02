@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T08:45:26-04:00",
+ "generated_at": "2026-12-02T08:47:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Save A Motorcycle, Ride A Biker",
-  "started": "2026-12-02 08:45:23"
+  "title": "One More Night",
+  "started": "2026-12-02 08:47:58"
  },
  "previous": [
+  {
+   "title": "Save A Motorcycle, Ride A Biker",
+   "started": "2026-12-02 08:45:23"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-02 08:42:08"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-02 08:33:27"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-02 08:29:27"
   }
  ]
 }
