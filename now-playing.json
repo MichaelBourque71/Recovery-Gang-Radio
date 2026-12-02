@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T03:56:33-04:00",
+ "generated_at": "2026-12-02T04:00:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-02 03:56:32"
+  "title": "Outlaws And Oddballs",
+  "started": "2026-12-02 04:00:10"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-02 03:56:32"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-02 03:51:09"
@@ -21,10 +25,6 @@
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-02 03:40:55"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-02 03:37:42"
   }
  ]
 }
