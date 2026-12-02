@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T08:00:46-04:00",
+ "generated_at": "2026-12-02T08:04:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Vagitarian",
-  "started": "2026-12-02 08:00:45"
+  "title": "Mailer Demon",
+  "started": "2026-12-02 08:04:50"
  },
  "previous": [
+  {
+   "title": "I’m A Vagitarian",
+   "started": "2026-12-02 08:00:45"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-02 07:56:39"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-02 07:45:29"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-02 07:41:56"
   }
  ]
 }
