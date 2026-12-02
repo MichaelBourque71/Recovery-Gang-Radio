@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T21:59:46-04:00",
+ "generated_at": "2026-12-01T22:05:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-01 21:59:43"
+  "title": "Take Your Laws",
+  "started": "2026-12-01 22:05:09"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-01 21:59:43"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-01 21:54:00"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-01 21:38:16"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-01 21:34:57"
   }
  ]
 }
