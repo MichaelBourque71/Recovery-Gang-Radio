@@ -1,8 +1,19 @@
 {
- "generated_at": "2026-12-02T03:20:46-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-02T03:25:55-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Follow The Trail",
+  "started": "2026-12-02 03:25:51"
+ },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-02 03:20:50"
+  },
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-02 03:16:29"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-02 03:13:30"
@@ -14,14 +25,6 @@
   {
    "title": "Delaware Sniff",
    "started": "2026-12-02 03:04:51"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-02 03:00:39"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-02 02:56:34"
   }
  ]
 }
