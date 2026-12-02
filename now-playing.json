@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T01:33:42-04:00",
+ "generated_at": "2026-12-02T01:37:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-02 01:33:40"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-02 01:37:51"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-02 01:33:40"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-02 01:30:16"
@@ -21,10 +25,6 @@
   {
    "title": "Mushroom Parade",
    "started": "2026-12-02 01:19:50"
-  },
-  {
-   "title": "Youth In Asia",
-   "started": "2026-12-02 01:16:32"
   }
  ]
 }
