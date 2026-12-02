@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T16:19:22-04:00",
+ "generated_at": "2026-12-02T16:23:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-02 16:19:21"
+  "title": "Mainstream Media",
+  "started": "2026-12-02 16:23:25"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-02 16:19:21"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-02 16:15:44"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-02 16:03:20"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-02 16:00:18"
   }
  ]
 }
