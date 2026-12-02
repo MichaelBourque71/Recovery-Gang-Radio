@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T16:07:13-04:00",
+ "generated_at": "2026-12-02T16:11:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-02 16:07:09"
+  "title": "Stranger Danger",
+  "started": "2026-12-02 16:11:45"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-02 16:07:09"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-02 16:03:20"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-02 15:51:50"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-02 15:47:45"
   }
  ]
 }
