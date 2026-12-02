@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T07:56:41-04:00",
+ "generated_at": "2026-12-02T08:00:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-02 07:56:39"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-02 08:00:45"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-02 07:56:39"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-02 07:52:31"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-02 07:41:56"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-02 07:38:13"
   }
  ]
 }
