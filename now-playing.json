@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T04:41:11-04:00",
+ "generated_at": "2026-12-02T04:44:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-12-02 04:41:08"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-02 04:44:53"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-12-02 04:41:08"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-02 04:37:15"
@@ -21,10 +25,6 @@
   {
    "title": "Taste Your Honey",
    "started": "2026-12-02 04:24:32"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-12-02 04:21:27"
   }
  ]
 }
