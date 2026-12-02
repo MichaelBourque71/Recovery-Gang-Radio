@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T09:02:34-04:00",
+ "generated_at": "2026-12-02T09:05:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-02 09:02:32"
+  "title": "Killdozer Army",
+  "started": "2026-12-02 09:05:30"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-02 09:02:32"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-02 08:58:53"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-02 08:47:58"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-02 08:45:23"
   }
  ]
 }
