@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T05:26:11-04:00",
+ "generated_at": "2026-12-02T05:28:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-02 05:26:09"
+  "title": "Lines In Stone",
+  "started": "2026-12-02 05:28:03"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-02 05:26:09"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-02 05:22:52"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-02 05:12:43"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-02 05:09:09"
   }
  ]
 }
