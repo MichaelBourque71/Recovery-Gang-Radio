@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T07:31:31-04:00",
+ "generated_at": "2026-12-02T07:34:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-02 07:31:30"
+  "title": "Clown In A Crown",
+  "started": "2026-12-02 07:34:52"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-02 07:31:30"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-02 07:26:29"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-02 07:15:00"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-02 07:12:17"
   }
  ]
 }
