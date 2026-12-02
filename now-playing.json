@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T19:42:39-04:00",
+ "generated_at": "2026-12-02T19:46:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-02 19:42:35"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-02 19:46:15"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-02 19:42:35"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-02 19:39:21"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-02 19:26:14"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-02 19:21:16"
   }
  ]
 }
