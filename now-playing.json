@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T19:39:26-04:00",
+ "generated_at": "2026-12-02T19:42:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Youth In Asia",
-  "started": "2026-12-02 19:39:21"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-02 19:42:35"
  },
  "previous": [
+  {
+   "title": "Youth In Asia",
+   "started": "2026-12-02 19:39:21"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-02 19:35:00"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-02 19:21:16"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-02 19:15:16"
   }
  ]
 }
