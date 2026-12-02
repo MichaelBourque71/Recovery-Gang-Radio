@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T23:15:12-04:00",
+ "generated_at": "2026-12-01T23:18:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Duty Is To My Heart",
-  "started": "2026-12-01 23:15:08"
+  "title": "Heavy Denim",
+  "started": "2026-12-01 23:18:41"
  },
  "previous": [
+  {
+   "title": "My Duty Is To My Heart",
+   "started": "2026-12-01 23:15:08"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-01 23:11:54"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-01 23:00:54"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-01 22:57:43"
   }
  ]
 }
