@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T07:52:36-04:00",
+ "generated_at": "2026-12-02T07:56:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-02 07:52:31"
+  "title": "Hack It Or Slash It",
+  "started": "2026-12-02 07:56:39"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-02 07:52:31"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-02 07:48:46"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-02 07:38:13"
-  },
-  {
-   "title": "Clown In A Crown",
-   "started": "2026-12-02 07:34:52"
   }
  ]
 }
