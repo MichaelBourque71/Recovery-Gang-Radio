@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T14:08:04-04:00",
+ "generated_at": "2026-12-02T14:12:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-02 14:08:00"
+  "title": "Lines In Stone",
+  "started": "2026-12-02 14:12:27"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-02 14:08:00"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-02 14:03:25"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-02 13:47:14"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-02 13:41:28"
   }
  ]
 }
