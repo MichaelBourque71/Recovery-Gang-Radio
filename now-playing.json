@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T00:39:08-04:00",
+ "generated_at": "2026-12-02T00:44:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-02 00:39:06"
+  "title": "Stranger Danger",
+  "started": "2026-12-02 00:44:06"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-02 00:39:06"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-02 00:34:44"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-02 00:22:32"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-02 00:16:42"
   }
  ]
 }
