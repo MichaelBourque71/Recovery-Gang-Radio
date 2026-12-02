@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T16:00:22-04:00",
+ "generated_at": "2026-12-02T16:03:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-02 16:00:18"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-02 16:03:20"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-02 16:00:18"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-02 15:55:45"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-02 15:43:13"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-02 15:40:07"
   }
  ]
 }
