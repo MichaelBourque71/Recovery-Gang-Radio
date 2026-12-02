@@ -1,10 +1,7 @@
 {
- "generated_at": "2026-12-02T05:28:07-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-02 05:28:03"
- },
+ "generated_at": "2026-12-02T05:30:59-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
   {
    "title": "420 Twice A Day",
