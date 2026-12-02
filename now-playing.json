@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-01T20:04:32-04:00",
+ "generated_at": "2026-12-01T20:10:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-01 20:04:31"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-01 20:10:42"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-01 20:04:31"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-01 20:02:17"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-01 19:49:33"
-  },
-  {
-   "title": "Glazed Meat (alternate)",
-   "started": "2026-12-01 19:46:11"
   }
  ]
 }
