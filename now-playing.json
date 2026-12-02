@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T14:12:29-04:00",
+ "generated_at": "2026-12-02T14:15:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-02 14:12:27"
+  "title": "It Was Time",
+  "started": "2026-12-02 14:15:21"
  },
  "previous": [
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-02 14:12:27"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-02 14:08:00"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-02 13:52:28"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-02 13:47:14"
   }
  ]
 }
