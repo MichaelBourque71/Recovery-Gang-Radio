@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T06:38:09-04:00",
+ "generated_at": "2026-12-02T06:44:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There's Still Hope",
-  "started": "2026-12-02 06:38:08"
+  "title": "Out There",
+  "started": "2026-12-02 06:44:43"
  },
  "previous": [
+  {
+   "title": "There's Still Hope",
+   "started": "2026-12-02 06:38:08"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-02 06:34:07"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-02 06:20:25"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-02 06:15:20"
   }
  ]
 }
