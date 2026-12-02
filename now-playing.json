@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T12:59:41-04:00",
+ "generated_at": "2026-12-02T13:05:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-02 12:59:36"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-02 13:05:43"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-02 12:59:36"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-02 12:54:29"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-02 12:40:28"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-02 12:38:16"
   }
  ]
 }
