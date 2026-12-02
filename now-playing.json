@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T06:34:09-04:00",
+ "generated_at": "2026-12-02T06:38:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-02 06:34:07"
+  "title": "There's Still Hope",
+  "started": "2026-12-02 06:38:08"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-02 06:34:07"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-02 06:29:01"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-02 06:15:20"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-02 06:12:28"
   }
  ]
 }
