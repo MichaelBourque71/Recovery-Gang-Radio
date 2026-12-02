@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T10:21:16-04:00",
+ "generated_at": "2026-12-02T10:27:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-02 10:21:16"
+  "title": "Take Your Laws",
+  "started": "2026-12-02 10:27:27"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-02 10:21:16"
+  },
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-02 10:18:43"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-02 10:06:50"
-  },
-  {
-   "title": "I Don’t Care Who You Love",
-   "started": "2026-12-02 10:02:20"
   }
  ]
 }
