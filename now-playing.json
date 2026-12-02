@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T17:22:11-04:00",
+ "generated_at": "2026-12-02T17:24:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Cognitively Deceased",
-  "started": "2026-12-02 17:22:11"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-02 17:24:52"
  },
  "previous": [
+  {
+   "title": "Cognitively Deceased",
+   "started": "2026-12-02 17:22:11"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-02 17:16:35"
@@ -21,10 +25,6 @@
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-02 17:06:31"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-02 17:02:48"
   }
  ]
 }
