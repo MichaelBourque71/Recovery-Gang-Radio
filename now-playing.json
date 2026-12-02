@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T19:11:47-04:00",
+ "generated_at": "2026-12-02T19:15:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-02 19:11:45"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-02 19:15:16"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-02 19:11:45"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-02 19:07:42"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-02 18:55:37"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-02 18:52:17"
   }
  ]
 }
