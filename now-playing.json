@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T19:53:17-04:00",
+ "generated_at": "2026-12-02T19:58:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-02 19:53:13"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-02 19:58:30"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-02 19:53:13"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-02 19:49:54"
@@ -21,10 +25,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-02 19:39:21"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-02 19:35:00"
   }
  ]
 }
