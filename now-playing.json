@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T02:42:33-04:00",
+ "generated_at": "2026-12-03T02:49:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There's Still Hope",
-  "started": "2026-12-03 02:42:28"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-03 02:49:24"
  },
  "previous": [
+  {
+   "title": "There's Still Hope",
+   "started": "2026-12-03 02:42:28"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-03 02:38:31"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-03 02:27:10"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-03 02:21:48"
   }
  ]
 }
