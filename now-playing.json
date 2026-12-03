@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T06:56:48-04:00",
+ "generated_at": "2026-12-03T07:00:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-03 06:56:44"
+  "title": "Won't Stop Being Me",
+  "started": "2026-12-03 07:00:29"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-03 06:56:44"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-03 06:53:08"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-03 06:38:28"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-03 06:34:30"
   }
  ]
 }
