@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T16:30:45-04:00",
+ "generated_at": "2026-12-03T16:33:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-03 16:30:44"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-03 16:33:32"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-03 16:30:44"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-03 16:26:31"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-03 16:15:22"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-03 16:11:24"
   }
  ]
 }
