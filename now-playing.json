@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T13:46:00-04:00",
+ "generated_at": "2026-12-03T13:50:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-03 13:45:55"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-03 13:50:06"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-03 13:45:55"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-03 13:43:11"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-03 13:30:18"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-03 13:25:38"
   }
  ]
 }
