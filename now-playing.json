@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T13:59:35-04:00",
+ "generated_at": "2026-12-03T14:03:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-03 13:59:31"
+  "title": "Greatest Hits",
+  "started": "2026-12-03 14:03:42"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-03 13:59:31"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-12-03 13:54:24"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-03 13:43:11"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-03 13:37:50"
   }
  ]
 }
