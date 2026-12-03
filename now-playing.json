@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T02:49:29-04:00",
+ "generated_at": "2026-12-03T02:53:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-03 02:49:24"
+  "title": "Alignment",
+  "started": "2026-12-03 02:53:22"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-03 02:49:24"
+  },
   {
    "title": "There's Still Hope",
    "started": "2026-12-03 02:42:28"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-03 02:30:34"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-03 02:27:10"
   }
  ]
 }
