@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T23:07:12-04:00",
+ "generated_at": "2026-12-02T23:13:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-02 23:07:10"
+  "title": "Running With Scissors",
+  "started": "2026-12-02 23:13:19"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-02 23:07:10"
+  },
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-02 23:01:58"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-02 22:47:18"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-02 22:41:45"
   }
  ]
 }
