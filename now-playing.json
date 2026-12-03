@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T21:04:36-04:00",
+ "generated_at": "2026-12-02T21:06:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-02 21:04:36"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-02 21:06:30"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-02 21:04:36"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-02 21:01:23"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-12-02 20:51:46"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-02 20:46:13"
   }
  ]
 }
