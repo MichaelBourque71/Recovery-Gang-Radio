@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T01:15:17-04:00",
+ "generated_at": "2026-12-03T01:18:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-03 01:15:13"
+  "title": "Mushroom Parade",
+  "started": "2026-12-03 01:18:50"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-03 01:15:13"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-03 01:11:39"
@@ -21,10 +25,6 @@
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-03 00:59:59"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-03 00:55:44"
   }
  ]
 }
