@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T21:37:51-04:00",
+ "generated_at": "2026-12-02T21:41:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-02 21:37:48"
+  "title": "You",
+  "started": "2026-12-02 21:41:53"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-02 21:37:48"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-02 21:33:51"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-02 21:21:57"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-02 21:18:00"
   }
  ]
 }
