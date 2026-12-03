@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T18:35:17-04:00",
+ "generated_at": "2026-12-03T18:39:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-03 18:35:13"
+  "title": "Outlaws And Oddballs",
+  "started": "2026-12-03 18:39:04"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-03 18:35:13"
+  },
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-03 18:30:47"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-03 18:21:01"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-03 18:17:49"
   }
  ]
 }
