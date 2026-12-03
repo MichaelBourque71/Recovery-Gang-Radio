@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T07:44:22-04:00",
+ "generated_at": "2026-12-03T07:46:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-03 07:44:18"
+  "title": "Puma-Beaver On The Prowl",
+  "started": "2026-12-03 07:46:51"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-03 07:44:18"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-03 07:39:56"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-03 07:29:21"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-03 07:25:53"
   }
  ]
 }
