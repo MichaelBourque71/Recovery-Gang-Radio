@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T13:54:29-04:00",
+ "generated_at": "2026-12-03T13:59:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-03 13:54:24"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-03 13:59:31"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-03 13:54:24"
+  },
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-03 13:50:06"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-03 13:37:50"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-03 13:33:35"
   }
  ]
 }
