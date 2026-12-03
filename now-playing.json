@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T18:00:48-04:00",
+ "generated_at": "2026-12-03T18:05:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-12-03 18:00:43"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-03 18:05:07"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-12-03 18:00:43"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-03 17:56:17"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-03 17:44:37"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-03 17:40:50"
   }
  ]
 }
