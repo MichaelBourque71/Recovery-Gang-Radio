@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T12:03:27-04:00",
+ "generated_at": "2026-12-03T12:06:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glazed Meat (alternate)",
-  "started": "2026-12-03 12:03:26"
+  "title": "The Left Lies",
+  "started": "2026-12-03 12:06:45"
  },
  "previous": [
+  {
+   "title": "Glazed Meat (alternate)",
+   "started": "2026-12-03 12:03:26"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-03 11:58:39"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-03 11:44:35"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-03 11:40:04"
   }
  ]
 }
