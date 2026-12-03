@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T14:12:08-04:00",
+ "generated_at": "2026-12-03T14:16:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-03 14:12:04"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-03 14:16:19"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-03 14:12:04"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-03 14:07:16"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-03 13:54:24"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-03 13:50:06"
   }
  ]
 }
