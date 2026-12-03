@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T21:10:17-04:00",
+ "generated_at": "2026-12-02T21:14:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-12-02 21:10:16"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-02 21:14:15"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-02 21:10:16"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-02 21:06:30"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-02 20:58:12"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-02 20:54:22"
   }
  ]
 }
