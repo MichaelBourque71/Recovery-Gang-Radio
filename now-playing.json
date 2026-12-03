@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-02T22:33:56-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-02 22:33:51"
- },
+ "generated_at": "2026-12-02T22:38:20-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-02 22:33:51"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-02 22:30:34"
@@ -21,10 +22,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-02 22:19:46"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-02 22:15:14"
   }
  ]
 }
