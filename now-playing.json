@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T03:20:32-04:00",
+ "generated_at": "2026-12-03T03:24:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-03 03:20:28"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-03 03:24:32"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-03 03:20:28"
+  },
   {
    "title": "Yes",
    "started": "2026-12-03 03:16:59"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-03 03:05:14"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-03 03:00:46"
   }
  ]
 }
