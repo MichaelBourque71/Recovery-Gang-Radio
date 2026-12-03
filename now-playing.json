@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T04:41:49-04:00",
+ "generated_at": "2026-12-03T04:47:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-03 04:41:47"
+  "title": "Burn It Slow",
+  "started": "2026-12-03 04:47:22"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-03 04:41:47"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-03 04:37:14"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-03 04:22:53"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-03 04:19:24"
   }
  ]
 }
