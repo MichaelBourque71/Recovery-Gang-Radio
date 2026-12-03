@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T17:38:26-04:00",
+ "generated_at": "2026-12-03T17:40:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-03 17:38:22"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-03 17:40:50"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-03 17:38:22"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-03 17:35:41"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-03 17:21:22"
-  },
-  {
-   "title": "Fuck Winter",
-   "started": "2026-12-03 17:16:25"
   }
  ]
 }
