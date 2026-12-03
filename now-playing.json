@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T04:04:15-04:00",
+ "generated_at": "2026-12-03T04:08:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-03 04:04:11"
+  "title": "Muscle Cars & Motorcycles",
+  "started": "2026-12-03 04:07:57"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-03 04:04:11"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-03 04:01:01"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-03 03:46:19"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-12-03 03:43:17"
   }
  ]
 }
