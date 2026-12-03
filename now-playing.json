@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T05:26:29-04:00",
+ "generated_at": "2026-12-03T05:31:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-03 05:26:25"
+  "title": "Acid Freak",
+  "started": "2026-12-03 05:31:02"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-03 05:26:25"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-03 05:21:27"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-03 05:09:58"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-03 05:06:43"
   }
  ]
 }
