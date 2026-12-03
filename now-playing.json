@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T06:28:36-04:00",
+ "generated_at": "2026-12-03T06:28:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-03 06:23:02"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-03 06:28:43"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-03 06:23:02"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-03 06:17:56"
@@ -21,10 +25,6 @@
   {
    "title": "Southbound 737",
    "started": "2026-12-03 06:07:05"
-  },
-  {
-   "title": "Pair D - Unstoppable Force + Won't Stop Being Me",
-   "started": "2026-12-03 06:00:10"
   }
  ]
 }
