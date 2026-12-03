@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T11:31:41-04:00",
+ "generated_at": "2026-12-03T11:36:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-03 11:31:38"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-03 11:36:07"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-03 11:31:38"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-03 11:28:11"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-03 11:15:04"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-03 11:11:44"
   }
  ]
 }
