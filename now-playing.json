@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T05:49:59-04:00",
+ "generated_at": "2026-12-03T05:53:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-03 05:49:58"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-03 05:53:03"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-03 05:49:58"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-03 05:44:32"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-03 05:33:35"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-03 05:31:02"
   }
  ]
 }
