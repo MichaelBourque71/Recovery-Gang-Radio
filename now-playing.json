@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T09:43:00-04:00",
+ "generated_at": "2026-12-03T09:47:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-03 09:42:55"
+  "title": "I Think My Ex Rides A Broom",
+  "started": "2026-12-03 09:47:47"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-03 09:42:55"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-03 09:39:41"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-03 09:28:04"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-03 09:26:10"
   }
  ]
 }
