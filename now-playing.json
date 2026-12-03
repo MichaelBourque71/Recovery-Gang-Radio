@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T16:38:07-04:00",
+ "generated_at": "2026-12-03T16:43:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-03 16:38:05"
+  "title": "Feeling Froggy",
+  "started": "2026-12-03 16:43:46"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-03 16:38:05"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-03 16:33:32"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-03 16:23:00"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-03 16:18:32"
   }
  ]
 }
