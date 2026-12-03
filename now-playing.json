@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T15:17:47-04:00",
+ "generated_at": "2026-12-03T15:20:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mailer Demon",
-  "started": "2026-12-03 15:17:45"
+  "title": "Feel Alright",
+  "started": "2026-12-03 15:20:50"
  },
  "previous": [
+  {
+   "title": "Mailer Demon",
+   "started": "2026-12-03 15:17:45"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-03 15:14:15"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-03 15:01:15"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-03 14:54:44"
   }
  ]
 }
