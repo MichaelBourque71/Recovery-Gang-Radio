@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T21:24:37-04:00",
+ "generated_at": "2026-12-02T21:30:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-02 21:24:35"
+  "title": "Mushroom Parade",
+  "started": "2026-12-02 21:30:43"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-02 21:24:35"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-02 21:21:57"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-02 21:10:16"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-02 21:06:30"
   }
  ]
 }
