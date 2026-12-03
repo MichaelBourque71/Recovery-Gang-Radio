@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T07:13:57-04:00",
+ "generated_at": "2026-12-03T07:17:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-03 07:13:53"
+  "title": "Weed Coughs",
+  "started": "2026-12-03 07:17:31"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-03 07:13:53"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-03 07:09:42"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-03 06:56:44"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-03 06:53:08"
   }
  ]
 }
