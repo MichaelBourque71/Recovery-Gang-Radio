@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T02:27:14-04:00",
+ "generated_at": "2026-12-03T02:30:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-03 02:27:10"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-12-03 02:30:34"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-03 02:27:10"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-03 02:21:48"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-03 02:09:47"
-  },
-  {
-   "title": "Intolerant Tolerance",
-   "started": "2026-12-03 02:06:03"
   }
  ]
 }
