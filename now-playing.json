@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T02:57:23-04:00",
+ "generated_at": "2026-12-03T03:00:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-03 02:57:17"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-03 03:00:46"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-03 02:57:17"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-03 02:53:22"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-03 02:38:31"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-03 02:33:40"
   }
  ]
 }
