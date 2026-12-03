@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T21:59:06-04:00",
+ "generated_at": "2026-12-02T22:03:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-02 21:59:02"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-02 22:03:15"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-02 21:59:02"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-02 21:53:56"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-02 21:41:53"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-02 21:37:48"
   }
  ]
 }
