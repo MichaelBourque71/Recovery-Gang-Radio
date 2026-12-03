@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T05:40:43-04:00",
+ "generated_at": "2026-12-03T05:44:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-03 05:40:39"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-03 05:44:32"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-03 05:40:39"
+  },
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-03 05:37:30"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-03 05:26:25"
-  },
-  {
-   "title": "Fuck Winter",
-   "started": "2026-12-03 05:21:27"
   }
  ]
 }
