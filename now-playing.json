@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T18:51:02-04:00",
+ "generated_at": "2026-12-03T18:56:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-03 18:50:59"
+  "title": "Weed Coughs",
+  "started": "2026-12-03 18:56:13"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-03 18:50:59"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-03 18:46:14"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-03 18:35:13"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-03 18:30:47"
   }
  ]
 }
