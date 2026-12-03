@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T04:58:48-04:00",
+ "generated_at": "2026-12-03T05:03:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-03 04:58:46"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-03 05:03:31"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-03 04:58:46"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-03 04:55:26"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-03 04:41:47"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-03 04:37:14"
   }
  ]
 }
