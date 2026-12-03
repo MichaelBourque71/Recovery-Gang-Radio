@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T16:47:38-04:00",
+ "generated_at": "2026-12-03T16:53:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-03 16:47:35"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-03 16:53:26"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-03 16:47:35"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-03 16:43:46"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-03 16:30:44"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-03 16:26:31"
   }
  ]
 }
