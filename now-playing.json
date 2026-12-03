@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T19:09:10-04:00",
+ "generated_at": "2026-12-03T19:13:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-03 19:09:09"
+  "title": "Follow The Trail",
+  "started": "2026-12-03 19:13:12"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-03 19:09:09"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-03 19:04:17"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-03 18:50:59"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-03 18:46:14"
   }
  ]
 }
