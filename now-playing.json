@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T10:41:07-04:00",
+ "generated_at": "2026-12-03T10:43:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-03 10:41:06"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-03 10:43:33"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-03 10:41:06"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-03 10:35:10"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-03 10:23:55"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-03 10:20:06"
   }
  ]
 }
