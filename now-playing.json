@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T22:30:38-04:00",
+ "generated_at": "2026-12-02T22:33:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-02 22:30:34"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-02 22:33:51"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-02 22:30:34"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-02 22:26:03"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-02 22:15:14"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-02 22:10:40"
   }
  ]
 }
