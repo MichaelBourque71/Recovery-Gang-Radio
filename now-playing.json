@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T11:19:40-04:00",
+ "generated_at": "2026-12-03T11:23:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-  "started": "2026-12-03 11:19:37"
+  "title": "Mainstream Media",
+  "started": "2026-12-03 11:23:45"
  },
  "previous": [
+  {
+   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+   "started": "2026-12-03 11:19:37"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-03 11:15:04"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-03 11:02:38"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-03 10:59:12"
   }
  ]
 }
