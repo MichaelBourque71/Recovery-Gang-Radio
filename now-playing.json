@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T19:16:07-04:00",
+ "generated_at": "2026-12-03T19:21:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Land, Free People",
-  "started": "2026-12-03 19:16:03"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-03 19:21:43"
  },
  "previous": [
+  {
+   "title": "Hard Land, Free People",
+   "started": "2026-12-03 19:16:03"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-03 19:13:12"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-03 19:00:51"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-03 18:56:13"
   }
  ]
 }
