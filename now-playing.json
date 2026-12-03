@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T07:25:54-04:00",
+ "generated_at": "2026-12-03T07:29:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-03 07:25:53"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-03 07:29:21"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-03 07:25:53"
+  },
   {
    "title": "Low-End Disorder",
    "started": "2026-12-03 07:21:58"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-03 07:09:42"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-03 07:04:19"
   }
  ]
 }
