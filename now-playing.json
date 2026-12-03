@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T01:21:43-04:00",
+ "generated_at": "2026-12-03T01:25:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-03 01:21:40"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-03 01:25:23"
  },
  "previous": [
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-03 01:21:40"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-12-03 01:18:50"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-03 01:07:11"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-03 01:03:01"
   }
  ]
 }
