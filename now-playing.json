@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T12:06:47-04:00",
+ "generated_at": "2026-12-03T12:09:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-03 12:06:45"
+  "title": "Man With the Backbone",
+  "started": "2026-12-03 12:09:26"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-03 12:06:45"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-03 12:03:26"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-03 11:49:09"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-03 11:44:35"
   }
  ]
 }
