@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-02T22:38:20-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-02T22:41:29-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Mailer Demon",
+  "started": "2026-12-02 22:38:19"
+ },
  "previous": [
   {
    "title": "Rubber Duck On The Dash (Part 2)",
