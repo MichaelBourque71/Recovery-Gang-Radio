@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T14:27:14-04:00",
+ "generated_at": "2026-12-03T14:33:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-03 14:27:12"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-03 14:32:54"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-03 14:27:12"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-03 14:21:08"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-03 14:07:16"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-03 14:03:42"
   }
  ]
 }
