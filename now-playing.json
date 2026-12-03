@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T13:25:42-04:00",
+ "generated_at": "2026-12-03T13:30:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-03 13:25:38"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-03 13:30:18"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-03 13:25:38"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-03 13:22:05"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-03 13:09:30"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-03 13:05:22"
   }
  ]
 }
