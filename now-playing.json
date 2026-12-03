@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T08:55:52-04:00",
+ "generated_at": "2026-12-03T08:59:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-03 08:55:48"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-03 08:59:25"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-03 08:55:48"
+  },
   {
    "title": "Take Our Country Back",
    "started": "2026-12-03 08:50:21"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-03 08:39:51"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-03 08:34:10"
   }
  ]
 }
