@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T10:27:55-04:00",
+ "generated_at": "2026-12-03T10:32:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Delaware Sniff (Part 2)",
-  "started": "2026-12-03 10:27:55"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-03 10:32:27"
  },
  "previous": [
+  {
+   "title": "The Delaware Sniff (Part 2)",
+   "started": "2026-12-03 10:27:55"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-03 10:23:55"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-03 10:12:28"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-03 10:08:55"
   }
  ]
 }
