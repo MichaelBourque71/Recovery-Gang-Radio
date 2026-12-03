@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T08:39:51-04:00",
+ "generated_at": "2026-12-03T08:44:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-03 08:39:51"
+  "title": "One Brain Cell",
+  "started": "2026-12-03 08:44:20"
  },
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-03 08:39:51"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-03 08:34:10"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-03 08:19:36"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-03 08:14:27"
   }
  ]
 }
