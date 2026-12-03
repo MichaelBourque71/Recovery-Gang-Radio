@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T20:54:23-04:00",
+ "generated_at": "2026-12-02T20:58:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-02 20:54:22"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-02 20:58:12"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-02 20:54:22"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-02 20:51:46"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-02 20:39:24"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-02 20:34:32"
   }
  ]
 }
