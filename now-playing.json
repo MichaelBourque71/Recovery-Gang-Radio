@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T22:57:42-04:00",
+ "generated_at": "2026-12-02T23:01:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can (Alt version)",
-  "started": "2026-12-02 22:57:41"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-02 23:01:58"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can (Alt version)",
+   "started": "2026-12-02 22:57:41"
+  },
   {
    "title": "Out There",
    "started": "2026-12-02 22:51:51"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-02 22:38:19"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-02 22:33:51"
   }
  ]
 }
