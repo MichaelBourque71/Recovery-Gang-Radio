@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T03:08:58-04:00",
+ "generated_at": "2026-12-03T03:12:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right",
-  "started": "2026-12-03 03:08:56"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-03 03:12:20"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right",
+   "started": "2026-12-03 03:08:56"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-03 03:05:14"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-03 02:53:22"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-03 02:49:24"
   }
  ]
 }
