@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T19:04:19-04:00",
+ "generated_at": "2026-12-03T19:09:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-12-03 19:04:17"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-03 19:09:09"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-12-03 19:04:17"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-03 19:00:51"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-03 18:46:14"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-03 18:43:31"
   }
  ]
 }
