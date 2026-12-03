@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T15:26:24-04:00",
+ "generated_at": "2026-12-03T15:31:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-03 15:26:23"
+  "title": "When the Wind Shifts",
+  "started": "2026-12-03 15:31:38"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-03 15:26:23"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-03 15:20:50"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-03 15:11:16"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-03 15:06:04"
   }
  ]
 }
