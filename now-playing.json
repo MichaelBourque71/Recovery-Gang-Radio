@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T19:28:01-04:00",
+ "generated_at": "2026-12-03T19:34:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-03 19:27:58"
+  "title": "Take Your Laws",
+  "started": "2026-12-03 19:34:02"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-03 19:27:58"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-03 19:25:14"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-03 19:13:12"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-03 19:09:09"
   }
  ]
 }
