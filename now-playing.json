@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T11:52:27-04:00",
+ "generated_at": "2026-12-03T11:58:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-03 11:52:22"
+  "title": "Outlaws And Oddballs",
+  "started": "2026-12-03 11:58:39"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-03 11:52:22"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-03 11:49:09"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-03 11:36:07"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-03 11:31:38"
   }
  ]
 }
