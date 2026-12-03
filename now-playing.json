@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T13:02:29-04:00",
+ "generated_at": "2026-12-03T13:05:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-12-03 13:02:26"
+  "title": "Delaware Sniff",
+  "started": "2026-12-03 13:05:22"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-12-03 13:02:26"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-03 12:58:04"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-03 12:46:05"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-03 12:42:28"
   }
  ]
 }
