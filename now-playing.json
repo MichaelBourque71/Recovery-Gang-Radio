@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T11:36:12-04:00",
+ "generated_at": "2026-12-03T11:40:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-03 11:36:07"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-03 11:40:04"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-03 11:36:07"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-03 11:31:38"
@@ -21,10 +25,6 @@
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-03 11:19:37"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-03 11:15:04"
   }
  ]
 }
