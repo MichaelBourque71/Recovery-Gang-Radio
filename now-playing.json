@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T13:30:21-04:00",
+ "generated_at": "2026-12-03T13:33:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-03 13:30:18"
+  "title": "Gaslight Halo",
+  "started": "2026-12-03 13:33:35"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-03 13:30:18"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-03 13:25:38"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-03 13:13:50"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-03 13:09:30"
   }
  ]
 }
