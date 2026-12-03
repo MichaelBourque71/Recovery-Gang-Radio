@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T14:46:11-04:00",
+ "generated_at": "2026-12-03T14:50:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-03 14:46:10"
+  "title": "LGBTQ",
+  "started": "2026-12-03 14:50:31"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-03 14:46:10"
+  },
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-03 14:42:12"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-03 14:27:12"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-03 14:21:08"
   }
  ]
 }
