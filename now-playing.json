@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T06:38:28-04:00",
+ "generated_at": "2026-12-03T06:43:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corporate Unaccountability ",
-  "started": "2026-12-03 06:38:28"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-03 06:43:35"
  },
  "previous": [
+  {
+   "title": "Corporate Unaccountability ",
+   "started": "2026-12-03 06:38:28"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-03 06:34:30"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-03 06:23:02"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-03 06:17:56"
   }
  ]
 }
