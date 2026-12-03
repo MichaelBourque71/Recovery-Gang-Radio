@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T00:28:53-04:00",
+ "generated_at": "2026-12-03T00:32:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-03 00:28:53"
+  "title": "Mystical Journey",
+  "started": "2026-12-03 00:32:05"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-03 00:28:53"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-03 00:23:35"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-03 00:12:42"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-03 00:09:25"
   }
  ]
 }
