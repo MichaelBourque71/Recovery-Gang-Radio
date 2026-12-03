@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T03:17:04-04:00",
+ "generated_at": "2026-12-03T03:20:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-03 03:16:59"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-03 03:20:28"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-03 03:16:59"
+  },
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-03 03:12:20"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-03 03:00:46"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-03 02:57:17"
   }
  ]
 }
