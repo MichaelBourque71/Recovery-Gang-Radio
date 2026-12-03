@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T17:35:44-04:00",
+ "generated_at": "2026-12-03T17:38:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-03 17:35:41"
+  "title": "What They Want…",
+  "started": "2026-12-03 17:38:22"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-03 17:35:41"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-03 17:31:01"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-03 17:16:25"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-03 17:10:38"
   }
  ]
 }
