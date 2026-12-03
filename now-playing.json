@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T07:39:56-04:00",
+ "generated_at": "2026-12-03T07:44:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-03 07:39:56"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-12-03 07:44:18"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-03 07:39:56"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-03 07:36:32"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-03 07:25:53"
-  },
-  {
-   "title": "Low-End Disorder",
-   "started": "2026-12-03 07:21:58"
   }
  ]
 }
