@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T02:13:18-04:00",
+ "generated_at": "2026-12-03T02:16:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-03 02:13:18"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-03 02:16:48"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-03 02:13:18"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-03 02:09:47"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-03 01:54:46"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-03 01:49:56"
   }
  ]
 }
