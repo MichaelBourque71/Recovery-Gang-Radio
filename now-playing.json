@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T11:11:46-04:00",
+ "generated_at": "2026-12-03T11:15:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-03 11:11:44"
+  "title": "I'm Ready For This",
+  "started": "2026-12-03 11:15:04"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-03 11:11:44"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-03 11:08:12"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-03 10:53:57"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-03 10:50:38"
   }
  ]
 }
