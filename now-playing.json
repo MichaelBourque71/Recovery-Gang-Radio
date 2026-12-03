@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T00:16:02-04:00",
+ "generated_at": "2026-12-03T00:19:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-03 00:16:01"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-03 00:19:56"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-03 00:16:01"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-03 00:12:42"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-03 00:02:47"
-  },
-  {
-   "title": "Feeling Froggy",
-   "started": "2026-12-02 23:58:52"
   }
  ]
 }
