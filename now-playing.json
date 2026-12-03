@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T15:50:43-04:00",
+ "generated_at": "2026-12-03T15:54:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-03 15:50:43"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-03 15:54:11"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-03 15:50:43"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-03 15:45:57"
@@ -21,10 +25,6 @@
   {
    "title": "Burn It Slow",
    "started": "2026-12-03 15:35:02"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-03 15:31:38"
   }
  ]
 }
