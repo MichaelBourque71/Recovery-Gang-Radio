@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T11:02:42-04:00",
+ "generated_at": "2026-12-03T11:08:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-03 11:02:38"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-03 11:08:12"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-03 11:02:38"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-03 10:59:12"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-03 10:47:33"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-03 10:43:33"
   }
  ]
 }
