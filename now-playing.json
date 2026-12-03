@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T23:27:47-04:00",
+ "generated_at": "2026-12-02T23:32:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-02 23:27:45"
+  "title": "Puma-Beaver On The Prowl",
+  "started": "2026-12-02 23:31:58"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-02 23:27:45"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-12-02 23:22:58"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-02 23:13:19"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-02 23:07:10"
   }
  ]
 }
