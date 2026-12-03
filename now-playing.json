@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T21:41:57-04:00",
+ "generated_at": "2026-12-02T21:45:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-02 21:41:53"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-02 21:45:10"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-02 21:41:53"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-02 21:37:48"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-02 21:24:35"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-02 21:21:57"
   }
  ]
 }
