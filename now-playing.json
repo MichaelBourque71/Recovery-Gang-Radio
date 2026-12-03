@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T20:51:49-04:00",
+ "generated_at": "2026-12-02T20:54:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-02 20:51:46"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-02 20:54:22"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-02 20:51:46"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-02 20:46:13"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-12-02 20:34:32"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-02 20:29:33"
   }
  ]
 }
