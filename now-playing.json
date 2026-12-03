@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T01:28:07-04:00",
+ "generated_at": "2026-12-03T01:31:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-03 01:28:03"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-03 01:31:44"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-03 01:28:03"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-03 01:25:23"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-03 01:15:13"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-03 01:11:39"
   }
  ]
 }
