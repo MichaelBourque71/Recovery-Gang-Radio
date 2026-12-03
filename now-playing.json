@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T16:53:28-04:00",
+ "generated_at": "2026-12-03T16:57:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-03 16:53:26"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-03 16:57:10"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-03 16:53:26"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-03 16:47:35"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-03 16:33:32"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-03 16:30:44"
   }
  ]
 }
