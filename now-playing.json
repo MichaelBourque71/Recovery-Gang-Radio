@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T11:08:14-04:00",
+ "generated_at": "2026-12-03T11:11:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-03 11:08:12"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-03 11:11:44"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-03 11:08:12"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-03 11:02:38"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-03 10:50:38"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-03 10:47:33"
   }
  ]
 }
