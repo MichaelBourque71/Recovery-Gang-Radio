@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T09:06:47-04:00",
+ "generated_at": "2026-12-03T09:10:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-03 09:06:43"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-03 09:10:38"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-03 09:06:43"
+  },
   {
    "title": "Monopoly Mark",
    "started": "2026-12-03 09:03:45"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-03 08:50:21"
-  },
-  {
-   "title": "Orange Rage (TDS)",
-   "started": "2026-12-03 08:47:25"
   }
  ]
 }
