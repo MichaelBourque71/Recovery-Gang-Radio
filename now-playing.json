@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T04:32:52-04:00",
+ "generated_at": "2026-12-03T04:37:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-12-03 04:32:51"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-03 04:37:14"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-12-03 04:32:51"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-03 04:27:52"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-03 04:14:32"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-03 04:11:42"
   }
  ]
 }
