@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T13:22:08-04:00",
+ "generated_at": "2026-12-03T13:25:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-03 13:22:05"
+  "title": "Balls Intact",
+  "started": "2026-12-03 13:25:38"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-03 13:22:05"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-03 13:17:47"
@@ -21,10 +25,6 @@
   {
    "title": "Delaware Sniff",
    "started": "2026-12-03 13:05:22"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-03 13:02:26"
   }
  ]
 }
