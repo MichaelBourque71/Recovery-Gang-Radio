@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T01:49:58-04:00",
+ "generated_at": "2026-12-03T01:54:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Do What I Want",
-  "started": "2026-12-03 01:49:56"
+  "title": "Money & Fame",
+  "started": "2026-12-03 01:54:46"
  },
  "previous": [
+  {
+   "title": "I Do What I Want",
+   "started": "2026-12-03 01:49:56"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-03 01:45:20"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-03 01:31:44"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-03 01:28:03"
   }
  ]
 }
