@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T14:54:46-04:00",
+ "generated_at": "2026-12-03T15:01:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-03 14:54:44"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-03 15:01:15"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-03 14:54:44"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-03 14:50:31"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-03 14:38:08"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-03 14:32:54"
   }
  ]
 }
