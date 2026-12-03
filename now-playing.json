@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T09:50:36-04:00",
+ "generated_at": "2026-12-03T09:52:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-03 09:50:35"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-03 09:52:27"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-03 09:50:35"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-03 09:47:47"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-03 09:35:15"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-03 09:31:29"
   }
  ]
 }
