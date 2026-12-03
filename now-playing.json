@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T06:53:09-04:00",
+ "generated_at": "2026-12-03T06:56:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-03 06:53:08"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-03 06:56:44"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-03 06:53:08"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-03 06:48:25"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-03 06:34:30"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-03 06:31:16"
   }
  ]
 }
