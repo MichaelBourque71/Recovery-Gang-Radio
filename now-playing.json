@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T20:29:35-04:00",
+ "generated_at": "2026-12-02T20:34:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-02 20:29:33"
+  "title": "Keyboard Courage",
+  "started": "2026-12-02 20:34:32"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-02 20:29:33"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-02 20:25:10"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-02 20:12:33"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-02 20:05:38"
   }
  ]
 }
