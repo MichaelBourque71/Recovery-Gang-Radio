@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T00:48:00-04:00",
+ "generated_at": "2026-12-03T00:51:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-03 00:47:55"
+  "title": "There Was A Time",
+  "started": "2026-12-03 00:51:12"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-03 00:47:55"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-03 00:45:04"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-03 00:32:05"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-03 00:28:53"
   }
  ]
 }
