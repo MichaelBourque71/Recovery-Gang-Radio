@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T02:06:07-04:00",
+ "generated_at": "2026-12-03T02:09:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-03 02:06:03"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-03 02:09:47"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-03 02:06:03"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-03 02:01:08"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-03 01:45:20"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-03 01:40:57"
   }
  ]
 }
