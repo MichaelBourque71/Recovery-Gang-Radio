@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T19:13:14-04:00",
+ "generated_at": "2026-12-03T19:16:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-03 19:13:12"
+  "title": "Hard Land, Free People",
+  "started": "2026-12-03 19:16:03"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-03 19:13:12"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-03 19:09:09"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-03 18:56:13"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-03 18:50:59"
   }
  ]
 }
