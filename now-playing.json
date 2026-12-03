@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T00:32:09-04:00",
+ "generated_at": "2026-12-03T00:37:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-03 00:32:05"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-03 00:37:38"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-03 00:32:05"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-03 00:28:53"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-03 00:16:01"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-03 00:12:42"
   }
  ]
 }
