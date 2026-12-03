@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T13:09:32-04:00",
+ "generated_at": "2026-12-03T13:13:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-03 13:09:30"
+  "title": "Living For Peace",
+  "started": "2026-12-03 13:13:50"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-03 13:09:30"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-03 13:05:22"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-03 12:54:05"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-03 12:51:13"
   }
  ]
 }
