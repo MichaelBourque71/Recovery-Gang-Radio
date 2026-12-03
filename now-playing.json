@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T06:13:56-04:00",
+ "generated_at": "2026-12-03T06:18:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-03 06:13:52"
+  "title": "Keyboard Courage",
+  "started": "2026-12-03 06:17:56"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-03 06:13:52"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-03 06:10:54"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-03 05:56:53"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-03 05:53:03"
   }
  ]
 }
