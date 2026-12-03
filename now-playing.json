@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T05:06:47-04:00",
+ "generated_at": "2026-12-03T05:10:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-03 05:06:43"
+  "title": "Written By The Victors",
+  "started": "2026-12-03 05:09:58"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-03 05:06:43"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-03 05:03:31"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-03 04:51:37"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-03 04:47:22"
   }
  ]
 }
