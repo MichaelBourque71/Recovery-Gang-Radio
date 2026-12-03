@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T10:20:09-04:00",
+ "generated_at": "2026-12-03T10:23:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-03 10:20:06"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-03 10:23:55"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-03 10:20:06"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-03 10:15:39"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-03 10:05:40"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-03 10:02:14"
   }
  ]
 }
