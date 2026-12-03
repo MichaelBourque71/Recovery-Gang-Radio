@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T09:15:32-04:00",
+ "generated_at": "2026-12-03T09:20:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-03 09:15:28"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-03 09:20:45"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-03 09:15:28"
+  },
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-03 09:10:38"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-03 08:59:25"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-03 08:55:48"
   }
  ]
 }
