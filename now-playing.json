@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T05:21:30-04:00",
+ "generated_at": "2026-12-03T05:26:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-03 05:21:27"
+  "title": "One More Night",
+  "started": "2026-12-03 05:26:25"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-03 05:21:27"
+  },
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-03 05:17:24"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-03 05:06:43"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-03 05:03:31"
   }
  ]
 }
