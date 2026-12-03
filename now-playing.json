@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T22:41:49-04:00",
+ "generated_at": "2026-12-02T22:47:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-02 22:41:45"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-12-02 22:47:18"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-02 22:41:45"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-02 22:38:19"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-02 22:26:03"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-02 22:22:53"
   }
  ]
 }
