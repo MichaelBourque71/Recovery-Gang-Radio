@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T21:21:57-04:00",
+ "generated_at": "2026-12-02T21:24:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-12-02 21:21:57"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-02 21:24:35"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-12-02 21:21:57"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-02 21:18:00"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-02 21:06:30"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-02 21:04:36"
   }
  ]
 }
