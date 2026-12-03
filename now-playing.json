@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T09:03:48-04:00",
+ "generated_at": "2026-12-03T09:06:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-03 09:03:45"
+  "title": "GUMMERS",
+  "started": "2026-12-03 09:06:43"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-03 09:03:45"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-03 08:59:25"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-03 08:47:25"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-03 08:44:20"
   }
  ]
 }
