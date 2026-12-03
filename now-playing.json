@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T15:46:02-04:00",
+ "generated_at": "2026-12-03T15:50:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-03 15:45:57"
+  "title": "Yes",
+  "started": "2026-12-03 15:50:43"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-03 15:45:57"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-03 15:42:04"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-03 15:31:38"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-03 15:26:23"
   }
  ]
 }
