@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T04:47:22-04:00",
+ "generated_at": "2026-12-03T04:51:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-03 04:47:22"
+  "title": "Space Cadet",
+  "started": "2026-12-03 04:51:37"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-03 04:47:22"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-03 04:41:47"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-03 04:27:52"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-03 04:22:53"
   }
  ]
 }
