@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T00:51:14-04:00",
+ "generated_at": "2026-12-03T00:55:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-03 00:51:12"
+  "title": "Mean Francine",
+  "started": "2026-12-03 00:55:44"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-03 00:51:12"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-03 00:47:55"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-03 00:37:38"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-03 00:32:05"
   }
  ]
 }
