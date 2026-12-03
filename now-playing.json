@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T16:59:41-04:00",
+ "generated_at": "2026-12-03T17:02:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-03 16:59:38"
+  "title": "Cognitively Deceased",
+  "started": "2026-12-03 17:02:12"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-03 16:59:38"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-03 16:57:10"
@@ -21,10 +25,6 @@
   {
    "title": "Feeling Froggy",
    "started": "2026-12-03 16:43:46"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-03 16:38:05"
   }
  ]
 }
