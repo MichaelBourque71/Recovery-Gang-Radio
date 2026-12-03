@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T21:30:43-04:00",
+ "generated_at": "2026-12-02T21:33:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mushroom Parade",
-  "started": "2026-12-02 21:30:43"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-02 21:33:51"
  },
  "previous": [
+  {
+   "title": "Mushroom Parade",
+   "started": "2026-12-02 21:30:43"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-02 21:24:35"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-02 21:14:15"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-12-02 21:10:16"
   }
  ]
 }
