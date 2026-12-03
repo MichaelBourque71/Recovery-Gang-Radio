@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T12:37:48-04:00",
+ "generated_at": "2026-12-03T12:42:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-03 12:37:47"
+  "title": "Painted Signals",
+  "started": "2026-12-03 12:42:28"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-03 12:37:47"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-03 12:34:53"
@@ -21,10 +25,6 @@
   {
    "title": "Unstoppable Force",
    "started": "2026-12-03 12:25:00"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-03 12:19:58"
   }
  ]
 }
