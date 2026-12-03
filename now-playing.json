@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T05:31:03-04:00",
+ "generated_at": "2026-12-03T05:33:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-03 05:31:02"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-03 05:33:35"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-03 05:31:02"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-03 05:26:25"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-03 05:13:59"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-03 05:09:58"
   }
  ]
 }
