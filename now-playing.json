@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T14:16:19-04:00",
+ "generated_at": "2026-12-03T14:21:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-03 14:16:19"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-03 14:21:08"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-03 14:16:19"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-03 14:12:04"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-03 13:59:31"
-  },
-  {
-   "title": "Heavy Denim",
-   "started": "2026-12-03 13:54:24"
   }
  ]
 }
