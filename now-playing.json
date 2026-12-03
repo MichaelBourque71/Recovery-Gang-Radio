@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-02T22:03:18-04:00",
+ "generated_at": "2026-12-02T22:07:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-02 22:03:15"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-12-02 22:07:44"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-02 22:03:15"
+  },
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-02 21:59:02"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-02 21:45:10"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-02 21:41:53"
   }
  ]
 }
