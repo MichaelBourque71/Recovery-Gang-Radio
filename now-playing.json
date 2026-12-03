@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T13:50:11-04:00",
+ "generated_at": "2026-12-03T13:54:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-03 13:50:06"
+  "title": "Heavy Denim",
+  "started": "2026-12-03 13:54:24"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-03 13:50:06"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-03 13:45:55"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-03 13:33:35"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-03 13:30:18"
   }
  ]
 }
