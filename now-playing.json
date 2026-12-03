@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T05:03:35-04:00",
+ "generated_at": "2026-12-03T05:06:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-03 05:03:31"
+  "title": "Some People",
+  "started": "2026-12-03 05:06:43"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-03 05:03:31"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-03 04:58:46"
@@ -21,10 +25,6 @@
   {
    "title": "Burn It Slow",
    "started": "2026-12-03 04:47:22"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-03 04:41:47"
   }
  ]
 }
