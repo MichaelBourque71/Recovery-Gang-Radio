@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T06:48:26-04:00",
+ "generated_at": "2026-12-03T06:53:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-03 06:48:25"
+  "title": "Glaze On The Meat",
+  "started": "2026-12-03 06:53:08"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-03 06:48:25"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-03 06:43:35"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-03 06:31:16"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-03 06:28:43"
   }
  ]
 }
