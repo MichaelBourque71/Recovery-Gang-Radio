@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T02:09:48-04:00",
+ "generated_at": "2026-12-03T02:13:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-03 02:09:47"
+  "title": "Clown In A Crown",
+  "started": "2026-12-03 02:13:18"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-03 02:09:47"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-03 02:06:03"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-03 01:49:56"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-03 01:45:20"
   }
  ]
 }
