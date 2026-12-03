@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T07:59:48-04:00",
+ "generated_at": "2026-12-03T08:02:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-03 07:59:48"
+  "title": "If You Keep on Complyin’",
+  "started": "2026-12-03 08:02:25"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-03 07:59:48"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-03 07:55:43"
@@ -21,10 +25,6 @@
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-03 07:44:18"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-03 07:39:56"
   }
  ]
 }
