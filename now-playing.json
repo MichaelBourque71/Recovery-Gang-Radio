@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T04:55:28-04:00",
+ "generated_at": "2026-12-03T04:58:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-03 04:55:26"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-12-03 04:58:46"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-03 04:55:26"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-03 04:51:37"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-03 04:37:14"
-  },
-  {
-   "title": "Invisible String",
-   "started": "2026-12-03 04:32:51"
   }
  ]
 }
