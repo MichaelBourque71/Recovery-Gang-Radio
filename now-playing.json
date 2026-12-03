@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T16:26:36-04:00",
+ "generated_at": "2026-12-03T16:30:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-03 16:26:31"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-03 16:30:44"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-03 16:26:31"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-03 16:23:00"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-03 16:11:24"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-03 16:07:19"
   }
  ]
 }
