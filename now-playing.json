@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T07:29:25-04:00",
+ "generated_at": "2026-12-03T07:34:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-03 07:29:21"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-03 07:34:03"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-03 07:29:21"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-03 07:25:53"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-03 07:13:53"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-03 07:09:42"
   }
  ]
 }
