@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T07:00:32-04:00",
+ "generated_at": "2026-12-03T07:04:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Won't Stop Being Me",
-  "started": "2026-12-03 07:00:29"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-03 07:04:19"
  },
  "previous": [
+  {
+   "title": "Won't Stop Being Me",
+   "started": "2026-12-03 07:00:29"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-03 06:56:44"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-03 06:43:35"
-  },
-  {
-   "title": "Corporate Unaccountability ",
-   "started": "2026-12-03 06:38:28"
   }
  ]
 }
