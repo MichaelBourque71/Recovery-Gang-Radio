@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T05:17:29-04:00",
+ "generated_at": "2026-12-03T05:21:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-03 05:17:24"
+  "title": "Fuck Winter",
+  "started": "2026-12-03 05:21:27"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-03 05:17:24"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-03 05:13:59"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-03 05:03:31"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-03 04:58:46"
   }
  ]
 }
