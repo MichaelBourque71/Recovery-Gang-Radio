@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T10:32:28-04:00",
+ "generated_at": "2026-12-03T10:35:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-03 10:32:27"
+  "title": "I Have Something to Say",
+  "started": "2026-12-03 10:35:10"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-03 10:32:27"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-03 10:27:55"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-03 10:15:39"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-03 10:12:28"
   }
  ]
 }
