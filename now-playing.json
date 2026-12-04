@@ -1,10 +1,7 @@
 {
- "generated_at": "2026-12-04T14:53:57-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-04 14:53:52"
- },
+ "generated_at": "2026-12-04T14:56:24-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
   {
    "title": "Feel Alright",
