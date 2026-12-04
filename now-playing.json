@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T17:34:57-04:00",
+ "generated_at": "2026-12-04T17:40:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-04 17:34:54"
+  "title": "Out There",
+  "started": "2026-12-04 17:40:18"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-04 17:34:54"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-04 17:30:54"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-04 17:19:42"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-04 17:14:24"
   }
  ]
 }
