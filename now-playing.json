@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T20:41:54-04:00",
+ "generated_at": "2026-12-03T20:46:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-03 20:41:54"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-03 20:46:42"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-03 20:41:54"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-03 20:38:08"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-03 20:26:22"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-03 20:24:00"
   }
  ]
 }
