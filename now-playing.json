@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T04:45:44-04:00",
+ "generated_at": "2026-12-04T04:50:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-04 04:45:40"
+  "title": "Stand for Freedom",
+  "started": "2026-12-04 04:50:45"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-04 04:45:40"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-04 04:42:14"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-04 04:32:29"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-04 04:29:37"
   }
  ]
 }
