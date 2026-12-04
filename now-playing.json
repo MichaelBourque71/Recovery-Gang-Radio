@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T23:37:22-04:00",
+ "generated_at": "2026-12-03T23:42:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-03 23:37:20"
+  "title": "Out There",
+  "started": "2026-12-03 23:42:44"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-03 23:37:20"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-03 23:33:26"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-03 23:20:24"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-03 23:16:38"
   }
  ]
 }
