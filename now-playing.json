@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T01:21:12-04:00",
+ "generated_at": "2026-12-04T01:26:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Cougar-Beaver Hunter",
-  "started": "2026-12-04 01:21:11"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-04 01:26:04"
  },
  "previous": [
+  {
+   "title": "I’m A Cougar-Beaver Hunter",
+   "started": "2026-12-04 01:21:11"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-04 01:18:01"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-04 01:03:28"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-04 00:59:51"
   }
  ]
 }
