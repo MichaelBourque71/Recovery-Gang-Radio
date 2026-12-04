@@ -1,10 +1,7 @@
 {
- "generated_at": "2026-12-04T16:56:44-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-04 16:56:40"
- },
+ "generated_at": "2026-12-04T17:01:16-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
   {
    "title": "No Parade for the Broken",
