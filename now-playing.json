@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T20:26:27-04:00",
+ "generated_at": "2026-12-03T20:30:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-03 20:26:22"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-12-03 20:30:40"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-03 20:26:22"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-03 20:24:00"
@@ -21,10 +25,6 @@
   {
    "title": "420 Twice A Day",
    "started": "2026-12-03 20:14:01"
-  },
-  {
-   "title": "The Storm Rolls In",
-   "started": "2026-12-03 20:08:34"
   }
  ]
 }
