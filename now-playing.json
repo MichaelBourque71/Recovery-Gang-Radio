@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T22:25:29-04:00",
+ "generated_at": "2026-12-03T22:30:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-03 22:25:28"
+  "title": "One More Night",
+  "started": "2026-12-03 22:29:59"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-03 22:25:28"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-03 22:21:18"
@@ -21,10 +25,6 @@
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-03 22:11:10"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-03 22:06:58"
   }
  ]
 }
