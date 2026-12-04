@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T19:03:47-04:00",
+ "generated_at": "2026-12-04T19:07:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-04 19:03:45"
+  "title": "Acid Freak",
+  "started": "2026-12-04 19:07:30"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-04 19:03:45"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-04 19:00:51"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-04 18:48:22"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-04 18:45:04"
   }
  ]
 }
