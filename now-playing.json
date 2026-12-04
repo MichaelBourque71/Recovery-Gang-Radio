@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T17:01:30-04:00",
+ "generated_at": "2026-12-04T17:06:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Ain't No Saint (But I Love Jesus)",
-  "started": "2026-12-04 17:01:28"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-04 17:06:26"
  },
  "previous": [
+  {
+   "title": "I Ain't No Saint (But I Love Jesus)",
+   "started": "2026-12-04 17:01:28"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-04 16:56:40"
@@ -21,10 +25,6 @@
   {
    "title": "Taste Your Honey",
    "started": "2026-12-04 16:42:50"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-04 16:39:16"
   }
  ]
 }
