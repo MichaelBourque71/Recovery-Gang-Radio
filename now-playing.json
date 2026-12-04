@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T08:41:45-04:00",
+ "generated_at": "2026-12-04T08:46:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-04 08:41:42"
+  "title": "Space Cadet",
+  "started": "2026-12-04 08:46:00"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-04 08:41:42"
+  },
   {
    "title": "Monopoly Mark",
    "started": "2026-12-04 08:38:44"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-04 08:24:15"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-04 08:20:39"
   }
  ]
 }
