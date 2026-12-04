@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T20:58:09-04:00",
+ "generated_at": "2026-12-03T21:01:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-03 20:58:05"
+  "title": "Balls Intact",
+  "started": "2026-12-03 21:01:18"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-03 20:58:05"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-03 20:55:33"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-03 20:41:54"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-03 20:38:08"
   }
  ]
 }
