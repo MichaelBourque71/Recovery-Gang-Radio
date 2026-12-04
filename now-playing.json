@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T14:56:37-04:00",
+ "generated_at": "2026-12-04T15:01:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-04 14:56:37"
+  "title": "One More Night",
+  "started": "2026-12-04 15:01:40"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-04 14:56:37"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-04 14:53:52"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-04 14:39:55"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-04 14:36:17"
   }
  ]
 }
