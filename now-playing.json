@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T00:59:51-04:00",
+ "generated_at": "2026-12-04T01:03:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-04 00:59:51"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-04 01:03:28"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-04 00:59:51"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-04 00:53:09"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-04 00:43:03"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-04 00:38:04"
   }
  ]
 }
