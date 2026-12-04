@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T09:20:40-04:00",
+ "generated_at": "2026-12-04T09:23:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-04 09:20:35"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-04 09:22:57"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-04 09:20:35"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-04 09:16:59"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-04 09:05:10"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-04 08:59:55"
   }
  ]
 }
