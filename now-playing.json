@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T20:46:46-04:00",
+ "generated_at": "2026-12-03T20:51:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-03 20:46:42"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-03 20:51:43"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-03 20:46:42"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-03 20:41:54"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-03 20:30:40"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-03 20:26:22"
   }
  ]
 }
