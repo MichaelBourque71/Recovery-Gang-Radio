@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T07:01:34-04:00",
+ "generated_at": "2026-12-04T07:04:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-04 07:01:29"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-04 07:04:54"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-04 07:01:29"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-04 06:55:30"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-04 06:44:08"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-04 06:40:13"
   }
  ]
 }
