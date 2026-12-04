@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T06:11:09-04:00",
+ "generated_at": "2026-12-04T06:15:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-04 06:11:06"
+  "title": "420 Twice A Day",
+  "started": "2026-12-04 06:15:14"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-04 06:11:06"
+  },
   {
    "title": "Pair E - Yes + Your Feet On Steady Ground",
    "started": "2026-12-04 06:01:51"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-04 05:47:12"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-04 05:44:31"
   }
  ]
 }
