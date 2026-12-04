@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T08:32:56-04:00",
+ "generated_at": "2026-12-04T08:38:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-04 08:32:51"
+  "title": "Monopoly Mark",
+  "started": "2026-12-04 08:38:44"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-04 08:32:51"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-04 08:29:25"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-04 08:14:39"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-04 08:10:41"
   }
  ]
 }
