@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T13:12:24-04:00",
+ "generated_at": "2026-12-04T13:16:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-04 13:12:21"
+  "title": "Greatest Hits",
+  "started": "2026-12-04 13:16:39"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-04 13:12:21"
+  },
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-04 13:07:31"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-04 12:54:30"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-04 12:49:49"
   }
  ]
 }
