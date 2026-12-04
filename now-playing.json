@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T22:37:32-04:00",
+ "generated_at": "2026-12-03T22:41:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-03 22:37:30"
+  "title": "Mean Francine",
+  "started": "2026-12-03 22:41:54"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-03 22:37:30"
+  },
   {
    "title": "Taste Your Honey",
    "started": "2026-12-03 22:33:33"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-03 22:21:18"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-03 22:18:28"
   }
  ]
 }
