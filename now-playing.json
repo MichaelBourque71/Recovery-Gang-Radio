@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T12:21:36-04:00",
+ "generated_at": "2026-12-04T12:23:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-04 12:21:32"
+  "title": "Man With the Backbone",
+  "started": "2026-12-04 12:23:38"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-04 12:21:32"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-04 12:17:24"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-04 12:03:49"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-04 12:00:45"
   }
  ]
 }
