@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T13:47:19-04:00",
+ "generated_at": "2026-12-04T13:51:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-04 13:47:15"
+  "title": "Nature Is Talking",
+  "started": "2026-12-04 13:51:19"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-04 13:47:15"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-04 13:43:20"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-04 13:31:15"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-04 13:28:27"
   }
  ]
 }
