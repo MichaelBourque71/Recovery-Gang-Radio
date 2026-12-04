@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T05:47:17-04:00",
+ "generated_at": "2026-12-04T05:52:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-04 05:47:12"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-04 05:52:48"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-04 05:47:12"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-04 05:44:31"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-04 05:28:59"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-04 05:24:25"
   }
  ]
 }
