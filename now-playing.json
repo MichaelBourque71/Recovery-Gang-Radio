@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T11:48:49-04:00",
+ "generated_at": "2026-12-04T11:52:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-04 11:48:46"
+  "title": "Gaslight Halo",
+  "started": "2026-12-04 11:52:23"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-04 11:48:46"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-04 11:44:31"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-04 11:33:52"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-04 11:28:42"
   }
  ]
 }
