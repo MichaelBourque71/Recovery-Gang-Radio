@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T06:17:20-04:00",
+ "generated_at": "2026-12-04T06:21:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-  "started": "2026-12-04 06:17:19"
+  "title": "Doughnut Doug",
+  "started": "2026-12-04 06:21:45"
  },
  "previous": [
+  {
+   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+   "started": "2026-12-04 06:17:19"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-04 06:15:14"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-04 05:57:49"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-04 05:52:48"
   }
  ]
 }
