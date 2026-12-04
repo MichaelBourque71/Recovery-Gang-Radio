@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T04:06:52-04:00",
+ "generated_at": "2026-12-04T04:11:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-04 04:06:51"
+  "title": "Hard Land, Free People",
+  "started": "2026-12-04 04:11:00"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-04 04:06:51"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-04 04:01:53"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-04 03:48:27"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-04 03:44:14"
   }
  ]
 }
