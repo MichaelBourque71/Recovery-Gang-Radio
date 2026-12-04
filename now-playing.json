@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T19:35:25-04:00",
+ "generated_at": "2026-12-04T19:38:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-04 19:35:20"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-04 19:38:36"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-04 19:35:20"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-04 19:30:32"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-04 19:18:03"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-12-04 19:13:26"
   }
  ]
 }
