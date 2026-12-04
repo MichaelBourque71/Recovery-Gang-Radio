@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T03:15:18-04:00",
+ "generated_at": "2026-12-04T03:18:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-04 03:15:14"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-04 03:18:15"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-04 03:15:14"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-04 03:10:28"
@@ -21,10 +25,6 @@
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-04 02:58:17"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-12-04 02:55:49"
   }
  ]
 }
