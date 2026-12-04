@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T17:28:04-04:00",
+ "generated_at": "2026-12-04T17:30:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-04 17:28:02"
+  "title": "Written By The Victors",
+  "started": "2026-12-04 17:30:54"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-04 17:28:02"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-04 17:24:20"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-04 17:11:14"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-04 17:06:26"
   }
  ]
 }
