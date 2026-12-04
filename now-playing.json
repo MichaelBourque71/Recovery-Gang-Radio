@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T23:33:29-04:00",
+ "generated_at": "2026-12-03T23:37:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-03 23:33:26"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-03 23:37:20"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-03 23:33:26"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-12-03 23:28:38"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-03 23:16:38"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-03 23:11:45"
   }
  ]
 }
