@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T14:28:47-04:00",
+ "generated_at": "2026-12-04T14:31:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-04 14:28:45"
+  "title": "Delaware Sniff",
+  "started": "2026-12-04 14:31:48"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-04 14:28:45"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-04 14:23:22"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-04 14:12:15"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-04 14:08:51"
   }
  ]
 }
