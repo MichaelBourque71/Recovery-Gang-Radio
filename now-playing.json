@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T04:40:03-04:00",
+ "generated_at": "2026-12-04T04:42:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-04 04:40:00"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-04 04:42:14"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-04 04:40:00"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-04 04:36:50"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-04 04:24:51"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-04 04:20:23"
   }
  ]
 }
