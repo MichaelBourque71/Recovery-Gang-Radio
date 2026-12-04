@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T14:36:19-04:00",
+ "generated_at": "2026-12-04T14:39:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-04 14:36:17"
+  "title": "LGBTQ",
+  "started": "2026-12-04 14:39:55"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-04 14:36:17"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-04 14:31:48"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-04 14:19:05"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-04 14:15:50"
   }
  ]
 }
