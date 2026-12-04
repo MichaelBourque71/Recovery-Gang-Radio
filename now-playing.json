@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T12:11:06-04:00",
+ "generated_at": "2026-12-04T12:17:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-04 12:11:01"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-04 12:17:24"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-04 12:11:01"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-04 12:06:44"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-04 11:56:50"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-04 11:52:23"
   }
  ]
 }
