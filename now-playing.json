@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T04:36:53-04:00",
+ "generated_at": "2026-12-04T04:40:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-04 04:36:50"
+  "title": "The Left Lies",
+  "started": "2026-12-04 04:40:00"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-04 04:36:50"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-04 04:32:29"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-04 04:20:23"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-04 04:16:26"
   }
  ]
 }
