@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T05:44:35-04:00",
+ "generated_at": "2026-12-04T05:47:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Cognitively Deceased",
-  "started": "2026-12-04 05:44:31"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-04 05:47:12"
  },
  "previous": [
+  {
+   "title": "Cognitively Deceased",
+   "started": "2026-12-04 05:44:31"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-04 05:38:43"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-04 05:24:25"
-  },
-  {
-   "title": "Hack It Or Slash It",
-   "started": "2026-12-04 05:20:52"
   }
  ]
 }
