@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T16:52:22-04:00",
+ "generated_at": "2026-12-04T16:56:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-04 16:52:19"
+  "title": "Day And Night",
+  "started": "2026-12-04 16:56:40"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-04 16:52:19"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-04 16:47:31"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-04 16:36:17"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-04 16:31:43"
   }
  ]
 }
