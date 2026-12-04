@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T12:33:33-04:00",
+ "generated_at": "2026-12-04T12:37:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-04 12:33:33"
+  "title": "Greedy Bitch",
+  "started": "2026-12-04 12:37:18"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-04 12:33:33"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-04 12:28:00"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-04 12:17:24"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-04 12:11:01"
   }
  ]
 }
