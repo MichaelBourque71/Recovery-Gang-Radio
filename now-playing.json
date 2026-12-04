@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T11:10:09-04:00",
+ "generated_at": "2026-12-04T11:13:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sweetleaf Reminiscence",
-  "started": "2026-12-04 11:10:06"
+  "title": "When the Wind Shifts",
+  "started": "2026-12-04 11:13:08"
  },
  "previous": [
+  {
+   "title": "Sweetleaf Reminiscence",
+   "started": "2026-12-04 11:10:06"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-04 11:05:31"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-04 10:53:24"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-04 10:49:28"
   }
  ]
 }
