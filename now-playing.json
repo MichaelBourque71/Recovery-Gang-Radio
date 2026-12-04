@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T01:38:21-04:00",
+ "generated_at": "2026-12-04T01:42:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-04 01:38:19"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-04 01:42:32"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-04 01:38:19"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-04 01:33:06"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-04 01:21:11"
-  },
-  {
-   "title": "History Collects",
-   "started": "2026-12-04 01:18:01"
   }
  ]
 }
