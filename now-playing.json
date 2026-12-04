@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T12:45:05-04:00",
+ "generated_at": "2026-12-04T12:49:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-12-04 12:45:03"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-04 12:49:49"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-12-04 12:45:03"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-04 12:41:45"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-04 12:28:00"
-  },
-  {
-   "title": "Man With the Backbone",
-   "started": "2026-12-04 12:23:38"
   }
  ]
 }
