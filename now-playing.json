@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T14:02:46-04:00",
+ "generated_at": "2026-12-04T14:05:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-04 14:02:43"
+  "title": "Stand for Freedom",
+  "started": "2026-12-04 14:05:41"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-04 14:02:43"
+  },
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-04 13:57:59"
@@ -21,10 +25,6 @@
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-04 13:43:20"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-04 13:39:05"
   }
  ]
 }
