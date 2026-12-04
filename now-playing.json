@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T15:05:15-04:00",
+ "generated_at": "2026-12-04T15:09:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-04 15:05:14"
+  "title": "So Take a Chance",
+  "started": "2026-12-04 15:08:59"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-04 15:05:14"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-04 15:01:40"
@@ -21,10 +25,6 @@
   {
    "title": "Feel Alright",
    "started": "2026-12-04 14:48:29"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-04 14:44:07"
   }
  ]
 }
