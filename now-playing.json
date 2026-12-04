@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T22:46:14-04:00",
+ "generated_at": "2026-12-03T22:50:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-03 22:46:09"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-03 22:50:54"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-03 22:46:09"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-03 22:41:54"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-03 22:29:59"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-03 22:25:28"
   }
  ]
 }
