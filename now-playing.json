@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T09:59:21-04:00",
+ "generated_at": "2026-12-04T10:03:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-04 09:59:17"
+  "title": "Here’s a Stack",
+  "started": "2026-12-04 10:03:35"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-04 09:59:17"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-04 09:56:13"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-12-04 09:43:35"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-04 09:39:55"
   }
  ]
 }
