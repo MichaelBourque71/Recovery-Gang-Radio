@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-04T17:01:16-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-04T17:01:30-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "I Ain't No Saint (But I Love Jesus)",
+  "started": "2026-12-04 17:01:28"
+ },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-04 16:56:40"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-04 16:52:19"
@@ -18,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-04 16:39:16"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-04 16:36:17"
   }
  ]
 }
