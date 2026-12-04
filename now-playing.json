@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T20:55:35-04:00",
+ "generated_at": "2026-12-03T20:58:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-03 20:55:33"
+  "title": "Time For Talking",
+  "started": "2026-12-03 20:58:05"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-03 20:55:33"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-03 20:51:43"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-03 20:38:08"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-03 20:33:36"
   }
  ]
 }
