@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T05:52:50-04:00",
+ "generated_at": "2026-12-04T05:57:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-04 05:52:48"
+  "title": "Invisible String",
+  "started": "2026-12-04 05:57:49"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-04 05:52:48"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-04 05:47:12"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-04 05:34:01"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-04 05:28:59"
   }
  ]
 }
