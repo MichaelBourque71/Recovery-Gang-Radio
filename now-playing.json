@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T15:55:46-04:00",
+ "generated_at": "2026-12-04T15:59:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-04 15:55:41"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-04 15:59:04"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-04 15:55:41"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-04 15:50:41"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-04 15:37:21"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-04 15:33:13"
   }
  ]
 }
