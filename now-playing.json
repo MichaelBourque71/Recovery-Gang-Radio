@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T00:53:12-04:00",
+ "generated_at": "2026-12-04T00:59:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-04 00:53:09"
+  "title": "Painted Signals",
+  "started": "2026-12-04 00:59:51"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-04 00:53:09"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-04 00:50:03"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-04 00:38:04"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-04 00:34:19"
   }
  ]
 }
