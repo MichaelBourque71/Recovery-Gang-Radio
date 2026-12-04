@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T20:33:37-04:00",
+ "generated_at": "2026-12-03T20:38:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-03 20:33:36"
+  "title": "Putz in a Suit",
+  "started": "2026-12-03 20:38:08"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-03 20:33:36"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-03 20:30:40"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-12-03 20:20:05"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-03 20:15:55"
   }
  ]
 }
