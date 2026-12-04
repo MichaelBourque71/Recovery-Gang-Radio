@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T09:17:02-04:00",
+ "generated_at": "2026-12-04T09:20:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feeling Froggy",
-  "started": "2026-12-04 09:16:59"
+  "title": "Acid Freak",
+  "started": "2026-12-04 09:20:35"
  },
  "previous": [
+  {
+   "title": "Feeling Froggy",
+   "started": "2026-12-04 09:16:59"
+  },
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-04 09:13:32"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-04 08:59:55"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-04 08:56:22"
   }
  ]
 }
