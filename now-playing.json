@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T06:44:08-04:00",
+ "generated_at": "2026-12-04T06:48:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-04 06:44:08"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-04 06:48:00"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-04 06:44:08"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-04 06:40:13"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-04 06:27:04"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-04 06:23:32"
   }
  ]
 }
