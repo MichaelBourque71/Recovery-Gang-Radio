@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T20:24:03-04:00",
+ "generated_at": "2026-12-03T20:26:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-03 20:24:00"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-03 20:26:22"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-03 20:24:00"
+  },
   {
    "title": "Greatest Hits",
    "started": "2026-12-03 20:20:05"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-03 20:08:34"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-03 20:04:23"
   }
  ]
 }
