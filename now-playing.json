@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T16:24:15-04:00",
+ "generated_at": "2026-12-04T16:27:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-04 16:24:10"
+  "title": "FUCK CARNEY!!",
+  "started": "2026-12-04 16:27:21"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-04 16:24:10"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-04 16:20:38"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-04 16:07:31"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-04 16:04:46"
   }
  ]
 }
