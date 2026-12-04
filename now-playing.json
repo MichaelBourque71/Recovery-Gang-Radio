@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T18:21:00-04:00",
+ "generated_at": "2026-12-04T18:24:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-04 18:20:58"
+  "title": "Putz in a Suit",
+  "started": "2026-12-04 18:24:57"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-04 18:20:58"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-04 18:18:02"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-04 18:09:24"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-04 18:03:32"
   }
  ]
 }
