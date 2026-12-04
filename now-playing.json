@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T19:49:37-04:00",
+ "generated_at": "2026-12-04T19:55:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-04 19:49:36"
+  "title": "Built To Love",
+  "started": "2026-12-04 19:55:03"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-04 19:49:36"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-04 19:44:18"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-04 19:35:20"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-04 19:30:32"
   }
  ]
 }
