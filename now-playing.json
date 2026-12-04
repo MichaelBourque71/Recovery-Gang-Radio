@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T12:37:23-04:00",
+ "generated_at": "2026-12-04T12:41:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-04 12:37:18"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-04 12:41:45"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-04 12:37:18"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-04 12:33:33"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-04 12:21:32"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-04 12:17:24"
   }
  ]
 }
