@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T06:35:36-04:00",
+ "generated_at": "2026-12-04T06:40:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-04 06:35:34"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-04 06:40:13"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-04 06:35:34"
+  },
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-04 06:31:22"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-04 06:21:45"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-04 06:17:19"
   }
  ]
 }
