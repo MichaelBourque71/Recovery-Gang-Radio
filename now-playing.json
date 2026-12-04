@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T12:49:52-04:00",
+ "generated_at": "2026-12-04T12:54:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-04 12:49:49"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-04 12:54:30"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-04 12:49:49"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-04 12:45:03"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-04 12:33:33"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-04 12:28:00"
   }
  ]
 }
