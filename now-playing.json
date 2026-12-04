@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T02:55:52-04:00",
+ "generated_at": "2026-12-04T02:58:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-04 02:55:49"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-04 02:58:17"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-04 02:55:49"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-04 02:53:00"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-04 02:40:14"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-04 02:36:51"
   }
  ]
 }
