@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T12:03:54-04:00",
+ "generated_at": "2026-12-04T12:06:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Cognitively Deceased",
-  "started": "2026-12-04 12:03:49"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-04 12:06:44"
  },
  "previous": [
+  {
+   "title": "Cognitively Deceased",
+   "started": "2026-12-04 12:03:49"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-04 12:00:45"
@@ -21,10 +25,6 @@
   {
    "title": "Painted Signals",
    "started": "2026-12-04 11:48:46"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-04 11:44:31"
   }
  ]
 }
