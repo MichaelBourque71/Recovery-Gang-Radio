@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T11:33:56-04:00",
+ "generated_at": "2026-12-04T11:36:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Save A Motorcycle, Ride A Biker",
-  "started": "2026-12-04 11:33:52"
+  "title": "Some People",
+  "started": "2026-12-04 11:36:12"
  },
  "previous": [
+  {
+   "title": "Save A Motorcycle, Ride A Biker",
+   "started": "2026-12-04 11:33:52"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-04 11:28:42"
@@ -21,10 +25,6 @@
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-04 11:16:53"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-04 11:13:08"
   }
  ]
 }
