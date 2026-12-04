@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T21:27:56-04:00",
+ "generated_at": "2026-12-03T21:32:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-03 21:27:51"
+  "title": "Muscle Cars & Motorcycles",
+  "started": "2026-12-03 21:32:01"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-03 21:27:51"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-03 21:23:43"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-03 21:12:53"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-03 21:09:47"
   }
  ]
 }
