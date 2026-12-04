@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T06:01:54-04:00",
+ "generated_at": "2026-12-04T06:11:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Pair E - Yes + Your Feet On Steady Ground",
-  "started": "2026-12-04 06:01:51"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-04 06:11:06"
  },
  "previous": [
+  {
+   "title": "Pair E - Yes + Your Feet On Steady Ground",
+   "started": "2026-12-04 06:01:51"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-04 05:57:49"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-04 05:44:31"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-04 05:38:43"
   }
  ]
 }
