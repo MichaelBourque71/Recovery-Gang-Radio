@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T16:42:51-04:00",
+ "generated_at": "2026-12-04T16:47:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Taste Your Honey",
-  "started": "2026-12-04 16:42:50"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-04 16:47:31"
  },
  "previous": [
+  {
+   "title": "Taste Your Honey",
+   "started": "2026-12-04 16:42:50"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-04 16:39:16"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-04 16:27:21"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-04 16:24:10"
   }
  ]
 }
