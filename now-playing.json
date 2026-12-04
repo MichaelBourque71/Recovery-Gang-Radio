@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T15:59:07-04:00",
+ "generated_at": "2026-12-04T16:04:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-04 15:59:04"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-04 16:04:46"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-04 15:59:04"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-04 15:55:41"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-04 15:44:15"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-04 15:37:21"
   }
  ]
 }
