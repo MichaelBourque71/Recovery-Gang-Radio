@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T18:31:49-04:00",
+ "generated_at": "2026-12-04T18:35:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feeling Froggy",
-  "started": "2026-12-04 18:31:45"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-04 18:35:21"
  },
  "previous": [
+  {
+   "title": "Feeling Froggy",
+   "started": "2026-12-04 18:31:45"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-04 18:28:17"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-04 18:18:02"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-04 18:16:02"
   }
  ]
 }
