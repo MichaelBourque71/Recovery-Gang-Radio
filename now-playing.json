@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T10:11:07-04:00",
+ "generated_at": "2026-12-04T10:15:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-04 10:11:05"
+  "title": "Glazed Meat (alternate)",
+  "started": "2026-12-04 10:15:23"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-04 10:11:05"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-04 10:06:34"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-04 09:56:13"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-04 09:51:07"
   }
  ]
 }
