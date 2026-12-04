@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T17:30:57-04:00",
+ "generated_at": "2026-12-04T17:34:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-04 17:30:54"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-04 17:34:54"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-04 17:30:54"
+  },
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-04 17:28:02"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-04 17:14:24"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-04 17:11:14"
   }
  ]
 }
