@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T22:03:20-04:00",
+ "generated_at": "2026-12-03T22:06:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-03 22:03:18"
+  "title": "LGBTQ",
+  "started": "2026-12-03 22:06:58"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-03 22:03:18"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-03 21:59:35"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-03 21:49:53"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-03 21:45:06"
   }
  ]
 }
