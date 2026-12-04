@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T00:46:48-04:00",
+ "generated_at": "2026-12-04T00:50:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mailer Demon",
-  "started": "2026-12-04 00:46:48"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-04 00:50:03"
  },
  "previous": [
+  {
+   "title": "Mailer Demon",
+   "started": "2026-12-04 00:46:48"
+  },
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-04 00:43:03"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-04 00:30:55"
-  },
-  {
-   "title": "I Don’t Care Who You Love",
-   "started": "2026-12-04 00:26:04"
   }
  ]
 }
