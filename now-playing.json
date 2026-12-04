@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T12:06:47-04:00",
+ "generated_at": "2026-12-04T12:11:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-04 12:06:44"
+  "title": "Money & Fame",
+  "started": "2026-12-04 12:11:01"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-04 12:06:44"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-04 12:03:49"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-04 11:52:23"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-04 11:48:46"
   }
  ]
 }
