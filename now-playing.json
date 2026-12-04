@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T01:03:34-04:00",
+ "generated_at": "2026-12-04T01:08:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-04 01:03:28"
+  "title": "Burn It Slow",
+  "started": "2026-12-04 01:08:55"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-04 01:03:28"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-04 00:59:51"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-04 00:46:48"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-04 00:43:03"
   }
  ]
 }
