@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T03:41:08-04:00",
+ "generated_at": "2026-12-04T03:44:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mushroom Parade",
-  "started": "2026-12-04 03:41:05"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-04 03:44:14"
  },
  "previous": [
+  {
+   "title": "Mushroom Parade",
+   "started": "2026-12-04 03:41:05"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-04 03:38:22"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-04 03:26:25"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-04 03:23:38"
   }
  ]
 }
