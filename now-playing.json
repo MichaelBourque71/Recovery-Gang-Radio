@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T07:55:56-04:00",
+ "generated_at": "2026-12-04T08:01:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-04 07:55:55"
+  "title": "Unstoppable Force",
+  "started": "2026-12-04 08:01:17"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-04 07:55:55"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-04 07:52:10"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-04 07:39:00"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-04 07:35:23"
   }
  ]
 }
