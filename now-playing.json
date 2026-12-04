@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T21:01:23-04:00",
+ "generated_at": "2026-12-03T21:05:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-03 21:01:18"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-03 21:05:53"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-03 21:01:18"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-03 20:58:05"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-03 20:46:42"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-03 20:41:54"
   }
  ]
 }
