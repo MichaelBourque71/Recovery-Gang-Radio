@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T16:16:56-04:00",
+ "generated_at": "2026-12-04T16:20:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-04 16:16:51"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-04 16:20:38"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-04 16:16:51"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-04 16:12:56"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-04 15:59:04"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-04 15:55:41"
   }
  ]
 }
