@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T09:43:36-04:00",
+ "generated_at": "2026-12-04T09:47:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Man With the Backbone",
-  "started": "2026-12-04 09:43:35"
+  "title": "Freedom Wave",
+  "started": "2026-12-04 09:47:57"
  },
  "previous": [
+  {
+   "title": "Man With the Backbone",
+   "started": "2026-12-04 09:43:35"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-04 09:39:55"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-04 09:27:19"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-04 09:22:57"
   }
  ]
 }
