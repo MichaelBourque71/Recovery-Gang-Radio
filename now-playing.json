@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T14:08:52-04:00",
+ "generated_at": "2026-12-04T14:12:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Neurotic Kitty",
-  "started": "2026-12-04 14:08:51"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-04 14:12:15"
  },
  "previous": [
+  {
+   "title": "Neurotic Kitty",
+   "started": "2026-12-04 14:08:51"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-04 14:05:41"
@@ -21,10 +25,6 @@
   {
    "title": "Nature Is Talking",
    "started": "2026-12-04 13:51:19"
-  },
-  {
-   "title": "Killdozer Army",
-   "started": "2026-12-04 13:47:15"
   }
  ]
 }
