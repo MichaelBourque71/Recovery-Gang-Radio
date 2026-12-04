@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T23:52:11-04:00",
+ "generated_at": "2026-12-03T23:55:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sweetleaf Reminiscence",
-  "started": "2026-12-03 23:52:08"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-12-03 23:55:10"
  },
  "previous": [
+  {
+   "title": "Sweetleaf Reminiscence",
+   "started": "2026-12-03 23:52:08"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-03 23:48:15"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-03 23:33:26"
-  },
-  {
-   "title": "Heavy Denim",
-   "started": "2026-12-03 23:28:38"
   }
  ]
 }
