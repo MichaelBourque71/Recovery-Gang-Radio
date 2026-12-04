@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T09:43:19-04:00",
+ "generated_at": "2026-12-04T09:43:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-04 09:39:55"
+  "title": "Man With the Backbone",
+  "started": "2026-12-04 09:43:35"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-04 09:39:55"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-04 09:35:40"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-04 09:22:57"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-04 09:20:35"
   }
  ]
 }
