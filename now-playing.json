@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T03:48:28-04:00",
+ "generated_at": "2026-12-04T03:52:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-04 03:48:27"
+  "title": "You",
+  "started": "2026-12-04 03:52:27"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-04 03:48:27"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-04 03:44:14"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-04 03:33:53"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-04 03:29:55"
   }
  ]
 }
