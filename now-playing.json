@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T18:56:36-04:00",
+ "generated_at": "2026-12-04T19:00:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can (Alt version)",
-  "started": "2026-12-04 18:56:33"
+  "title": "Lines In Stone",
+  "started": "2026-12-04 19:00:51"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can (Alt version)",
+   "started": "2026-12-04 18:56:33"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-04 18:52:09"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-04 18:39:58"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-04 18:35:21"
   }
  ]
 }
