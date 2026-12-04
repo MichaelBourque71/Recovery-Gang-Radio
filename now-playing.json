@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T17:51:47-04:00",
+ "generated_at": "2026-12-04T17:55:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-04 17:51:44"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-04 17:55:07"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-04 17:51:44"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-04 17:49:35"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-04 17:34:54"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-04 17:30:54"
   }
  ]
 }
