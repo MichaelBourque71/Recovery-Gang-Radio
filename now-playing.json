@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T00:18:07-04:00",
+ "generated_at": "2026-12-04T00:23:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-04 00:18:07"
+  "title": "Follow The Trail",
+  "started": "2026-12-04 00:23:03"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-04 00:18:07"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-04 00:14:57"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-04 00:05:03"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-03 23:58:47"
   }
  ]
 }
