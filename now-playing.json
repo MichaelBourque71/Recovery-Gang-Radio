@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T17:46:08-04:00",
+ "generated_at": "2026-12-04T17:49:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-04 17:46:08"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-12-04 17:49:35"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-04 17:46:08"
+  },
   {
    "title": "Out There",
    "started": "2026-12-04 17:40:18"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-04 17:28:02"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-04 17:24:20"
   }
  ]
 }
