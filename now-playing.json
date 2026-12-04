@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T19:44:19-04:00",
+ "generated_at": "2026-12-04T19:49:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-04 19:44:18"
+  "title": "Take Our Country Back",
+  "started": "2026-12-04 19:49:36"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-04 19:44:18"
+  },
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-04 19:41:12"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-04 19:30:32"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-04 19:27:07"
   }
  ]
 }
