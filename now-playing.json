@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T05:57:53-04:00",
+ "generated_at": "2026-12-04T06:01:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-12-04 05:57:49"
+  "title": "Pair E - Yes + Your Feet On Steady Ground",
+  "started": "2026-12-04 06:01:51"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-12-04 05:57:49"
+  },
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-04 05:52:48"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-04 05:38:43"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-04 05:34:01"
   }
  ]
 }
