@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T22:59:07-04:00",
+ "generated_at": "2026-12-03T23:02:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-03 22:59:06"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-03 23:02:30"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-03 22:59:06"
+  },
   {
    "title": "You",
    "started": "2026-12-03 22:55:49"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-03 22:41:54"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-03 22:37:30"
   }
  ]
 }
