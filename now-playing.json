@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T21:23:45-04:00",
+ "generated_at": "2026-12-03T21:27:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-03 21:23:43"
+  "title": "I'm Ready For This",
+  "started": "2026-12-03 21:27:51"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-03 21:23:43"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-03 21:20:57"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-03 21:09:47"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-03 21:05:53"
   }
  ]
 }
