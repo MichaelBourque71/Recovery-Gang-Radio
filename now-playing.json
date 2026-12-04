@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T21:57:04-04:00",
+ "generated_at": "2026-12-03T21:59:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-03 21:57:02"
+  "title": "Slow Down, Rider",
+  "started": "2026-12-03 21:59:35"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-03 21:57:02"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-03 21:53:47"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-03 21:41:10"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-03 21:38:56"
   }
  ]
 }
