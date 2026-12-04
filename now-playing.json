@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T03:52:29-04:00",
+ "generated_at": "2026-12-04T03:55:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-04 03:52:27"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-04 03:55:44"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-04 03:52:27"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-04 03:48:27"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-04 03:38:22"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-04 03:33:53"
   }
  ]
 }
