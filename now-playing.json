@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-04T09:39:55-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-04T09:43:19-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Putz in a Suit",
+  "started": "2026-12-04 09:39:55"
+ },
  "previous": [
   {
    "title": "Mean Francine",
