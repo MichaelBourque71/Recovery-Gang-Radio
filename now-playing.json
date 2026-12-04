@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T08:10:41-04:00",
+ "generated_at": "2026-12-04T08:14:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-04 08:10:41"
+  "title": "Built To Love",
+  "started": "2026-12-04 08:14:39"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-04 08:10:41"
+  },
   {
    "title": "Take Our Country Back",
    "started": "2026-12-04 08:04:43"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-04 07:52:10"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-04 07:47:18"
   }
  ]
 }
