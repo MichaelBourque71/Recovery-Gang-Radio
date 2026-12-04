@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T19:38:38-04:00",
+ "generated_at": "2026-12-04T19:41:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-12-04 19:38:36"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-04 19:41:12"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-12-04 19:38:36"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-04 19:35:20"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-04 19:22:41"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-04 19:18:03"
   }
  ]
 }
