@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T06:40:15-04:00",
+ "generated_at": "2026-12-04T06:44:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Vagitarian",
-  "started": "2026-12-04 06:40:13"
+  "title": "Clown In A Crown",
+  "started": "2026-12-04 06:44:08"
  },
  "previous": [
+  {
+   "title": "I’m A Vagitarian",
+   "started": "2026-12-04 06:40:13"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-04 06:35:34"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-04 06:23:32"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-04 06:21:45"
   }
  ]
 }
