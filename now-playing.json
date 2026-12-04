@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T08:38:45-04:00",
+ "generated_at": "2026-12-04T08:41:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-04 08:38:44"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-04 08:41:42"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-04 08:38:44"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-04 08:32:51"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-04 08:20:39"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-04 08:14:39"
   }
  ]
 }
