@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T23:42:48-04:00",
+ "generated_at": "2026-12-03T23:48:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-03 23:42:44"
+  "title": "Living For Peace",
+  "started": "2026-12-03 23:48:15"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-03 23:42:44"
+  },
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-03 23:37:20"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-03 23:24:30"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-03 23:20:24"
   }
  ]
 }
