@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T18:09:25-04:00",
+ "generated_at": "2026-12-04T18:12:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-04 18:09:24"
+  "title": "Disobey Authority",
+  "started": "2026-12-04 18:12:54"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-04 18:09:24"
+  },
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-04 18:03:32"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-04 17:51:44"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-04 17:49:35"
   }
  ]
 }
