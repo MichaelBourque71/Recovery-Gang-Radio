@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T12:23:41-04:00",
+ "generated_at": "2026-12-04T12:28:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Man With the Backbone",
-  "started": "2026-12-04 12:23:38"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-04 12:28:00"
  },
  "previous": [
+  {
+   "title": "Man With the Backbone",
+   "started": "2026-12-04 12:23:38"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-12-04 12:21:32"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-04 12:06:44"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-04 12:03:49"
   }
  ]
 }
