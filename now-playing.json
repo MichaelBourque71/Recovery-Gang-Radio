@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T18:24:57-04:00",
+ "generated_at": "2026-12-04T18:28:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-04 18:24:57"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-04 18:28:17"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-04 18:24:57"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-04 18:20:58"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-04 18:12:54"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-04 18:09:24"
   }
  ]
 }
