@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T21:20:58-04:00",
+ "generated_at": "2026-12-03T21:23:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-03 21:20:57"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-03 21:23:43"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-03 21:20:57"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-03 21:17:48"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-03 21:05:53"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-03 21:01:18"
   }
  ]
 }
