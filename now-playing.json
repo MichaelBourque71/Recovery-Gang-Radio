@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T19:41:15-04:00",
+ "generated_at": "2026-12-04T19:44:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-04 19:41:12"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-04 19:44:18"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-04 19:41:12"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-04 19:38:36"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-04 19:27:07"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-04 19:22:41"
   }
  ]
 }
