@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T14:44:09-04:00",
+ "generated_at": "2026-12-04T14:48:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-04 14:44:07"
+  "title": "Feel Alright",
+  "started": "2026-12-04 14:48:29"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-04 14:44:07"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-04 14:39:55"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-04 14:28:45"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-04 14:23:22"
   }
  ]
 }
