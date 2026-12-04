@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T17:49:40-04:00",
+ "generated_at": "2026-12-04T17:51:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-04 17:49:35"
+  "title": "Duck On The Dash",
+  "started": "2026-12-04 17:51:44"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-04 17:49:35"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-04 17:46:08"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-04 17:30:54"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-04 17:28:02"
   }
  ]
 }
