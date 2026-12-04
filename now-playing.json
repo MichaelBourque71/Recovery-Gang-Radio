@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T21:12:54-04:00",
+ "generated_at": "2026-12-03T21:17:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Roadside Puddles",
-  "started": "2026-12-03 21:12:53"
+  "title": "History Collects",
+  "started": "2026-12-03 21:17:48"
  },
  "previous": [
+  {
+   "title": "Roadside Puddles",
+   "started": "2026-12-03 21:12:53"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-03 21:09:47"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-03 20:58:05"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-03 20:55:33"
   }
  ]
 }
