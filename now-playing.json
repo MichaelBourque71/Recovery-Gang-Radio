@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T19:07:32-04:00",
+ "generated_at": "2026-12-04T19:09:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-04 19:07:30"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-04 19:09:53"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-04 19:07:30"
+  },
   {
    "title": "Yes",
    "started": "2026-12-04 19:03:45"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-04 18:52:09"
-  },
-  {
-   "title": "If You Have To Hide Your Identity",
-   "started": "2026-12-04 18:48:22"
   }
  ]
 }
