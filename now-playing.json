@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T20:38:08-04:00",
+ "generated_at": "2026-12-03T20:41:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-03 20:38:08"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-03 20:41:54"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-03 20:38:08"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-03 20:33:36"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-12-03 20:24:00"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-03 20:20:05"
   }
  ]
 }
