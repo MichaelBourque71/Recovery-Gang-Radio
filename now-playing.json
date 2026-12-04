@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T07:13:06-04:00",
+ "generated_at": "2026-12-04T07:19:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Have Something to Say",
-  "started": "2026-12-04 07:13:02"
+  "title": "Blurred Meridian Lines",
+  "started": "2026-12-04 07:19:07"
  },
  "previous": [
+  {
+   "title": "I Have Something to Say",
+   "started": "2026-12-04 07:13:02"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-04 07:10:01"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-04 06:55:30"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-04 06:52:49"
   }
  ]
 }
