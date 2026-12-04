@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T10:49:31-04:00",
+ "generated_at": "2026-12-04T10:53:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-04 10:49:28"
+  "title": "Hard Way",
+  "started": "2026-12-04 10:53:24"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-04 10:49:28"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-04 10:46:24"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-04 10:36:37"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-04 10:31:16"
   }
  ]
 }
