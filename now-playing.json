@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T09:23:12-04:00",
+ "generated_at": "2026-12-04T09:27:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-04 09:22:57"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-12-04 09:27:19"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-04 09:22:57"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-04 09:20:35"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-04 09:09:27"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-04 09:05:10"
   }
  ]
 }
