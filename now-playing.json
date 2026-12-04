@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T10:53:26-04:00",
+ "generated_at": "2026-12-04T10:58:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-04 10:53:24"
+  "title": "Low-End Disorder",
+  "started": "2026-12-04 10:58:42"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-04 10:53:24"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-04 10:49:28"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-04 10:39:36"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-04 10:36:37"
   }
  ]
 }
