@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-03T21:17:50-04:00",
+ "generated_at": "2026-12-03T21:20:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-03 21:17:48"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-03 21:20:57"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-03 21:17:48"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-03 21:12:53"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-03 21:01:18"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-03 20:58:05"
   }
  ]
 }
