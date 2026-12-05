@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T21:45:19-04:00",
+ "generated_at": "2026-12-04T21:49:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-04 21:45:16"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-04 21:49:01"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-04 21:45:16"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-04 21:40:02"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-04 21:29:36"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-04 21:24:00"
   }
  ]
 }
