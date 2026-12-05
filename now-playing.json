@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T16:34:46-04:00",
+ "generated_at": "2026-12-05T16:37:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-  "started": "2026-12-05 16:34:45"
+  "title": "Duck On The Dash",
+  "started": "2026-12-05 16:37:30"
  },
  "previous": [
+  {
+   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
+   "started": "2026-12-05 16:34:45"
+  },
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-05 16:32:05"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-05 16:19:12"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-05 16:16:40"
   }
  ]
 }
