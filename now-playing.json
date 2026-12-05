@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T02:07:51-04:00",
+ "generated_at": "2026-12-05T02:11:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Youth In Asia",
-  "started": "2026-12-05 02:07:49"
+  "title": "Painted Signals",
+  "started": "2026-12-05 02:11:03"
  },
  "previous": [
+  {
+   "title": "Youth In Asia",
+   "started": "2026-12-05 02:07:49"
+  },
   {
    "title": "Nature Is Talking",
    "started": "2026-12-05 02:01:14"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-05 01:47:47"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-05 01:42:21"
   }
  ]
 }
