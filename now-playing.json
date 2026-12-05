@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T03:39:40-04:00",
+ "generated_at": "2026-12-05T03:43:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-05 03:39:39"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-05 03:43:06"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-05 03:39:39"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-05 03:34:53"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-05 03:22:12"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-05 03:18:13"
   }
  ]
 }
