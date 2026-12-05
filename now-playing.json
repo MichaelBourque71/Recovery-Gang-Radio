@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T11:23:47-04:00",
+ "generated_at": "2026-12-05T11:28:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-12-05 11:23:47"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-05 11:28:14"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-12-05 11:23:47"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-05 11:20:00"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-05 11:08:00"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-05 11:03:20"
   }
  ]
 }
