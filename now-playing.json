@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T10:23:37-04:00",
+ "generated_at": "2026-12-05T10:27:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-05 10:23:36"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-05 10:27:25"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-05 10:23:36"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-05 10:18:47"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-05 10:05:26"
-  },
-  {
-   "title": "Youth In Asia",
-   "started": "2026-12-05 10:02:13"
   }
  ]
 }
