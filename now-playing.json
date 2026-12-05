@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T17:44:31-04:00",
+ "generated_at": "2026-12-05T17:50:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Have Something to Say",
-  "started": "2026-12-05 17:44:31"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-05 17:50:13"
  },
  "previous": [
+  {
+   "title": "I Have Something to Say",
+   "started": "2026-12-05 17:44:31"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-05 17:40:57"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-05 17:27:31"
-  },
-  {
-   "title": "Orange Rage (TDS)",
-   "started": "2026-12-05 17:24:43"
   }
  ]
 }
