@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T19:15:26-04:00",
+ "generated_at": "2026-12-05T19:19:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Straight Ahead Jed",
-  "started": "2026-12-05 19:15:25"
+  "title": "Stolen Democracy",
+  "started": "2026-12-05 19:19:38"
  },
  "previous": [
+  {
+   "title": "Straight Ahead Jed",
+   "started": "2026-12-05 19:15:25"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-05 19:11:05"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-05 19:01:16"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-05 18:56:53"
   }
  ]
 }
