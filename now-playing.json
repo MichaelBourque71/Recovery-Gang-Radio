@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T03:18:15-04:00",
+ "generated_at": "2026-12-05T03:22:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-05 03:18:13"
+  "title": "Weed Coughs",
+  "started": "2026-12-05 03:22:12"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-05 03:18:13"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-05 03:14:37"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-05 03:02:46"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-05 02:58:56"
   }
  ]
 }
