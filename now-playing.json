@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T02:28:02-04:00",
+ "generated_at": "2026-12-05T02:32:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-05 02:27:59"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-05 02:32:33"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-05 02:27:59"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-05 02:25:39"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-05 02:14:40"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-05 02:11:03"
   }
  ]
 }
