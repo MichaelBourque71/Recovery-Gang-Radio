@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-05T02:45:46-04:00",
+ "generated_at": "2026-12-05T02:49:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-05 02:42:21"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-05 02:49:31"
  },
  "previous": [
+  {
+   "title": "Unstoppable Force",
+   "started": "2026-12-05 02:46:05"
+  },
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-05 02:42:21"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-05 02:37:03"
@@ -17,14 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-05 02:27:59"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-05 02:25:39"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-05 02:22:58"
   }
  ]
 }
