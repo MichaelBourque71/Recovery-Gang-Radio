@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T19:40:13-04:00",
+ "generated_at": "2026-12-05T19:44:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-05 19:40:10"
+  "title": "Doughnut Doug",
+  "started": "2026-12-05 19:44:18"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-05 19:40:10"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-05 19:36:33"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-05 19:22:59"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-05 19:19:38"
   }
  ]
 }
