@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T10:37:27-04:00",
+ "generated_at": "2026-12-05T10:43:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-05 10:37:27"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-05 10:43:28"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-05 10:37:27"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-05 10:32:34"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-05 10:18:47"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-05 10:14:44"
   }
  ]
 }
