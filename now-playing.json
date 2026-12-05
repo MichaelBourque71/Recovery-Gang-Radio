@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T14:00:32-04:00",
+ "generated_at": "2026-12-05T14:04:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feeling Froggy",
-  "started": "2026-12-05 14:00:29"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-05 14:04:05"
  },
  "previous": [
+  {
+   "title": "Feeling Froggy",
+   "started": "2026-12-05 14:00:29"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-05 13:57:09"
@@ -21,10 +25,6 @@
   {
    "title": "Day And Night",
    "started": "2026-12-05 13:42:04"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-05 13:40:10"
   }
  ]
 }
