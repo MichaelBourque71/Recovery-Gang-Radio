@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T13:33:01-04:00",
+ "generated_at": "2026-12-05T13:37:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-05 13:33:00"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-12-05 13:37:27"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-05 13:33:00"
+  },
   {
    "title": "SKY ON FIRE",
    "started": "2026-12-05 13:28:12"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-05 13:14:03"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-05 13:09:07"
   }
  ]
 }
