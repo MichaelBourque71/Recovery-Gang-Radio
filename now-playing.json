@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T16:59:19-04:00",
+ "generated_at": "2026-12-05T17:03:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-05 16:59:17"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-05 17:03:46"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-05 16:59:17"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-05 16:54:59"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-05 16:44:34"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-05 16:41:05"
   }
  ]
 }
