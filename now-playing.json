@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T17:24:46-04:00",
+ "generated_at": "2026-12-05T17:27:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Orange Rage (TDS)",
-  "started": "2026-12-05 17:24:43"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-05 17:27:31"
  },
  "previous": [
+  {
+   "title": "Orange Rage (TDS)",
+   "started": "2026-12-05 17:24:43"
+  },
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-05 17:20:18"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-05 17:07:20"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-05 17:03:46"
   }
  ]
 }
