@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T01:09:07-04:00",
+ "generated_at": "2026-12-05T01:12:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-05 01:09:02"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-05 01:12:24"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-05 01:09:02"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-05 01:05:40"
@@ -21,10 +25,6 @@
   {
    "title": "Feel Alright",
    "started": "2026-12-05 00:51:17"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-05 00:46:45"
   }
  ]
 }
