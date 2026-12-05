@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T00:32:59-04:00",
+ "generated_at": "2026-12-05T00:36:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-05 00:32:55"
+  "title": "The Left Lies",
+  "started": "2026-12-05 00:36:41"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-05 00:32:55"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-05 00:28:05"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-05 00:13:48"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-05 00:09:37"
   }
  ]
 }
