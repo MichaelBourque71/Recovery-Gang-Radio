@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T12:39:53-04:00",
+ "generated_at": "2026-12-05T12:43:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-05 12:39:51"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-05 12:43:50"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-05 12:39:51"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-05 12:36:12"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-05 12:20:23"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-05 12:16:11"
   }
  ]
 }
