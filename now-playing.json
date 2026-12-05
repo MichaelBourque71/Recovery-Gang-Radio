@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T16:41:09-04:00",
+ "generated_at": "2026-12-05T16:44:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-05 16:41:05"
+  "title": "My Duty Is To My Heart",
+  "started": "2026-12-05 16:44:34"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-05 16:41:05"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-05 16:37:30"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-05 16:26:59"
-  },
-  {
-   "title": "If You Have To Hide Your Identity",
-   "started": "2026-12-05 16:23:06"
   }
  ]
 }
