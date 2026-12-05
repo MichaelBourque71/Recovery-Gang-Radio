@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T06:43:18-04:00",
+ "generated_at": "2026-12-05T06:46:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-12-05 06:43:16"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-05 06:46:51"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-12-05 06:43:16"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-05 06:38:20"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-05 06:27:12"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-05 06:23:38"
   }
  ]
 }
