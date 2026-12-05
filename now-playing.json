@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T17:07:25-04:00",
+ "generated_at": "2026-12-05T17:12:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-05 17:07:20"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-05 17:12:53"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-05 17:07:20"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-05 17:03:46"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-05 16:51:17"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-05 16:48:23"
   }
  ]
 }
