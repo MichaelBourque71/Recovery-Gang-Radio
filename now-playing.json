@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T18:22:39-04:00",
+ "generated_at": "2026-12-05T18:27:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-05 18:22:34"
+  "title": "Out There",
+  "started": "2026-12-05 18:26:59"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-05 18:22:34"
+  },
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-05 18:17:36"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-05 18:05:23"
-  },
-  {
-   "title": "Intolerant Tolerance",
-   "started": "2026-12-05 18:01:39"
   }
  ]
 }
