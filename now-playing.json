@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T02:53:41-04:00",
+ "generated_at": "2026-12-05T02:58:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-05 02:53:39"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-05 02:58:56"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-05 02:53:39"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-05 02:49:31"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-05 02:37:03"
-  },
-  {
-   "title": "I Don’t Care Who You Love",
-   "started": "2026-12-05 02:32:33"
   }
  ]
 }
