@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T08:07:20-04:00",
+ "generated_at": "2026-12-05T08:11:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-05 08:07:18"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-05 08:11:41"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-05 08:07:18"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-05 08:04:24"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-05 07:52:11"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-12-05 07:46:28"
   }
  ]
 }
