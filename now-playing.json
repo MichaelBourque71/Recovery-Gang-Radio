@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T08:32:53-04:00",
+ "generated_at": "2026-12-05T08:38:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-05 08:32:51"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-05 08:38:18"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-05 08:32:51"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-05 08:28:47"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-05 08:16:41"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-05 08:11:41"
   }
  ]
 }
