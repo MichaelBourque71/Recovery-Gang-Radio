@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T05:47:59-04:00",
+ "generated_at": "2026-12-05T05:51:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-05 05:47:57"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-05 05:51:58"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-05 05:47:57"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-05 05:44:00"
@@ -21,10 +25,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-05 05:33:26"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-05 05:28:53"
   }
  ]
 }
