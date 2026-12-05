@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T15:25:59-04:00",
+ "generated_at": "2026-12-05T15:30:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-05 15:25:57"
+  "title": "FUCK CARNEY!!",
+  "started": "2026-12-05 15:30:19"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-05 15:25:57"
+  },
   {
    "title": "Nature Is Talking",
    "started": "2026-12-05 15:19:28"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-05 15:08:56"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-05 15:03:00"
   }
  ]
 }
