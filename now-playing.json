@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T22:54:13-04:00",
+ "generated_at": "2026-12-04T22:57:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-04 22:54:11"
+  "title": "Take Your Laws",
+  "started": "2026-12-04 22:57:52"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-04 22:54:11"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-04 22:49:12"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-04 22:37:19"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-04 22:33:53"
   }
  ]
 }
