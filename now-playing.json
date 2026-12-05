@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T10:55:00-04:00",
+ "generated_at": "2026-12-05T10:58:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-05 10:54:59"
+  "title": "Mean Francine",
+  "started": "2026-12-05 10:58:40"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-05 10:54:59"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-05 10:51:32"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-05 10:37:27"
-  },
-  {
-   "title": "It Was Time",
-   "started": "2026-12-05 10:32:34"
   }
  ]
 }
