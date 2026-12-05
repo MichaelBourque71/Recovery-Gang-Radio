@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T18:52:30-04:00",
+ "generated_at": "2026-12-05T18:56:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Taste Your Honey",
-  "started": "2026-12-05 18:52:27"
+  "title": "There Was A Time",
+  "started": "2026-12-05 18:56:53"
  },
  "previous": [
+  {
+   "title": "Taste Your Honey",
+   "started": "2026-12-05 18:52:27"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-05 18:49:23"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-05 18:37:29"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-05 18:32:30"
   }
  ]
 }
