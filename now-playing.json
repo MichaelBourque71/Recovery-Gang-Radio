@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T01:42:21-04:00",
+ "generated_at": "2026-12-05T01:47:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-05 01:42:21"
+  "title": "Your Feet on Steady Ground",
+  "started": "2026-12-05 01:47:47"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-05 01:42:21"
+  },
   {
    "title": "Take Our Country Back",
    "started": "2026-12-05 01:36:33"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-05 01:24:25"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-05 01:20:47"
   }
  ]
 }
