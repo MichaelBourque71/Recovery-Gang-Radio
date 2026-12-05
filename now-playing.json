@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T12:55:01-04:00",
+ "generated_at": "2026-12-05T12:58:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-05 12:54:57"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-05 12:58:03"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-05 12:54:57"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-05 12:51:29"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-05 12:39:51"
-  },
-  {
-   "title": "Lines In Stone",
-   "started": "2026-12-05 12:36:12"
   }
  ]
 }
