@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T04:02:01-04:00",
+ "generated_at": "2026-12-05T04:04:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-05 04:02:00"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-05 04:04:50"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-05 04:02:00"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-12-05 04:00:12"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-05 03:47:01"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-05 03:43:06"
   }
  ]
 }
