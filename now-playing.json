@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T06:57:20-04:00",
+ "generated_at": "2026-12-05T07:00:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-05 06:57:17"
+  "title": "There Was A Time",
+  "started": "2026-12-05 07:00:20"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-05 06:57:17"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-05 06:54:06"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-05 06:43:16"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-05 06:38:20"
   }
  ]
 }
