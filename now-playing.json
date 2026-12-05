@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T14:07:55-04:00",
+ "generated_at": "2026-12-05T14:11:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Won't Stop Being Me",
-  "started": "2026-12-05 14:07:50"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-05 14:11:30"
  },
  "previous": [
+  {
+   "title": "Won't Stop Being Me",
+   "started": "2026-12-05 14:07:50"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-05 14:04:05"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-05 13:52:25"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-05 13:46:57"
   }
  ]
 }
