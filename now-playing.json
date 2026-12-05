@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T06:30:12-04:00",
+ "generated_at": "2026-12-05T06:34:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-05 06:30:10"
+  "title": "Greatest Hits",
+  "started": "2026-12-05 06:34:04"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-05 06:30:10"
+  },
   {
    "title": "Monopoly Mark",
    "started": "2026-12-05 06:27:12"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-05 06:15:52"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-05 06:11:37"
   }
  ]
 }
