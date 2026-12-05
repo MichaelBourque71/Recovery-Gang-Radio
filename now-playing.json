@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T07:46:31-04:00",
+ "generated_at": "2026-12-05T07:52:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Have Something to Say",
-  "started": "2026-12-05 07:46:28"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-05 07:52:11"
  },
  "previous": [
+  {
+   "title": "I Have Something to Say",
+   "started": "2026-12-05 07:46:28"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-05 07:43:47"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-05 07:31:08"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-05 07:26:54"
   }
  ]
 }
