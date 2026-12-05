@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T20:42:08-04:00",
+ "generated_at": "2026-12-04T20:47:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-04 20:42:06"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-04 20:47:09"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-04 20:42:06"
+  },
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-04 20:37:44"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-04 20:24:40"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-04 20:21:23"
   }
  ]
 }
