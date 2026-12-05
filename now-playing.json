@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T00:39:06-04:00",
+ "generated_at": "2026-12-05T00:42:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Disobey Authority",
-  "started": "2026-12-05 00:39:03"
+  "title": "Man With the Backbone",
+  "started": "2026-12-05 00:42:02"
  },
  "previous": [
+  {
+   "title": "Disobey Authority",
+   "started": "2026-12-05 00:39:03"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-05 00:36:41"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-05 00:22:54"
-  },
-  {
-   "title": "It Was Time",
-   "started": "2026-12-05 00:18:37"
   }
  ]
 }
