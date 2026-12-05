@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T12:51:31-04:00",
+ "generated_at": "2026-12-05T12:55:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-12-05 12:51:29"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-05 12:54:57"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-12-05 12:51:29"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-05 12:48:14"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-05 12:36:12"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-05 12:31:46"
   }
  ]
 }
