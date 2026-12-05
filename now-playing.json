@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T22:42:00-04:00",
+ "generated_at": "2026-12-04T22:45:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Not Enough Hours",
-  "started": "2026-12-04 22:41:59"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-04 22:45:18"
  },
  "previous": [
+  {
+   "title": "Not Enough Hours",
+   "started": "2026-12-04 22:41:59"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-04 22:37:19"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-04 22:23:32"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-12-04 22:18:00"
   }
  ]
 }
