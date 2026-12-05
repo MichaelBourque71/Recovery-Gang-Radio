@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T05:12:01-04:00",
+ "generated_at": "2026-12-05T05:15:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-05 05:11:58"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-05 05:15:37"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-05 05:11:58"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-05 05:07:54"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-05 04:57:49"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-05 04:54:15"
   }
  ]
 }
