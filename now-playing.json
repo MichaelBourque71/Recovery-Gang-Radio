@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T10:05:29-04:00",
+ "generated_at": "2026-12-05T10:10:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-05 10:05:26"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-05 10:10:37"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-05 10:05:26"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-05 10:02:13"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-05 09:51:21"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-05 09:47:43"
   }
  ]
 }
