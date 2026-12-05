@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T19:08:18-04:00",
+ "generated_at": "2026-12-05T19:11:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-05 19:08:13"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-05 19:11:05"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-05 19:08:13"
+  },
   {
    "title": "Greatest Hits",
    "started": "2026-12-05 19:04:21"
@@ -21,10 +25,6 @@
   {
    "title": "Taste Your Honey",
    "started": "2026-12-05 18:52:27"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-05 18:49:23"
   }
  ]
 }
