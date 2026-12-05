@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T06:34:07-04:00",
+ "generated_at": "2026-12-05T06:38:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greatest Hits",
-  "started": "2026-12-05 06:34:04"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-05 06:38:20"
  },
  "previous": [
+  {
+   "title": "Greatest Hits",
+   "started": "2026-12-05 06:34:04"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-05 06:30:10"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-05 06:20:03"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-05 06:15:52"
   }
  ]
 }
