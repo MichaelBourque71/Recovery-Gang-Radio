@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T11:08:04-04:00",
+ "generated_at": "2026-12-05T11:10:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-05 11:08:00"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-05 11:10:28"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-05 11:08:00"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-05 11:03:20"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-05 10:51:32"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-05 10:47:18"
   }
  ]
 }
