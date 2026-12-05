@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T20:11:07-04:00",
+ "generated_at": "2026-12-04T20:13:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-04 20:11:06"
+  "title": "Mushroom Parade",
+  "started": "2026-12-04 20:13:53"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-04 20:11:06"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-04 20:06:38"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-04 19:55:03"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-04 19:49:36"
   }
  ]
 }
