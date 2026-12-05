@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T05:57:43-04:00",
+ "generated_at": "2026-12-05T06:03:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-05 05:57:39"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-05 06:03:31"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-05 05:57:39"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-05 05:51:58"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-05 05:40:40"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-05 05:36:36"
   }
  ]
 }
