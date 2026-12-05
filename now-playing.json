@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T05:01:02-04:00",
+ "generated_at": "2026-12-05T05:04:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-05 05:01:01"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-05 05:04:00"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-05 05:01:01"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-05 04:57:49"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-05 04:42:55"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-05 04:40:32"
   }
  ]
 }
