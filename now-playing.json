@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T21:16:51-04:00",
+ "generated_at": "2026-12-04T21:19:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-  "started": "2026-12-04 21:16:47"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-04 21:19:31"
  },
  "previous": [
+  {
+   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
+   "started": "2026-12-04 21:16:47"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-04 21:12:58"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-04 20:59:55"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-04 20:55:52"
   }
  ]
 }
