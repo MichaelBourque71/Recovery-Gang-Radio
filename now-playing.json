@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T07:18:30-04:00",
+ "generated_at": "2026-12-05T07:22:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-05 07:18:26"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-05 07:22:43"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-05 07:18:26"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-05 07:14:27"
@@ -21,10 +25,6 @@
   {
    "title": "There Was A Time",
    "started": "2026-12-05 07:00:20"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-05 06:57:17"
   }
  ]
 }
