@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T11:14:50-04:00",
+ "generated_at": "2026-12-05T11:20:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-05 11:14:46"
+  "title": "I'm Ready For This",
+  "started": "2026-12-05 11:20:00"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-05 11:14:46"
+  },
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-05 11:10:28"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-05 10:58:40"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-05 10:54:59"
   }
  ]
 }
