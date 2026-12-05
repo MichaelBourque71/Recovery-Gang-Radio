@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T04:17:22-04:00",
+ "generated_at": "2026-12-05T04:21:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-12-05 04:17:17"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-05 04:21:33"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-12-05 04:17:17"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-05 04:14:29"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-05 04:02:00"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-05 04:00:12"
   }
  ]
 }
