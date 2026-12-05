@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T20:47:10-04:00",
+ "generated_at": "2026-12-04T20:51:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-12-04 20:47:09"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-04 20:51:32"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-12-04 20:47:09"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-04 20:42:06"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-04 20:30:15"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-04 20:24:40"
   }
  ]
 }
