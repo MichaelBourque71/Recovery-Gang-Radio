@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T00:06:00-04:00",
+ "generated_at": "2026-12-05T00:09:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-05 00:05:57"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-05 00:09:37"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-05 00:05:57"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-05 00:01:49"
@@ -21,10 +25,6 @@
   {
    "title": "There Was A Time",
    "started": "2026-12-04 23:50:26"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-04 23:44:15"
   }
  ]
 }
