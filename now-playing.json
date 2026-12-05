@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T11:33:36-04:00",
+ "generated_at": "2026-12-05T11:37:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-05 11:33:35"
+  "title": "There's Still Hope",
+  "started": "2026-12-05 11:37:11"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-05 11:33:35"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-05 11:28:14"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-05 11:14:46"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-05 11:10:28"
   }
  ]
 }
