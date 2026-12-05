@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T14:22:20-04:00",
+ "generated_at": "2026-12-05T14:28:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-05 14:22:18"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-12-05 14:28:03"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-05 14:22:18"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-05 14:19:21"
@@ -21,10 +25,6 @@
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-05 14:07:50"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-05 14:04:05"
   }
  ]
 }
