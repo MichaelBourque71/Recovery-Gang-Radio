@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T23:41:16-04:00",
+ "generated_at": "2026-12-04T23:44:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-04 23:41:11"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-04 23:44:15"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-04 23:41:11"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-04 23:37:16"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-04 23:26:54"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-04 23:21:42"
   }
  ]
 }
