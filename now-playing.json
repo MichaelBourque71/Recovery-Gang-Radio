@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T16:55:02-04:00",
+ "generated_at": "2026-12-05T16:59:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-05 16:54:59"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-05 16:59:17"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-05 16:54:59"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-05 16:51:17"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-05 16:41:05"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-05 16:37:30"
   }
  ]
 }
