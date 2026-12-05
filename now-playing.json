@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T15:30:20-04:00",
+ "generated_at": "2026-12-05T15:34:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-05 15:30:19"
+  "title": "Keyboard Courage",
+  "started": "2026-12-05 15:34:46"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-05 15:30:19"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-05 15:25:57"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-05 15:14:00"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-05 15:08:56"
   }
  ]
 }
