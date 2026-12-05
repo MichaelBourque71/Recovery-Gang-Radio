@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T09:44:16-04:00",
+ "generated_at": "2026-12-05T09:47:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-05 09:44:11"
+  "title": "Sometimes It Takes A Breakdown",
+  "started": "2026-12-05 09:47:43"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-05 09:44:11"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-12-05 09:40:40"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-05 09:27:30"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-05 09:22:30"
   }
  ]
 }
