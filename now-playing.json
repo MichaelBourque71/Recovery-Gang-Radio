@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T21:19:36-04:00",
+ "generated_at": "2026-12-04T21:24:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-04 21:19:31"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-04 21:24:00"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-04 21:19:31"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-04 21:16:47"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-04 21:03:16"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-04 20:59:55"
   }
  ]
 }
