@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T10:18:50-04:00",
+ "generated_at": "2026-12-05T10:23:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Delaware Sniff (Part 2)",
-  "started": "2026-12-05 10:18:47"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-05 10:23:36"
  },
  "previous": [
+  {
+   "title": "The Delaware Sniff (Part 2)",
+   "started": "2026-12-05 10:18:47"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-05 10:14:44"
@@ -21,10 +25,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-05 10:02:13"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-05 09:58:48"
   }
  ]
 }
