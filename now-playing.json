@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T21:33:04-04:00",
+ "generated_at": "2026-12-04T21:36:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-04 21:33:03"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-04 21:36:08"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-04 21:33:03"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-04 21:29:36"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-04 21:16:47"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-04 21:12:58"
   }
  ]
 }
