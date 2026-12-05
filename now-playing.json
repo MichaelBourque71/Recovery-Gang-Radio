@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T12:48:17-04:00",
+ "generated_at": "2026-12-05T12:51:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-05 12:48:14"
+  "title": "Slow Down, Rider",
+  "started": "2026-12-05 12:51:29"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-05 12:48:14"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-05 12:43:50"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-05 12:31:46"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-05 12:26:13"
   }
  ]
 }
