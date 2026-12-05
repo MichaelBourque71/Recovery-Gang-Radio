@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T10:43:31-04:00",
+ "generated_at": "2026-12-05T10:47:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-05 10:43:28"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-05 10:47:18"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-05 10:43:28"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-05 10:37:27"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-05 10:23:36"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-05 10:18:47"
   }
  ]
 }
