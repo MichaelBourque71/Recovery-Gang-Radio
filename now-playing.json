@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T07:59:27-04:00",
+ "generated_at": "2026-12-05T08:04:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Ain't No Saint (But I Love Jesus)",
-  "started": "2026-12-05 07:59:26"
+  "title": "Stand for Freedom",
+  "started": "2026-12-05 08:04:24"
  },
  "previous": [
+  {
+   "title": "I Ain't No Saint (But I Love Jesus)",
+   "started": "2026-12-05 07:59:26"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-05 07:57:25"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-05 07:43:47"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-05 07:40:42"
   }
  ]
 }
