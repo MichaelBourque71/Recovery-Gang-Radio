@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T20:21:26-04:00",
+ "generated_at": "2026-12-04T20:24:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-04 20:21:23"
+  "title": "Hard Way",
+  "started": "2026-12-04 20:24:40"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-04 20:21:23"
+  },
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-04 20:16:42"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-04 20:06:38"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-04 20:04:44"
   }
  ]
 }
