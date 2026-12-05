@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T22:23:37-04:00",
+ "generated_at": "2026-12-04T22:27:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-04 22:23:32"
+  "title": "Mystical Journey",
+  "started": "2026-12-04 22:27:42"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-04 22:23:32"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-04 22:18:00"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-04 22:08:21"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-12-04 22:04:36"
   }
  ]
 }
