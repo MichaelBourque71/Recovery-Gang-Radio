@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T06:11:37-04:00",
+ "generated_at": "2026-12-05T06:15:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-05 06:11:37"
+  "title": "Written By The Victors",
+  "started": "2026-12-05 06:15:52"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-05 06:11:37"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-05 06:07:51"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-05 05:51:58"
-  },
-  {
-   "title": "Blurred Meridian Lines",
-   "started": "2026-12-05 05:47:57"
   }
  ]
 }
