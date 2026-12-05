@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T07:14:30-04:00",
+ "generated_at": "2026-12-05T07:18:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-05 07:14:27"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-05 07:18:26"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-05 07:14:27"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-05 07:10:22"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-05 06:57:17"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-05 06:54:06"
   }
  ]
 }
