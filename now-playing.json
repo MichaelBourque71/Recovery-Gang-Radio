@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T08:25:07-04:00",
+ "generated_at": "2026-12-05T08:28:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-05 08:25:07"
+  "title": "Invisible String",
+  "started": "2026-12-05 08:28:47"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-05 08:25:07"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-05 08:20:44"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-05 08:07:18"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-05 08:04:24"
   }
  ]
 }
