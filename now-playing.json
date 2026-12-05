@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T18:37:30-04:00",
+ "generated_at": "2026-12-05T18:41:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-05 18:37:29"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-05 18:41:28"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-05 18:37:29"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-05 18:32:30"
@@ -21,10 +25,6 @@
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-05 18:17:36"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-05 18:14:47"
   }
  ]
 }
