@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T01:17:37-04:00",
+ "generated_at": "2026-12-05T01:20:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-05 01:17:33"
+  "title": "Dead Ideology ",
+  "started": "2026-12-05 01:20:47"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-05 01:17:33"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-05 01:12:24"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-05 01:00:33"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-05 00:56:40"
   }
  ]
 }
