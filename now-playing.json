@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T00:18:38-04:00",
+ "generated_at": "2026-12-05T00:22:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-05 00:18:37"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-05 00:22:54"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-05 00:18:37"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-05 00:13:48"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-05 00:01:49"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-04 23:59:12"
   }
  ]
 }
