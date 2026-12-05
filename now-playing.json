@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T14:04:07-04:00",
+ "generated_at": "2026-12-05T14:07:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-05 14:04:05"
+  "title": "Won't Stop Being Me",
+  "started": "2026-12-05 14:07:50"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-05 14:04:05"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-05 14:00:29"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-05 13:46:57"
-  },
-  {
-   "title": "Day And Night",
-   "started": "2026-12-05 13:42:04"
   }
  ]
 }
