@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T06:23:41-04:00",
+ "generated_at": "2026-12-05T06:27:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-05 06:23:38"
+  "title": "Monopoly Mark",
+  "started": "2026-12-05 06:27:12"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-05 06:23:38"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-05 06:20:03"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-05 06:07:51"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-05 06:03:31"
   }
  ]
 }
