@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T20:51:36-04:00",
+ "generated_at": "2026-12-04T20:55:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-04 20:51:32"
+  "title": "Burn It Slow",
+  "started": "2026-12-04 20:55:52"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-04 20:51:32"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-04 20:47:09"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-04 20:34:44"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-04 20:30:15"
   }
  ]
 }
