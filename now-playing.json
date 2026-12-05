@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T22:49:16-04:00",
+ "generated_at": "2026-12-04T22:54:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-04 22:49:12"
+  "title": "Clown In A Crown",
+  "started": "2026-12-04 22:54:11"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-04 22:49:12"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-04 22:45:18"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-04 22:33:53"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-04 22:27:42"
   }
  ]
 }
