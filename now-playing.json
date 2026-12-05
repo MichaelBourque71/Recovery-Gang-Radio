@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T06:20:06-04:00",
+ "generated_at": "2026-12-05T06:23:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-05 06:20:03"
+  "title": "Upgraded",
+  "started": "2026-12-05 06:23:38"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-05 06:20:03"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-05 06:15:52"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-05 06:03:31"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-05 05:57:39"
   }
  ]
 }
