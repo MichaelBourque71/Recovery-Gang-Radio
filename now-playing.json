@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T02:11:05-04:00",
+ "generated_at": "2026-12-05T02:14:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-05 02:11:03"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-05 02:14:40"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-05 02:11:03"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-05 02:07:49"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-05 01:53:10"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-05 01:47:47"
   }
  ]
 }
