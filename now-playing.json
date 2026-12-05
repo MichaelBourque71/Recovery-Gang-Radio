@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T23:00:49-04:00",
+ "generated_at": "2026-12-04T23:05:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-04 23:00:44"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-04 23:05:19"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-04 23:00:44"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-04 22:57:52"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-04 22:45:18"
-  },
-  {
-   "title": "Not Enough Hours",
-   "started": "2026-12-04 22:41:59"
   }
  ]
 }
