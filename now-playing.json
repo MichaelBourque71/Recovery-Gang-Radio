@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T11:20:03-04:00",
+ "generated_at": "2026-12-05T11:23:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-05 11:20:00"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-05 11:23:47"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-05 11:20:00"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-05 11:14:46"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-05 11:03:20"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-05 10:58:40"
   }
  ]
 }
