@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T19:11:06-04:00",
+ "generated_at": "2026-12-05T19:15:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-05 19:11:05"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-05 19:15:25"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-05 19:11:05"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-05 19:08:13"
@@ -21,10 +25,6 @@
   {
    "title": "There Was A Time",
    "started": "2026-12-05 18:56:53"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-05 18:52:27"
   }
  ]
 }
