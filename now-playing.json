@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T11:28:14-04:00",
+ "generated_at": "2026-12-05T11:33:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-05 11:28:14"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-12-05 11:33:35"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-05 11:28:14"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-05 11:23:47"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-05 11:10:28"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-12-05 11:08:00"
   }
  ]
 }
