@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T13:46:59-04:00",
+ "generated_at": "2026-12-05T13:52:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Your Feet on Steady Ground",
-  "started": "2026-12-05 13:46:57"
+  "title": "Allah Abracadabra",
+  "started": "2026-12-05 13:52:25"
  },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-05 13:46:57"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-05 13:42:04"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-05 13:33:00"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-05 13:28:12"
   }
  ]
 }
