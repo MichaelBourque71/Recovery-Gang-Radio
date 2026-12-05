@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T19:23:01-04:00",
+ "generated_at": "2026-12-05T19:26:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-05 19:22:59"
+  "title": "Delaware Sniff",
+  "started": "2026-12-05 19:26:34"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-05 19:22:59"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-05 19:19:38"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-05 19:08:13"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-05 19:04:21"
   }
  ]
 }
