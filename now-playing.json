@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T15:42:43-04:00",
+ "generated_at": "2026-12-05T15:48:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-05 15:42:40"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-05 15:48:45"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-05 15:42:40"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-05 15:39:21"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-05 15:25:57"
-  },
-  {
-   "title": "Nature Is Talking",
-   "started": "2026-12-05 15:19:28"
   }
  ]
 }
