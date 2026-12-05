@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T05:07:58-04:00",
+ "generated_at": "2026-12-05T05:12:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-05 05:07:54"
+  "title": "Southbound 737",
+  "started": "2026-12-05 05:11:58"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-05 05:07:54"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-05 05:04:00"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-05 04:54:15"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-05 04:49:37"
   }
  ]
 }
