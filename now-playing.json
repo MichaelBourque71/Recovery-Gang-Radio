@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T14:47:01-04:00",
+ "generated_at": "2026-12-05T14:51:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-05 14:46:59"
+  "title": "Disobey Authority",
+  "started": "2026-12-05 14:51:30"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-05 14:46:59"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-05 14:44:10"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-05 14:31:26"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-05 14:28:03"
   }
  ]
 }
