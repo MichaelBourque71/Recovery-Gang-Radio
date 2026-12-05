@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T06:15:56-04:00",
+ "generated_at": "2026-12-05T06:20:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-05 06:15:52"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-05 06:20:03"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-05 06:15:52"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-05 06:11:37"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-05 05:57:39"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-05 05:51:58"
   }
  ]
 }
