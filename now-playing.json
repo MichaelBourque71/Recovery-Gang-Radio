@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T21:49:04-04:00",
+ "generated_at": "2026-12-04T21:54:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-04 21:49:01"
+  "title": "Glazed Meat (alternate)",
+  "started": "2026-12-04 21:54:13"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-04 21:49:01"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-04 21:45:16"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-04 21:33:03"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-04 21:29:36"
   }
  ]
 }
