@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T10:58:45-04:00",
+ "generated_at": "2026-12-05T11:03:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-05 10:58:40"
+  "title": "Outlaws And Oddballs",
+  "started": "2026-12-05 11:03:20"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-05 10:58:40"
+  },
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-05 10:54:59"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-05 10:43:28"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-05 10:37:27"
   }
  ]
 }
