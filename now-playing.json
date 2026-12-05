@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T19:46:07-04:00",
+ "generated_at": "2026-12-05T19:50:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-12-05 19:46:06"
+  "title": "GUMMERS",
+  "started": "2026-12-05 19:50:56"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-12-05 19:46:06"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-12-05 19:44:18"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-05 19:30:41"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-05 19:26:34"
   }
  ]
 }
