@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T07:10:26-04:00",
+ "generated_at": "2026-12-05T07:14:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-05 07:10:22"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-05 07:14:27"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-05 07:10:22"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-05 07:04:57"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-05 06:54:06"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-05 06:51:02"
   }
  ]
 }
