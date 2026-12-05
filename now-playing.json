@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T10:10:41-04:00",
+ "generated_at": "2026-12-05T10:14:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-05 10:10:37"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-05 10:14:44"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-05 10:10:37"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-05 10:05:26"
@@ -21,10 +25,6 @@
   {
    "title": "Unstoppable Force",
    "started": "2026-12-05 09:54:58"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-05 09:51:21"
   }
  ]
 }
