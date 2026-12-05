@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T10:32:38-04:00",
+ "generated_at": "2026-12-05T10:37:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-05 10:32:34"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-05 10:37:27"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-05 10:32:34"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-05 10:27:25"
@@ -21,10 +25,6 @@
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-05 10:14:44"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-05 10:10:37"
   }
  ]
 }
