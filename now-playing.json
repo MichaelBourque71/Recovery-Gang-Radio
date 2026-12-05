@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T14:54:31-04:00",
+ "generated_at": "2026-12-05T14:58:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-05 14:54:29"
+  "title": "Her Beaver Is Full of Ticks (Funk Version)",
+  "started": "2026-12-05 14:58:23"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-05 14:54:29"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-05 14:51:30"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-05 14:40:45"
-  },
-  {
-   "title": "The Storm Rolls In",
-   "started": "2026-12-05 14:35:22"
   }
  ]
 }
