@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T01:47:49-04:00",
+ "generated_at": "2026-12-05T01:53:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Your Feet on Steady Ground",
-  "started": "2026-12-05 01:47:47"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-12-05 01:53:10"
  },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-05 01:47:47"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-05 01:42:21"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-05 01:27:52"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-05 01:24:25"
   }
  ]
 }
