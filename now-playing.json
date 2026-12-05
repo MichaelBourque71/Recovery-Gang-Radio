@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T04:04:55-04:00",
+ "generated_at": "2026-12-05T04:10:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-05 04:04:50"
+  "title": "Stranger Danger",
+  "started": "2026-12-05 04:10:21"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-05 04:04:50"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-05 04:02:00"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-05 03:52:34"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-05 03:47:01"
   }
  ]
 }
