@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T14:40:50-04:00",
+ "generated_at": "2026-12-05T14:44:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right",
-  "started": "2026-12-05 14:40:45"
+  "title": "Follow The Trail",
+  "started": "2026-12-05 14:44:10"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right",
+   "started": "2026-12-05 14:40:45"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-05 14:35:22"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-05 14:22:18"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-05 14:19:21"
   }
  ]
 }
