@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-04T21:36:12-04:00",
+ "generated_at": "2026-12-04T21:40:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-04 21:36:08"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-04 21:40:02"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-04 21:36:08"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-04 21:33:03"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-04 21:19:31"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-12-04 21:16:47"
   }
  ]
 }
