@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T03:22:16-04:00",
+ "generated_at": "2026-12-05T03:27:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-05 03:22:12"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-05 03:26:59"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-05 03:22:12"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-05 03:18:13"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-05 03:06:14"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-05 03:02:46"
   }
  ]
 }
