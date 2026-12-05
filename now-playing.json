@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T00:36:44-04:00",
+ "generated_at": "2026-12-05T00:39:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-05 00:36:41"
+  "title": "Disobey Authority",
+  "started": "2026-12-05 00:39:03"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-05 00:36:41"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-05 00:32:55"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-05 00:18:37"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-05 00:13:48"
   }
  ]
 }
