@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T12:11:50-04:00",
+ "generated_at": "2026-12-05T12:16:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-05 12:11:49"
+  "title": "LGBTQ",
+  "started": "2026-12-05 12:16:11"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-05 12:11:49"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-05 12:08:19"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-05 11:55:41"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-05 11:53:40"
   }
  ]
 }
