@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-05T02:32:36-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-05 02:32:33"
- },
+ "generated_at": "2026-12-05T02:37:03-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-05 02:32:33"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-05 02:27:59"
@@ -21,10 +22,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-05 02:19:38"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-05 02:14:40"
   }
  ]
 }
