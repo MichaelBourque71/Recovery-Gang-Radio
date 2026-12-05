@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T19:54:43-04:00",
+ "generated_at": "2026-12-05T19:58:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-05 19:54:41"
+  "title": "Greedy Bitch",
+  "started": "2026-12-05 19:58:18"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-05 19:54:41"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-05 19:50:56"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-05 19:40:10"
-  },
-  {
-   "title": "Feeling Froggy",
-   "started": "2026-12-05 19:36:33"
   }
  ]
 }
