@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T14:44:13-04:00",
+ "generated_at": "2026-12-05T14:47:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-05 14:44:10"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-05 14:46:59"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-05 14:44:10"
+  },
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-05 14:40:45"
@@ -21,10 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-05 14:28:03"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-05 14:22:18"
   }
  ]
 }
