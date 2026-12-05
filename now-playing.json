@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T02:14:43-04:00",
+ "generated_at": "2026-12-05T02:19:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-05 02:14:40"
+  "title": "Freedom Wave",
+  "started": "2026-12-05 02:19:38"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-05 02:14:40"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-05 02:11:03"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-05 01:57:50"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-05 01:53:10"
   }
  ]
 }
