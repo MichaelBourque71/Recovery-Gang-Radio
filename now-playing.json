@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T06:07:52-04:00",
+ "generated_at": "2026-12-05T06:11:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-05 06:07:51"
+  "title": "Mean Francine",
+  "started": "2026-12-05 06:11:37"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-05 06:07:51"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-05 06:03:31"
@@ -21,10 +25,6 @@
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-05 05:47:57"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-05 05:44:00"
   }
  ]
 }
