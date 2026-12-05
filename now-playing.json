@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T06:27:13-04:00",
+ "generated_at": "2026-12-05T06:30:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-05 06:27:12"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-05 06:30:10"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-05 06:27:12"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-05 06:23:38"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-05 06:11:37"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-05 06:07:51"
   }
  ]
 }
