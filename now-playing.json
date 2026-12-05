@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T14:28:06-04:00",
+ "generated_at": "2026-12-05T14:31:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-05 14:28:03"
+  "title": "Muscle Cars & Motorcycles",
+  "started": "2026-12-05 14:31:26"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-05 14:28:03"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-05 14:22:18"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-05 14:11:30"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-05 14:07:50"
   }
  ]
 }
