@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T12:31:49-04:00",
+ "generated_at": "2026-12-05T12:36:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-05 12:31:46"
+  "title": "Lines In Stone",
+  "started": "2026-12-05 12:36:12"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-05 12:31:46"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-05 12:26:13"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-05 12:11:49"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-05 12:08:19"
   }
  ]
 }
