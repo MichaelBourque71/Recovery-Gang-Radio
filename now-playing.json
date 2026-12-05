@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T17:12:58-04:00",
+ "generated_at": "2026-12-05T17:16:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-05 17:12:53"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-05 17:16:28"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-05 17:12:53"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-05 17:07:20"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-05 16:54:59"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-05 16:51:17"
   }
  ]
 }
