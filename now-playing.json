@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T19:01:21-04:00",
+ "generated_at": "2026-12-05T19:04:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mailer Demon",
-  "started": "2026-12-05 19:01:16"
+  "title": "Greatest Hits",
+  "started": "2026-12-05 19:04:21"
  },
  "previous": [
+  {
+   "title": "Mailer Demon",
+   "started": "2026-12-05 19:01:16"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-05 18:56:53"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-05 18:47:04"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-05 18:41:28"
   }
  ]
 }
