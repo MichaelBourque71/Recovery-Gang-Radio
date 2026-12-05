@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T00:56:44-04:00",
+ "generated_at": "2026-12-05T01:00:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-05 00:56:40"
+  "title": "Fuck Winter",
+  "started": "2026-12-05 01:00:33"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-05 00:56:40"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-05 00:51:17"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-05 00:39:03"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-05 00:36:41"
   }
  ]
 }
