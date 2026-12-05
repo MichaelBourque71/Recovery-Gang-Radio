@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T13:14:04-04:00",
+ "generated_at": "2026-12-05T13:19:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-05 13:14:03"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-05 13:19:11"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-05 13:14:03"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-05 13:09:07"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-05 12:58:03"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-05 12:54:57"
   }
  ]
 }
