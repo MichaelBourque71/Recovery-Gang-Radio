@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T04:23:53-04:00",
+ "generated_at": "2026-12-06T04:28:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-06 04:23:53"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-06 04:28:35"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-06 04:23:53"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-06 04:19:37"
@@ -21,10 +25,6 @@
   {
    "title": "Southbound 737",
    "started": "2026-12-06 04:07:05"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-06 04:04:22"
   }
  ]
 }
