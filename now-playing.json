@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T12:29:57-04:00",
+ "generated_at": "2026-12-06T12:33:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-06 12:29:55"
+  "title": "Take Your Laws",
+  "started": "2026-12-06 12:33:55"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-06 12:29:55"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-06 12:24:38"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-06 12:13:45"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-06 12:10:18"
   }
  ]
 }
