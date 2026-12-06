@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T06:39:38-04:00",
+ "generated_at": "2026-12-06T06:42:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-06 06:39:37"
+  "title": "Keyboard Courage",
+  "started": "2026-12-06 06:42:29"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-06 06:39:37"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-06 06:35:31"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-06 06:23:42"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-06 06:19:58"
   }
  ]
 }
