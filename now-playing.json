@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T05:09:18-04:00",
+ "generated_at": "2026-12-06T05:12:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Youth In Asia",
-  "started": "2026-12-06 05:09:13"
+  "title": "There Was A Time",
+  "started": "2026-12-06 05:12:27"
  },
  "previous": [
+  {
+   "title": "Youth In Asia",
+   "started": "2026-12-06 05:09:13"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-06 05:03:37"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-06 04:49:58"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-06 04:45:16"
   }
  ]
 }
