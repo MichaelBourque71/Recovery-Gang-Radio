@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T19:00:40-04:00",
+ "generated_at": "2026-12-06T19:04:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-06 19:00:39"
+  "title": "Take Your Laws",
+  "started": "2026-12-06 19:04:18"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-06 19:00:39"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-12-06 18:56:40"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-06 18:45:20"
-  },
-  {
-   "title": "If You Have To Hide Your Identity",
-   "started": "2026-12-06 18:42:10"
   }
  ]
 }
