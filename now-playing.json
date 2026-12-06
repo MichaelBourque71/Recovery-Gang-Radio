@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T12:21:00-04:00",
+ "generated_at": "2026-12-06T12:24:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-06 12:20:58"
+  "title": "Hard Way",
+  "started": "2026-12-06 12:24:38"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-06 12:20:58"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-06 12:17:02"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-06 12:05:09"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-06 12:02:37"
   }
  ]
 }
