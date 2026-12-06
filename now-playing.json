@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T20:39:53-04:00",
+ "generated_at": "2026-12-05T20:43:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-05 20:39:53"
+  "title": "Mean Francine",
+  "started": "2026-12-05 20:43:34"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-05 20:39:53"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-05 20:35:53"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-05 20:22:24"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-05 20:18:23"
   }
  ]
 }
