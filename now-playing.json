@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T08:14:37-04:00",
+ "generated_at": "2026-12-06T08:19:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-06 08:14:37"
+  "title": "Running With Scissors",
+  "started": "2026-12-06 08:19:49"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-06 08:14:37"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-06 08:11:33"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-06 07:59:41"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-06 07:54:53"
   }
  ]
 }
