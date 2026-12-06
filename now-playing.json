@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T07:41:33-04:00",
+ "generated_at": "2026-12-06T07:46:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-06 07:41:31"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-06 07:45:55"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-06 07:41:31"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-06 07:36:24"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-06 07:22:32"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-06 07:17:48"
   }
  ]
 }
