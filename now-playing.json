@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T05:27:29-04:00",
+ "generated_at": "2026-12-06T05:31:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-06 05:27:24"
+  "title": "Built To Love",
+  "started": "2026-12-06 05:31:47"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-06 05:27:24"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-06 05:22:36"
@@ -21,10 +25,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-06 05:09:13"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-06 05:03:37"
   }
  ]
 }
