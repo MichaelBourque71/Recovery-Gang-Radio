@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T13:22:04-04:00",
+ "generated_at": "2026-12-06T13:26:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can",
-  "started": "2026-12-06 13:22:00"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-06 13:26:55"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can",
+   "started": "2026-12-06 13:22:00"
+  },
   {
    "title": "You",
    "started": "2026-12-06 13:18:32"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-06 13:08:33"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-06 13:04:36"
   }
  ]
 }
