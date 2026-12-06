@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T09:02:38-04:00",
+ "generated_at": "2026-12-06T09:06:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-06 09:02:36"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-06 09:06:34"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-06 09:02:36"
+  },
   {
    "title": "What They Want…",
    "started": "2026-12-06 08:59:51"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-06 08:49:29"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-06 08:46:07"
   }
  ]
 }
