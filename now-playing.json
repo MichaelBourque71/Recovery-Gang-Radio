@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T09:22:16-04:00",
+ "generated_at": "2026-12-06T09:25:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-06 09:22:14"
+  "title": "My Harley Waits",
+  "started": "2026-12-06 09:25:17"
  },
  "previous": [
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-06 09:22:14"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-06 09:19:02"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-06 09:09:50"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-06 09:06:34"
   }
  ]
 }
