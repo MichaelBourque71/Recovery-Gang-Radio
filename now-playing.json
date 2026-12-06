@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T19:42:45-04:00",
+ "generated_at": "2026-12-06T19:47:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-06 19:42:42"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-06 19:47:06"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-06 19:42:42"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-06 19:38:44"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-06 19:25:48"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-06 19:21:44"
   }
  ]
 }
