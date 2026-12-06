@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T00:49:55-04:00",
+ "generated_at": "2026-12-06T00:52:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-06 00:49:50"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-06 00:52:13"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-06 00:49:50"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-06 00:45:13"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-06 00:32:18"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-06 00:28:11"
   }
  ]
 }
