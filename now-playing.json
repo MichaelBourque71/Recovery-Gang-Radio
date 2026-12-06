@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T03:22:45-04:00",
+ "generated_at": "2026-12-06T03:26:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-06 03:22:41"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-06 03:26:00"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-06 03:22:41"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-06 03:18:23"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-06 03:08:44"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-06 03:04:46"
   }
  ]
 }
