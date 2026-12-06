@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T20:35:54-04:00",
+ "generated_at": "2026-12-05T20:39:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-05 20:35:53"
+  "title": "Putz in a Suit",
+  "started": "2026-12-05 20:39:53"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-05 20:35:53"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-05 20:31:49"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-05 20:18:23"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-05 20:15:42"
   }
  ]
 }
