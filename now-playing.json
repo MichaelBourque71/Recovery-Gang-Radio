@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T16:20:22-04:00",
+ "generated_at": "2026-12-06T16:26:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-06 16:20:20"
+  "title": "I Have Something to Say",
+  "started": "2026-12-06 16:26:00"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-06 16:20:20"
+  },
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-06 16:14:17"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-06 16:01:36"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-06 15:57:38"
   }
  ]
 }
