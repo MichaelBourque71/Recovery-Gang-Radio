@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T21:51:12-04:00",
+ "generated_at": "2026-12-05T21:57:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-05 21:51:12"
+  "title": "History Collects",
+  "started": "2026-12-05 21:57:03"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-05 21:51:12"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-05 21:48:38"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-05 21:38:44"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-05 21:33:36"
   }
  ]
 }
