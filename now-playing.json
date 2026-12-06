@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T06:58:14-04:00",
+ "generated_at": "2026-12-06T07:02:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-06 06:58:11"
+  "title": "Your Feet on Steady Ground",
+  "started": "2026-12-06 07:02:14"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-06 06:58:11"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-06 06:56:11"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-12-06 06:42:29"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-06 06:39:37"
   }
  ]
 }
