@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T14:02:58-04:00",
+ "generated_at": "2026-12-06T14:06:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-06 14:02:55"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-06 14:06:46"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-06 14:02:55"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-06 13:57:42"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-06 13:46:33"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-06 13:42:37"
   }
  ]
 }
