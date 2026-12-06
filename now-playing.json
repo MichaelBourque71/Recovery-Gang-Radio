@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T16:01:41-04:00",
+ "generated_at": "2026-12-06T16:06:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-06 16:01:36"
+  "title": "Glazed Meat (alternate)",
+  "started": "2026-12-06 16:06:01"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-06 16:01:36"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-06 15:57:38"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-06 15:44:00"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-06 15:40:09"
   }
  ]
 }
