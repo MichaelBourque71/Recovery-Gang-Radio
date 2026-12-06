@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T04:32:30-04:00",
+ "generated_at": "2026-12-06T04:38:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-06 04:32:26"
+  "title": "Here’s a Stack",
+  "started": "2026-12-06 04:37:59"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-06 04:32:26"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-06 04:28:35"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-06 04:14:56"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-06 04:10:23"
   }
  ]
 }
