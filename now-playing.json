@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T04:41:03-04:00",
+ "generated_at": "2026-12-06T04:45:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-06 04:40:58"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-06 04:45:16"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-06 04:40:58"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-06 04:37:59"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-06 04:23:53"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-06 04:19:37"
   }
  ]
 }
