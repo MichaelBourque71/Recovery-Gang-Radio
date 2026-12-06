@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T06:16:50-04:00",
+ "generated_at": "2026-12-06T06:19:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-06 06:16:45"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-12-06 06:19:58"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-06 06:16:45"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-06 06:13:09"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-06 05:53:39"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-06 05:49:29"
   }
  ]
 }
