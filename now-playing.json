@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T23:12:01-04:00",
+ "generated_at": "2026-12-05T23:17:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-05 23:11:56"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-05 23:17:49"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-05 23:11:56"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-05 23:07:40"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-05 22:55:41"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-05 22:52:04"
   }
  ]
 }
