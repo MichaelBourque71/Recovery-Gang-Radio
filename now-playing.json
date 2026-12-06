@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T19:14:11-04:00",
+ "generated_at": "2026-12-06T19:18:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-06 19:14:07"
+  "title": "Mushroom Parade",
+  "started": "2026-12-06 19:18:55"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-06 19:14:07"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-06 19:10:31"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-06 19:00:39"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-12-06 18:56:40"
   }
  ]
 }
