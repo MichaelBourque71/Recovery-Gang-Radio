@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T01:36:31-04:00",
+ "generated_at": "2026-12-06T01:41:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-06 01:36:28"
+  "title": "Fuck Winter",
+  "started": "2026-12-06 01:41:41"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-06 01:36:28"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-06 01:32:39"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-06 01:20:04"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-06 01:16:15"
   }
  ]
 }
