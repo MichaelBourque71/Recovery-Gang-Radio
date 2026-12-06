@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T15:15:16-04:00",
+ "generated_at": "2026-12-06T15:18:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-06 15:15:16"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-06 15:18:46"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-06 15:15:16"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-06 15:12:05"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-06 15:00:16"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-06 14:55:46"
   }
  ]
 }
