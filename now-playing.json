@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T00:18:22-04:00",
+ "generated_at": "2026-12-06T00:21:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-06 00:18:21"
+  "title": "Unstoppable Force",
+  "started": "2026-12-06 00:21:13"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-06 00:18:21"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-06 00:14:44"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-06 00:01:02"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-05 23:56:54"
   }
  ]
 }
