@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T10:58:58-04:00",
+ "generated_at": "2026-12-06T11:03:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-06 10:58:54"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-12-06 11:03:19"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-06 10:58:54"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-06 10:54:31"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-06 10:43:50"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-06 10:40:59"
   }
  ]
 }
