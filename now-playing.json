@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T01:07:54-04:00",
+ "generated_at": "2026-12-06T01:13:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-06 01:07:53"
+  "title": "Disobey Authority",
+  "started": "2026-12-06 01:13:16"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-06 01:07:53"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-12-06 01:04:32"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-06 00:52:13"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-06 00:49:50"
   }
  ]
 }
