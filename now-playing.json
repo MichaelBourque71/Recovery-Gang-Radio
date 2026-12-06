@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T19:52:42-04:00",
+ "generated_at": "2026-12-06T19:55:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-06 19:52:37"
+  "title": "Some People",
+  "started": "2026-12-06 19:55:47"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-06 19:52:37"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-06 19:50:26"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-06 19:38:44"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-06 19:35:07"
   }
  ]
 }
