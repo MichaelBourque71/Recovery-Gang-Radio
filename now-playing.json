@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T06:13:14-04:00",
+ "generated_at": "2026-12-06T06:16:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-06 06:13:09"
+  "title": "Weaponized Children",
+  "started": "2026-12-06 06:16:45"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-06 06:13:09"
+  },
   {
    "title": "Pair A - It Was Time + Built To Love",
    "started": "2026-12-06 06:02:23"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-06 05:49:29"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-06 05:44:55"
   }
  ]
 }
