@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T06:28:07-04:00",
+ "generated_at": "2026-12-06T06:31:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-06 06:28:06"
+  "title": "Weed Coughs",
+  "started": "2026-12-06 06:31:03"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-06 06:28:06"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-06 06:23:42"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-06 06:13:09"
-  },
-  {
-   "title": "Pair A - It Was Time + Built To Love",
-   "started": "2026-12-06 06:02:23"
   }
  ]
 }
