@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T16:31:36-04:00",
+ "generated_at": "2026-12-06T16:34:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Won't Stop Being Me",
-  "started": "2026-12-06 16:31:33"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-06 16:34:51"
  },
  "previous": [
+  {
+   "title": "Won't Stop Being Me",
+   "started": "2026-12-06 16:31:33"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-06 16:26:00"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-06 16:09:21"
-  },
-  {
-   "title": "Glazed Meat (alternate)",
-   "started": "2026-12-06 16:06:01"
   }
  ]
 }
