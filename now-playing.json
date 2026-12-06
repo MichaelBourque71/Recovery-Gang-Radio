@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T06:35:32-04:00",
+ "generated_at": "2026-12-06T06:39:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-06 06:35:31"
+  "title": "Running With Scissors",
+  "started": "2026-12-06 06:39:37"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-06 06:35:31"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-06 06:31:03"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-06 06:19:58"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-06 06:16:45"
   }
  ]
 }
