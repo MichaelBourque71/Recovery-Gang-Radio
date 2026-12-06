@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T20:15:48-04:00",
+ "generated_at": "2026-12-05T20:18:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-05 20:15:42"
+  "title": "Written By The Victors",
+  "started": "2026-12-05 20:18:23"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-05 20:15:42"
+  },
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-05 20:10:43"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-05 19:58:18"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-05 19:54:41"
   }
  ]
 }
