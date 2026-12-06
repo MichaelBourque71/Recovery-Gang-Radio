@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T01:59:14-04:00",
+ "generated_at": "2026-12-06T02:03:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-06 01:59:11"
+  "title": "Doughnut Doug",
+  "started": "2026-12-06 02:03:03"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-06 01:59:11"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-06 01:56:20"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-06 01:41:41"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-06 01:36:28"
   }
  ]
 }
