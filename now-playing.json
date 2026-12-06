@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T17:04:21-04:00",
+ "generated_at": "2026-12-06T17:09:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-12-06 17:04:19"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-06 17:09:02"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-12-06 17:04:19"
+  },
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-06 16:58:23"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-06 16:47:19"
-  },
-  {
-   "title": "Invisible String",
-   "started": "2026-12-06 16:43:02"
   }
  ]
 }
