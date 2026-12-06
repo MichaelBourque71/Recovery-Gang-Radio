@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T07:36:26-04:00",
+ "generated_at": "2026-12-06T07:41:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corporate Unaccountability ",
-  "started": "2026-12-06 07:36:24"
+  "title": "Killdozer Army",
+  "started": "2026-12-06 07:41:31"
  },
  "previous": [
+  {
+   "title": "Corporate Unaccountability ",
+   "started": "2026-12-06 07:36:24"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-06 07:32:13"
@@ -21,10 +25,6 @@
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-06 07:17:48"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-06 07:13:52"
   }
  ]
 }
