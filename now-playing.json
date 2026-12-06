@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T13:04:38-04:00",
+ "generated_at": "2026-12-06T13:08:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Taste Your Honey",
-  "started": "2026-12-06 13:04:36"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-06 13:08:33"
  },
  "previous": [
+  {
+   "title": "Taste Your Honey",
+   "started": "2026-12-06 13:04:36"
+  },
   {
    "title": "There's Still Hope",
    "started": "2026-12-06 12:57:46"
@@ -21,10 +25,6 @@
   {
    "title": "Delaware Sniff",
    "started": "2026-12-06 12:46:25"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-06 12:42:51"
   }
  ]
 }
