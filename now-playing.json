@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T01:56:20-04:00",
+ "generated_at": "2026-12-06T01:59:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-06 01:56:20"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-06 01:59:11"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-06 01:56:20"
+  },
   {
    "title": "Out There",
    "started": "2026-12-06 01:50:49"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-06 01:36:28"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-06 01:32:39"
   }
  ]
 }
