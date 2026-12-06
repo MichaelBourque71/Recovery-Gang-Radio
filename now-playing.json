@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T17:59:41-04:00",
+ "generated_at": "2026-12-06T18:03:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-06 17:59:40"
+  "title": "Will The World Ever Be Decent Again",
+  "started": "2026-12-06 18:03:27"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-06 17:59:40"
+  },
   {
    "title": "Take Our Country Back",
    "started": "2026-12-06 17:54:00"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-12-06 17:42:32"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-06 17:38:12"
   }
  ]
 }
