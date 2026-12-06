@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T21:03:47-04:00",
+ "generated_at": "2026-12-05T21:09:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-05 21:03:45"
+  "title": "Hard Land, Free People",
+  "started": "2026-12-05 21:09:38"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-05 21:03:45"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-05 20:59:58"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-05 20:47:48"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-05 20:43:34"
   }
  ]
 }
