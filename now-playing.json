@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T07:49:49-04:00",
+ "generated_at": "2026-12-06T07:54:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Breath Of Policy",
-  "started": "2026-12-06 07:49:49"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-06 07:54:53"
  },
  "previous": [
+  {
+   "title": "Breath Of Policy",
+   "started": "2026-12-06 07:49:49"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-06 07:45:55"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-06 07:32:13"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-06 07:26:21"
   }
  ]
 }
