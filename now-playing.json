@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T14:43:02-04:00",
+ "generated_at": "2026-12-06T14:45:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-06 14:43:01"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-06 14:45:33"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-06 14:43:01"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-06 14:38:35"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-12-06 14:27:32"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-06 14:23:19"
   }
  ]
 }
