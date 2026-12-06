@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T18:20:22-04:00",
+ "generated_at": "2026-12-06T18:25:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-06 18:20:21"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-06 18:25:42"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-06 18:20:21"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-06 18:15:59"
@@ -21,10 +25,6 @@
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-06 18:03:27"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-06 17:59:40"
   }
  ]
 }
