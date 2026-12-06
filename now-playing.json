@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T18:31:19-04:00",
+ "generated_at": "2026-12-06T18:33:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Cognitively Deceased",
-  "started": "2026-12-06 18:31:15"
+  "title": "Low-End Disorder",
+  "started": "2026-12-06 18:33:55"
  },
  "previous": [
+  {
+   "title": "Cognitively Deceased",
+   "started": "2026-12-06 18:31:15"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-06 18:25:42"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-06 18:13:18"
-  },
-  {
-   "title": "Vibrators And Spatulas",
-   "started": "2026-12-06 18:09:05"
   }
  ]
 }
