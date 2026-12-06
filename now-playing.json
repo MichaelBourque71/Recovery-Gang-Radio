@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T15:04:32-04:00",
+ "generated_at": "2026-12-06T15:09:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Delaware Sniff (Part 2)",
-  "started": "2026-12-06 15:04:28"
+  "title": "Her Beaver Is Full of Ticks",
+  "started": "2026-12-06 15:09:01"
  },
  "previous": [
+  {
+   "title": "The Delaware Sniff (Part 2)",
+   "started": "2026-12-06 15:04:28"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-06 15:00:16"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-06 14:48:19"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-06 14:45:33"
   }
  ]
 }
