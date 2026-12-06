@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T07:26:22-04:00",
+ "generated_at": "2026-12-06T07:32:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-06 07:26:21"
+  "title": "Written By The Victors",
+  "started": "2026-12-06 07:32:13"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-06 07:26:21"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-06 07:22:32"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-06 07:10:54"
-  },
-  {
-   "title": "Southbound 737",
-   "started": "2026-12-06 07:07:32"
   }
  ]
 }
