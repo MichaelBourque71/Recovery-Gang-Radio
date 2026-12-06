@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T20:27:17-04:00",
+ "generated_at": "2026-12-05T20:31:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Roadside Puddles",
-  "started": "2026-12-05 20:27:16"
+  "title": "Killdozer Army",
+  "started": "2026-12-05 20:31:49"
  },
  "previous": [
+  {
+   "title": "Roadside Puddles",
+   "started": "2026-12-05 20:27:16"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-05 20:22:24"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-05 20:10:43"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-05 20:06:49"
   }
  ]
 }
