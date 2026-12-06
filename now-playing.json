@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T22:41:35-04:00",
+ "generated_at": "2026-12-05T22:44:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Neurotic Kitty",
-  "started": "2026-12-05 22:41:33"
+  "title": "Disobey Authority",
+  "started": "2026-12-05 22:44:59"
  },
  "previous": [
+  {
+   "title": "Neurotic Kitty",
+   "started": "2026-12-05 22:41:33"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-05 22:38:13"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-05 22:27:07"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-05 22:23:07"
   }
  ]
 }
