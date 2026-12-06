@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T12:42:56-04:00",
+ "generated_at": "2026-12-06T12:46:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-06 12:42:51"
+  "title": "Delaware Sniff",
+  "started": "2026-12-06 12:46:25"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-06 12:42:51"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-06 12:39:53"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-06 12:29:55"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-06 12:24:38"
   }
  ]
 }
