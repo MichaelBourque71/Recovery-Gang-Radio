@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T02:57:10-04:00",
+ "generated_at": "2026-12-06T03:01:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-06 02:57:10"
+  "title": "I'm Ready For This",
+  "started": "2026-12-06 03:00:59"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-06 02:57:10"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-06 02:51:51"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-06 02:38:31"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-06 02:33:32"
   }
  ]
 }
