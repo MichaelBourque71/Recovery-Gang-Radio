@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T22:00:57-04:00",
+ "generated_at": "2026-12-05T22:04:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-05 22:00:54"
+  "title": "Her Beaver Is Full of Ticks",
+  "started": "2026-12-05 22:04:16"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-05 22:00:54"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-05 21:57:03"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-05 21:45:27"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-05 21:42:46"
   }
  ]
 }
