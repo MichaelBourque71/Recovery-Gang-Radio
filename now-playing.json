@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T19:55:50-04:00",
+ "generated_at": "2026-12-06T19:59:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-06 19:55:47"
+  "title": "Out There",
+  "started": "2026-12-06 19:59:13"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-06 19:55:47"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-06 19:52:37"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-06 19:42:42"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-06 19:38:44"
   }
  ]
 }
