@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T13:12:18-04:00",
+ "generated_at": "2026-12-06T13:16:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-06 13:12:18"
+  "title": "Doughnut Doug",
+  "started": "2026-12-06 13:16:44"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-06 13:12:18"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-06 13:08:33"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-06 12:54:34"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-06 12:50:47"
   }
  ]
 }
