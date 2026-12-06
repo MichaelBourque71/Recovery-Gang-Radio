@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T22:44:59-04:00",
+ "generated_at": "2026-12-05T22:48:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Disobey Authority",
-  "started": "2026-12-05 22:44:59"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-05 22:48:10"
  },
  "previous": [
+  {
+   "title": "Disobey Authority",
+   "started": "2026-12-05 22:44:59"
+  },
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-05 22:41:33"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-05 22:30:40"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-05 22:27:07"
   }
  ]
 }
