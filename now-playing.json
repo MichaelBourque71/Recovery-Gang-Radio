@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T23:24:22-04:00",
+ "generated_at": "2026-12-05T23:29:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-05 23:24:21"
+  "title": "Feel Alright",
+  "started": "2026-12-05 23:29:11"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-05 23:24:21"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-05 23:20:59"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-05 23:07:40"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-05 23:04:33"
   }
  ]
 }
