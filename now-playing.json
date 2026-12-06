@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T13:42:37-04:00",
+ "generated_at": "2026-12-06T13:46:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-06 13:42:37"
+  "title": "Clown In A Crown",
+  "started": "2026-12-06 13:46:33"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-06 13:42:37"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-06 13:38:48"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-06 13:26:55"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-06 13:22:00"
   }
  ]
 }
