@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T12:02:40-04:00",
+ "generated_at": "2026-12-06T12:05:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-06 12:02:37"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-06 12:05:09"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-06 12:02:37"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-06 11:56:45"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-06 11:44:34"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-06 11:41:59"
   }
  ]
 }
