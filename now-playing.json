@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T19:58:22-04:00",
+ "generated_at": "2026-12-05T20:03:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-05 19:58:18"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-05 20:03:04"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-05 19:58:18"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-05 19:54:41"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-05 19:44:18"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-05 19:40:10"
   }
  ]
 }
