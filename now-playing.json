@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T02:03:03-04:00",
+ "generated_at": "2026-12-06T02:04:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-06 02:03:03"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-06 02:04:51"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-06 02:03:03"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-06 01:59:11"
@@ -21,10 +25,6 @@
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-06 01:46:38"
-  },
-  {
-   "title": "Fuck Winter",
-   "started": "2026-12-06 01:41:41"
   }
  ]
 }
