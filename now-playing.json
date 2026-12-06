@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T06:23:45-04:00",
+ "generated_at": "2026-12-06T06:28:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-06 06:23:42"
+  "title": "Monopoly Mark",
+  "started": "2026-12-06 06:28:06"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-06 06:23:42"
+  },
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-06 06:19:58"
@@ -21,10 +25,6 @@
   {
    "title": "Pair A - It Was Time + Built To Love",
    "started": "2026-12-06 06:02:23"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-06 05:59:31"
   }
  ]
 }
