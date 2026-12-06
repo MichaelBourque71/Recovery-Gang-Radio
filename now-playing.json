@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T22:59:49-04:00",
+ "generated_at": "2026-12-05T23:04:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-05 22:59:45"
+  "title": "Take Your Laws",
+  "started": "2026-12-05 23:04:33"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-05 22:59:45"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-05 22:55:41"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-05 22:44:59"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-05 22:41:33"
   }
  ]
 }
