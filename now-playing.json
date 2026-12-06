@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T18:33:56-04:00",
+ "generated_at": "2026-12-06T18:38:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Low-End Disorder",
-  "started": "2026-12-06 18:33:55"
+  "title": "Delaware Sniff",
+  "started": "2026-12-06 18:38:02"
  },
  "previous": [
+  {
+   "title": "Low-End Disorder",
+   "started": "2026-12-06 18:33:55"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-06 18:31:15"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-06 18:15:59"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-06 18:13:18"
   }
  ]
 }
