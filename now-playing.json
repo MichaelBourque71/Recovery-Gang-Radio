@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T13:35:29-04:00",
+ "generated_at": "2026-12-06T13:38:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "How Many Times Can You Patch A Road",
-  "started": "2026-12-06 13:35:24"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-06 13:38:48"
  },
  "previous": [
+  {
+   "title": "How Many Times Can You Patch A Road",
+   "started": "2026-12-06 13:35:24"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-06 13:32:35"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-06 13:18:32"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-06 13:16:44"
   }
  ]
 }
