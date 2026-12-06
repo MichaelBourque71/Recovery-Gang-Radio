@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T04:19:38-04:00",
+ "generated_at": "2026-12-06T04:23:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-06 04:19:37"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-06 04:23:53"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-06 04:19:37"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-06 04:14:56"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-06 04:04:22"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-06 04:00:22"
   }
  ]
 }
