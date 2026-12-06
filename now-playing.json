@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T00:57:01-04:00",
+ "generated_at": "2026-12-06T01:01:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-06 00:57:00"
+  "title": "Sometimes It Takes A Breakdown",
+  "started": "2026-12-06 01:01:04"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-06 00:57:00"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-06 00:52:13"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-06 00:40:31"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-06 00:36:45"
   }
  ]
 }
