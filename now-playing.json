@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T07:54:56-04:00",
+ "generated_at": "2026-12-06T07:59:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-06 07:54:53"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-06 07:59:41"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-06 07:54:53"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-12-06 07:49:49"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-06 07:36:24"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-06 07:32:13"
   }
  ]
 }
