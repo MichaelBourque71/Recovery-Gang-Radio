@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T14:10:49-04:00",
+ "generated_at": "2026-12-06T14:13:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-06 14:10:44"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-06 14:13:44"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-06 14:10:44"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-06 14:06:46"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-06 13:53:02"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-06 13:49:52"
   }
  ]
 }
