@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T06:47:35-04:00",
+ "generated_at": "2026-12-06T06:51:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-06 06:47:30"
+  "title": "Greedy Bitch",
+  "started": "2026-12-06 06:51:45"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-06 06:47:30"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-06 06:42:29"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-06 06:31:03"
-  },
-  {
-   "title": "Monopoly Mark",
-   "started": "2026-12-06 06:28:06"
   }
  ]
 }
