@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T13:32:36-04:00",
+ "generated_at": "2026-12-06T13:35:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Think My Ex Rides A Broom",
-  "started": "2026-12-06 13:32:35"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-06 13:35:24"
  },
  "previous": [
+  {
+   "title": "I Think My Ex Rides A Broom",
+   "started": "2026-12-06 13:32:35"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-06 13:26:55"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-06 13:16:44"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-06 13:12:18"
   }
  ]
 }
