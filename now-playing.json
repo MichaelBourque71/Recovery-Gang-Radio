@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T03:08:48-04:00",
+ "generated_at": "2026-12-06T03:11:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-06 03:08:44"
+  "title": "Take Your Laws",
+  "started": "2026-12-06 03:11:54"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-06 03:08:44"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-06 03:04:46"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-06 02:51:51"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-06 02:47:15"
   }
  ]
 }
