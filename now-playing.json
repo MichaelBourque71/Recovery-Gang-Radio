@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T15:44:03-04:00",
+ "generated_at": "2026-12-06T15:49:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-06 15:44:00"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-12-06 15:49:36"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-06 15:44:00"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-06 15:40:09"
@@ -21,10 +25,6 @@
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-06 15:30:49"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-06 15:27:05"
   }
  ]
 }
