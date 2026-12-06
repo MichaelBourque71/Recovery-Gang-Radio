@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T05:41:07-04:00",
+ "generated_at": "2026-12-06T05:44:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-06 05:41:07"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-06 05:44:55"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-06 05:41:07"
+  },
   {
    "title": "Yes",
    "started": "2026-12-06 05:37:38"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-06 05:22:36"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-06 05:17:01"
   }
  ]
 }
