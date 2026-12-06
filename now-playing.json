@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T03:56:09-04:00",
+ "generated_at": "2026-12-06T04:00:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-06 03:56:04"
+  "title": "Two Joints To Fly Right (Reggae version)",
+  "started": "2026-12-06 04:00:22"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-06 03:56:04"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-06 03:52:14"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-06 03:40:20"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-06 03:35:17"
   }
  ]
 }
