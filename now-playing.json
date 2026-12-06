@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T21:42:48-04:00",
+ "generated_at": "2026-12-05T21:45:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Cognitively Deceased",
-  "started": "2026-12-05 21:42:46"
+  "title": "One Brain Cell",
+  "started": "2026-12-05 21:45:27"
  },
  "previous": [
+  {
+   "title": "Cognitively Deceased",
+   "started": "2026-12-05 21:42:46"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-05 21:38:44"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-05 21:27:56"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-05 21:22:45"
   }
  ]
 }
