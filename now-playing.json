@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T11:37:18-04:00",
+ "generated_at": "2026-12-06T11:42:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Do What I Want",
-  "started": "2026-12-06 11:37:17"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-06 11:41:59"
  },
  "previous": [
+  {
+   "title": "I Do What I Want",
+   "started": "2026-12-06 11:37:17"
+  },
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-06 11:32:59"
@@ -21,10 +25,6 @@
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-06 11:19:20"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-06 11:16:30"
   }
  ]
 }
