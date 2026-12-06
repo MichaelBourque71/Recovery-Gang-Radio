@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T00:32:18-04:00",
+ "generated_at": "2026-12-06T00:36:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-12-06 00:32:18"
+  "title": "GUMMERS",
+  "started": "2026-12-06 00:36:45"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-12-06 00:32:18"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-06 00:28:11"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-06 00:18:21"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-06 00:14:44"
   }
  ]
 }
