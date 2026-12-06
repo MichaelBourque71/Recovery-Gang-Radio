@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T12:13:46-04:00",
+ "generated_at": "2026-12-06T12:17:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-06 12:13:45"
+  "title": "Muscle Cars & Motorcycles",
+  "started": "2026-12-06 12:17:02"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-06 12:13:45"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-06 12:10:18"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-06 11:56:45"
-  },
-  {
-   "title": "Heavy Denim",
-   "started": "2026-12-06 11:51:47"
   }
  ]
 }
