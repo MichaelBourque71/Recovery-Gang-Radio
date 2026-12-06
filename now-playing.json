@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T05:22:37-04:00",
+ "generated_at": "2026-12-06T05:27:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-06 05:22:36"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-12-06 05:27:24"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-06 05:22:36"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-06 05:17:01"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-06 05:03:37"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-12-06 04:59:19"
   }
  ]
 }
