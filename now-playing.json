@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T05:31:50-04:00",
+ "generated_at": "2026-12-06T05:37:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-06 05:31:47"
+  "title": "Yes",
+  "started": "2026-12-06 05:37:38"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-06 05:31:47"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-06 05:27:24"
@@ -21,10 +25,6 @@
   {
    "title": "There Was A Time",
    "started": "2026-12-06 05:12:27"
-  },
-  {
-   "title": "Youth In Asia",
-   "started": "2026-12-06 05:09:13"
   }
  ]
 }
