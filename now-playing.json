@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T15:18:51-04:00",
+ "generated_at": "2026-12-06T15:23:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-06 15:18:46"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-06 15:23:06"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-06 15:18:46"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-06 15:15:16"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-06 15:04:28"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-06 15:00:16"
   }
  ]
 }
