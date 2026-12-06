@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T12:39:54-04:00",
+ "generated_at": "2026-12-06T12:42:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Not Enough Hours",
-  "started": "2026-12-06 12:39:53"
+  "title": "When the Wind Shifts",
+  "started": "2026-12-06 12:42:51"
  },
  "previous": [
+  {
+   "title": "Not Enough Hours",
+   "started": "2026-12-06 12:39:53"
+  },
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-06 12:36:50"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-06 12:24:38"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-06 12:20:58"
   }
  ]
 }
