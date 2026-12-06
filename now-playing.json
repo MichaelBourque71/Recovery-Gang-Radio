@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T08:49:29-04:00",
+ "generated_at": "2026-12-06T08:53:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-06 08:49:29"
+  "title": "Greatest Hits",
+  "started": "2026-12-06 08:53:39"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-06 08:49:29"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-06 08:46:07"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-06 08:33:24"
-  },
-  {
-   "title": "Nature Is Talking",
-   "started": "2026-12-06 08:27:06"
   }
  ]
 }
