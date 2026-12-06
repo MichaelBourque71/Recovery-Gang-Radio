@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T08:33:28-04:00",
+ "generated_at": "2026-12-06T08:37:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can (Alt version)",
-  "started": "2026-12-06 08:33:24"
+  "title": "Mean Francine",
+  "started": "2026-12-06 08:37:55"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can (Alt version)",
+   "started": "2026-12-06 08:33:24"
+  },
   {
    "title": "Nature Is Talking",
    "started": "2026-12-06 08:27:06"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-06 08:14:37"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-06 08:11:33"
   }
  ]
 }
