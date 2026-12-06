@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T17:38:15-04:00",
+ "generated_at": "2026-12-06T17:42:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Taste Your Honey",
-  "started": "2026-12-06 17:38:12"
+  "title": "Acid Freak",
+  "started": "2026-12-06 17:42:32"
  },
  "previous": [
+  {
+   "title": "Taste Your Honey",
+   "started": "2026-12-06 17:38:12"
+  },
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-06 17:32:09"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-06 17:13:56"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-06 17:09:02"
   }
  ]
 }
