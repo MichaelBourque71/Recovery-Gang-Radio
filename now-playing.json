@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T19:21:46-04:00",
+ "generated_at": "2026-12-06T19:25:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-06 19:21:44"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-06 19:25:48"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-06 19:21:44"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-12-06 19:18:55"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-06 19:07:10"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-06 19:04:18"
   }
  ]
 }
