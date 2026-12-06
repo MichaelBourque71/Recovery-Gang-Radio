@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T21:48:40-04:00",
+ "generated_at": "2026-12-05T21:51:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-05 21:48:38"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-05 21:51:12"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-05 21:48:38"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-05 21:45:27"
@@ -21,10 +25,6 @@
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-05 21:33:36"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-05 21:31:21"
   }
  ]
 }
