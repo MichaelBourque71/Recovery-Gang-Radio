@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T04:45:19-04:00",
+ "generated_at": "2026-12-06T04:50:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-06 04:45:16"
+  "title": "Orange Rage (TDS)",
+  "started": "2026-12-06 04:49:58"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-06 04:45:16"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-06 04:40:58"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-06 04:28:35"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-06 04:23:53"
   }
  ]
 }
