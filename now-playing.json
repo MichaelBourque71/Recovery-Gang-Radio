@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T19:04:20-04:00",
+ "generated_at": "2026-12-06T19:07:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-06 19:04:18"
+  "title": "Weaponized Children",
+  "started": "2026-12-06 19:07:10"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-06 19:04:18"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-06 19:00:39"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-06 18:47:45"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-06 18:45:20"
   }
  ]
 }
