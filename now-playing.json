@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T07:17:51-04:00",
+ "generated_at": "2026-12-06T07:22:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Puma-Beaver On The Prowl",
-  "started": "2026-12-06 07:17:48"
+  "title": "Space Cadet",
+  "started": "2026-12-06 07:22:32"
  },
  "previous": [
+  {
+   "title": "Puma-Beaver On The Prowl",
+   "started": "2026-12-06 07:17:48"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-06 07:13:52"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-06 07:02:14"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-06 06:58:11"
   }
  ]
 }
