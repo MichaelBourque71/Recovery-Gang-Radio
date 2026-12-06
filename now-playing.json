@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T22:52:09-04:00",
+ "generated_at": "2026-12-05T22:55:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-05 22:52:04"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-05 22:55:41"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-05 22:52:04"
+  },
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-05 22:48:10"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-05 22:38:13"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-05 22:34:38"
   }
  ]
 }
