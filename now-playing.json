@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T04:14:56-04:00",
+ "generated_at": "2026-12-06T04:19:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-06 04:14:56"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-06 04:19:37"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-06 04:14:56"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-06 04:10:23"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-06 04:00:22"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-06 03:56:04"
   }
  ]
 }
