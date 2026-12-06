@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T13:16:45-04:00",
+ "generated_at": "2026-12-06T13:18:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-06 13:16:44"
+  "title": "You",
+  "started": "2026-12-06 13:18:32"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-06 13:16:44"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-06 13:12:18"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-06 12:57:46"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-06 12:54:34"
   }
  ]
 }
