@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T15:57:41-04:00",
+ "generated_at": "2026-12-06T16:01:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-06 15:57:38"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-12-06 16:01:36"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-06 15:57:38"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-06 15:52:46"
@@ -21,10 +25,6 @@
   {
    "title": "Upgraded",
    "started": "2026-12-06 15:40:09"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-06 15:36:49"
   }
  ]
 }
