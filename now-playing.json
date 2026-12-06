@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T18:03:31-04:00",
+ "generated_at": "2026-12-06T18:09:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-06 18:03:27"
+  "title": "Vibrators And Spatulas",
+  "started": "2026-12-06 18:09:05"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-06 18:03:27"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-06 17:59:40"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-06 17:44:54"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-06 17:42:32"
   }
  ]
 }
