@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T22:04:17-04:00",
+ "generated_at": "2026-12-05T22:07:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks",
-  "started": "2026-12-05 22:04:16"
+  "title": "I Do What I Want",
+  "started": "2026-12-05 22:07:18"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks",
+   "started": "2026-12-05 22:04:16"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-05 22:00:54"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-05 21:48:38"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-05 21:45:27"
   }
  ]
 }
