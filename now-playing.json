@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T21:28:00-04:00",
+ "generated_at": "2026-12-05T21:31:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-05 21:27:56"
+  "title": "The Left Lies",
+  "started": "2026-12-05 21:31:21"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-05 21:27:56"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-05 21:22:45"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-05 21:09:38"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-05 21:03:45"
   }
  ]
 }
