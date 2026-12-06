@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T18:56:45-04:00",
+ "generated_at": "2026-12-06T19:00:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-12-06 18:56:40"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-06 19:00:39"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-06 18:56:40"
+  },
   {
    "title": "Yes",
    "started": "2026-12-06 18:53:12"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-06 18:42:10"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-06 18:38:02"
   }
  ]
 }
