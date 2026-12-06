@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T09:47:04-04:00",
+ "generated_at": "2026-12-06T09:51:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-06 09:47:02"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-06 09:51:51"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-06 09:47:02"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-06 09:43:52"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-06 09:30:56"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-06 09:25:17"
   }
  ]
 }
