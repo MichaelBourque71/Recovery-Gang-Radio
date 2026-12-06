@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T02:20:33-04:00",
+ "generated_at": "2026-12-06T02:24:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m Done Pretending ",
-  "started": "2026-12-06 02:20:28"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-06 02:24:35"
  },
  "previous": [
+  {
+   "title": "I’m Done Pretending ",
+   "started": "2026-12-06 02:20:28"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-06 02:16:53"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-06 02:03:03"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-06 01:59:11"
   }
  ]
 }
