@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T04:07:08-04:00",
+ "generated_at": "2026-12-06T04:10:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-06 04:07:05"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-12-06 04:10:23"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-06 04:07:05"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-06 04:04:22"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-06 03:52:14"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-06 03:46:04"
   }
  ]
 }
