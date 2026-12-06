@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T21:22:49-04:00",
+ "generated_at": "2026-12-05T21:28:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-05 21:22:45"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-05 21:27:56"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-05 21:22:45"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-05 21:18:22"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-05 21:03:45"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-05 20:59:58"
   }
  ]
 }
