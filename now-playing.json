@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T18:16:02-04:00",
+ "generated_at": "2026-12-06T18:20:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-06 18:15:59"
+  "title": "The Storm Rolls In",
+  "started": "2026-12-06 18:20:21"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-06 18:15:59"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-06 18:13:18"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-06 17:59:40"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-06 17:54:00"
   }
  ]
 }
