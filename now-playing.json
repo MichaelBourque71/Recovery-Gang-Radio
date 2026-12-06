@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T17:54:02-04:00",
+ "generated_at": "2026-12-06T17:59:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-06 17:54:00"
+  "title": "I'm Ready For This",
+  "started": "2026-12-06 17:59:40"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-06 17:54:00"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-06 17:49:22"
@@ -21,10 +25,6 @@
   {
    "title": "Taste Your Honey",
    "started": "2026-12-06 17:38:12"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-06 17:32:09"
   }
  ]
 }
