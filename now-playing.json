@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T10:32:51-04:00",
+ "generated_at": "2026-12-06T10:36:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-06 10:32:48"
+  "title": "Gaslight Halo",
+  "started": "2026-12-06 10:36:54"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-06 10:32:48"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-06 10:28:30"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-06 10:15:54"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-12-06 10:10:23"
   }
  ]
 }
