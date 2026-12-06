@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T11:11:22-04:00",
+ "generated_at": "2026-12-06T11:16:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-06 11:11:19"
+  "title": "One Brain Cell",
+  "started": "2026-12-06 11:16:30"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-06 11:11:19"
+  },
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-06 11:08:13"
@@ -21,10 +25,6 @@
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-06 10:58:54"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-06 10:54:31"
   }
  ]
 }
