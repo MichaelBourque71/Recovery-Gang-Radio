@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T15:40:12-04:00",
+ "generated_at": "2026-12-06T15:44:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-06 15:40:09"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-06 15:44:00"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-06 15:40:09"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-06 15:36:49"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-06 15:27:05"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-06 15:23:06"
   }
  ]
 }
