@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T14:32:32-04:00",
+ "generated_at": "2026-12-06T14:35:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-06 14:32:29"
+  "title": "Orange Rage (TDS)",
+  "started": "2026-12-06 14:35:47"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-06 14:32:29"
+  },
   {
    "title": "Man With the Backbone",
    "started": "2026-12-06 14:27:32"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-06 14:13:44"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-06 14:10:44"
   }
  ]
 }
