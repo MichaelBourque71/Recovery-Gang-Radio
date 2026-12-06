@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T03:18:25-04:00",
+ "generated_at": "2026-12-06T03:22:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-06 03:18:23"
+  "title": "Some People",
+  "started": "2026-12-06 03:22:41"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-06 03:18:23"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-06 03:14:56"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-06 03:04:46"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-06 03:00:59"
   }
  ]
 }
