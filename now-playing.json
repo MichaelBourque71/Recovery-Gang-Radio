@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T08:27:10-04:00",
+ "generated_at": "2026-12-06T08:33:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-06 08:27:06"
+  "title": "Back Down While You Still Can (Alt version)",
+  "started": "2026-12-06 08:33:24"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-06 08:27:06"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-06 08:22:52"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-06 08:11:33"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-06 08:07:40"
   }
  ]
 }
