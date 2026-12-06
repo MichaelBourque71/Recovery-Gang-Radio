@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T07:46:00-04:00",
+ "generated_at": "2026-12-06T07:49:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-06 07:45:55"
+  "title": "Breath Of Policy",
+  "started": "2026-12-06 07:49:49"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-06 07:45:55"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-06 07:41:31"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-06 07:26:21"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-06 07:22:32"
   }
  ]
 }
