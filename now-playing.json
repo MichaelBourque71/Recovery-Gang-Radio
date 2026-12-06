@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T20:43:36-04:00",
+ "generated_at": "2026-12-05T20:47:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-05 20:43:34"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-05 20:47:48"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-05 20:43:34"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-05 20:39:53"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-05 20:27:16"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-05 20:22:24"
   }
  ]
 }
