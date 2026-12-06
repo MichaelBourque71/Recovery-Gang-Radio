@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T17:32:11-04:00",
+ "generated_at": "2026-12-06T17:38:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-06 17:32:09"
+  "title": "Taste Your Honey",
+  "started": "2026-12-06 17:38:12"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-06 17:32:09"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-06 17:26:18"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-06 17:09:02"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-06 17:04:19"
   }
  ]
 }
