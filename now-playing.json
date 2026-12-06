@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T22:55:42-04:00",
+ "generated_at": "2026-12-05T22:59:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Vagitarian",
-  "started": "2026-12-05 22:55:41"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-05 22:59:45"
  },
  "previous": [
+  {
+   "title": "I’m A Vagitarian",
+   "started": "2026-12-05 22:55:41"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-05 22:52:04"
@@ -21,10 +25,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-05 22:41:33"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-05 22:38:13"
   }
  ]
 }
