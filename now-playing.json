@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T20:03:04-04:00",
+ "generated_at": "2026-12-05T20:06:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-05 20:03:04"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-05 20:06:49"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-05 20:03:04"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-05 19:58:18"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-05 19:46:06"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-05 19:44:18"
   }
  ]
 }
