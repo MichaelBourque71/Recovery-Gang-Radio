@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T03:15:00-04:00",
+ "generated_at": "2026-12-06T03:18:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-06 03:14:56"
+  "title": "It Was Time",
+  "started": "2026-12-06 03:18:23"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-06 03:14:56"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-06 03:11:54"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-06 03:00:59"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-06 02:57:10"
   }
  ]
 }
