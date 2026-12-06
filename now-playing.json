@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T17:13:57-04:00",
+ "generated_at": "2026-12-06T17:20:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-06 17:13:56"
+  "title": "Out There",
+  "started": "2026-12-06 17:20:23"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-06 17:13:56"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-06 17:09:02"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-06 16:54:49"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-06 16:50:31"
   }
  ]
 }
