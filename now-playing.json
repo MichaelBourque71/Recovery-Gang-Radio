@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T01:46:42-04:00",
+ "generated_at": "2026-12-06T01:50:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-06 01:46:38"
+  "title": "Out There",
+  "started": "2026-12-06 01:50:49"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-06 01:46:38"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-06 01:41:41"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-06 01:28:56"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-06 01:24:48"
   }
  ]
 }
