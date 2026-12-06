@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T10:51:00-04:00",
+ "generated_at": "2026-12-06T10:54:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Duty Is To My Heart",
-  "started": "2026-12-06 10:50:58"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-06 10:54:31"
  },
  "previous": [
+  {
+   "title": "My Duty Is To My Heart",
+   "started": "2026-12-06 10:50:58"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-12-06 10:48:09"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-06 10:36:54"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-06 10:32:48"
   }
  ]
 }
