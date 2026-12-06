@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T13:26:56-04:00",
+ "generated_at": "2026-12-06T13:32:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-06 13:26:55"
+  "title": "I Think My Ex Rides A Broom",
+  "started": "2026-12-06 13:32:35"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-06 13:26:55"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-06 13:22:00"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-06 13:12:18"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-06 13:08:33"
   }
  ]
 }
