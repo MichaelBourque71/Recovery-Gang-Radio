@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T10:01:00-04:00",
+ "generated_at": "2026-12-06T10:05:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-12-06 10:00:58"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-06 10:05:49"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-12-06 10:00:58"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-06 09:55:59"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-06 09:43:52"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-06 09:38:56"
   }
  ]
 }
