@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T13:57:46-04:00",
+ "generated_at": "2026-12-06T14:02:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-06 13:57:42"
+  "title": "Painted Signals",
+  "started": "2026-12-06 14:02:55"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-06 13:57:42"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-06 13:53:02"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-06 13:42:37"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-06 13:38:48"
   }
  ]
 }
