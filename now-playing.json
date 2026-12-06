@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T05:37:38-04:00",
+ "generated_at": "2026-12-06T05:41:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-06 05:37:38"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-06 05:41:07"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-06 05:37:38"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-06 05:31:47"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-06 05:17:01"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-06 05:12:27"
   }
  ]
 }
