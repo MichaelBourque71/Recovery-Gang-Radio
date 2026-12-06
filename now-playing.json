@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T20:59:58-04:00",
+ "generated_at": "2026-12-05T21:03:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-05 20:59:58"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-05 21:03:45"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-05 20:59:58"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-05 20:54:12"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-05 20:43:34"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-05 20:39:53"
   }
  ]
 }
