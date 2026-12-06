@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T19:18:58-04:00",
+ "generated_at": "2026-12-06T19:21:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mushroom Parade",
-  "started": "2026-12-06 19:18:55"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-12-06 19:21:44"
  },
  "previous": [
+  {
+   "title": "Mushroom Parade",
+   "started": "2026-12-06 19:18:55"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-06 19:14:07"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-06 19:04:18"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-06 19:00:39"
   }
  ]
 }
