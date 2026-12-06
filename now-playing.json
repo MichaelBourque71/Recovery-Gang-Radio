@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T22:07:21-04:00",
+ "generated_at": "2026-12-05T22:11:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Do What I Want",
-  "started": "2026-12-05 22:07:18"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-05 22:11:48"
  },
  "previous": [
+  {
+   "title": "I Do What I Want",
+   "started": "2026-12-05 22:07:18"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-05 22:04:16"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-05 21:51:12"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-05 21:48:38"
   }
  ]
 }
