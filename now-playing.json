@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T15:27:07-04:00",
+ "generated_at": "2026-12-06T15:30:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-06 15:27:05"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-06 15:30:49"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-06 15:27:05"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-06 15:23:06"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-06 15:12:05"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks",
-   "started": "2026-12-06 15:09:01"
   }
  ]
 }
