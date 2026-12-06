@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T10:25:10-04:00",
+ "generated_at": "2026-12-06T10:28:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-06 10:25:10"
+  "title": "Balls Intact",
+  "started": "2026-12-06 10:28:30"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-06 10:25:10"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-06 10:21:05"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-06 10:05:49"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-06 10:00:58"
   }
  ]
 }
