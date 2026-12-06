@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-06T00:40:31-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-06T00:45:04-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-06 00:40:31"
+ },
  "previous": [
   {
    "title": "GUMMERS",
