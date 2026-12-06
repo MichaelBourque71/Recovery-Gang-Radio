@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T08:53:40-04:00",
+ "generated_at": "2026-12-06T08:57:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greatest Hits",
-  "started": "2026-12-06 08:53:39"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-06 08:57:14"
  },
  "previous": [
+  {
+   "title": "Greatest Hits",
+   "started": "2026-12-06 08:53:39"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-06 08:49:29"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-06 08:37:55"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-06 08:33:24"
   }
  ]
 }
