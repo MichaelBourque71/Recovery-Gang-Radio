@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T17:42:36-04:00",
+ "generated_at": "2026-12-06T17:44:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-06 17:42:32"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-06 17:44:54"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-06 17:42:32"
+  },
   {
    "title": "Taste Your Honey",
    "started": "2026-12-06 17:38:12"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-06 17:20:23"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-06 17:13:56"
   }
  ]
 }
