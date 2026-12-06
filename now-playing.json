@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-06T10:36:57-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-06 10:36:54"
- },
+ "generated_at": "2026-12-06T10:40:59-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-06 10:36:54"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-06 10:32:48"
@@ -21,10 +22,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-06 10:21:05"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-12-06 10:15:54"
   }
  ]
 }
