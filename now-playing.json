@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T04:28:40-04:00",
+ "generated_at": "2026-12-06T04:32:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-06 04:28:35"
+  "title": "Mystical Journey",
+  "started": "2026-12-06 04:32:26"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-06 04:28:35"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-06 04:23:53"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-06 04:10:23"
-  },
-  {
-   "title": "Southbound 737",
-   "started": "2026-12-06 04:07:05"
   }
  ]
 }
