@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T02:27:52-04:00",
+ "generated_at": "2026-12-06T02:33:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-06 02:27:50"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-06 02:33:32"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-06 02:27:50"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-06 02:24:35"
@@ -21,10 +25,6 @@
   {
    "title": "Nature Is Talking",
    "started": "2026-12-06 02:10:01"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-06 02:04:51"
   }
  ]
 }
