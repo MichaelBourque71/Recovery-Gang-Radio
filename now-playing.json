@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T01:32:41-04:00",
+ "generated_at": "2026-12-06T01:36:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-06 01:32:39"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-06 01:36:28"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-06 01:32:39"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-06 01:28:56"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-06 01:16:15"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-06 01:13:16"
   }
  ]
 }
