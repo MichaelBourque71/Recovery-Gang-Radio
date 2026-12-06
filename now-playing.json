@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T01:24:51-04:00",
+ "generated_at": "2026-12-06T01:28:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-06 01:24:48"
+  "title": "One More Night",
+  "started": "2026-12-06 01:28:56"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-06 01:24:48"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-06 01:20:04"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-06 01:07:53"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-06 01:04:32"
   }
  ]
 }
