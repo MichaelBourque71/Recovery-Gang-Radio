@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T11:28:53-04:00",
+ "generated_at": "2026-12-06T11:33:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-06 11:28:49"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-06 11:32:59"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-06 11:28:49"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-06 11:24:25"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-06 11:11:19"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-12-06 11:08:13"
   }
  ]
 }
