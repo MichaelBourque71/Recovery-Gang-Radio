@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T22:48:13-04:00",
+ "generated_at": "2026-12-05T22:52:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-05 22:48:10"
+  "title": "Painted Signals",
+  "started": "2026-12-05 22:52:04"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-05 22:48:10"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-05 22:44:59"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-05 22:34:38"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-05 22:30:40"
   }
  ]
 }
