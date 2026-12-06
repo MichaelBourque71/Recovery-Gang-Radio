@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-05T21:45:32-04:00",
+ "generated_at": "2026-12-05T21:48:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-05 21:45:27"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-05 21:48:38"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-05 21:45:27"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-05 21:42:46"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-05 21:31:21"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-05 21:27:56"
   }
  ]
 }
