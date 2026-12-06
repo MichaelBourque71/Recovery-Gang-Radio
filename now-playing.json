@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T05:59:33-04:00",
+ "generated_at": "2026-12-06T06:02:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-06 05:59:31"
+  "title": "Pair A - It Was Time + Built To Love",
+  "started": "2026-12-06 06:02:23"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-06 05:59:31"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-06 05:53:39"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-06 05:41:07"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-06 05:37:38"
   }
  ]
 }
