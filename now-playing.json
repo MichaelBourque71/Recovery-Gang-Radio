@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T05:49:34-04:00",
+ "generated_at": "2026-12-06T05:53:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-06 05:49:29"
+  "title": "I Have Something to Say",
+  "started": "2026-12-06 05:53:39"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-06 05:49:29"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-06 05:44:55"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-06 05:31:47"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-06 05:27:24"
   }
  ]
 }
