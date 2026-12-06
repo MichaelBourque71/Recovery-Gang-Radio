@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T18:25:46-04:00",
+ "generated_at": "2026-12-06T18:31:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-06 18:25:42"
+  "title": "Cognitively Deceased",
+  "started": "2026-12-06 18:31:15"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-06 18:25:42"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-06 18:20:21"
@@ -21,10 +25,6 @@
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-06 18:09:05"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-06 18:03:27"
   }
  ]
 }
