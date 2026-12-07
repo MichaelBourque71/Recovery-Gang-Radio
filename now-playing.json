@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T11:27:14-04:00",
+ "generated_at": "2026-12-07T11:31:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-07 11:27:09"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-07 11:31:32"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-07 11:27:09"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-07 11:25:16"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-07 11:13:17"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-07 11:09:32"
   }
  ]
 }
