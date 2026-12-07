@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T07:23:28-04:00",
+ "generated_at": "2026-12-07T07:29:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-07 07:23:28"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-07 07:29:06"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-07 07:23:28"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-07 07:20:52"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-07 07:06:52"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-07 07:03:37"
   }
  ]
 }
