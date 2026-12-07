@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T01:30:43-04:00",
+ "generated_at": "2026-12-07T01:35:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Puma-Beaver On The Prowl",
-  "started": "2026-12-07 01:30:43"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-07 01:35:27"
  },
  "previous": [
+  {
+   "title": "Puma-Beaver On The Prowl",
+   "started": "2026-12-07 01:30:43"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-07 01:26:51"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-07 01:16:53"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-07 01:12:58"
   }
  ]
 }
