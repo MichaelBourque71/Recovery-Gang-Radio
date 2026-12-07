@@ -1,10 +1,7 @@
 {
- "generated_at": "2026-12-06T20:23:22-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-06 20:23:19"
- },
+ "generated_at": "2026-12-06T20:27:50-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
   {
    "title": "Peck of Pickled Peppers",
