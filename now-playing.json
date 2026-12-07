@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T02:26:45-04:00",
+ "generated_at": "2026-12-07T02:29:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Think My Ex Rides A Broom",
-  "started": "2026-12-07 02:26:43"
+  "title": "Southbound 737",
+  "started": "2026-12-07 02:29:31"
  },
  "previous": [
+  {
+   "title": "I Think My Ex Rides A Broom",
+   "started": "2026-12-07 02:26:43"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-07 02:22:25"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-07 02:10:24"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-07 02:06:26"
   }
  ]
 }
