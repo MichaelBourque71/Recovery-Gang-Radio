@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T20:04:47-04:00",
+ "generated_at": "2026-12-06T20:09:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-06 20:04:44"
+  "title": "Fuck Winter",
+  "started": "2026-12-06 20:09:54"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-06 20:04:44"
+  },
   {
    "title": "Out There",
    "started": "2026-12-06 19:59:13"
@@ -21,10 +25,6 @@
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-06 19:50:26"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-06 19:47:06"
   }
  ]
 }
