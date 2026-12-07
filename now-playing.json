@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T07:11:28-04:00",
+ "generated_at": "2026-12-07T07:15:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-07 07:11:26"
+  "title": "Fuck Winter",
+  "started": "2026-12-07 07:15:24"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-07 07:11:26"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-12-07 07:06:52"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-07 06:52:57"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-07 06:47:15"
   }
  ]
 }
