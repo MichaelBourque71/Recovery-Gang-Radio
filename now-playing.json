@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T09:46:39-04:00",
+ "generated_at": "2026-12-07T09:51:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Cougar-Beaver Hunter",
-  "started": "2026-12-07 09:46:35"
+  "title": "Freedom Wave",
+  "started": "2026-12-07 09:51:17"
  },
  "previous": [
+  {
+   "title": "I’m A Cougar-Beaver Hunter",
+   "started": "2026-12-07 09:46:35"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-07 09:43:23"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-07 09:31:31"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-07 09:27:02"
   }
  ]
 }
