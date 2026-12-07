@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T06:57:27-04:00",
+ "generated_at": "2026-12-07T07:03:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-07 06:57:25"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-07 07:03:37"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-07 06:57:25"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-07 06:52:57"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-07 06:40:55"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-07 06:37:29"
   }
  ]
 }
