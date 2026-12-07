@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T22:34:20-04:00",
+ "generated_at": "2026-12-06T22:38:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-06 22:34:19"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-06 22:38:03"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-06 22:34:19"
+  },
   {
    "title": "Southbound 737",
    "started": "2026-12-06 22:31:00"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-06 22:20:04"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-06 22:16:17"
   }
  ]
 }
