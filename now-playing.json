@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T06:20:56-04:00",
+ "generated_at": "2026-12-07T06:25:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-07 06:20:53"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-07 06:25:11"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-07 06:20:53"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-07 06:18:13"
@@ -21,10 +25,6 @@
   {
    "title": "Pair B - Living For Peace + You",
    "started": "2026-12-07 06:01:50"
-  },
-  {
-   "title": "Youth In Asia",
-   "started": "2026-12-07 05:58:36"
   }
  ]
 }
