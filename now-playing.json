@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T09:11:11-04:00",
+ "generated_at": "2026-12-07T09:15:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-07 09:11:10"
+  "title": "Follow The Trail",
+  "started": "2026-12-07 09:15:42"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-07 09:11:10"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-07 09:07:06"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-07 08:56:18"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-07 08:52:06"
   }
  ]
 }
