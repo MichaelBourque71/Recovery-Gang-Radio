@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T19:13:15-04:00",
+ "generated_at": "2026-12-07T19:19:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-07 19:13:10"
+  "title": "Her Beaver Is Full of Ticks",
+  "started": "2026-12-07 19:19:47"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-07 19:13:10"
+  },
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-07 19:08:52"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-07 18:56:49"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-07 18:52:41"
   }
  ]
 }
