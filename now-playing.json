@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T07:52:26-04:00",
+ "generated_at": "2026-12-07T07:56:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-07 07:52:22"
+  "title": "Her Beaver Is Full of Ticks",
+  "started": "2026-12-07 07:56:19"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-07 07:52:22"
+  },
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-07 07:49:17"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-07 07:38:05"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-07 07:32:41"
   }
  ]
 }
