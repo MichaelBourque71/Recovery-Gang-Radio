@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T05:48:03-04:00",
+ "generated_at": "2026-12-07T05:51:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glazed Meat (alternate)",
-  "started": "2026-12-07 05:48:02"
+  "title": "Lines In Stone",
+  "started": "2026-12-07 05:51:21"
  },
  "previous": [
+  {
+   "title": "Glazed Meat (alternate)",
+   "started": "2026-12-07 05:48:02"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-07 05:44:51"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-07 05:35:55"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-07 05:30:28"
   }
  ]
 }
