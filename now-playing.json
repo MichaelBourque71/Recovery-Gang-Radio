@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T14:58:00-04:00",
+ "generated_at": "2026-12-07T15:01:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-07 14:57:59"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-07 15:01:03"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-07 14:57:59"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-07 14:53:41"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-07 14:41:12"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-07 14:37:55"
   }
  ]
 }
