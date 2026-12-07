@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T12:23:21-04:00",
+ "generated_at": "2026-12-07T12:27:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-12-07 12:23:19"
+  "title": "Gaslight Halo",
+  "started": "2026-12-07 12:27:42"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-12-07 12:23:19"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-07 12:18:41"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-07 12:03:33"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-12-07 12:00:11"
   }
  ]
 }
