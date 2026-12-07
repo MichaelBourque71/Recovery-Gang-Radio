@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T00:38:17-04:00",
+ "generated_at": "2026-12-07T00:42:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-07 00:38:16"
+  "title": "I Have Something to Say",
+  "started": "2026-12-07 00:42:40"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-07 00:38:16"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-07 00:34:30"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-07 00:22:00"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-07 00:17:36"
   }
  ]
 }
