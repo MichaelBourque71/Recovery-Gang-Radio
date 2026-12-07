@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T06:37:30-04:00",
+ "generated_at": "2026-12-07T06:40:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-07 06:37:29"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-07 06:40:55"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-07 06:37:29"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-07 06:34:44"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-07 06:25:11"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-07 06:20:53"
   }
  ]
 }
