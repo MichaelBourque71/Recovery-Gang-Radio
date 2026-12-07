@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T12:00:14-04:00",
+ "generated_at": "2026-12-07T12:03:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-07 12:00:11"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-07 12:03:33"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-07 12:00:11"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-07 11:54:48"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-07 11:42:59"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-07 11:39:17"
   }
  ]
 }
