@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T11:21:48-04:00",
+ "generated_at": "2026-12-07T11:25:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-07 11:21:45"
+  "title": "420 Twice A Day",
+  "started": "2026-12-07 11:25:16"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-07 11:21:45"
+  },
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-07 11:18:16"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-07 11:05:23"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-07 11:02:22"
   }
  ]
 }
