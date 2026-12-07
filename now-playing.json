@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T20:38:58-04:00",
+ "generated_at": "2026-12-06T20:43:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-06 20:38:54"
+  "title": "Youth In Asia",
+  "started": "2026-12-06 20:43:00"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-06 20:38:54"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-06 20:34:38"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-06 20:23:19"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-06 20:19:57"
   }
  ]
 }
