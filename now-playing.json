@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T11:25:17-04:00",
+ "generated_at": "2026-12-07T11:27:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-07 11:25:16"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-07 11:27:09"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-07 11:25:16"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-07 11:21:45"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-07 11:09:32"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-07 11:05:23"
   }
  ]
 }
