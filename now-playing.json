@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T10:05:17-04:00",
+ "generated_at": "2026-12-07T10:09:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-07 10:05:14"
+  "title": "Weed Coughs",
+  "started": "2026-12-07 10:09:11"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-07 10:05:14"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-07 10:01:36"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-07 09:51:17"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-07 09:46:35"
   }
  ]
 }
