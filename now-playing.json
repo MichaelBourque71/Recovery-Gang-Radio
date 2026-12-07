@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T16:50:43-04:00",
+ "generated_at": "2026-12-07T16:54:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-07 16:50:39"
+  "title": "Mushroom Parade",
+  "started": "2026-12-07 16:54:52"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-07 16:50:39"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-07 16:45:54"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-07 16:33:06"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-07 16:28:58"
   }
  ]
 }
