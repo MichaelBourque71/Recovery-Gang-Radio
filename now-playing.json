@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T13:40:55-04:00",
+ "generated_at": "2026-12-07T13:44:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-07 13:40:50"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-12-07 13:44:36"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-07 13:40:50"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-07 13:36:09"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-07 13:24:10"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-07 13:19:05"
   }
  ]
 }
