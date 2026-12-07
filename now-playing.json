@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T03:28:15-04:00",
+ "generated_at": "2026-12-07T03:33:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Keyboard Courage",
-  "started": "2026-12-07 03:28:14"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-07 03:33:10"
  },
  "previous": [
+  {
+   "title": "Keyboard Courage",
+   "started": "2026-12-07 03:28:14"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-07 03:23:57"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-07 03:10:09"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-07 03:06:20"
   }
  ]
 }
