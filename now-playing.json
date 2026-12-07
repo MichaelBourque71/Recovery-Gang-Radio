@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T16:57:58-04:00",
+ "generated_at": "2026-12-07T17:01:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-07 16:57:55"
+  "title": "One More Night",
+  "started": "2026-12-07 17:01:53"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-07 16:57:55"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-12-07 16:54:52"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-07 16:41:27"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-07 16:35:41"
   }
  ]
 }
