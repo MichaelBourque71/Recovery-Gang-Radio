@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T08:56:20-04:00",
+ "generated_at": "2026-12-07T08:59:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-07 08:56:18"
+  "title": "Dead Ideology ",
+  "started": "2026-12-07 08:59:28"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-07 08:56:18"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-07 08:52:06"
@@ -21,10 +25,6 @@
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-07 08:38:55"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-07 08:35:30"
   }
  ]
 }
