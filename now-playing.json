@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T23:54:17-04:00",
+ "generated_at": "2026-12-06T23:57:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-06 23:54:17"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-06 23:57:17"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-06 23:54:17"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-06 23:50:03"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-06 23:36:33"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-06 23:31:33"
   }
  ]
 }
