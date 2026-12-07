@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T00:22:02-04:00",
+ "generated_at": "2026-12-07T00:26:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-07 00:22:00"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-07 00:26:49"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-07 00:22:00"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-07 00:17:36"
@@ -21,10 +25,6 @@
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-07 00:05:40"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-07 00:01:12"
   }
  ]
 }
