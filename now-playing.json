@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T15:25:27-04:00",
+ "generated_at": "2026-12-07T15:28:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right",
-  "started": "2026-12-07 15:25:25"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-07 15:28:49"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right",
+   "started": "2026-12-07 15:25:25"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-07 15:20:50"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-07 15:08:01"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-07 15:04:42"
   }
  ]
 }
