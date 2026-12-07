@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T09:35:19-04:00",
+ "generated_at": "2026-12-07T09:39:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-07 09:35:16"
+  "title": "Unstoppable Force",
+  "started": "2026-12-07 09:39:26"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-07 09:35:16"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-07 09:31:31"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-07 09:18:31"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-07 09:15:42"
   }
  ]
 }
