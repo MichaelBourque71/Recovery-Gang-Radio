@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T18:05:37-04:00",
+ "generated_at": "2026-12-07T18:08:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-07 18:05:32"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-07 18:08:25"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-07 18:05:32"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-07 18:01:24"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-07 17:48:04"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-07 17:44:10"
   }
  ]
 }
