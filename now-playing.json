@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T19:28:35-04:00",
+ "generated_at": "2026-12-07T19:32:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-07 19:28:32"
+  "title": "Here’s a Stack",
+  "started": "2026-12-07 19:32:28"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-07 19:28:32"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-07 19:22:48"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-07 19:08:52"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-07 19:04:53"
   }
  ]
 }
