@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T16:45:56-04:00",
+ "generated_at": "2026-12-07T16:50:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Keyboard Courage",
-  "started": "2026-12-07 16:45:54"
+  "title": "There Was A Time",
+  "started": "2026-12-07 16:50:39"
  },
  "previous": [
+  {
+   "title": "Keyboard Courage",
+   "started": "2026-12-07 16:45:54"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-07 16:41:27"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-07 16:28:58"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-07 16:24:21"
   }
  ]
 }
