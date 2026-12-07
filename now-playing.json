@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T10:09:14-04:00",
+ "generated_at": "2026-12-07T10:14:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-07 10:09:11"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-12-07 10:14:10"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-07 10:09:11"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-07 10:05:14"
@@ -21,10 +25,6 @@
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-07 09:54:27"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-07 09:51:17"
   }
  ]
 }
