@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T02:18:37-04:00",
+ "generated_at": "2026-12-07T02:22:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-07 02:18:37"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-07 02:22:25"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-07 02:18:37"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-07 02:14:33"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-07 02:00:35"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-07 01:55:13"
   }
  ]
 }
