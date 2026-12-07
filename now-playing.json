@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T10:50:46-04:00",
+ "generated_at": "2026-12-07T10:55:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-07 10:50:42"
+  "title": "Mailer Demon",
+  "started": "2026-12-07 10:55:46"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-07 10:50:42"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-07 10:45:32"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-07 10:35:03"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-07 10:29:40"
   }
  ]
 }
