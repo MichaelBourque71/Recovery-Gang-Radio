@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-07T09:27:05-04:00",
+ "generated_at": "2026-12-07T09:35:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-07 09:27:02"
+  "title": "So Take a Chance",
+  "started": "2026-12-07 09:35:16"
  },
  "previous": [
+  {
+   "title": "Muscle Cars & Motorcycles",
+   "started": "2026-12-07 09:31:31"
+  },
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-07 09:27:02"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-07 09:21:35"
@@ -17,14 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-07 09:15:42"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-07 09:11:10"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-07 09:07:06"
   }
  ]
 }
