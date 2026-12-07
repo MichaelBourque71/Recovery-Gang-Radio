@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T21:21:34-04:00",
+ "generated_at": "2026-12-06T21:25:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-06 21:21:30"
+  "title": "Your Feet on Steady Ground",
+  "started": "2026-12-06 21:25:10"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-06 21:21:30"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-06 21:16:43"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-06 21:07:11"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-06 21:03:50"
   }
  ]
 }
