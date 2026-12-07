@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T11:54:52-04:00",
+ "generated_at": "2026-12-07T12:00:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-07 11:54:48"
+  "title": "What They Want…",
+  "started": "2026-12-07 12:00:11"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-07 11:54:48"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-07 11:50:53"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-07 11:39:17"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-07 11:35:17"
   }
  ]
 }
