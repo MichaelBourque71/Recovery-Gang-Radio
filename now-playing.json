@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T15:52:27-04:00",
+ "generated_at": "2026-12-07T15:56:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-07 15:52:24"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-07 15:56:22"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-07 15:52:24"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-07 15:47:58"
@@ -21,10 +25,6 @@
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-07 15:34:21"
-  },
-  {
-   "title": "Corporate Unaccountability ",
-   "started": "2026-12-07 15:28:49"
   }
  ]
 }
