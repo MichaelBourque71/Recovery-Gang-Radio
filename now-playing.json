@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T21:07:13-04:00",
+ "generated_at": "2026-12-06T21:10:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-06 21:07:11"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-06 21:10:43"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-06 21:07:11"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-06 21:03:50"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-06 20:50:17"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-06 20:46:14"
   }
  ]
 }
