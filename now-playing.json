@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T06:40:56-04:00",
+ "generated_at": "2026-12-07T06:43:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-07 06:40:55"
+  "title": "Greatest Hits",
+  "started": "2026-12-07 06:43:41"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-07 06:40:55"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-07 06:37:29"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-07 06:28:18"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-07 06:25:11"
   }
  ]
 }
