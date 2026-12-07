@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T13:50:32-04:00",
+ "generated_at": "2026-12-07T13:54:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-07 13:50:30"
+  "title": "Stolen Democracy",
+  "started": "2026-12-07 13:54:03"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-07 13:50:30"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-07 13:47:40"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-07 13:36:09"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-07 13:31:51"
   }
  ]
 }
