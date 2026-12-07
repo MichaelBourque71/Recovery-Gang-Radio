@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T06:53:01-04:00",
+ "generated_at": "2026-12-07T06:57:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Allah Abracadabra",
-  "started": "2026-12-07 06:52:57"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-07 06:57:25"
  },
  "previous": [
+  {
+   "title": "Allah Abracadabra",
+   "started": "2026-12-07 06:52:57"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-07 06:47:15"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-07 06:37:29"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-12-07 06:34:44"
   }
  ]
 }
