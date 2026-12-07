@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T18:42:57-04:00",
+ "generated_at": "2026-12-07T18:46:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-07 18:42:53"
+  "title": "Orange Rage (TDS)",
+  "started": "2026-12-07 18:46:13"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-07 18:42:53"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-07 18:38:30"
@@ -21,10 +25,6 @@
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-07 18:27:15"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-07 18:23:13"
   }
  ]
 }
