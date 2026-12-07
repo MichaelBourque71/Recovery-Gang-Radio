@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T04:50:18-04:00",
+ "generated_at": "2026-12-07T04:54:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-07 04:50:17"
+  "title": "Disobey Authority",
+  "started": "2026-12-07 04:54:02"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-07 04:50:17"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-07 04:46:34"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-07 04:35:54"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-07 04:32:30"
   }
  ]
 }
