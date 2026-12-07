@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T11:42:59-04:00",
+ "generated_at": "2026-12-07T11:46:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-12-07 11:42:59"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-07 11:46:27"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-12-07 11:42:59"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-07 11:39:17"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-07 11:27:09"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-07 11:25:16"
   }
  ]
 }
