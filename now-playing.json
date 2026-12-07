@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T19:59:14-04:00",
+ "generated_at": "2026-12-06T20:04:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-06 19:59:13"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-06 20:04:44"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-06 19:59:13"
+  },
   {
    "title": "Some People",
    "started": "2026-12-06 19:55:47"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-06 19:47:06"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-06 19:42:42"
   }
  ]
 }
