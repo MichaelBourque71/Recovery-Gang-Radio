@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T10:14:13-04:00",
+ "generated_at": "2026-12-07T10:18:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-07 10:14:10"
+  "title": "Heavy Denim",
+  "started": "2026-12-07 10:18:35"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-07 10:14:10"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-07 10:09:11"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-07 09:56:54"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-07 09:54:27"
   }
  ]
 }
