@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T03:10:13-04:00",
+ "generated_at": "2026-12-07T03:14:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-07 03:10:09"
+  "title": "Nature Is Talking",
+  "started": "2026-12-07 03:14:37"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-07 03:10:09"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-07 03:06:20"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-07 02:52:10"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-07 02:47:57"
   }
  ]
 }
