@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T06:12:49-04:00",
+ "generated_at": "2026-12-07T06:18:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-07 06:12:45"
+  "title": "Cognitively Deceased",
+  "started": "2026-12-07 06:18:13"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-07 06:12:45"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-07 06:08:51"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-07 05:54:23"
-  },
-  {
-   "title": "Lines In Stone",
-   "started": "2026-12-07 05:51:21"
   }
  ]
 }
