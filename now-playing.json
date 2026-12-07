@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T12:08:41-04:00",
+ "generated_at": "2026-12-07T12:13:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-07 12:08:39"
+  "title": "Greedy Bitch",
+  "started": "2026-12-07 12:13:46"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-07 12:08:39"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-07 12:03:33"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-07 11:50:53"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-07 11:46:27"
   }
  ]
 }
