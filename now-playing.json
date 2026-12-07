@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T03:43:30-04:00",
+ "generated_at": "2026-12-07T03:49:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-07 03:43:26"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-07 03:49:14"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-07 03:43:26"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-07 03:38:02"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-07 03:23:57"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-07 03:21:15"
   }
  ]
 }
