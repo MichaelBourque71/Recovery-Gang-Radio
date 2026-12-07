@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T18:56:54-04:00",
+ "generated_at": "2026-12-07T19:00:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-07 18:56:49"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-07 19:00:50"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-07 18:56:49"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-07 18:52:41"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-07 18:42:53"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-07 18:38:30"
   }
  ]
 }
