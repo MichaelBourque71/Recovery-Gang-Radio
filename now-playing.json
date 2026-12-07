@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T10:41:15-04:00",
+ "generated_at": "2026-12-07T10:45:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-07 10:41:14"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-07 10:45:32"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-07 10:41:14"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-07 10:38:11"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-07 10:23:23"
-  },
-  {
-   "title": "Heavy Denim",
-   "started": "2026-12-07 10:18:35"
   }
  ]
 }
