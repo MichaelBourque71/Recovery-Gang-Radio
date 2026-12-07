@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T07:20:56-04:00",
+ "generated_at": "2026-12-07T07:23:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-12-07 07:20:52"
+  "title": "Will The World Ever Be Decent Again",
+  "started": "2026-12-07 07:23:28"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-12-07 07:20:52"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-07 07:15:24"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-07 07:03:37"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-07 06:57:25"
   }
  ]
 }
