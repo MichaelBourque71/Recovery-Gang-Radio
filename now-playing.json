@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T16:33:08-04:00",
+ "generated_at": "2026-12-07T16:35:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-07 16:33:06"
+  "title": "My Harley Waits",
+  "started": "2026-12-07 16:35:41"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-07 16:33:06"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-07 16:28:58"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-07 16:17:39"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-07 16:12:40"
   }
  ]
 }
