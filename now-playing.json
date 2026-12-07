@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T17:01:56-04:00",
+ "generated_at": "2026-12-07T17:05:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-07 17:01:53"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-07 17:05:48"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-07 17:01:53"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-07 16:57:55"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-12-07 16:45:54"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-07 16:41:27"
   }
  ]
 }
