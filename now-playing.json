@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T22:31:05-04:00",
+ "generated_at": "2026-12-06T22:34:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-06 22:31:00"
+  "title": "One More Night",
+  "started": "2026-12-06 22:34:19"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-06 22:31:00"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-06 22:27:04"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-06 22:16:17"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-06 22:11:32"
   }
  ]
 }
