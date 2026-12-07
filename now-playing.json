@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T06:01:55-04:00",
+ "generated_at": "2026-12-07T06:08:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Pair B - Living For Peace + You",
-  "started": "2026-12-07 06:01:50"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-07 06:08:51"
  },
  "previous": [
+  {
+   "title": "Pair B - Living For Peace + You",
+   "started": "2026-12-07 06:01:50"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-07 05:58:36"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-07 05:48:02"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-07 05:44:51"
   }
  ]
 }
