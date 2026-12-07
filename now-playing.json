@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T14:25:40-04:00",
+ "generated_at": "2026-12-07T14:28:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-07 14:25:35"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-07 14:28:41"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-07 14:25:35"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-07 14:20:40"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-07 14:07:29"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-07 14:01:53"
   }
  ]
 }
