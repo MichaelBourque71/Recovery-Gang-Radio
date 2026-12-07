@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T13:57:48-04:00",
+ "generated_at": "2026-12-07T14:01:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-07 13:57:44"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-07 14:01:53"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-07 13:57:44"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-07 13:54:03"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-07 13:44:36"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-07 13:40:50"
   }
  ]
 }
