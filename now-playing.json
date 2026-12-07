@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T08:23:24-04:00",
+ "generated_at": "2026-12-07T08:28:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-07 08:23:20"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-07 08:28:39"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-07 08:23:20"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-07 08:20:00"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-12-07 08:06:56"
-  },
-  {
-   "title": "Low-End Disorder",
-   "started": "2026-12-07 08:03:02"
   }
  ]
 }
