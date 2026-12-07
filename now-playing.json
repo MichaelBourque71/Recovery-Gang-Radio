@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T15:01:04-04:00",
+ "generated_at": "2026-12-07T15:04:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-07 15:01:03"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-07 15:04:42"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-07 15:01:03"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-07 14:57:59"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-07 14:45:09"
-  },
-  {
-   "title": "I’m Done Pretending ",
-   "started": "2026-12-07 14:41:12"
   }
  ]
 }
