@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T10:35:05-04:00",
+ "generated_at": "2026-12-07T10:38:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-07 10:35:03"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-07 10:38:11"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-07 10:35:03"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-07 10:29:40"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-07 10:14:10"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-07 10:09:11"
   }
  ]
 }
