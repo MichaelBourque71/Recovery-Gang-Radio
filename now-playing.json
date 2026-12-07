@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T14:32:35-04:00",
+ "generated_at": "2026-12-07T14:37:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Land, Free People",
-  "started": "2026-12-07 14:32:31"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-07 14:37:55"
  },
  "previous": [
+  {
+   "title": "Hard Land, Free People",
+   "started": "2026-12-07 14:32:31"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-07 14:28:41"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-07 14:17:16"
-  },
-  {
-   "title": "I Ain't No Saint (But I Love Jesus)",
-   "started": "2026-12-07 14:12:18"
   }
  ]
 }
