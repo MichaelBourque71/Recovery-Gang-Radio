@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T01:16:53-04:00",
+ "generated_at": "2026-12-07T01:19:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-07 01:16:53"
+  "title": "Take Your Laws",
+  "started": "2026-12-07 01:19:45"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-07 01:16:53"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-07 01:12:58"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-07 01:03:41"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-07 01:00:42"
   }
  ]
 }
