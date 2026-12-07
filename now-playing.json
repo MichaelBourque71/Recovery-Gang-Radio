@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T06:28:18-04:00",
+ "generated_at": "2026-12-07T06:32:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-07 06:28:18"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-07 06:32:07"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-07 06:28:18"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-07 06:25:11"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-07 06:12:45"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-07 06:08:51"
   }
  ]
 }
