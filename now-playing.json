@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T22:50:29-04:00",
+ "generated_at": "2026-12-06T22:54:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-06 22:50:28"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-06 22:54:56"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-06 22:50:28"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-06 22:46:53"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-06 22:34:19"
-  },
-  {
-   "title": "Southbound 737",
-   "started": "2026-12-06 22:31:00"
   }
  ]
 }
