@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T23:50:04-04:00",
+ "generated_at": "2026-12-06T23:54:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m Done Pretending ",
-  "started": "2026-12-06 23:50:03"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-06 23:54:17"
  },
  "previous": [
+  {
+   "title": "I’m Done Pretending ",
+   "started": "2026-12-06 23:50:03"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-06 23:45:36"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-06 23:31:33"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-06 23:27:44"
   }
  ]
 }
