@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T08:35:32-04:00",
+ "generated_at": "2026-12-07T08:38:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-07 08:35:30"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-07 08:38:55"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-07 08:35:30"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-07 08:32:05"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-07 08:20:00"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-07 08:16:21"
   }
  ]
 }
