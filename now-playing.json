@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T14:37:59-04:00",
+ "generated_at": "2026-12-07T14:41:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-07 14:37:55"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-07 14:41:12"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-07 14:37:55"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-07 14:32:31"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-07 14:20:40"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-07 14:17:16"
   }
  ]
 }
