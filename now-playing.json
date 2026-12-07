@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T05:36:00-04:00",
+ "generated_at": "2026-12-07T05:39:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-07 05:35:55"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-12-07 05:39:30"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-07 05:35:55"
+  },
   {
    "title": "Take Our Country Back",
    "started": "2026-12-07 05:30:28"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-07 05:18:55"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-07 05:13:03"
   }
  ]
 }
