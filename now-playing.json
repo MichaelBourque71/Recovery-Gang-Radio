@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-07T09:39:27-04:00",
+ "generated_at": "2026-12-07T09:46:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Unstoppable Force",
-  "started": "2026-12-07 09:39:26"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-07 09:46:35"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-07 09:43:23"
+  },
+  {
+   "title": "Unstoppable Force",
+   "started": "2026-12-07 09:39:26"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-07 09:35:16"
@@ -17,14 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-07 09:27:02"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-07 09:21:35"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-07 09:18:31"
   }
  ]
 }
