@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T13:54:08-04:00",
+ "generated_at": "2026-12-07T13:57:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-07 13:54:03"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-07 13:57:44"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-07 13:54:03"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-07 13:50:30"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-07 13:40:50"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-07 13:36:09"
   }
  ]
 }
