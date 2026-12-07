@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T18:49:04-04:00",
+ "generated_at": "2026-12-07T18:52:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-07 18:49:01"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-07 18:52:41"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-07 18:49:01"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-07 18:46:13"
@@ -21,10 +25,6 @@
   {
    "title": "Southbound 737",
    "started": "2026-12-07 18:34:46"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-07 18:31:18"
   }
  ]
 }
