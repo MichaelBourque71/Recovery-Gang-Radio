@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T08:16:24-04:00",
+ "generated_at": "2026-12-07T08:20:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-07 08:16:21"
+  "title": "Clown In A Crown",
+  "started": "2026-12-07 08:20:00"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-07 08:16:21"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-07 08:12:25"
@@ -21,10 +25,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-07 07:59:52"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks",
-   "started": "2026-12-07 07:56:19"
   }
  ]
 }
