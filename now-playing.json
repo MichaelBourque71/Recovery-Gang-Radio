@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T07:03:38-04:00",
+ "generated_at": "2026-12-07T07:06:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-07 07:03:37"
+  "title": "Stranger Danger",
+  "started": "2026-12-07 07:06:52"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-07 07:03:37"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-07 06:57:25"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-12-07 06:43:41"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-07 06:40:55"
   }
  ]
 }
