@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T18:34:48-04:00",
+ "generated_at": "2026-12-07T18:38:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-07 18:34:46"
+  "title": "Mean Francine",
+  "started": "2026-12-07 18:38:30"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-07 18:34:46"
+  },
   {
    "title": "Yes",
    "started": "2026-12-07 18:31:18"
@@ -21,10 +25,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-07 18:20:03"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-07 18:16:06"
   }
  ]
 }
