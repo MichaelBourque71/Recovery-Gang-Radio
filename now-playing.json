@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T04:06:17-04:00",
+ "generated_at": "2026-12-07T04:10:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-07 04:06:15"
+  "title": "Mean Francine",
+  "started": "2026-12-07 04:10:33"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-07 04:06:15"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-07 04:02:13"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-07 03:49:14"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-12-07 03:43:26"
   }
  ]
 }
