@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T00:30:28-04:00",
+ "generated_at": "2026-12-07T00:34:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-07 00:30:23"
+  "title": "GUMMERS",
+  "started": "2026-12-07 00:34:30"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-07 00:30:23"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-07 00:26:49"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-07 00:11:57"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-07 00:08:21"
   }
  ]
 }
