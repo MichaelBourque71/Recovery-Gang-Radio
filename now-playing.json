@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T10:29:41-04:00",
+ "generated_at": "2026-12-07T10:35:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-07 10:29:40"
+  "title": "Monopoly Mark",
+  "started": "2026-12-07 10:35:03"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-07 10:29:40"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-07 10:23:23"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-07 10:09:11"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-07 10:05:14"
   }
  ]
 }
