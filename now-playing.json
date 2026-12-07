@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T18:23:15-04:00",
+ "generated_at": "2026-12-07T18:27:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-07 18:23:13"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-07 18:27:15"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-07 18:23:13"
+  },
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-07 18:20:03"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-07 18:08:25"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-07 18:05:32"
   }
  ]
 }
