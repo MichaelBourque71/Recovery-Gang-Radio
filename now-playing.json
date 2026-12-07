@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T07:06:55-04:00",
+ "generated_at": "2026-12-07T07:11:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-12-07 07:06:52"
+  "title": "Blurred Meridian Lines",
+  "started": "2026-12-07 07:11:26"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-07 07:06:52"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-07 07:03:37"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-07 06:47:15"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-07 06:43:41"
   }
  ]
 }
