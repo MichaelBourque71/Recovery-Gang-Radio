@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T03:33:12-04:00",
+ "generated_at": "2026-12-07T03:38:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-12-07 03:33:10"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-07 03:38:02"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-12-07 03:33:10"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-07 03:28:14"
@@ -21,10 +25,6 @@
   {
    "title": "Nature Is Talking",
    "started": "2026-12-07 03:14:37"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-07 03:10:09"
   }
  ]
 }
