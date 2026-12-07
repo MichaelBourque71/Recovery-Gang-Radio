@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T08:32:07-04:00",
+ "generated_at": "2026-12-07T08:35:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-07 08:32:05"
+  "title": "Stand for Freedom",
+  "started": "2026-12-07 08:35:30"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-07 08:32:05"
+  },
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-07 08:28:39"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-07 08:16:21"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-07 08:12:25"
   }
  ]
 }
