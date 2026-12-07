@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T11:05:27-04:00",
+ "generated_at": "2026-12-07T11:09:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-07 11:05:23"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-07 11:09:32"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-07 11:05:23"
+  },
   {
    "title": "Some People",
    "started": "2026-12-07 11:02:22"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-07 10:50:42"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-07 10:45:32"
   }
  ]
 }
