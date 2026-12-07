@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T00:17:39-04:00",
+ "generated_at": "2026-12-07T00:22:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-07 00:17:36"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-07 00:22:00"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-07 00:17:36"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-07 00:11:57"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-07 00:01:12"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-06 23:57:17"
   }
  ]
 }
