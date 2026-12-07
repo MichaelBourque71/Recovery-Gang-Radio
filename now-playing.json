@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T17:31:51-04:00",
+ "generated_at": "2026-12-07T17:36:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can",
-  "started": "2026-12-07 17:31:50"
+  "title": "Two Joints To Fly Right (Reggae version)",
+  "started": "2026-12-07 17:36:57"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can",
+   "started": "2026-12-07 17:31:50"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-07 17:29:06"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-07 17:12:51"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-07 17:09:47"
   }
  ]
 }
