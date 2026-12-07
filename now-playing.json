@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T14:28:44-04:00",
+ "generated_at": "2026-12-07T14:32:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-07 14:28:41"
+  "title": "Hard Land, Free People",
+  "started": "2026-12-07 14:32:31"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-07 14:28:41"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-07 14:25:35"
@@ -21,10 +25,6 @@
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-07 14:12:18"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-07 14:07:29"
   }
  ]
 }
