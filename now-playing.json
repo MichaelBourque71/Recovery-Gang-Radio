@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T14:07:32-04:00",
+ "generated_at": "2026-12-07T14:12:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-07 14:07:29"
+  "title": "I Ain't No Saint (But I Love Jesus)",
+  "started": "2026-12-07 14:12:18"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-07 14:07:29"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-07 14:01:53"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-07 13:50:30"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-07 13:47:40"
   }
  ]
 }
