@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T03:23:58-04:00",
+ "generated_at": "2026-12-07T03:28:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-07 03:23:57"
+  "title": "Keyboard Courage",
+  "started": "2026-12-07 03:28:14"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-07 03:23:57"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-07 03:21:15"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-07 03:06:20"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-07 03:02:01"
   }
  ]
 }
