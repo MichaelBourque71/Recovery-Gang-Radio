@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T23:05:26-04:00",
+ "generated_at": "2026-12-06T23:10:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-06 23:05:21"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-06 23:10:28"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-06 23:05:21"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-06 23:00:50"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-06 22:46:53"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-06 22:41:29"
   }
  ]
 }
