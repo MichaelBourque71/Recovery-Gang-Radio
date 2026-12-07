@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T01:03:44-04:00",
+ "generated_at": "2026-12-07T01:06:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-07 01:03:41"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-07 01:06:37"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-07 01:03:41"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-07 01:00:42"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-12-07 00:48:29"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-12-07 00:42:40"
   }
  ]
 }
