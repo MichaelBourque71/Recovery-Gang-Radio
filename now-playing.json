@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T11:09:36-04:00",
+ "generated_at": "2026-12-07T11:13:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-07 11:09:32"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-07 11:13:17"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-07 11:09:32"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-07 11:05:23"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-07 10:55:46"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-12-07 10:50:42"
   }
  ]
 }
