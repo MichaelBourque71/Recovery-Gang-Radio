@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T20:46:17-04:00",
+ "generated_at": "2026-12-06T20:50:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-06 20:46:14"
+  "title": "Hard Land, Free People",
+  "started": "2026-12-06 20:50:17"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-06 20:46:14"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-06 20:43:00"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-06 20:31:40"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-06 20:28:07"
   }
  ]
 }
