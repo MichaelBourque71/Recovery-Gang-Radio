@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-06T22:41:33-04:00",
+ "generated_at": "2026-12-06T22:46:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-06 22:41:29"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-06 22:46:53"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-06 22:41:29"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-06 22:38:03"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-06 22:27:04"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-06 22:24:04"
   }
  ]
 }
