@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T18:20:05-04:00",
+ "generated_at": "2026-12-07T18:23:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Neurotic Kitty",
-  "started": "2026-12-07 18:20:03"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-12-07 18:23:13"
  },
  "previous": [
+  {
+   "title": "Neurotic Kitty",
+   "started": "2026-12-07 18:20:03"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-07 18:16:06"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-07 18:05:32"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-07 18:01:24"
   }
  ]
 }
