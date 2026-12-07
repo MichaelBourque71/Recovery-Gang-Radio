@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T10:23:23-04:00",
+ "generated_at": "2026-12-07T10:29:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-07 10:23:23"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-07 10:29:40"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-07 10:23:23"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-12-07 10:18:35"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-07 10:05:14"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-07 10:01:36"
   }
  ]
 }
