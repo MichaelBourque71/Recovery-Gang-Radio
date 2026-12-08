@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T03:51:30-04:00",
+ "generated_at": "2026-12-08T03:55:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-08 03:51:28"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-08 03:55:01"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-08 03:51:28"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-08 03:47:30"
@@ -21,10 +25,6 @@
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-08 03:35:39"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-08 03:31:20"
   }
  ]
 }
