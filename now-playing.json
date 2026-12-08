@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T11:24:05-04:00",
+ "generated_at": "2026-12-08T11:27:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-08 11:24:00"
+  "title": "Written By The Victors",
+  "started": "2026-12-08 11:27:41"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-08 11:24:00"
+  },
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-08 11:19:23"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-08 11:10:19"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-08 11:07:14"
   }
  ]
 }
