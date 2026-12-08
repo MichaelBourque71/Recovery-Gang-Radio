@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T06:46:04-04:00",
+ "generated_at": "2026-12-08T06:50:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-08 06:46:01"
+  "title": "What They Want…",
+  "started": "2026-12-08 06:50:47"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-08 06:46:01"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-08 06:42:16"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-08 06:31:23"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-08 06:27:45"
   }
  ]
 }
