@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T18:21:46-04:00",
+ "generated_at": "2026-12-08T18:24:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-08 18:21:42"
+  "title": "Hard Way",
+  "started": "2026-12-08 18:24:46"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-08 18:21:42"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-08 18:18:08"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-08 18:05:07"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-08 18:01:50"
   }
  ]
 }
