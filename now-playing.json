@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T15:18:05-04:00",
+ "generated_at": "2026-12-08T15:23:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-08 15:18:00"
+  "title": "Disobey Authority",
+  "started": "2026-12-08 15:23:00"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-08 15:18:00"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-08 15:13:10"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-08 15:01:00"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-08 14:56:57"
   }
  ]
 }
