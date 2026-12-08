@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T16:33:54-04:00",
+ "generated_at": "2026-12-08T16:38:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-08 16:33:53"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-08 16:38:44"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-08 16:33:53"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-08 16:29:34"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-08 16:19:31"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-08 16:14:08"
   }
  ]
 }
