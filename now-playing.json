@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T10:04:05-04:00",
+ "generated_at": "2026-12-08T10:08:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Keyboard Courage",
-  "started": "2026-12-08 10:04:01"
+  "title": "Back Down While You Still Can (Alt version)",
+  "started": "2026-12-08 10:08:55"
  },
  "previous": [
+  {
+   "title": "Keyboard Courage",
+   "started": "2026-12-08 10:04:01"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-08 10:00:03"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-08 09:48:54"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-08 09:44:31"
   }
  ]
 }
