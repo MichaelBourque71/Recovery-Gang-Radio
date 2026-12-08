@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T11:16:29-04:00",
+ "generated_at": "2026-12-08T11:19:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-08 11:16:29"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-08 11:19:23"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-08 11:16:29"
+  },
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-08 11:13:11"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-08 11:01:28"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-08 10:57:08"
   }
  ]
 }
