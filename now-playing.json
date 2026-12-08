@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T21:16:25-04:00",
+ "generated_at": "2026-12-07T21:20:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-07 21:16:23"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-07 21:20:32"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-07 21:16:23"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-07 21:13:24"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-07 21:01:50"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-07 20:57:08"
   }
  ]
 }
