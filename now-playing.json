@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T21:13:26-04:00",
+ "generated_at": "2026-12-07T21:16:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Not Enough Hours",
-  "started": "2026-12-07 21:13:24"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-07 21:16:23"
  },
  "previous": [
+  {
+   "title": "Not Enough Hours",
+   "started": "2026-12-07 21:13:24"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-07 21:10:22"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-07 20:57:08"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-07 20:53:08"
   }
  ]
 }
