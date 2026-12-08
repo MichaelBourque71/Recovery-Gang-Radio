@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T20:53:08-04:00",
+ "generated_at": "2026-12-07T20:57:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-07 20:53:08"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-07 20:57:08"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-07 20:53:08"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-07 20:48:39"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-07 20:32:46"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-07 20:29:09"
   }
  ]
 }
