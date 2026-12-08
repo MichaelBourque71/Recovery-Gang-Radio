@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T07:01:36-04:00",
+ "generated_at": "2026-12-08T07:06:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Cougar-Beaver Hunter",
-  "started": "2026-12-08 07:01:31"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-12-08 07:06:04"
  },
  "previous": [
+  {
+   "title": "I’m A Cougar-Beaver Hunter",
+   "started": "2026-12-08 07:01:31"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-08 06:58:27"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-08 06:46:01"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-08 06:42:16"
   }
  ]
 }
