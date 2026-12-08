@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T04:20:37-04:00",
+ "generated_at": "2026-12-08T04:25:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-08 04:20:33"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-08 04:25:02"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-08 04:20:33"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-08 04:16:10"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-08 04:04:30"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-08 03:59:40"
   }
  ]
 }
