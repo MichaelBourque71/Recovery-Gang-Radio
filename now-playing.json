@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T03:25:55-04:00",
+ "generated_at": "2026-12-08T03:31:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-08 03:25:52"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-08 03:31:20"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-08 03:25:52"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-08 03:22:20"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-08 03:07:17"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-08 03:03:58"
   }
  ]
 }
