@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T10:27:23-04:00",
+ "generated_at": "2026-12-08T10:30:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-08 10:27:20"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-08 10:30:57"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-08 10:27:20"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-08 10:24:30"
@@ -21,10 +25,6 @@
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-08 10:13:12"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-08 10:08:55"
   }
  ]
 }
