@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T07:30:48-04:00",
+ "generated_at": "2026-12-08T07:34:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-08 07:30:47"
+  "title": "Sweetleaf Reminiscence",
+  "started": "2026-12-08 07:34:07"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-08 07:30:47"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-08 07:26:14"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-08 07:13:00"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-08 07:08:05"
   }
  ]
 }
