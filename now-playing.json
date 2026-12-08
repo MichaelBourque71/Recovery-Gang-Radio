@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T01:16:26-04:00",
+ "generated_at": "2026-12-08T01:21:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Delaware Sniff (Part 2)",
-  "started": "2026-12-08 01:16:24"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-08 01:20:56"
  },
  "previous": [
+  {
+   "title": "The Delaware Sniff (Part 2)",
+   "started": "2026-12-08 01:16:24"
+  },
   {
    "title": "Monopoly Mark",
    "started": "2026-12-08 01:13:26"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-08 00:59:50"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-08 00:54:43"
   }
  ]
 }
