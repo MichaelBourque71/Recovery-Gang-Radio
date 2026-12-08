@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T13:03:03-04:00",
+ "generated_at": "2026-12-08T13:04:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-08 13:03:01"
+  "title": "It Was Time",
+  "started": "2026-12-08 13:04:48"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-08 13:03:01"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-08 12:58:54"
@@ -21,10 +25,6 @@
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-08 12:49:08"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-08 12:45:15"
   }
  ]
 }
