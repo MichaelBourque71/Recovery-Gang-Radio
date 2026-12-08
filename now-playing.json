@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T02:11:00-04:00",
+ "generated_at": "2026-12-08T02:14:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-08 02:10:59"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-08 02:14:28"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-08 02:10:59"
+  },
   {
    "title": "Greatest Hits",
    "started": "2026-12-08 02:07:24"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-08 01:56:00"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-08 01:52:55"
   }
  ]
 }
