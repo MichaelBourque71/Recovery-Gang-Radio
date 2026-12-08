@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T16:54:00-04:00",
+ "generated_at": "2026-12-08T16:58:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-08 16:53:58"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-08 16:58:52"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-08 16:53:58"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-08 16:49:43"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-08 16:38:44"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-08 16:33:53"
   }
  ]
 }
