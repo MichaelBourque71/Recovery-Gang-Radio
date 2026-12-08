@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T00:34:42-04:00",
+ "generated_at": "2026-12-08T00:39:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-12-08 00:34:41"
+  "title": "Muscle Cars & Motorcycles",
+  "started": "2026-12-08 00:39:10"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-12-08 00:34:41"
+  },
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-08 00:31:17"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-08 00:19:36"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-08 00:15:17"
   }
  ]
 }
