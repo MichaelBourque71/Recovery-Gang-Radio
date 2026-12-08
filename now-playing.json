@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T15:48:06-04:00",
+ "generated_at": "2026-12-08T15:52:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-08 15:48:02"
+  "title": "420 Twice A Day",
+  "started": "2026-12-08 15:52:25"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-08 15:48:02"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-08 15:44:18"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-08 15:32:05"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-08 15:26:09"
   }
  ]
 }
