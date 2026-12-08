@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T00:19:40-04:00",
+ "generated_at": "2026-12-08T00:22:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-08 00:19:36"
+  "title": "Mean Francine",
+  "started": "2026-12-08 00:22:42"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-08 00:19:36"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-08 00:15:17"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-08 00:05:55"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-08 00:01:24"
   }
  ]
 }
