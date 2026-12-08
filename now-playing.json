@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T04:08:43-04:00",
+ "generated_at": "2026-12-08T04:12:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-08 04:08:41"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-08 04:12:49"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-08 04:08:41"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-08 04:04:30"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-08 03:51:28"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-08 03:47:30"
   }
  ]
 }
