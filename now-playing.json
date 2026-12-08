@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T06:39:06-04:00",
+ "generated_at": "2026-12-08T06:42:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-08 06:39:05"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-08 06:42:16"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-08 06:39:05"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-08 06:35:32"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-08 06:22:35"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-08 06:19:10"
   }
  ]
 }
