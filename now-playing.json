@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T06:35:37-04:00",
+ "generated_at": "2026-12-08T06:39:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-08 06:35:32"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-08 06:39:05"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-08 06:35:32"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-08 06:31:23"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-08 06:19:10"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-08 06:14:52"
   }
  ]
 }
