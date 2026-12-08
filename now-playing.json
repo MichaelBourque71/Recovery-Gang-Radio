@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T10:36:45-04:00",
+ "generated_at": "2026-12-08T10:41:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-08 10:36:43"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-08 10:41:42"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-08 10:36:43"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-08 10:30:57"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-08 10:20:39"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-08 10:17:36"
   }
  ]
 }
