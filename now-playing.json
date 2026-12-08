@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T04:52:52-04:00",
+ "generated_at": "2026-12-08T04:55:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Save A Motorcycle, Ride A Biker",
-  "started": "2026-12-08 04:52:49"
+  "title": "Freedom Wave",
+  "started": "2026-12-08 04:55:09"
  },
  "previous": [
+  {
+   "title": "Save A Motorcycle, Ride A Biker",
+   "started": "2026-12-08 04:52:49"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-08 04:49:34"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-08 04:37:53"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-08 04:33:58"
   }
  ]
 }
