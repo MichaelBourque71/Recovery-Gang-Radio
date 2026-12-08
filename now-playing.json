@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T19:46:13-04:00",
+ "generated_at": "2026-12-08T19:49:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-08 19:46:12"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-08 19:49:51"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-08 19:46:12"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-08 19:42:07"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-08 19:32:05"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-08 19:28:37"
   }
  ]
 }
