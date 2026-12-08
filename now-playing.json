@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T13:23:48-04:00",
+ "generated_at": "2026-12-08T13:28:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-08 13:23:45"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-08 13:28:03"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-08 13:23:45"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-08 13:20:25"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-08 13:09:17"
-  },
-  {
-   "title": "It Was Time",
-   "started": "2026-12-08 13:04:48"
   }
  ]
 }
