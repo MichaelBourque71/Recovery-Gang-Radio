@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T10:36:37-04:00",
+ "generated_at": "2026-12-08T10:36:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-08 10:30:57"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-08 10:36:43"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-08 10:30:57"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-08 10:27:20"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-08 10:17:36"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-08 10:13:12"
   }
  ]
 }
