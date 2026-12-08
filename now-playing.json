@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T14:07:30-04:00",
+ "generated_at": "2026-12-08T14:10:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Think My Ex Rides A Broom",
-  "started": "2026-12-08 14:07:26"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-08 14:10:52"
  },
  "previous": [
+  {
+   "title": "I Think My Ex Rides A Broom",
+   "started": "2026-12-08 14:07:26"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-08 14:04:45"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-08 13:52:09"
-  },
-  {
-   "title": "Vibrators And Spatulas",
-   "started": "2026-12-08 13:48:08"
   }
  ]
 }
