@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T23:40:31-04:00",
+ "generated_at": "2026-12-07T23:43:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Disobey Authority",
-  "started": "2026-12-07 23:40:30"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-07 23:43:29"
  },
  "previous": [
+  {
+   "title": "Disobey Authority",
+   "started": "2026-12-07 23:40:30"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-07 23:36:23"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-07 23:23:35"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-07 23:20:28"
   }
  ]
 }
