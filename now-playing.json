@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T06:09:17-04:00",
+ "generated_at": "2026-12-08T06:12:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Have To Hide Your Identity",
-  "started": "2026-12-08 06:09:15"
+  "title": "The Left Lies",
+  "started": "2026-12-08 06:12:37"
  },
  "previous": [
+  {
+   "title": "If You Have To Hide Your Identity",
+   "started": "2026-12-08 06:09:15"
+  },
   {
    "title": "Pair C - I'm Ready For This + My Duty Is To My Heart",
    "started": "2026-12-08 06:01:17"
@@ -21,10 +25,6 @@
   {
    "title": "Unstoppable Force",
    "started": "2026-12-08 05:50:05"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-08 05:46:07"
   }
  ]
 }
