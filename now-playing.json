@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-08T08:34:25-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-08T08:34:53-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "The Woke Baby Sissy Dance 😂",
+  "started": "2026-12-08 08:31:44"
+ },
  "previous": [
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
