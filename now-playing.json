@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T01:31:12-04:00",
+ "generated_at": "2026-12-08T01:35:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-08 01:31:08"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-08 01:35:16"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-08 01:31:08"
+  },
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-08 01:25:16"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-08 01:13:26"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-08 01:09:15"
   }
  ]
 }
