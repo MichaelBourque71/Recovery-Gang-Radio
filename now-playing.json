@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T15:32:09-04:00",
+ "generated_at": "2026-12-08T15:36:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-08 15:32:05"
+  "title": "I Do What I Want",
+  "started": "2026-12-08 15:36:23"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-08 15:32:05"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-08 15:26:09"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-08 15:13:10"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-08 15:07:58"
   }
  ]
 }
