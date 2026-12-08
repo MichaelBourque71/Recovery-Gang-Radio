@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T17:28:43-04:00",
+ "generated_at": "2026-12-08T17:33:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-08 17:28:43"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-08 17:33:46"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-08 17:28:43"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-08 17:24:03"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-08 17:13:54"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-08 17:10:21"
   }
  ]
 }
