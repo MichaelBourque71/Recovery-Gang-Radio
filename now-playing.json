@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T03:43:30-04:00",
+ "generated_at": "2026-12-08T03:47:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Roadside Puddles",
-  "started": "2026-12-08 03:43:25"
+  "title": "Painted Signals",
+  "started": "2026-12-08 03:47:30"
  },
  "previous": [
+  {
+   "title": "Roadside Puddles",
+   "started": "2026-12-08 03:43:25"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-08 03:39:12"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-08 03:25:52"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-08 03:22:20"
   }
  ]
 }
