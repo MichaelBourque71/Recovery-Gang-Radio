@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T08:27:45-04:00",
+ "generated_at": "2026-12-08T08:31:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-08 08:27:44"
+  "title": "The Woke Baby Sissy Dance 😂",
+  "started": "2026-12-08 08:31:44"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-08 08:27:44"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-08 08:23:13"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-08 08:10:23"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-08 08:05:50"
   }
  ]
 }
