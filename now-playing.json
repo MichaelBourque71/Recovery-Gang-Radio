@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T01:46:42-04:00",
+ "generated_at": "2026-12-08T01:52:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-08 01:46:42"
+  "title": "Stand for Freedom",
+  "started": "2026-12-08 01:52:55"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-08 01:46:42"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-08 01:42:13"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-08 01:31:08"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-08 01:25:16"
   }
  ]
 }
