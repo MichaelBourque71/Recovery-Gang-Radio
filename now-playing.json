@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T03:07:20-04:00",
+ "generated_at": "2026-12-08T03:12:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-08 03:07:17"
+  "title": "Weed Coughs",
+  "started": "2026-12-08 03:12:20"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-08 03:07:17"
+  },
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-08 03:03:58"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-08 02:49:10"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-08 02:44:28"
   }
  ]
 }
