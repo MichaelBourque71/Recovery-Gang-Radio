@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T03:39:14-04:00",
+ "generated_at": "2026-12-08T03:43:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-08 03:39:12"
+  "title": "Roadside Puddles",
+  "started": "2026-12-08 03:43:25"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-08 03:39:12"
+  },
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-08 03:35:39"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-08 03:22:20"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-08 03:16:47"
   }
  ]
 }
