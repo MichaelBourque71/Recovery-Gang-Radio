@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T13:28:04-04:00",
+ "generated_at": "2026-12-08T13:32:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-08 13:28:03"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-08 13:32:10"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-08 13:28:03"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-08 13:23:45"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-08 13:13:44"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-08 13:09:17"
   }
  ]
 }
