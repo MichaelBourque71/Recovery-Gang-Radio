@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T06:14:53-04:00",
+ "generated_at": "2026-12-08T06:19:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-08 06:14:52"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-08 06:19:10"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-08 06:14:52"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-08 06:12:37"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-08 05:57:18"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-08 05:53:31"
   }
  ]
 }
