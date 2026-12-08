@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T08:01:42-04:00",
+ "generated_at": "2026-12-08T08:05:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-08 08:01:39"
+  "title": "Burn It Slow",
+  "started": "2026-12-08 08:05:50"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-08 08:01:39"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-08 07:57:49"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-08 07:46:22"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-08 07:42:57"
   }
  ]
 }
