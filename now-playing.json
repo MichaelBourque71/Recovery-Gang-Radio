@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T18:41:40-04:00",
+ "generated_at": "2026-12-08T18:46:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Land, Free People",
-  "started": "2026-12-08 18:41:38"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-08 18:46:43"
  },
  "previous": [
+  {
+   "title": "Hard Land, Free People",
+   "started": "2026-12-08 18:41:38"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-08 18:36:32"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-08 18:24:46"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-08 18:21:42"
   }
  ]
 }
