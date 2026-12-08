@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T05:37:49-04:00",
+ "generated_at": "2026-12-08T05:42:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-08 05:37:45"
+  "title": "Clown In A Crown",
+  "started": "2026-12-08 05:42:48"
  },
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-08 05:37:45"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-08 05:33:51"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-08 05:20:19"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-08 05:17:47"
   }
  ]
 }
