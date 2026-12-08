@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T04:04:33-04:00",
+ "generated_at": "2026-12-08T04:08:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-08 04:04:30"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-08 04:08:41"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-08 04:04:30"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-08 03:59:40"
@@ -21,10 +25,6 @@
   {
    "title": "Painted Signals",
    "started": "2026-12-08 03:47:30"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-08 03:43:25"
   }
  ]
 }
