@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T06:19:15-04:00",
+ "generated_at": "2026-12-08T06:22:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-08 06:19:10"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-08 06:22:35"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-08 06:19:10"
+  },
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-08 06:14:52"
@@ -21,10 +25,6 @@
   {
    "title": "Pair C - I'm Ready For This + My Duty Is To My Heart",
    "started": "2026-12-08 06:01:17"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-08 05:57:18"
   }
  ]
 }
