@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T14:15:17-04:00",
+ "generated_at": "2026-12-08T14:18:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-08 14:15:13"
+  "title": "Day And Night",
+  "started": "2026-12-08 14:18:05"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-08 14:15:13"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-08 14:10:52"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-08 14:00:56"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-08 13:56:45"
   }
  ]
 }
