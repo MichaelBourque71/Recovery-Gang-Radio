@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T02:14:29-04:00",
+ "generated_at": "2026-12-08T02:20:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-08 02:14:28"
+  "title": "420 Twice A Day",
+  "started": "2026-12-08 02:20:03"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-08 02:14:28"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-08 02:10:59"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-08 01:59:37"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-08 01:56:00"
   }
  ]
 }
