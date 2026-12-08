@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T21:49:42-04:00",
+ "generated_at": "2026-12-07T21:52:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-07 21:49:41"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-07 21:52:18"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-07 21:49:41"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-07 21:46:36"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-07 21:35:03"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-07 21:31:23"
   }
  ]
 }
