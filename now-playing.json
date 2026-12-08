@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T17:37:34-04:00",
+ "generated_at": "2026-12-08T17:41:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-08 17:37:31"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-08 17:41:27"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-08 17:37:31"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-08 17:33:46"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-08 17:20:39"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-08 17:17:44"
   }
  ]
 }
