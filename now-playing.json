@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T01:25:17-04:00",
+ "generated_at": "2026-12-08T01:31:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-08 01:25:16"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-08 01:31:08"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-08 01:25:16"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-08 01:20:56"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-08 01:09:15"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-08 01:05:19"
   }
  ]
 }
