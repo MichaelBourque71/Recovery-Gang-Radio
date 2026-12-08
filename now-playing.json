@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T15:57:39-04:00",
+ "generated_at": "2026-12-08T16:00:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-08 15:57:34"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-08 16:00:44"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-08 15:57:34"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-08 15:54:19"
@@ -21,10 +25,6 @@
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-08 15:44:18"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-08 15:40:53"
   }
  ]
 }
