@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T22:01:02-04:00",
+ "generated_at": "2026-12-07T22:05:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-07 22:01:01"
+  "title": "Upgraded",
+  "started": "2026-12-07 22:05:04"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-07 22:01:01"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-07 21:56:42"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-07 21:46:36"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-07 21:43:07"
   }
  ]
 }
