@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T10:57:13-04:00",
+ "generated_at": "2026-12-08T11:01:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-08 10:57:08"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-08 11:01:28"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-08 10:57:08"
+  },
   {
    "title": "Man With the Backbone",
    "started": "2026-12-08 10:52:46"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-08 10:36:43"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-08 10:30:57"
   }
  ]
 }
