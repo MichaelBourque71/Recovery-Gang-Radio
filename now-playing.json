@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T10:41:44-04:00",
+ "generated_at": "2026-12-08T10:47:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-08 10:41:42"
+  "title": "Heavy Denim",
+  "started": "2026-12-08 10:47:37"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-08 10:41:42"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-08 10:36:43"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-08 10:24:30"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-08 10:20:39"
   }
  ]
 }
