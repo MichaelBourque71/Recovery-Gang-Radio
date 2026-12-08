@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T04:55:11-04:00",
+ "generated_at": "2026-12-08T04:58:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-08 04:55:09"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-08 04:58:19"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-08 04:55:09"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-08 04:52:49"
@@ -21,10 +25,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-08 04:42:19"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-08 04:37:53"
   }
  ]
 }
