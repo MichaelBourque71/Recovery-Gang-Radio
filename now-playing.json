@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T15:08:00-04:00",
+ "generated_at": "2026-12-08T15:13:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-08 15:07:58"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-08 15:13:10"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-08 15:07:58"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-08 15:05:24"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-08 14:51:05"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-08 14:47:09"
   }
  ]
 }
