@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T05:02:28-04:00",
+ "generated_at": "2026-12-08T05:07:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-08 05:02:27"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-08 05:07:53"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-08 05:02:27"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-08 04:58:19"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-08 04:49:34"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-08 04:45:52"
   }
  ]
 }
