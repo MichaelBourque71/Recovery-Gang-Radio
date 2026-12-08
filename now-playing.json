@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T09:48:56-04:00",
+ "generated_at": "2026-12-08T09:52:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Duty Is To My Heart",
-  "started": "2026-12-08 09:48:54"
+  "title": "Follow The Trail",
+  "started": "2026-12-08 09:52:26"
  },
  "previous": [
+  {
+   "title": "My Duty Is To My Heart",
+   "started": "2026-12-08 09:48:54"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-08 09:44:31"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-08 09:29:51"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-08 09:25:30"
   }
  ]
 }
