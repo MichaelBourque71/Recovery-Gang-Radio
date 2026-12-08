@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T13:20:28-04:00",
+ "generated_at": "2026-12-08T13:23:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-08 13:20:25"
+  "title": "Start Living Again",
+  "started": "2026-12-08 13:23:45"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-08 13:20:25"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-08 13:17:27"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-08 13:04:48"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-08 13:03:01"
   }
  ]
 }
