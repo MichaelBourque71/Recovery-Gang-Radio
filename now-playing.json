@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T21:20:36-04:00",
+ "generated_at": "2026-12-07T21:24:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-07 21:20:32"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-12-07 21:24:11"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-07 21:20:32"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-07 21:16:23"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-07 21:06:55"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-12-07 21:01:50"
   }
  ]
 }
