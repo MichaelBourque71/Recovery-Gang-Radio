@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T19:32:07-04:00",
+ "generated_at": "2026-12-08T19:35:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-08 19:32:05"
+  "title": "Mushroom Parade",
+  "started": "2026-12-08 19:35:41"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-08 19:32:05"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-08 19:28:37"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-08 19:17:21"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-08 19:13:57"
   }
  ]
 }
