@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T22:33:48-04:00",
+ "generated_at": "2026-12-07T22:37:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-07 22:33:47"
+  "title": "It Was Time",
+  "started": "2026-12-07 22:37:55"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-07 22:33:47"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-07 22:30:09"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-07 22:16:55"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-07 22:13:37"
   }
  ]
 }
