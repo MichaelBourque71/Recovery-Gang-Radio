@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T15:40:57-04:00",
+ "generated_at": "2026-12-08T15:44:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-08 15:40:53"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-08 15:44:18"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-08 15:40:53"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-08 15:36:23"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-08 15:23:00"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-08 15:18:00"
   }
  ]
 }
