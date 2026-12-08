@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T05:33:54-04:00",
+ "generated_at": "2026-12-08T05:37:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-08 05:33:51"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-08 05:37:45"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-08 05:33:51"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-08 05:31:51"
@@ -21,10 +25,6 @@
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-08 05:17:47"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-08 05:11:26"
   }
  ]
 }
