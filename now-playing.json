@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T03:47:35-04:00",
+ "generated_at": "2026-12-08T03:51:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-08 03:47:30"
+  "title": "Hack It Or Slash It",
+  "started": "2026-12-08 03:51:28"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-08 03:47:30"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-08 03:43:25"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-08 03:31:20"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-08 03:25:52"
   }
  ]
 }
