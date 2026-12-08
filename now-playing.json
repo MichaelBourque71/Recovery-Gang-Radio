@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T05:31:53-04:00",
+ "generated_at": "2026-12-08T05:33:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Keep on Complyin’",
-  "started": "2026-12-08 05:31:51"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-08 05:33:51"
  },
  "previous": [
+  {
+   "title": "If You Keep on Complyin’",
+   "started": "2026-12-08 05:31:51"
+  },
   {
    "title": "There's Still Hope",
    "started": "2026-12-08 05:24:47"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-08 05:11:26"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-08 05:07:53"
   }
  ]
 }
