@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T22:37:56-04:00",
+ "generated_at": "2026-12-07T22:42:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-07 22:37:55"
+  "title": "Feel Alright",
+  "started": "2026-12-07 22:42:38"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-07 22:37:55"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-07 22:33:47"
@@ -21,10 +25,6 @@
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-07 22:21:31"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-07 22:16:55"
   }
  ]
 }
