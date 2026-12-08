@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T01:59:40-04:00",
+ "generated_at": "2026-12-08T02:02:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-08 01:59:37"
+  "title": "Stranger Danger",
+  "started": "2026-12-08 02:02:49"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-08 01:59:37"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-08 01:56:00"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-08 01:42:13"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-08 01:39:13"
   }
  ]
 }
