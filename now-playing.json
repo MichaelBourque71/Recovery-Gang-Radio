@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T15:36:27-04:00",
+ "generated_at": "2026-12-08T15:40:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Do What I Want",
-  "started": "2026-12-08 15:36:23"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-08 15:40:53"
  },
  "previous": [
+  {
+   "title": "I Do What I Want",
+   "started": "2026-12-08 15:36:23"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-08 15:32:05"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-08 15:18:00"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-08 15:13:10"
   }
  ]
 }
