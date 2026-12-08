@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T12:45:19-04:00",
+ "generated_at": "2026-12-08T12:49:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-08 12:45:15"
+  "title": "If You Keep on Complyin’",
+  "started": "2026-12-08 12:49:08"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-08 12:45:15"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-08 12:39:49"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-08 12:30:42"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-08 12:26:06"
   }
  ]
 }
