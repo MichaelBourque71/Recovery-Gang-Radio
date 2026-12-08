@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T05:53:34-04:00",
+ "generated_at": "2026-12-08T05:57:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-08 05:53:31"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-08 05:57:18"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-08 05:53:31"
+  },
   {
    "title": "Unstoppable Force",
    "started": "2026-12-08 05:50:05"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-08 05:37:45"
-  },
-  {
-   "title": "Intolerant Tolerance",
-   "started": "2026-12-08 05:33:51"
   }
  ]
 }
