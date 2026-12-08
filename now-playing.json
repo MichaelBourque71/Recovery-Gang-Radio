@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T22:57:52-04:00",
+ "generated_at": "2026-12-07T23:02:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-12-07 22:57:49"
+  "title": "Alignment",
+  "started": "2026-12-07 23:02:12"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-12-07 22:57:49"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-07 22:53:10"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-07 22:37:55"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-07 22:33:47"
   }
  ]
 }
