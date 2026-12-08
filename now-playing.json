@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T10:47:41-04:00",
+ "generated_at": "2026-12-08T10:52:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-08 10:47:37"
+  "title": "Man With the Backbone",
+  "started": "2026-12-08 10:52:46"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-08 10:47:37"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-08 10:41:42"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-08 10:27:20"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-08 10:24:30"
   }
  ]
 }
