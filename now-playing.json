@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T04:16:10-04:00",
+ "generated_at": "2026-12-08T04:20:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-08 04:16:10"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-08 04:20:33"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-08 04:16:10"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-08 04:12:49"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-08 03:59:40"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-08 03:55:01"
   }
  ]
 }
