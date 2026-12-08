@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T10:13:15-04:00",
+ "generated_at": "2026-12-08T10:17:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-12-08 10:13:12"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-08 10:17:36"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-12-08 10:13:12"
+  },
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-08 10:08:55"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-08 09:55:36"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-08 09:52:26"
   }
  ]
 }
