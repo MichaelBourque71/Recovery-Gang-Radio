@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T08:23:14-04:00",
+ "generated_at": "2026-12-08T08:27:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m Done Pretending ",
-  "started": "2026-12-08 08:23:13"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-08 08:27:44"
  },
  "previous": [
+  {
+   "title": "I’m Done Pretending ",
+   "started": "2026-12-08 08:23:13"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-08 08:19:16"
@@ -21,10 +25,6 @@
   {
    "title": "Burn It Slow",
    "started": "2026-12-08 08:05:50"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-08 08:01:39"
   }
  ]
 }
