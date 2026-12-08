@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T10:08:59-04:00",
+ "generated_at": "2026-12-08T10:13:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can (Alt version)",
-  "started": "2026-12-08 10:08:55"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-08 10:13:12"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can (Alt version)",
+   "started": "2026-12-08 10:08:55"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-08 10:04:01"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-08 09:52:26"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-08 09:48:54"
   }
  ]
 }
