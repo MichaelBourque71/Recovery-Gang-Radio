@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T07:53:21-04:00",
+ "generated_at": "2026-12-08T07:57:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-08 07:53:16"
+  "title": "Feeling Froggy",
+  "started": "2026-12-08 07:57:49"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-08 07:53:16"
+  },
   {
    "title": "Some People",
    "started": "2026-12-08 07:50:15"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-08 07:37:19"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-12-08 07:34:07"
   }
  ]
 }
