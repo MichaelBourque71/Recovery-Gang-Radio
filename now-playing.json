@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T04:28:24-04:00",
+ "generated_at": "2026-12-08T04:34:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-08 04:28:20"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-08 04:33:58"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-08 04:28:20"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-08 04:25:02"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-08 04:12:49"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-08 04:08:41"
   }
  ]
 }
