@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T09:52:30-04:00",
+ "generated_at": "2026-12-08T09:55:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-08 09:52:26"
+  "title": "LGBTQ",
+  "started": "2026-12-08 09:55:36"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-08 09:52:26"
+  },
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-08 09:48:54"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-08 09:34:52"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-08 09:29:51"
   }
  ]
 }
