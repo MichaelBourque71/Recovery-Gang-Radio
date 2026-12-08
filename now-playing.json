@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T18:46:44-04:00",
+ "generated_at": "2026-12-08T18:50:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-08 18:46:43"
+  "title": "Man With the Backbone",
+  "started": "2026-12-08 18:50:41"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-08 18:46:43"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-08 18:41:38"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-08 18:30:21"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-08 18:24:46"
   }
  ]
 }
