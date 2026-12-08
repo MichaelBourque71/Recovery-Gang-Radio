@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T12:58:59-04:00",
+ "generated_at": "2026-12-08T13:03:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-  "started": "2026-12-08 12:58:54"
+  "title": "Doughnut Doug",
+  "started": "2026-12-08 13:03:01"
  },
  "previous": [
+  {
+   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+   "started": "2026-12-08 12:58:54"
+  },
   {
    "title": "Yes",
    "started": "2026-12-08 12:55:26"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-08 12:45:15"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-08 12:39:49"
   }
  ]
 }
