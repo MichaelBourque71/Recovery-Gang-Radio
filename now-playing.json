@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T02:44:30-04:00",
+ "generated_at": "2026-12-08T02:49:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-08 02:44:28"
+  "title": "Wrong Hole, Wrong Goal (Reggae version)",
+  "started": "2026-12-08 02:49:10"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-08 02:44:28"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-08 02:39:08"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-08 02:27:20"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-08 02:21:57"
   }
  ]
 }
