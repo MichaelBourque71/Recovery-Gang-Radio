@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T11:59:41-04:00",
+ "generated_at": "2026-12-08T12:03:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-08 11:59:38"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-08 12:03:01"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-08 11:59:38"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-08 11:52:49"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-08 11:41:32"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-08 11:35:41"
   }
  ]
 }
