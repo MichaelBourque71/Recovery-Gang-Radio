@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T08:47:29-04:00",
+ "generated_at": "2026-12-08T08:51:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-08 08:47:29"
+  "title": "Acid Freak",
+  "started": "2026-12-08 08:51:20"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-08 08:47:29"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-08 08:42:15"
@@ -21,10 +25,6 @@
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-08 08:31:44"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-08 08:27:44"
   }
  ]
 }
