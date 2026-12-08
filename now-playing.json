@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T18:14:43-04:00",
+ "generated_at": "2026-12-08T18:18:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Youth In Asia",
-  "started": "2026-12-08 18:14:40"
+  "title": "Living For Peace",
+  "started": "2026-12-08 18:18:08"
  },
  "previous": [
+  {
+   "title": "Youth In Asia",
+   "started": "2026-12-08 18:14:40"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-08 18:09:33"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-08 17:57:00"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-12-08 17:54:33"
   }
  ]
 }
