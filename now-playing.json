@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T11:07:15-04:00",
+ "generated_at": "2026-12-08T11:10:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-08 11:07:14"
+  "title": "Cognitively Deceased",
+  "started": "2026-12-08 11:10:19"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-08 11:07:14"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-08 11:01:28"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-08 10:47:37"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-08 10:41:42"
   }
  ]
 }
