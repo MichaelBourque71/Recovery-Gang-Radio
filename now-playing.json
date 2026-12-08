@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T06:50:51-04:00",
+ "generated_at": "2026-12-08T06:53:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-08 06:50:47"
+  "title": "Breath Of Policy",
+  "started": "2026-12-08 06:53:22"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-08 06:50:47"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-08 06:46:01"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-08 06:35:32"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-08 06:31:23"
   }
  ]
 }
