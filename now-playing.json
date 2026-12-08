@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T17:06:27-04:00",
+ "generated_at": "2026-12-08T17:10:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-08 17:06:22"
+  "title": "Upgraded",
+  "started": "2026-12-08 17:10:21"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-08 17:06:22"
+  },
   {
    "title": "Monopoly Mark",
    "started": "2026-12-08 17:03:06"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-08 16:49:43"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-08 16:45:43"
   }
  ]
 }
