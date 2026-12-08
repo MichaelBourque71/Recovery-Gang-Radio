@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T18:50:45-04:00",
+ "generated_at": "2026-12-08T18:55:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Man With the Backbone",
-  "started": "2026-12-08 18:50:41"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-08 18:55:24"
  },
  "previous": [
+  {
+   "title": "Man With the Backbone",
+   "started": "2026-12-08 18:50:41"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-08 18:46:43"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-08 18:33:31"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-08 18:30:21"
   }
  ]
 }
