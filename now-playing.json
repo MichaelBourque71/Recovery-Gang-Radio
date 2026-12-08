@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T16:45:46-04:00",
+ "generated_at": "2026-12-08T16:49:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-08 16:45:43"
+  "title": "Mean Francine",
+  "started": "2026-12-08 16:49:43"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-08 16:45:43"
+  },
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-08 16:42:19"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-08 16:29:34"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-08 16:26:21"
   }
  ]
 }
