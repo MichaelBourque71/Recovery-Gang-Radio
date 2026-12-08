@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T15:01:00-04:00",
+ "generated_at": "2026-12-08T15:05:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-08 15:01:00"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-08 15:05:24"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-08 15:01:00"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-08 14:56:57"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-08 14:41:37"
-  },
-  {
-   "title": "Corporate Unaccountability ",
-   "started": "2026-12-08 14:36:31"
   }
  ]
 }
