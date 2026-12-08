@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T20:48:42-04:00",
+ "generated_at": "2026-12-07T20:53:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-07 20:48:39"
+  "title": "Written By The Victors",
+  "started": "2026-12-07 20:53:08"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-07 20:48:39"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-12-07 20:43:27"
@@ -21,10 +25,6 @@
   {
    "title": "Painted Signals",
    "started": "2026-12-07 20:29:09"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-07 20:23:19"
   }
  ]
 }
