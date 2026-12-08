@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T19:00:48-04:00",
+ "generated_at": "2026-12-08T19:05:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "LGBTQ",
-  "started": "2026-12-08 19:00:48"
+  "title": "Gaslight Halo",
+  "started": "2026-12-08 19:05:13"
  },
  "previous": [
+  {
+   "title": "LGBTQ",
+   "started": "2026-12-08 19:00:48"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-08 18:55:24"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-08 18:41:38"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-08 18:36:32"
   }
  ]
 }
