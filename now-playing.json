@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T00:49:48-04:00",
+ "generated_at": "2026-12-08T00:54:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-08 00:49:45"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-08 00:54:43"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-08 00:49:45"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-08 00:46:17"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-08 00:34:41"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-08 00:31:17"
   }
  ]
 }
