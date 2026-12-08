@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T17:54:36-04:00",
+ "generated_at": "2026-12-08T17:57:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-08 17:54:33"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-08 17:57:00"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-08 17:54:33"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-08 17:49:14"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-08 17:37:31"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-08 17:33:46"
   }
  ]
 }
