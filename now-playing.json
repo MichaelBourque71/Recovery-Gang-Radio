@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T23:23:37-04:00",
+ "generated_at": "2026-12-07T23:27:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-07 23:23:35"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-07 23:27:37"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-07 23:23:35"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-07 23:20:28"
@@ -21,10 +25,6 @@
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-07 23:06:07"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-07 23:02:12"
   }
  ]
 }
