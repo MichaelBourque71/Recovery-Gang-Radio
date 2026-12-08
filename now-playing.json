@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T08:15:32-04:00",
+ "generated_at": "2026-12-08T08:19:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-08 08:15:30"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-12-08 08:19:16"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-08 08:15:30"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-08 08:10:23"
@@ -21,10 +25,6 @@
   {
    "title": "Feeling Froggy",
    "started": "2026-12-08 07:57:49"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-08 07:53:16"
   }
  ]
 }
