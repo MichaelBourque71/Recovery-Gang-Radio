@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T19:56:44-04:00",
+ "generated_at": "2026-12-07T20:00:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-07 19:56:43"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-07 20:00:49"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-07 19:56:43"
+  },
   {
    "title": "There's Still Hope",
    "started": "2026-12-07 19:50:08"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-07 19:38:16"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-07 19:35:27"
   }
  ]
 }
