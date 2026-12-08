@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T01:52:57-04:00",
+ "generated_at": "2026-12-08T01:56:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-08 01:52:55"
+  "title": "Glaze On The Meat",
+  "started": "2026-12-08 01:56:00"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-08 01:52:55"
+  },
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-08 01:46:42"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-08 01:35:16"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-08 01:31:08"
   }
  ]
 }
