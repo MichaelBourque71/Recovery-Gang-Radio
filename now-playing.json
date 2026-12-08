@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T21:10:26-04:00",
+ "generated_at": "2026-12-07T21:13:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-07 21:10:22"
+  "title": "Not Enough Hours",
+  "started": "2026-12-07 21:13:24"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-07 21:10:22"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-07 21:06:55"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-07 20:53:08"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-07 20:48:39"
   }
  ]
 }
