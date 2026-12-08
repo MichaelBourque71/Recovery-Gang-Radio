@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T10:20:40-04:00",
+ "generated_at": "2026-12-08T10:24:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-08 10:20:39"
+  "title": "One Brain Cell",
+  "started": "2026-12-08 10:24:30"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-08 10:20:39"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-08 10:17:36"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-12-08 10:04:01"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-08 10:00:03"
   }
  ]
 }
