@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T12:07:47-04:00",
+ "generated_at": "2026-12-08T12:13:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Have Something to Say",
-  "started": "2026-12-08 12:07:43"
+  "title": "One More Night",
+  "started": "2026-12-08 12:13:38"
  },
  "previous": [
+  {
+   "title": "I Have Something to Say",
+   "started": "2026-12-08 12:07:43"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-08 12:03:01"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-08 11:49:01"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-08 11:44:53"
   }
  ]
 }
