@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T14:51:05-04:00",
+ "generated_at": "2026-12-08T14:56:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-08 14:51:05"
+  "title": "Alignment",
+  "started": "2026-12-08 14:56:57"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-08 14:51:05"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-08 14:47:09"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-08 14:33:25"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-08 14:29:47"
   }
  ]
 }
