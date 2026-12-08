@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T11:01:31-04:00",
+ "generated_at": "2026-12-08T11:07:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-08 11:01:28"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-08 11:07:14"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-08 11:01:28"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-08 10:57:08"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-08 10:41:42"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-08 10:36:43"
   }
  ]
 }
