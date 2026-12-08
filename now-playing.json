@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T12:39:52-04:00",
+ "generated_at": "2026-12-08T12:45:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-08 12:39:49"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-08 12:45:15"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-08 12:39:49"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-08 12:36:21"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-08 12:26:06"
-  },
-  {
-   "title": "Blurred Meridian Lines",
-   "started": "2026-12-08 12:21:16"
   }
  ]
 }
