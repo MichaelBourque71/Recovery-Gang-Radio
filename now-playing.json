@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T21:01:55-04:00",
+ "generated_at": "2026-12-07T21:06:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-07 21:01:50"
+  "title": "Dead Ideology ",
+  "started": "2026-12-07 21:06:55"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-07 21:01:50"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-07 20:57:08"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-07 20:43:27"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-07 20:39:31"
   }
  ]
 }
