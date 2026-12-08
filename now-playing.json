@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T19:42:08-04:00",
+ "generated_at": "2026-12-08T19:46:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m Done Pretending ",
-  "started": "2026-12-08 19:42:07"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-08 19:46:12"
  },
  "previous": [
+  {
+   "title": "I’m Done Pretending ",
+   "started": "2026-12-08 19:42:07"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-08 19:38:30"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-08 19:28:37"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-08 19:25:55"
   }
  ]
 }
