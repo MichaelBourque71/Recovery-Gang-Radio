@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T05:11:27-04:00",
+ "generated_at": "2026-12-08T05:17:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-08 05:11:26"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-08 05:17:47"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-08 05:11:26"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-08 05:07:53"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-08 04:55:09"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-08 04:52:49"
   }
  ]
 }
