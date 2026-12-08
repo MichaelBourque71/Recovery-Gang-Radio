@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T08:39:05-04:00",
+ "generated_at": "2026-12-08T08:42:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-08 08:39:00"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-08 08:42:15"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-08 08:39:00"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-08 08:34:55"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-08 08:23:13"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-08 08:19:16"
   }
  ]
 }
