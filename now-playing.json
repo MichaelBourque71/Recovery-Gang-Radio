@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T11:44:55-04:00",
+ "generated_at": "2026-12-08T11:49:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-08 11:44:53"
+  "title": "I'm Ready For This",
+  "started": "2026-12-08 11:49:01"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-08 11:44:53"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-08 11:41:32"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-08 11:27:41"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-08 11:24:00"
   }
  ]
 }
