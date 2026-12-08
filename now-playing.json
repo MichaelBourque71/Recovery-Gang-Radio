@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T18:30:22-04:00",
+ "generated_at": "2026-12-08T18:33:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-08 18:30:21"
+  "title": "One Brain Cell",
+  "started": "2026-12-08 18:33:31"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-08 18:30:21"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-08 18:24:46"
@@ -21,10 +25,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-08 18:14:40"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-08 18:09:33"
   }
  ]
 }
