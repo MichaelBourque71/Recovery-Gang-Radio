@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T05:42:51-04:00",
+ "generated_at": "2026-12-08T05:46:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-08 05:42:48"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-08 05:46:07"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-08 05:42:48"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-08 05:37:45"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-08 05:24:47"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-08 05:20:19"
   }
  ]
 }
