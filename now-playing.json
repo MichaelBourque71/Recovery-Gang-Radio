@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T05:17:48-04:00",
+ "generated_at": "2026-12-08T05:20:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-08 05:17:47"
+  "title": "Allah Abracadabra",
+  "started": "2026-12-08 05:20:19"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-08 05:17:47"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-08 05:11:26"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-08 04:58:19"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-08 04:55:09"
   }
  ]
 }
