@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T20:00:50-04:00",
+ "generated_at": "2026-12-07T20:04:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-07 20:00:49"
+  "title": "Wrong Hole, Wrong Goal (Reggae version)",
+  "started": "2026-12-07 20:04:21"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-07 20:00:49"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-07 19:56:43"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-07 19:41:06"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-07 19:38:16"
   }
  ]
 }
