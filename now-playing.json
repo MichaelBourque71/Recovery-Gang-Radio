@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T07:46:23-04:00",
+ "generated_at": "2026-12-08T07:50:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-08 07:46:22"
+  "title": "Some People",
+  "started": "2026-12-08 07:50:15"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-08 07:46:22"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-08 07:42:57"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-08 07:30:47"
-  },
-  {
-   "title": "Invisible String",
-   "started": "2026-12-08 07:26:14"
   }
  ]
 }
