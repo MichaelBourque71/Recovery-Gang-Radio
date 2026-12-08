@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T11:49:05-04:00",
+ "generated_at": "2026-12-08T11:52:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-08 11:49:01"
+  "title": "Money & Fame",
+  "started": "2026-12-08 11:52:49"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-08 11:49:01"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-08 11:44:53"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-08 11:32:07"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-08 11:27:41"
   }
  ]
 }
