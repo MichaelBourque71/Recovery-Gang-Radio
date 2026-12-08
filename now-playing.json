@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T12:30:43-04:00",
+ "generated_at": "2026-12-08T12:33:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-  "started": "2026-12-08 12:30:42"
+  "title": "Lines In Stone",
+  "started": "2026-12-08 12:33:27"
  },
  "previous": [
+  {
+   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
+   "started": "2026-12-08 12:30:42"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-08 12:26:06"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-08 12:13:38"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-12-08 12:07:43"
   }
  ]
 }
