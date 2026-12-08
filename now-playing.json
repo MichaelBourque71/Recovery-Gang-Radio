@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T20:29:14-04:00",
+ "generated_at": "2026-12-07T20:32:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-07 20:29:09"
+  "title": "Money & Fame",
+  "started": "2026-12-07 20:32:46"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-07 20:29:09"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-07 20:23:19"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-07 20:09:17"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-12-07 20:04:21"
   }
  ]
 }
