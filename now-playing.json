@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T23:57:32-04:00",
+ "generated_at": "2026-12-08T00:01:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Taste Your Honey",
-  "started": "2026-12-07 23:57:27"
+  "title": "There Was A Time",
+  "started": "2026-12-08 00:01:24"
  },
  "previous": [
+  {
+   "title": "Taste Your Honey",
+   "started": "2026-12-07 23:57:27"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-07 23:54:31"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-07 23:43:29"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-07 23:40:30"
   }
  ]
 }
