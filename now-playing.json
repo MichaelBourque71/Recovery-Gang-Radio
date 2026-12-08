@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T06:31:26-04:00",
+ "generated_at": "2026-12-08T06:35:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-08 06:31:23"
+  "title": "Living For Peace",
+  "started": "2026-12-08 06:35:32"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-08 06:31:23"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-08 06:27:45"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-08 06:14:52"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-08 06:12:37"
   }
  ]
 }
