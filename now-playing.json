@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T01:35:17-04:00",
+ "generated_at": "2026-12-08T01:39:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-08 01:35:16"
+  "title": "Stolen Democracy",
+  "started": "2026-12-08 01:39:13"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-08 01:35:16"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-08 01:31:08"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-08 01:16:24"
-  },
-  {
-   "title": "Monopoly Mark",
-   "started": "2026-12-08 01:13:26"
   }
  ]
 }
