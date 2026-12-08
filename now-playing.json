@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T07:06:08-04:00",
+ "generated_at": "2026-12-08T07:08:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-08 07:06:04"
+  "title": "Puma-Beaver On The Prowl",
+  "started": "2026-12-08 07:08:05"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-08 07:06:04"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-08 07:01:31"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-08 06:50:47"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-08 06:46:01"
   }
  ]
 }
