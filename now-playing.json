@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-07T20:39:10-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-07T20:39:24-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Money & Fame",
+  "started": "2026-12-07 20:32:46"
+ },
  "previous": [
   {
    "title": "Painted Signals",
