@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T01:42:16-04:00",
+ "generated_at": "2026-12-08T01:46:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-08 01:42:13"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-08 01:46:42"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-08 01:42:13"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-08 01:39:13"
@@ -21,10 +25,6 @@
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-08 01:25:16"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-08 01:20:56"
   }
  ]
 }
