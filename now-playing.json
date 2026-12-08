@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-07T23:27:42-04:00",
+ "generated_at": "2026-12-07T23:31:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-07 23:27:37"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-07 23:31:22"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-07 23:27:37"
+  },
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-07 23:23:35"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-07 23:09:44"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-07 23:06:07"
   }
  ]
 }
