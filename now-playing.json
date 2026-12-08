@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T15:44:22-04:00",
+ "generated_at": "2026-12-08T15:48:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-08 15:44:18"
+  "title": "There Was A Time",
+  "started": "2026-12-08 15:48:02"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-08 15:44:18"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-08 15:40:53"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-08 15:26:09"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-08 15:23:00"
   }
  ]
 }
