@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T11:32:12-04:00",
+ "generated_at": "2026-12-08T11:35:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-08 11:32:07"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-08 11:35:41"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-08 11:32:07"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-08 11:27:41"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-08 11:16:29"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-08 11:13:11"
   }
  ]
 }
