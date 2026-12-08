@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T12:55:29-04:00",
+ "generated_at": "2026-12-08T12:58:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-08 12:55:26"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-08 12:58:54"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-08 12:55:26"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-08 12:51:18"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-08 12:39:49"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-08 12:36:21"
   }
  ]
 }
