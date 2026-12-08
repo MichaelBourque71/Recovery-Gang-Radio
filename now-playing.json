@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-08T10:36:20-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-08T10:36:37-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-08 10:30:57"
+ },
  "previous": [
   {
    "title": "Fight For Your Right To Breathe",
