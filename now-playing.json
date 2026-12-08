@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T19:54:11-04:00",
+ "generated_at": "2026-12-08T19:57:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greatest Hits",
-  "started": "2026-12-08 19:54:09"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-08 19:57:44"
  },
  "previous": [
+  {
+   "title": "Greatest Hits",
+   "started": "2026-12-08 19:54:09"
+  },
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-08 19:49:51"
@@ -21,10 +25,6 @@
   {
    "title": "Feeling Froggy",
    "started": "2026-12-08 19:38:30"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-08 19:35:41"
   }
  ]
 }
