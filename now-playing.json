@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T19:05:14-04:00",
+ "generated_at": "2026-12-08T19:09:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-08 19:05:13"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-08 19:09:38"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-08 19:05:13"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-08 19:00:48"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-08 18:46:43"
-  },
-  {
-   "title": "Hard Land, Free People",
-   "started": "2026-12-08 18:41:38"
   }
  ]
 }
