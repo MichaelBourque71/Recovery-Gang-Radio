@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T04:49:36-04:00",
+ "generated_at": "2026-12-08T04:52:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-08 04:49:34"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-08 04:52:49"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-08 04:49:34"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-08 04:45:52"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-08 04:33:58"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-08 04:28:20"
   }
  ]
 }
