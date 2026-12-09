@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T08:41:21-04:00",
+ "generated_at": "2026-12-09T08:44:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-09 08:41:20"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-09 08:44:43"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-09 08:41:20"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-09 08:37:51"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-09 08:23:58"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-09 08:19:50"
   }
  ]
 }
