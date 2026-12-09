@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T17:49:45-04:00",
+ "generated_at": "2026-12-09T17:54:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-09 17:49:40"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-09 17:54:00"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-09 17:49:40"
+  },
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-09 17:47:00"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-09 17:35:44"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-09 17:32:00"
   }
  ]
 }
