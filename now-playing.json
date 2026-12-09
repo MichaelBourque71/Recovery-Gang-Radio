@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T11:54:42-04:00",
+ "generated_at": "2026-12-09T12:00:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-09 11:54:42"
+  "title": "Some People",
+  "started": "2026-12-09 12:00:08"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-09 11:54:42"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-09 11:50:46"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-09 11:40:08"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-09 11:35:59"
   }
  ]
 }
