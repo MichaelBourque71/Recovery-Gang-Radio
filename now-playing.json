@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T15:25:01-04:00",
+ "generated_at": "2026-12-09T15:28:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glazed Meat (alternate)",
-  "started": "2026-12-09 15:24:58"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-09 15:28:21"
  },
  "previous": [
+  {
+   "title": "Glazed Meat (alternate)",
+   "started": "2026-12-09 15:24:58"
+  },
   {
    "title": "Out There",
    "started": "2026-12-09 15:19:27"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-09 15:09:05"
-  },
-  {
-   "title": "The Its And Or Thems",
-   "started": "2026-12-09 15:05:32"
   }
  ]
 }
