@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T06:48:07-04:00",
+ "generated_at": "2026-12-09T06:51:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-09 06:48:06"
+  "title": "Back Down While You Still Can",
+  "started": "2026-12-09 06:51:38"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-09 06:48:06"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-09 06:43:27"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-09 06:33:15"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-09 06:29:02"
   }
  ]
 }
