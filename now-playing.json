@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T03:31:15-04:00",
+ "generated_at": "2026-12-09T03:34:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-09 03:31:11"
+  "title": "There Was A Time",
+  "started": "2026-12-09 03:34:45"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-09 03:31:11"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-09 03:27:36"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-09 03:16:18"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-09 03:13:05"
   }
  ]
 }
