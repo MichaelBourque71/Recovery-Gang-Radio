@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T03:51:26-04:00",
+ "generated_at": "2026-12-09T03:56:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-09 03:51:25"
+  "title": "Won't Stop Being Me",
+  "started": "2026-12-09 03:56:23"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-09 03:51:25"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-09 03:44:42"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-09 03:31:11"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-09 03:27:36"
   }
  ]
 }
