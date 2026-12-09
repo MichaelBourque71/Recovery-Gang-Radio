@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T20:43:28-04:00",
+ "generated_at": "2026-12-08T20:47:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-12-08 20:43:27"
+  "title": "Will The World Ever Be Decent Again",
+  "started": "2026-12-08 20:47:50"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-12-08 20:43:27"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-08 20:38:32"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-08 20:24:55"
-  },
-  {
-   "title": "Low-End Disorder",
-   "started": "2026-12-08 20:21:00"
   }
  ]
 }
