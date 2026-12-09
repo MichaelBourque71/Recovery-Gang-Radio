@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T23:09:33-04:00",
+ "generated_at": "2026-12-08T23:12:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-08 23:09:31"
+  "title": "Vibrators And Spatulas",
+  "started": "2026-12-08 23:12:21"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-08 23:09:31"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-08 23:03:37"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-08 22:50:28"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-08 22:47:14"
   }
  ]
 }
