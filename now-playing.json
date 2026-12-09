@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T21:20:51-04:00",
+ "generated_at": "2026-12-08T21:25:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-08 21:20:48"
+  "title": "I Ain't No Saint (But I Love Jesus)",
+  "started": "2026-12-08 21:25:28"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-08 21:20:48"
+  },
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-08 21:14:45"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-08 21:04:50"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-08 21:00:36"
   }
  ]
 }
