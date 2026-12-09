@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T04:53:14-04:00",
+ "generated_at": "2026-12-09T04:57:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-09 04:53:09"
+  "title": "I'm Ready For This",
+  "started": "2026-12-09 04:57:03"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-09 04:53:09"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-09 04:49:43"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-09 04:36:09"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-09 04:31:32"
   }
  ]
 }
