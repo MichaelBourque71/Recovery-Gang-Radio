@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T11:09:52-04:00",
+ "generated_at": "2026-12-09T11:13:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-09 11:09:47"
+  "title": "Hack It Or Slash It",
+  "started": "2026-12-09 11:13:36"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-09 11:09:47"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-09 11:05:19"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-09 10:53:51"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-09 10:48:57"
   }
  ]
 }
