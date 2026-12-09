@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T01:11:47-04:00",
+ "generated_at": "2026-12-09T01:16:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-09 01:11:46"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-09 01:16:42"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-09 01:11:46"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-09 01:06:38"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-09 00:53:09"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-09 00:49:44"
   }
  ]
 }
