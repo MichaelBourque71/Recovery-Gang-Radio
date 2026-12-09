@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T14:24:44-04:00",
+ "generated_at": "2026-12-09T14:28:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-09 14:24:42"
+  "title": "Acid Freak",
+  "started": "2026-12-09 14:28:11"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-09 14:24:42"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-09 14:20:17"
@@ -21,10 +25,6 @@
   {
    "title": "Died For Lies",
    "started": "2026-12-09 14:11:02"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-09 14:07:30"
   }
  ]
 }
