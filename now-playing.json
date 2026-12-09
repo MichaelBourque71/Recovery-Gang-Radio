@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T01:48:57-04:00",
+ "generated_at": "2026-12-09T01:52:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-09 01:48:56"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-09 01:52:51"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-09 01:48:56"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-09 01:45:25"
@@ -21,10 +25,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-09 01:35:10"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-09 01:31:46"
   }
  ]
 }
