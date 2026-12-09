@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T01:25:14-04:00",
+ "generated_at": "2026-12-09T01:31:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There's Still Hope",
-  "started": "2026-12-09 01:25:11"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-09 01:31:46"
  },
  "previous": [
+  {
+   "title": "There's Still Hope",
+   "started": "2026-12-09 01:25:11"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-09 01:21:30"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-09 01:06:38"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-09 01:01:10"
   }
  ]
 }
