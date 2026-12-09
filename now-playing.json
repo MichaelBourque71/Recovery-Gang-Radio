@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T18:20:29-04:00",
+ "generated_at": "2026-12-09T18:24:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-09 18:20:26"
+  "title": "Here’s a Stack",
+  "started": "2026-12-09 18:24:01"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-09 18:20:26"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-09 18:15:08"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-09 18:04:47"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-09 18:00:49"
   }
  ]
 }
