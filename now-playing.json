@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T20:30:27-04:00",
+ "generated_at": "2026-12-08T20:35:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-08 20:30:25"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-08 20:35:20"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-08 20:30:25"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-08 20:24:55"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-08 20:15:08"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-08 20:10:53"
   }
  ]
 }
