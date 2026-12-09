@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T19:53:49-04:00",
+ "generated_at": "2026-12-09T19:58:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-09 19:53:49"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-09 19:58:25"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-09 19:53:49"
+  },
   {
    "title": "Unstoppable Force",
    "started": "2026-12-09 19:50:23"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-09 19:37:54"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-09 19:34:34"
   }
  ]
 }
