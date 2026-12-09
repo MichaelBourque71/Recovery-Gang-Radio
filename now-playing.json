@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T18:04:49-04:00",
+ "generated_at": "2026-12-09T18:07:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Save A Motorcycle, Ride A Biker",
-  "started": "2026-12-09 18:04:47"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-09 18:07:07"
  },
  "previous": [
+  {
+   "title": "Save A Motorcycle, Ride A Biker",
+   "started": "2026-12-09 18:04:47"
+  },
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-09 18:00:49"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-09 17:49:40"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-09 17:47:00"
   }
  ]
 }
