@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T13:06:33-04:00",
+ "generated_at": "2026-12-09T13:12:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-09 13:06:30"
+  "title": "Space Cadet",
+  "started": "2026-12-09 13:12:11"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-09 13:06:30"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-09 13:03:49"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-09 12:54:27"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-09 12:48:59"
   }
  ]
 }
