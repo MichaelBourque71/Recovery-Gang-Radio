@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T11:13:40-04:00",
+ "generated_at": "2026-12-09T11:17:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-09 11:13:36"
+  "title": "History Collects",
+  "started": "2026-12-09 11:17:33"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-09 11:13:36"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-09 11:09:47"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-09 10:58:17"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-09 10:53:51"
   }
  ]
 }
