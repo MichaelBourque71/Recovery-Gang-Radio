@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T20:47:55-04:00",
+ "generated_at": "2026-12-08T20:53:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-08 20:47:50"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-08 20:53:28"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-08 20:47:50"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-08 20:43:27"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-08 20:30:25"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-08 20:24:55"
   }
  ]
 }
