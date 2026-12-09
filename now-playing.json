@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T19:25:24-04:00",
+ "generated_at": "2026-12-09T19:29:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Allah Abracadabra",
-  "started": "2026-12-09 19:25:23"
+  "title": "Greedy Bitch",
+  "started": "2026-12-09 19:29:51"
  },
  "previous": [
+  {
+   "title": "Allah Abracadabra",
+   "started": "2026-12-09 19:25:23"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-09 19:21:26"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-09 19:11:15"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-09 19:07:41"
   }
  ]
 }
