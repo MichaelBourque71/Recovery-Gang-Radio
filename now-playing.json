@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T01:21:34-04:00",
+ "generated_at": "2026-12-09T01:25:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-09 01:21:30"
+  "title": "There's Still Hope",
+  "started": "2026-12-09 01:25:11"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-09 01:21:30"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-09 01:16:42"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-09 01:01:10"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-09 00:57:24"
   }
  ]
 }
