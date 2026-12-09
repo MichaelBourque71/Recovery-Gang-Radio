@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T05:04:04-04:00",
+ "generated_at": "2026-12-09T05:08:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-09 05:03:59"
+  "title": "Heavy Denim",
+  "started": "2026-12-09 05:08:41"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-09 05:03:59"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-09 05:01:10"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-09 04:49:43"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-12-09 04:44:35"
   }
  ]
 }
