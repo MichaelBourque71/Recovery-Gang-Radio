@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T20:38:36-04:00",
+ "generated_at": "2026-12-08T20:43:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-08 20:38:32"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-08 20:43:27"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-08 20:38:32"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-08 20:35:20"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-08 20:21:00"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-08 20:18:18"
   }
  ]
 }
