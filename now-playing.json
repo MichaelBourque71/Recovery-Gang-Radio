@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T17:54:01-04:00",
+ "generated_at": "2026-12-09T17:57:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-09 17:54:00"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-09 17:57:37"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-09 17:54:00"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-09 17:49:40"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-09 17:39:21"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-09 17:35:44"
   }
  ]
 }
