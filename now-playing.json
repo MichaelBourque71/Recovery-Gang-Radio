@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T07:19:16-04:00",
+ "generated_at": "2026-12-09T07:23:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-09 07:19:11"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-09 07:22:57"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-09 07:19:11"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-09 07:14:13"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-09 07:01:01"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-09 06:56:34"
   }
  ]
 }
