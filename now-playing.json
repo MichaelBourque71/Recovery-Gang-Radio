@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T15:57:01-04:00",
+ "generated_at": "2026-12-09T16:01:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-12-09 15:56:59"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-09 16:01:22"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-12-09 15:56:59"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-09 15:54:18"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-09 15:38:20"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-09 15:35:00"
   }
  ]
 }
