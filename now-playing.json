@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T03:34:50-04:00",
+ "generated_at": "2026-12-09T03:39:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-09 03:34:45"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-09 03:39:18"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-09 03:34:45"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-09 03:31:11"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-09 03:19:08"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-09 03:16:18"
   }
  ]
 }
