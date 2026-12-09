@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T17:57:40-04:00",
+ "generated_at": "2026-12-09T18:00:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-09 17:57:37"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-09 18:00:49"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-09 17:57:37"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-09 17:54:00"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-09 17:42:47"
-  },
-  {
-   "title": "History Collects",
-   "started": "2026-12-09 17:39:21"
   }
  ]
 }
