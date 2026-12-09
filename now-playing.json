@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T12:49:03-04:00",
+ "generated_at": "2026-12-09T12:54:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-09 12:48:59"
+  "title": "Time For Talking",
+  "started": "2026-12-09 12:54:27"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-09 12:48:59"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-09 12:43:23"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-09 12:33:35"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-09 12:30:00"
   }
  ]
 }
