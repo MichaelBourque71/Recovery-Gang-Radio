@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T06:29:03-04:00",
+ "generated_at": "2026-12-09T06:33:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-09 06:29:02"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-09 06:33:15"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-09 06:29:02"
+  },
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-09 06:25:22"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-09 06:12:46"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-09 06:08:22"
   }
  ]
 }
