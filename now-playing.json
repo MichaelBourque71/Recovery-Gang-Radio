@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T09:52:54-04:00",
+ "generated_at": "2026-12-09T09:57:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-12-09 09:52:52"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-09 09:57:43"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-12-09 09:52:52"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-09 09:47:56"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-09 09:37:19"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-09 09:31:28"
   }
  ]
 }
