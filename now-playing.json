@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T13:03:52-04:00",
+ "generated_at": "2026-12-09T13:06:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-09 13:03:49"
+  "title": "Mystical Journey",
+  "started": "2026-12-09 13:06:30"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-09 13:03:49"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-09 13:01:49"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-09 12:48:59"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-09 12:43:23"
   }
  ]
 }
