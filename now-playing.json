@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T16:55:55-04:00",
+ "generated_at": "2026-12-09T17:01:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-09 16:55:53"
+  "title": "Weaponized Children",
+  "started": "2026-12-09 17:01:20"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-09 16:55:53"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-09 16:50:55"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-09 16:38:45"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-09 16:34:22"
   }
  ]
 }
