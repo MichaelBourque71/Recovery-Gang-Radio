@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T01:45:27-04:00",
+ "generated_at": "2026-12-09T01:48:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-09 01:45:25"
+  "title": "Living For Peace",
+  "started": "2026-12-09 01:48:56"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-09 01:45:25"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-09 01:42:39"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-09 01:31:46"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-09 01:25:11"
   }
  ]
 }
