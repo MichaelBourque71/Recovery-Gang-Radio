@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T03:22:12-04:00",
+ "generated_at": "2026-12-09T03:27:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-09 03:22:07"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-09 03:27:36"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-09 03:22:07"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-09 03:19:08"
@@ -21,10 +25,6 @@
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-09 03:10:01"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-09 03:05:14"
   }
  ]
 }
