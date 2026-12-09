@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T08:02:03-04:00",
+ "generated_at": "2026-12-09T08:04:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Orange Rage (TDS)",
-  "started": "2026-12-09 08:01:58"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-12-09 08:04:46"
  },
  "previous": [
+  {
+   "title": "Orange Rage (TDS)",
+   "started": "2026-12-09 08:01:58"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-09 07:59:15"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-09 07:46:44"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-09 07:41:57"
   }
  ]
 }
