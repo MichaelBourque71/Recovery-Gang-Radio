@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T21:58:43-04:00",
+ "generated_at": "2026-12-08T22:02:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-08 21:58:41"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-08 22:02:20"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-08 21:58:41"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-08 21:53:15"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-08 21:43:08"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-08 21:39:10"
   }
  ]
 }
