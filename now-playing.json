@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T13:45:20-04:00",
+ "generated_at": "2026-12-09T13:49:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-09 13:45:16"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-09 13:49:36"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-09 13:45:16"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-09 13:40:57"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-09 13:25:58"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-09 13:23:08"
   }
  ]
 }
