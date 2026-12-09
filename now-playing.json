@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T03:13:06-04:00",
+ "generated_at": "2026-12-09T03:16:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-09 03:13:05"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-09 03:16:18"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-09 03:13:05"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-09 03:10:01"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-09 02:57:31"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-09 02:54:16"
   }
  ]
 }
