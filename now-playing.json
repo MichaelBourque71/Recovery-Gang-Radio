@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T08:37:54-04:00",
+ "generated_at": "2026-12-09T08:41:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Here’s a Stack",
-  "started": "2026-12-09 08:37:51"
+  "title": "Weaponized Children",
+  "started": "2026-12-09 08:41:20"
  },
  "previous": [
+  {
+   "title": "Here’s a Stack",
+   "started": "2026-12-09 08:37:51"
+  },
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-09 08:33:34"
@@ -21,10 +25,6 @@
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-09 08:19:50"
-  },
-  {
-   "title": "Nature Is Talking",
-   "started": "2026-12-09 08:13:21"
   }
  ]
 }
