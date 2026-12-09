@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T05:32:57-04:00",
+ "generated_at": "2026-12-09T05:36:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-09 05:32:54"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-09 05:36:31"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-09 05:32:54"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-09 05:27:50"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-09 05:13:29"
-  },
-  {
-   "title": "Heavy Denim",
-   "started": "2026-12-09 05:08:41"
   }
  ]
 }
