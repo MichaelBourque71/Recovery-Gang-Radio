@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T03:39:23-04:00",
+ "generated_at": "2026-12-09T03:44:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-09 03:39:18"
+  "title": "Money & Fame",
+  "started": "2026-12-09 03:44:42"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-09 03:39:18"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-09 03:34:45"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-09 03:22:07"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-09 03:19:08"
   }
  ]
 }
