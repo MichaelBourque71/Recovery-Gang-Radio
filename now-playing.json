@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T02:54:20-04:00",
+ "generated_at": "2026-12-09T02:57:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-12-09 02:54:16"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-09 02:57:31"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-12-09 02:54:16"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-09 02:49:15"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-09 02:36:21"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-09 02:31:38"
   }
  ]
 }
