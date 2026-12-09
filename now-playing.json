@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T18:54:02-04:00",
+ "generated_at": "2026-12-09T18:59:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-09 18:54:00"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-09 18:59:37"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-09 18:54:00"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-09 18:47:47"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-09 18:34:08"
-  },
-  {
-   "title": "Fuck Winter",
-   "started": "2026-12-09 18:29:00"
   }
  ]
 }
