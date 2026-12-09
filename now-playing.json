@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T20:21:03-04:00",
+ "generated_at": "2026-12-08T20:24:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Low-End Disorder",
-  "started": "2026-12-08 20:21:00"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-08 20:24:55"
  },
  "previous": [
+  {
+   "title": "Low-End Disorder",
+   "started": "2026-12-08 20:21:00"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-08 20:18:18"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-08 20:06:25"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-12-08 20:03:23"
   }
  ]
 }
