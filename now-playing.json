@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T02:21:32-04:00",
+ "generated_at": "2026-12-09T02:27:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-09 02:21:31"
+  "title": "Alignment",
+  "started": "2026-12-09 02:27:22"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-09 02:21:31"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-09 02:18:12"
@@ -21,10 +25,6 @@
   {
    "title": "Burn It Slow",
    "started": "2026-12-09 02:04:58"
-  },
-  {
-   "title": "Corporate Unaccountability ",
-   "started": "2026-12-09 01:59:13"
   }
  ]
 }
