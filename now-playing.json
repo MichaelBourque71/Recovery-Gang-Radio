@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T23:22:03-04:00",
+ "generated_at": "2026-12-08T23:27:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-08 23:22:01"
+  "title": "Yes",
+  "started": "2026-12-08 23:27:34"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-08 23:22:01"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-08 23:16:20"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-08 23:03:37"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-08 23:00:36"
   }
  ]
 }
