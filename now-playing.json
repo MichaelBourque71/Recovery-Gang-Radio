@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T08:24:02-04:00",
+ "generated_at": "2026-12-09T08:28:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-09 08:23:58"
+  "title": "Fuck Winter",
+  "started": "2026-12-09 08:28:37"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-09 08:23:58"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-09 08:19:50"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-09 08:06:47"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-09 08:04:46"
   }
  ]
 }
