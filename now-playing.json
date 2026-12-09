@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T07:46:48-04:00",
+ "generated_at": "2026-12-09T07:50:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-09 07:46:44"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-09 07:49:58"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-09 07:46:44"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-09 07:41:57"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-09 07:29:56"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-09 07:26:02"
   }
  ]
 }
