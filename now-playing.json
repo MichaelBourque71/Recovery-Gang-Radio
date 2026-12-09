@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T19:11:17-04:00",
+ "generated_at": "2026-12-09T19:14:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-09 19:11:15"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-12-09 19:14:41"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-09 19:11:15"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-09 19:07:41"
@@ -21,10 +25,6 @@
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-09 18:54:00"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-09 18:47:47"
   }
  ]
 }
