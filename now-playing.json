@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T08:44:45-04:00",
+ "generated_at": "2026-12-09T08:48:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-09 08:44:43"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-09 08:48:30"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-09 08:44:43"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-09 08:41:20"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-09 08:28:37"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-09 08:23:58"
   }
  ]
 }
