@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T04:26:21-04:00",
+ "generated_at": "2026-12-09T04:31:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Ain't No Saint (But I Love Jesus)",
-  "started": "2026-12-09 04:26:16"
+  "title": "Greedy Bitch",
+  "started": "2026-12-09 04:31:32"
  },
  "previous": [
+  {
+   "title": "I Ain't No Saint (But I Love Jesus)",
+   "started": "2026-12-09 04:26:16"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-09 04:24:02"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-09 04:10:18"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-09 04:06:33"
   }
  ]
 }
