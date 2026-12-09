@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T09:25:20-04:00",
+ "generated_at": "2026-12-09T09:27:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-09 09:25:16"
+  "title": "Sometimes It Takes A Breakdown",
+  "started": "2026-12-09 09:27:38"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-09 09:25:16"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-09 09:21:52"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-09 09:09:15"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-09 09:03:19"
   }
  ]
 }
