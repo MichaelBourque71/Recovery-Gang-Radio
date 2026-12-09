@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T05:27:54-04:00",
+ "generated_at": "2026-12-09T05:32:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Cougar-Beaver Hunter",
-  "started": "2026-12-09 05:27:50"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-09 05:32:54"
  },
  "previous": [
+  {
+   "title": "I’m A Cougar-Beaver Hunter",
+   "started": "2026-12-09 05:27:50"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-09 05:22:17"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-09 05:08:41"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-09 05:03:59"
   }
  ]
 }
