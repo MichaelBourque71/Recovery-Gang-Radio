@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T10:49:02-04:00",
+ "generated_at": "2026-12-09T10:53:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Delaware Sniff (Part 2)",
-  "started": "2026-12-09 10:48:57"
+  "title": "Greedy Bitch",
+  "started": "2026-12-09 10:53:51"
  },
  "previous": [
+  {
+   "title": "The Delaware Sniff (Part 2)",
+   "started": "2026-12-09 10:48:57"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-09 10:44:27"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-09 10:30:23"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-09 10:26:13"
   }
  ]
 }
