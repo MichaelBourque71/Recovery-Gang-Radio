@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T16:08:52-04:00",
+ "generated_at": "2026-12-09T16:15:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There's Still Hope",
-  "started": "2026-12-09 16:08:50"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-09 16:15:47"
  },
  "previous": [
+  {
+   "title": "There's Still Hope",
+   "started": "2026-12-09 16:08:50"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-09 16:04:47"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-09 15:54:18"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-09 15:48:45"
   }
  ]
 }
