@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T03:27:38-04:00",
+ "generated_at": "2026-12-09T03:31:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-12-09 03:27:36"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-09 03:31:11"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-12-09 03:27:36"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-09 03:22:07"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-09 03:13:05"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-09 03:10:01"
   }
  ]
 }
