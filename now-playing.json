@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T04:14:40-04:00",
+ "generated_at": "2026-12-09T04:20:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Have Something to Say",
-  "started": "2026-12-09 04:14:36"
+  "title": "Glaze On The Meat",
+  "started": "2026-12-09 04:20:26"
  },
  "previous": [
+  {
+   "title": "I Have Something to Say",
+   "started": "2026-12-09 04:14:36"
+  },
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-09 04:10:18"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-09 03:59:41"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-09 03:56:23"
   }
  ]
 }
