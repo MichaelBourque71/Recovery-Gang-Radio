@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T12:43:24-04:00",
+ "generated_at": "2026-12-09T12:49:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-09 12:43:23"
+  "title": "Hard Way",
+  "started": "2026-12-09 12:48:59"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-09 12:43:23"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-09 12:40:10"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-09 12:30:00"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-12-09 12:26:07"
   }
  ]
 }
