@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T14:30:34-04:00",
+ "generated_at": "2026-12-09T14:34:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-09 14:30:33"
+  "title": "Gaslight Halo",
+  "started": "2026-12-09 14:34:17"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-09 14:30:33"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-09 14:28:11"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-09 14:17:11"
-  },
-  {
-   "title": "If You Have To Hide Your Identity",
-   "started": "2026-12-09 14:14:01"
   }
  ]
 }
