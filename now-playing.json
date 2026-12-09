@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T23:16:24-04:00",
+ "generated_at": "2026-12-08T23:22:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-08 23:16:20"
+  "title": "Mystical Journey",
+  "started": "2026-12-08 23:22:01"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-08 23:16:20"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-08 23:12:21"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-08 23:00:36"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-08 22:56:28"
   }
  ]
 }
