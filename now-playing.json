@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T10:58:21-04:00",
+ "generated_at": "2026-12-09T11:01:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-09 10:58:17"
+  "title": "Upgraded",
+  "started": "2026-12-09 11:01:23"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-09 10:58:17"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-09 10:53:51"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-09 10:40:10"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-09 10:35:12"
   }
  ]
 }
