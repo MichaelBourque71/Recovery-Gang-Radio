@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T19:50:25-04:00",
+ "generated_at": "2026-12-09T19:53:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Unstoppable Force",
-  "started": "2026-12-09 19:50:23"
+  "title": "It Was Time",
+  "started": "2026-12-09 19:53:49"
  },
  "previous": [
+  {
+   "title": "Unstoppable Force",
+   "started": "2026-12-09 19:50:23"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-09 19:45:43"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-09 19:34:34"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-09 19:29:51"
   }
  ]
 }
