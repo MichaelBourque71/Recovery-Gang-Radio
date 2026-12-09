@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T17:08:39-04:00",
+ "generated_at": "2026-12-09T17:08:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-09 17:04:32"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-09 17:08:50"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-09 17:04:32"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-09 17:01:20"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-09 16:46:29"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-09 16:41:31"
   }
  ]
 }
