@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T14:28:12-04:00",
+ "generated_at": "2026-12-09T14:30:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-09 14:28:11"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-09 14:30:33"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-09 14:28:11"
+  },
   {
    "title": "Yes",
    "started": "2026-12-09 14:24:42"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-09 14:14:01"
-  },
-  {
-   "title": "Died For Lies",
-   "started": "2026-12-09 14:11:02"
   }
  ]
 }
