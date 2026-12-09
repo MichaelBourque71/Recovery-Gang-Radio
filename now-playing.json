@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T20:57:16-04:00",
+ "generated_at": "2026-12-08T21:00:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-08 20:57:15"
+  "title": "FUCK CARNEY!!",
+  "started": "2026-12-08 21:00:36"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-08 20:57:15"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-08 20:53:28"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-08 20:38:32"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-08 20:35:20"
   }
  ]
 }
