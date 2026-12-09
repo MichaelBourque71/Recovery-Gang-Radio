@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T15:43:27-04:00",
+ "generated_at": "2026-12-09T15:48:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-09 15:43:26"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-09 15:48:45"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-09 15:43:26"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-12-09 15:38:20"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-09 15:28:21"
-  },
-  {
-   "title": "Glazed Meat (alternate)",
-   "started": "2026-12-09 15:24:58"
   }
  ]
 }
