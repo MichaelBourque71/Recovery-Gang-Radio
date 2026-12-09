@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T15:54:23-04:00",
+ "generated_at": "2026-12-09T15:57:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Cognitively Deceased",
-  "started": "2026-12-09 15:54:18"
+  "title": "Invisible String",
+  "started": "2026-12-09 15:56:59"
  },
  "previous": [
+  {
+   "title": "Cognitively Deceased",
+   "started": "2026-12-09 15:54:18"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-09 15:48:45"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-09 15:35:00"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-09 15:32:28"
   }
  ]
 }
