@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T02:09:14-04:00",
+ "generated_at": "2026-12-09T02:13:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Man With the Backbone",
-  "started": "2026-12-09 02:09:13"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-09 02:13:35"
  },
  "previous": [
+  {
+   "title": "Man With the Backbone",
+   "started": "2026-12-09 02:09:13"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-09 02:04:58"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-09 01:52:51"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-09 01:48:56"
   }
  ]
 }
