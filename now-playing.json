@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T10:30:24-04:00",
+ "generated_at": "2026-12-09T10:35:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-09 10:30:23"
+  "title": "Keyboard Courage",
+  "started": "2026-12-09 10:35:12"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-09 10:30:23"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-09 10:26:13"
@@ -21,10 +25,6 @@
   {
    "title": "Day And Night",
    "started": "2026-12-09 10:14:50"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-09 10:10:25"
   }
  ]
 }
