@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T06:20:40-04:00",
+ "generated_at": "2026-12-09T06:25:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-12-09 06:20:38"
+  "title": "My Duty Is To My Heart",
+  "started": "2026-12-09 06:25:22"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-09 06:20:38"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-09 06:16:00"
@@ -21,10 +25,6 @@
   {
    "title": "Pair D - Unstoppable Force + Won't Stop Being Me",
    "started": "2026-12-09 06:01:27"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-09 05:58:47"
   }
  ]
 }
