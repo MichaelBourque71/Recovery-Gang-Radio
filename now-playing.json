@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T00:23:33-04:00",
+ "generated_at": "2026-12-09T00:29:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-09 00:23:30"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-12-09 00:29:29"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-09 00:23:30"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-09 00:20:04"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-09 00:09:45"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-09 00:04:30"
   }
  ]
 }
