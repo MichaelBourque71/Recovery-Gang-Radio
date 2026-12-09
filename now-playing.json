@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T02:36:23-04:00",
+ "generated_at": "2026-12-09T02:40:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-09 02:36:21"
+  "title": "So Take a Chance",
+  "started": "2026-12-09 02:40:41"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-09 02:36:21"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-09 02:31:38"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-09 02:18:12"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-09 02:13:35"
   }
  ]
 }
