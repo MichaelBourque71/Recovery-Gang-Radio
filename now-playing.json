@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T00:53:11-04:00",
+ "generated_at": "2026-12-09T00:57:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m Done Pretending ",
-  "started": "2026-12-09 00:53:09"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-09 00:57:24"
  },
  "previous": [
+  {
+   "title": "I’m Done Pretending ",
+   "started": "2026-12-09 00:53:09"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-09 00:49:44"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-09 00:37:00"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-09 00:33:05"
   }
  ]
 }
