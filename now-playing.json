@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T19:40:51-04:00",
+ "generated_at": "2026-12-09T19:45:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-09 19:40:49"
+  "title": "Weed Coughs",
+  "started": "2026-12-09 19:45:43"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-09 19:40:49"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-09 19:37:54"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-09 19:25:23"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-09 19:21:26"
   }
  ]
 }
