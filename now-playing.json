@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T09:57:43-04:00",
+ "generated_at": "2026-12-09T10:01:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-09 09:57:43"
+  "title": "420 Twice A Day",
+  "started": "2026-12-09 10:01:32"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-09 09:57:43"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-09 09:52:52"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-09 09:41:17"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-09 09:37:19"
   }
  ]
 }
