@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T17:08:51-04:00",
+ "generated_at": "2026-12-09T17:13:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-09 17:08:50"
+  "title": "Nature Is Talking",
+  "started": "2026-12-09 17:13:31"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-09 17:08:50"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-09 17:04:32"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-09 16:50:55"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-09 16:46:29"
   }
  ]
 }
