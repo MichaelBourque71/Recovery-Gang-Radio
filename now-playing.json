@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T21:53:15-04:00",
+ "generated_at": "2026-12-08T21:58:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-08 21:53:15"
+  "title": "History Collects",
+  "started": "2026-12-08 21:58:41"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-08 21:53:15"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-08 21:49:17"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-08 21:39:10"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-08 21:34:41"
   }
  ]
 }
