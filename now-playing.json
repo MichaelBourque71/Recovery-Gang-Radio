@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T04:36:10-04:00",
+ "generated_at": "2026-12-09T04:40:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-09 04:36:09"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-09 04:40:34"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-09 04:36:09"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-09 04:31:32"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-09 04:20:26"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-12-09 04:14:36"
   }
  ]
 }
