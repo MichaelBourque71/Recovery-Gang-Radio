@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T22:09:02-04:00",
+ "generated_at": "2026-12-08T22:12:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-08 22:09:00"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-08 22:12:11"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-08 22:09:00"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-08 22:06:50"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-08 21:53:15"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-08 21:49:17"
   }
  ]
 }
