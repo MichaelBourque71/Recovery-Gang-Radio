@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T13:12:16-04:00",
+ "generated_at": "2026-12-09T13:16:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-09 13:12:11"
+  "title": "GUMMERS",
+  "started": "2026-12-09 13:16:16"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-09 13:12:11"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-09 13:06:30"
@@ -21,10 +25,6 @@
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-09 12:57:38"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-09 12:54:27"
   }
  ]
 }
