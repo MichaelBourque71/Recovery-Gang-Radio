@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T22:17:32-04:00",
+ "generated_at": "2026-12-08T22:19:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-08 22:17:28"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-08 22:19:43"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-08 22:17:28"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-08 22:12:11"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-08 22:02:20"
-  },
-  {
-   "title": "History Collects",
-   "started": "2026-12-08 21:58:41"
   }
  ]
 }
