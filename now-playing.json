@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T18:34:10-04:00",
+ "generated_at": "2026-12-09T18:39:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Your Feet on Steady Ground",
-  "started": "2026-12-09 18:34:08"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-09 18:39:29"
  },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-09 18:34:08"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-09 18:29:00"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-09 18:20:26"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-09 18:15:08"
   }
  ]
 }
