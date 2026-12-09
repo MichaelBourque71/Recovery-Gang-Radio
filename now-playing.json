@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T17:26:46-04:00",
+ "generated_at": "2026-12-09T17:32:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-09 17:26:44"
+  "title": "Neurotic Kitty",
+  "started": "2026-12-09 17:32:00"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-09 17:26:44"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-09 17:23:29"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-09 17:08:50"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-09 17:04:32"
   }
  ]
 }
