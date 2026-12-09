@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T21:14:47-04:00",
+ "generated_at": "2026-12-08T21:20:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-08 21:14:45"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-08 21:20:48"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-08 21:14:45"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-12-08 21:12:57"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-08 21:00:36"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-08 20:57:15"
   }
  ]
 }
