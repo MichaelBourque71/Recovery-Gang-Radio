@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T21:39:14-04:00",
+ "generated_at": "2026-12-08T21:43:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-08 21:39:10"
+  "title": "Monopoly Mark",
+  "started": "2026-12-08 21:43:08"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-08 21:39:10"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-08 21:34:41"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-08 21:20:48"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-08 21:14:45"
   }
  ]
 }
