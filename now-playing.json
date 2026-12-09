@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T10:44:31-04:00",
+ "generated_at": "2026-12-09T10:49:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Do What I Want",
-  "started": "2026-12-09 10:44:27"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-12-09 10:48:57"
  },
  "previous": [
+  {
+   "title": "I Do What I Want",
+   "started": "2026-12-09 10:44:27"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-09 10:40:10"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-09 10:26:13"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-09 10:21:57"
   }
  ]
 }
