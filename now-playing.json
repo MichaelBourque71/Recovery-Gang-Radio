@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T11:47:02-04:00",
+ "generated_at": "2026-12-09T11:50:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-09 11:47:01"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-09 11:50:46"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-09 11:47:01"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-09 11:43:37"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-09 11:32:01"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-09 11:28:20"
   }
  ]
 }
