@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T07:04:51-04:00",
+ "generated_at": "2026-12-09T07:08:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-09 07:04:51"
+  "title": "Hard Land, Free People",
+  "started": "2026-12-09 07:08:54"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-09 07:04:51"
+  },
   {
    "title": "You",
    "started": "2026-12-09 07:01:01"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-09 06:48:06"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-09 06:43:27"
   }
  ]
 }
