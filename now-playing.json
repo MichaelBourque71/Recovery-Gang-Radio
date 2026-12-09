@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T19:21:30-04:00",
+ "generated_at": "2026-12-09T19:25:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-09 19:21:26"
+  "title": "Allah Abracadabra",
+  "started": "2026-12-09 19:25:23"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-09 19:21:26"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-09 19:18:25"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-09 19:07:41"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-09 19:02:28"
   }
  ]
 }
