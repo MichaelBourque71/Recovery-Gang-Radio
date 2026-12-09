@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T07:23:00-04:00",
+ "generated_at": "2026-12-09T07:26:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-09 07:22:57"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-12-09 07:26:02"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-09 07:22:57"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-09 07:19:11"
@@ -21,10 +25,6 @@
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-09 07:04:51"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-09 07:01:01"
   }
  ]
 }
