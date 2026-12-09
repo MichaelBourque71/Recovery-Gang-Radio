@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T12:19:06-04:00",
+ "generated_at": "2026-12-09T12:22:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-09 12:19:04"
+  "title": "When the Wind Shifts",
+  "started": "2026-12-09 12:22:24"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-09 12:19:04"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-09 12:15:06"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-09 12:03:09"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-09 12:00:08"
   }
  ]
 }
