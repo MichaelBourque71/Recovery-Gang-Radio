@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T06:08:26-04:00",
+ "generated_at": "2026-12-09T06:12:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-09 06:08:22"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-09 06:12:46"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-09 06:08:22"
+  },
   {
    "title": "Pair D - Unstoppable Force + Won't Stop Being Me",
    "started": "2026-12-09 06:01:27"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-09 05:49:06"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-09 05:44:36"
   }
  ]
 }
