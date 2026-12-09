@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T22:35:08-04:00",
+ "generated_at": "2026-12-08T22:39:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-08 22:35:07"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-12-08 22:39:15"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-08 22:35:07"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-08 22:31:40"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-08 22:19:43"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-08 22:17:28"
   }
  ]
 }
