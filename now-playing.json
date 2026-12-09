@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T02:57:33-04:00",
+ "generated_at": "2026-12-09T03:01:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-09 02:57:31"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-09 03:01:03"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-09 02:57:31"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-09 02:54:16"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-09 02:40:41"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-09 02:36:21"
   }
  ]
 }
