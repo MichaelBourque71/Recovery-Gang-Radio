@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T10:26:18-04:00",
+ "generated_at": "2026-12-09T10:30:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-09 10:26:13"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-09 10:30:23"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-09 10:26:13"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-09 10:21:57"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-09 10:10:25"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-09 10:06:11"
   }
  ]
 }
