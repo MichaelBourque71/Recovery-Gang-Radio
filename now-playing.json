@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T00:33:07-04:00",
+ "generated_at": "2026-12-09T00:37:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Vagitarian",
-  "started": "2026-12-09 00:33:05"
+  "title": "Low-End Disorder",
+  "started": "2026-12-09 00:37:00"
  },
  "previous": [
+  {
+   "title": "I’m A Vagitarian",
+   "started": "2026-12-09 00:33:05"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-09 00:29:29"
@@ -21,10 +25,6 @@
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-09 00:16:59"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-09 00:13:48"
   }
  ]
 }
