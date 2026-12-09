@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T16:19:05-04:00",
+ "generated_at": "2026-12-09T16:22:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Duty Is To My Heart",
-  "started": "2026-12-09 16:19:02"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-09 16:22:35"
  },
  "previous": [
+  {
+   "title": "My Duty Is To My Heart",
+   "started": "2026-12-09 16:19:02"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-09 16:15:47"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-09 16:01:22"
-  },
-  {
-   "title": "Invisible String",
-   "started": "2026-12-09 15:56:59"
   }
  ]
 }
