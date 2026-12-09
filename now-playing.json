@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T22:12:13-04:00",
+ "generated_at": "2026-12-08T22:17:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-08 22:12:11"
+  "title": "The Left Lies",
+  "started": "2026-12-08 22:17:28"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-08 22:12:11"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-08 22:09:00"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-08 21:58:41"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-08 21:53:15"
   }
  ]
 }
