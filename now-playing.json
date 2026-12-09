@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-08T21:10:18-04:00",
+ "generated_at": "2026-12-08T21:13:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-08 21:04:50"
+  "title": "Doughnut Doug",
+  "started": "2026-12-08 21:12:57"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-08 21:10:35"
+  },
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-08 21:04:50"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-08 21:00:36"
@@ -17,14 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-08 20:53:28"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-08 20:47:50"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-08 20:43:27"
   }
  ]
 }
