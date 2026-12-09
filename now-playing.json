@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T20:24:58-04:00",
+ "generated_at": "2026-12-08T20:30:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-08 20:24:55"
+  "title": "Heavy Denim",
+  "started": "2026-12-08 20:30:25"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-08 20:24:55"
+  },
   {
    "title": "Low-End Disorder",
    "started": "2026-12-08 20:21:00"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-08 20:10:53"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-08 20:06:25"
   }
  ]
 }
