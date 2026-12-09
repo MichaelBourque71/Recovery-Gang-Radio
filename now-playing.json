@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T16:50:58-04:00",
+ "generated_at": "2026-12-09T16:55:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-09 16:50:55"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-09 16:55:53"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-09 16:50:55"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-09 16:46:29"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-09 16:34:22"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-09 16:30:26"
   }
  ]
 }
