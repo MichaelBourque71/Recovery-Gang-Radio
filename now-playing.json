@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T14:07:32-04:00",
+ "generated_at": "2026-12-09T14:11:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-09 14:07:30"
+  "title": "Died For Lies",
+  "started": "2026-12-09 14:11:02"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-09 14:07:30"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-09 14:02:05"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-09 13:49:36"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-09 13:45:16"
   }
  ]
 }
