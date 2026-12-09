@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T08:09:53-04:00",
+ "generated_at": "2026-12-09T08:19:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-09 08:09:52"
+  "title": "Nature Is Talking",
+  "started": "2026-12-09 08:13:21"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-09 08:09:52"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-09 08:06:47"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-09 07:59:15"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-09 07:55:08"
   }
  ]
 }
