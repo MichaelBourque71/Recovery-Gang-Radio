@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T15:09:09-04:00",
+ "generated_at": "2026-12-09T15:12:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-09 15:09:05"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-09 15:11:57"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-09 15:09:05"
+  },
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-09 15:05:32"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-09 14:52:42"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-09 14:48:13"
   }
  ]
 }
