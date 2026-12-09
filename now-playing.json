@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T19:14:45-04:00",
+ "generated_at": "2026-12-09T19:18:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-09 19:14:41"
+  "title": "Her Beaver Is Full of Ticks",
+  "started": "2026-12-09 19:18:25"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-09 19:14:41"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-09 19:11:15"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-09 18:59:37"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-09 18:54:00"
   }
  ]
 }
