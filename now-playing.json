@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T13:58:00-04:00",
+ "generated_at": "2026-12-09T14:02:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-09 13:57:56"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-09 14:02:05"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-09 13:57:56"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-09 13:54:46"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-09 13:40:57"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-09 13:35:45"
   }
  ]
 }
