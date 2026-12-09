@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T23:03:38-04:00",
+ "generated_at": "2026-12-08T23:09:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-08 23:03:37"
+  "title": "Follow The Trail",
+  "started": "2026-12-08 23:09:31"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-08 23:03:37"
+  },
   {
    "title": "Some People",
    "started": "2026-12-08 23:00:36"
@@ -21,10 +25,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-08 22:47:14"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-08 22:42:47"
   }
  ]
 }
