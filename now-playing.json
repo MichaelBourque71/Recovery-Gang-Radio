@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T06:33:18-04:00",
+ "generated_at": "2026-12-09T06:37:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-09 06:33:15"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-09 06:37:40"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-09 06:33:15"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-09 06:29:02"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-09 06:16:00"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-09 06:12:46"
   }
  ]
 }
