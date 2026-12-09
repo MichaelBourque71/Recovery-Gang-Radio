@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-08T21:00:41-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-08 21:00:36"
- },
+ "generated_at": "2026-12-08T21:04:51-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-08 21:00:36"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-08 20:57:15"
@@ -21,10 +22,6 @@
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-08 20:43:27"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-08 20:38:32"
   }
  ]
 }
