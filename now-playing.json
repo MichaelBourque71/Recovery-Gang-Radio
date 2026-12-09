@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T12:30:04-04:00",
+ "generated_at": "2026-12-09T12:33:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-09 12:30:00"
+  "title": "Monopoly Mark",
+  "started": "2026-12-09 12:33:35"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-09 12:30:00"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-09 12:26:07"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-09 12:15:06"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-09 12:10:24"
   }
  ]
 }
