@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T09:37:23-04:00",
+ "generated_at": "2026-12-09T09:41:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-09 09:37:19"
+  "title": "Stand for Freedom",
+  "started": "2026-12-09 09:41:17"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-09 09:37:19"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-09 09:31:28"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-09 09:21:52"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-09 09:17:32"
   }
  ]
 }
