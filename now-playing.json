@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T06:16:02-04:00",
+ "generated_at": "2026-12-09T06:20:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-09 06:16:00"
+  "title": "Stranger Danger",
+  "started": "2026-12-09 06:20:38"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-09 06:16:00"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-09 06:12:46"
@@ -21,10 +25,6 @@
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-09 05:58:47"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-09 05:54:06"
   }
  ]
 }
