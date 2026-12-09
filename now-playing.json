@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T15:32:33-04:00",
+ "generated_at": "2026-12-09T15:35:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-09 15:32:28"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-09 15:35:00"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-09 15:32:28"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-09 15:28:21"
@@ -21,10 +25,6 @@
   {
    "title": "Painted Signals",
    "started": "2026-12-09 15:15:32"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-09 15:11:57"
   }
  ]
 }
