@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T18:27:04-04:00",
+ "generated_at": "2026-12-09T18:29:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Keep on Complyin’",
-  "started": "2026-12-09 18:27:00"
+  "title": "Fuck Winter",
+  "started": "2026-12-09 18:29:00"
  },
  "previous": [
+  {
+   "title": "If You Keep on Complyin’",
+   "started": "2026-12-09 18:27:00"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-09 18:24:01"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-09 18:11:42"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-09 18:07:07"
   }
  ]
 }
