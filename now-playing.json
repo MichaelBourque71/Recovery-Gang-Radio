@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-09T17:04:32-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-09T17:08:39-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Burn It Slow",
+  "started": "2026-12-09 17:04:32"
+ },
  "previous": [
   {
    "title": "Weaponized Children",
