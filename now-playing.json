@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T20:35:21-04:00",
+ "generated_at": "2026-12-08T20:38:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-08 20:35:20"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-08 20:38:32"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-08 20:35:20"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-12-08 20:30:25"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-08 20:18:18"
-  },
-  {
-   "title": "If You Have To Hide Your Identity",
-   "started": "2026-12-08 20:15:08"
   }
  ]
 }
