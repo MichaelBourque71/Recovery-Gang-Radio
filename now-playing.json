@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T05:36:36-04:00",
+ "generated_at": "2026-12-09T05:40:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-09 05:36:31"
+  "title": "Delaware Sniff",
+  "started": "2026-12-09 05:39:57"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-09 05:36:31"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-09 05:32:54"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-09 05:17:16"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-09 05:13:29"
   }
  ]
 }
