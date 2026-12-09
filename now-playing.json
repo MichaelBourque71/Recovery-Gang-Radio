@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T17:32:04-04:00",
+ "generated_at": "2026-12-09T17:35:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Neurotic Kitty",
-  "started": "2026-12-09 17:32:00"
+  "title": "Glaze On The Meat",
+  "started": "2026-12-09 17:35:44"
  },
  "previous": [
+  {
+   "title": "Neurotic Kitty",
+   "started": "2026-12-09 17:32:00"
+  },
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-09 17:26:44"
@@ -21,10 +25,6 @@
   {
    "title": "Nature Is Talking",
    "started": "2026-12-09 17:13:31"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-09 17:08:50"
   }
  ]
 }
