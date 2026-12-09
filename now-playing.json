@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T14:14:01-04:00",
+ "generated_at": "2026-12-09T14:17:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Have To Hide Your Identity",
-  "started": "2026-12-09 14:14:01"
+  "title": "Disobey Authority",
+  "started": "2026-12-09 14:17:11"
  },
  "previous": [
+  {
+   "title": "If You Have To Hide Your Identity",
+   "started": "2026-12-09 14:14:01"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-09 14:11:02"
@@ -21,10 +25,6 @@
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-09 13:57:56"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-09 13:54:46"
   }
  ]
 }
