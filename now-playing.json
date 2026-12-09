@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T13:35:49-04:00",
+ "generated_at": "2026-12-09T13:40:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-09 13:35:45"
+  "title": "Written By The Victors",
+  "started": "2026-12-09 13:40:57"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-09 13:35:45"
+  },
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-09 13:30:33"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-09 13:20:02"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-09 13:16:16"
   }
  ]
 }
