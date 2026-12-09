@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-08T23:37:29-04:00",
+ "generated_at": "2026-12-08T23:43:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-08 23:37:27"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-08 23:43:09"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-08 23:37:27"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-08 23:35:26"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-08 23:22:01"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-08 23:16:20"
   }
  ]
 }
