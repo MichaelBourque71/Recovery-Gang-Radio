@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T07:36:38-04:00",
+ "generated_at": "2026-12-09T07:42:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-09 07:36:34"
+  "title": "Mean Francine",
+  "started": "2026-12-09 07:41:57"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-09 07:36:34"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-09 07:33:59"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-09 07:22:57"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-09 07:19:11"
   }
  ]
 }
