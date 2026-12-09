@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T14:11:06-04:00",
+ "generated_at": "2026-12-09T14:14:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-09 14:11:02"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-12-09 14:14:01"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-09 14:11:02"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-09 14:07:30"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-09 13:54:46"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-09 13:49:36"
   }
  ]
 }
