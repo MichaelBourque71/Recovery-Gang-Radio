@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T18:00:54-04:00",
+ "generated_at": "2026-12-09T18:04:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-09 18:00:49"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-09 18:04:47"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-09 18:00:49"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-09 17:57:37"
@@ -21,10 +25,6 @@
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-09 17:47:00"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-09 17:42:47"
   }
  ]
 }
