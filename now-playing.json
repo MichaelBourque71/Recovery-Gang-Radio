@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T09:44:32-04:00",
+ "generated_at": "2026-12-09T09:47:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-09 09:44:30"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-09 09:47:56"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-09 09:44:30"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-09 09:41:17"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-09 09:27:38"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-09 09:25:16"
   }
  ]
 }
