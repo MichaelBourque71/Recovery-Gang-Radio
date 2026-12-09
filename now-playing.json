@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T03:56:27-04:00",
+ "generated_at": "2026-12-09T03:59:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Won't Stop Being Me",
-  "started": "2026-12-09 03:56:23"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-09 03:59:41"
  },
  "previous": [
+  {
+   "title": "Won't Stop Being Me",
+   "started": "2026-12-09 03:56:23"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-09 03:51:25"
@@ -21,10 +25,6 @@
   {
    "title": "There Was A Time",
    "started": "2026-12-09 03:34:45"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-09 03:31:11"
   }
  ]
 }
