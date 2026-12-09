@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T03:01:03-04:00",
+ "generated_at": "2026-12-09T03:05:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-09 03:01:03"
+  "title": "Weed Coughs",
+  "started": "2026-12-09 03:05:14"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-09 03:01:03"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-09 02:57:31"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-09 02:45:10"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-09 02:40:41"
   }
  ]
 }
