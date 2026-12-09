@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T18:11:44-04:00",
+ "generated_at": "2026-12-09T18:15:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-09 18:11:42"
+  "title": "Hard Way",
+  "started": "2026-12-09 18:15:08"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-09 18:11:42"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-09 18:07:07"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-09 17:57:37"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-09 17:54:00"
   }
  ]
 }
