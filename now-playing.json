@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T18:07:07-04:00",
+ "generated_at": "2026-12-09T18:11:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-09 18:07:07"
+  "title": "Duck On The Dash",
+  "started": "2026-12-09 18:11:42"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-09 18:07:07"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-09 18:04:47"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-09 17:54:00"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-09 17:49:40"
   }
  ]
 }
