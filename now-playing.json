@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T16:38:05-04:00",
+ "generated_at": "2026-12-10T16:42:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-10 16:38:01"
+  "title": "Glaze On The Meat",
+  "started": "2026-12-10 16:42:29"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-10 16:38:01"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-10 16:33:03"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-10 16:21:57"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-10 16:17:31"
   }
  ]
 }
