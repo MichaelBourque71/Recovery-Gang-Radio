@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T11:33:01-04:00",
+ "generated_at": "2026-12-10T11:37:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-10 11:32:59"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-10 11:37:16"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-10 11:32:59"
+  },
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-10 11:27:31"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-10 11:13:57"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-10 11:11:56"
   }
  ]
 }
