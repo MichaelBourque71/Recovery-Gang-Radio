@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T19:35:44-04:00",
+ "generated_at": "2026-12-10T19:40:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-12-10 19:35:42"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-10 19:40:09"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-12-10 19:35:42"
+  },
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-10 19:30:54"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-10 19:18:10"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-10 19:12:54"
   }
  ]
 }
