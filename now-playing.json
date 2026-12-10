@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T23:35:06-04:00",
+ "generated_at": "2026-12-09T23:37:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-09 23:35:03"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-09 23:37:10"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-09 23:35:03"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-09 23:30:33"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-09 23:18:54"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-09 23:15:44"
   }
  ]
 }
