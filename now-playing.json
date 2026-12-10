@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T09:05:36-04:00",
+ "generated_at": "2026-12-10T09:10:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-10 09:05:33"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-10 09:10:01"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-10 09:05:33"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-10 09:02:02"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-10 08:51:41"
-  },
-  {
-   "title": "I Ain't No Saint (But I Love Jesus)",
-   "started": "2026-12-10 08:46:43"
   }
  ]
 }
