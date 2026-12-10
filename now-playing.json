@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T19:27:02-04:00",
+ "generated_at": "2026-12-10T19:30:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-10 19:26:58"
+  "title": "Puma-Beaver On The Prowl",
+  "started": "2026-12-10 19:30:54"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-10 19:26:58"
+  },
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-10 19:23:34"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-10 19:08:56"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-10 19:05:52"
   }
  ]
 }
