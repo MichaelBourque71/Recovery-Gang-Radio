@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T20:58:01-04:00",
+ "generated_at": "2026-12-09T21:02:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-09 20:57:56"
+  "title": "Mystical Journey",
+  "started": "2026-12-09 21:02:34"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-09 20:57:56"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-09 20:54:57"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-09 20:42:03"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-09 20:37:54"
   }
  ]
 }
