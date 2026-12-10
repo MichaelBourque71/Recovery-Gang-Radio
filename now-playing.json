@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T18:39:14-04:00",
+ "generated_at": "2026-12-10T18:44:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-10 18:39:09"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-10 18:44:34"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-10 18:39:09"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-10 18:35:38"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-10 18:25:10"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-10 18:19:04"
   }
  ]
 }
