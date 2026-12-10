@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T01:24:58-04:00",
+ "generated_at": "2026-12-10T01:28:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-10 01:24:53"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-10 01:28:27"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-10 01:24:53"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-10 01:20:59"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-10 01:07:10"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks",
-   "started": "2026-12-10 01:03:58"
   }
  ]
 }
