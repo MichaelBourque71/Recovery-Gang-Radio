@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T20:27:15-04:00",
+ "generated_at": "2026-12-09T20:33:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-09 20:27:10"
+  "title": "Honourable, My Ass!! (silentH)",
+  "started": "2026-12-09 20:33:33"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-09 20:27:10"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-09 20:21:28"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-09 20:07:14"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-09 20:02:22"
   }
  ]
 }
