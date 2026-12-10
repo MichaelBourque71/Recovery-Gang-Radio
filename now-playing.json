@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T07:22:49-04:00",
+ "generated_at": "2026-12-10T07:27:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-10 07:22:48"
+  "title": "Freedom Wave",
+  "started": "2026-12-10 07:27:06"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-10 07:22:48"
+  },
   {
    "title": "Low-End Disorder",
    "started": "2026-12-10 07:18:54"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-10 07:06:58"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-10 07:02:53"
   }
  ]
 }
