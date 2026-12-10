@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T03:06:58-04:00",
+ "generated_at": "2026-12-10T03:11:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-10 03:06:56"
+  "title": "Living For Peace",
+  "started": "2026-12-10 03:11:16"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-10 03:06:56"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-10 03:03:12"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-10 02:52:54"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-10 02:50:40"
   }
  ]
 }
