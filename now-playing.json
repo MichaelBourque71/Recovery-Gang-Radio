@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T12:09:12-04:00",
+ "generated_at": "2026-12-10T12:13:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-10 12:09:11"
+  "title": "Out There",
+  "started": "2026-12-10 12:13:38"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-10 12:09:11"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-10 12:05:46"
@@ -21,10 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-10 11:53:38"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-10 11:50:03"
   }
  ]
 }
