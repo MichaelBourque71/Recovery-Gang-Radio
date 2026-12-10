@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T07:27:09-04:00",
+ "generated_at": "2026-12-10T07:30:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-10 07:27:06"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-10 07:30:26"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-10 07:27:06"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-10 07:22:48"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-10 07:10:46"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-10 07:06:58"
   }
  ]
 }
