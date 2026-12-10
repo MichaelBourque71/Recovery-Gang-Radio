@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T20:42:07-04:00",
+ "generated_at": "2026-12-09T20:47:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-09 20:42:03"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-09 20:47:38"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-09 20:42:03"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-09 20:37:54"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-09 20:21:28"
-  },
-  {
-   "title": "Vibrators And Spatulas",
-   "started": "2026-12-09 20:17:37"
   }
  ]
 }
