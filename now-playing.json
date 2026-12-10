@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T16:49:27-04:00",
+ "generated_at": "2026-12-10T16:52:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mailer Demon",
-  "started": "2026-12-10 16:49:25"
+  "title": "Killdozer Army",
+  "started": "2026-12-10 16:52:30"
  },
  "previous": [
+  {
+   "title": "Mailer Demon",
+   "started": "2026-12-10 16:49:25"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-10 16:46:05"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-12-10 16:33:03"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-10 16:29:59"
   }
  ]
 }
