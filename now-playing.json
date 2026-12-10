@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T05:52:59-04:00",
+ "generated_at": "2026-12-10T05:55:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-10 05:52:58"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-10 05:55:02"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-10 05:52:58"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-10 05:48:54"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-10 05:33:37"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-10 05:27:43"
   }
  ]
 }
