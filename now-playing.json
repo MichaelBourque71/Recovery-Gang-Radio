@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T13:27:19-04:00",
+ "generated_at": "2026-12-10T13:31:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right",
-  "started": "2026-12-10 13:27:19"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-10 13:31:08"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right",
+   "started": "2026-12-10 13:27:19"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-10 13:23:31"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-10 13:09:41"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-10 13:05:48"
   }
  ]
 }
