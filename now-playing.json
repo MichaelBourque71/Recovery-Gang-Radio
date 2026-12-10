@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T22:33:17-04:00",
+ "generated_at": "2026-12-09T22:37:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-12-09 22:33:12"
+  "title": "Out There",
+  "started": "2026-12-09 22:37:39"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-12-09 22:33:12"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-09 22:28:43"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-09 22:15:56"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-09 22:10:16"
   }
  ]
 }
