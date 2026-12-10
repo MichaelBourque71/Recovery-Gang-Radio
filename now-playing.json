@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T17:06:41-04:00",
+ "generated_at": "2026-12-10T17:10:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-10 17:06:41"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-10 17:10:20"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-10 17:06:41"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-10 17:01:05"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-10 16:49:25"
-  },
-  {
-   "title": "History Collects",
-   "started": "2026-12-10 16:46:05"
   }
  ]
 }
