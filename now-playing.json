@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T01:50:28-04:00",
+ "generated_at": "2026-12-10T01:53:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-10 01:50:26"
+  "title": "Written By The Victors",
+  "started": "2026-12-10 01:53:52"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-10 01:50:26"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-10 01:46:25"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-10 01:35:04"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-10 01:31:51"
   }
  ]
 }
