@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T01:28:27-04:00",
+ "generated_at": "2026-12-10T01:31:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-10 01:28:27"
+  "title": "Weaponized Children",
+  "started": "2026-12-10 01:31:51"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-10 01:28:27"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-10 01:24:53"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-10 01:13:53"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-10 01:07:10"
   }
  ]
 }
