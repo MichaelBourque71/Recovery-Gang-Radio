@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T01:53:52-04:00",
+ "generated_at": "2026-12-10T01:57:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-10 01:53:52"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-10 01:57:52"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-10 01:53:52"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-10 01:50:26"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-10 01:38:41"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-10 01:35:04"
   }
  ]
 }
