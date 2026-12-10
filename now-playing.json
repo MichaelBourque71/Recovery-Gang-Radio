@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T20:07:18-04:00",
+ "generated_at": "2026-12-09T20:13:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-09 20:07:14"
+  "title": "Balls Intact",
+  "started": "2026-12-09 20:13:09"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-09 20:07:14"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-09 20:02:22"
@@ -21,10 +25,6 @@
   {
    "title": "Unstoppable Force",
    "started": "2026-12-09 19:50:23"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-09 19:45:43"
   }
  ]
 }
