@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T20:47:41-04:00",
+ "generated_at": "2026-12-09T20:51:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-09 20:47:38"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-09 20:51:32"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-09 20:47:38"
+  },
   {
    "title": "Take Our Country Back",
    "started": "2026-12-09 20:42:03"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-09 20:27:10"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-09 20:21:28"
   }
  ]
 }
