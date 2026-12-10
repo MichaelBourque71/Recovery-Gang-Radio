@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T06:44:04-04:00",
+ "generated_at": "2026-12-10T06:49:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-10 06:44:04"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-10 06:49:11"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-10 06:44:04"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-10 06:38:02"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-10 06:24:07"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-10 06:18:41"
   }
  ]
 }
