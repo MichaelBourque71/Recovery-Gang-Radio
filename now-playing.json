@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T19:12:59-04:00",
+ "generated_at": "2026-12-10T19:18:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-12-10 19:12:54"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-10 19:18:10"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-12-10 19:12:54"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-12-10 19:08:56"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-10 18:56:11"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-10 18:52:30"
   }
  ]
 }
