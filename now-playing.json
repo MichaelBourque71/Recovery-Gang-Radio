@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T20:33:37-04:00",
+ "generated_at": "2026-12-09T20:37:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-09 20:33:33"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-09 20:37:54"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-09 20:33:33"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-09 20:27:10"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-09 20:13:09"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-09 20:07:14"
   }
  ]
 }
