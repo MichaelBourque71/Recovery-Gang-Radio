@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T11:46:10-04:00",
+ "generated_at": "2026-12-10T11:50:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Vagitarian",
-  "started": "2026-12-10 11:46:08"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-10 11:50:03"
  },
  "previous": [
+  {
+   "title": "I’m A Vagitarian",
+   "started": "2026-12-10 11:46:08"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-10 11:40:42"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-10 11:27:31"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-10 11:23:42"
   }
  ]
 }
