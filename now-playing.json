@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T16:56:45-04:00",
+ "generated_at": "2026-12-10T17:01:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-10 16:56:42"
+  "title": "Hard Way",
+  "started": "2026-12-10 17:01:05"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-10 16:56:42"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-10 16:52:30"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-10 16:42:29"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-10 16:38:01"
   }
  ]
 }
