@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T15:15:13-04:00",
+ "generated_at": "2026-12-10T15:19:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-10 15:15:10"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-10 15:19:19"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-10 15:15:10"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-10 15:10:48"
@@ -21,10 +25,6 @@
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-10 15:01:46"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-10 14:59:14"
   }
  ]
 }
