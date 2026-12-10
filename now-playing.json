@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T18:35:39-04:00",
+ "generated_at": "2026-12-10T18:39:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-10 18:35:38"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-10 18:39:09"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-10 18:35:38"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-10 18:31:06"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-10 18:19:04"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-10 18:14:55"
   }
  ]
 }
