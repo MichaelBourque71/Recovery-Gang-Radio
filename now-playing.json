@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T05:48:57-04:00",
+ "generated_at": "2026-12-10T05:52:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-10 05:48:54"
+  "title": "420 Twice A Day",
+  "started": "2026-12-10 05:52:58"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-10 05:48:54"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-10 05:45:26"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-10 05:27:43"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-10 05:24:14"
   }
  ]
 }
