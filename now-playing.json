@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T23:37:15-04:00",
+ "generated_at": "2026-12-09T23:40:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-09 23:37:10"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-09 23:40:45"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-09 23:37:10"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-09 23:35:03"
@@ -21,10 +25,6 @@
   {
    "title": "Feel Alright",
    "started": "2026-12-09 23:22:10"
-  },
-  {
-   "title": "Not Enough Hours",
-   "started": "2026-12-09 23:18:54"
   }
  ]
 }
