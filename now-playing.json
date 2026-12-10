@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T20:51:34-04:00",
+ "generated_at": "2026-12-09T20:55:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-09 20:51:32"
+  "title": "Died For Lies",
+  "started": "2026-12-09 20:54:57"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-09 20:51:32"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-09 20:47:38"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-09 20:33:33"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-09 20:27:10"
   }
  ]
 }
