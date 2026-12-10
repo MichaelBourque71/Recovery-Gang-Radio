@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T07:34:39-04:00",
+ "generated_at": "2026-12-10T07:37:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-10 07:34:37"
+  "title": "Dead Ideology ",
+  "started": "2026-12-10 07:37:11"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-10 07:34:37"
+  },
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-10 07:30:26"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-10 07:18:54"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-10 07:13:38"
   }
  ]
 }
