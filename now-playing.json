@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T10:48:09-04:00",
+ "generated_at": "2026-12-10T10:51:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Here’s a Stack",
-  "started": "2026-12-10 10:48:07"
+  "title": "Her Beaver Is Full of Ticks",
+  "started": "2026-12-10 10:51:32"
  },
  "previous": [
+  {
+   "title": "Here’s a Stack",
+   "started": "2026-12-10 10:48:07"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-10 10:43:59"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-10 10:32:26"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-12-10 10:28:58"
   }
  ]
 }
