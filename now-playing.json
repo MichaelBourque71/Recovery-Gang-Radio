@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T18:28:21-04:00",
+ "generated_at": "2026-12-10T18:31:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-10 18:28:16"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-10 18:31:06"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-10 18:28:16"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-10 18:25:10"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-10 18:09:19"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-10 18:04:46"
   }
  ]
 }
