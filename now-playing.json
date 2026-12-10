@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T16:07:55-04:00",
+ "generated_at": "2026-12-10T16:11:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-10 16:07:51"
+  "title": "One Brain Cell",
+  "started": "2026-12-10 16:11:16"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-10 16:07:51"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-10 16:04:02"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-10 15:51:49"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-10 15:46:29"
   }
  ]
 }
