@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T16:14:23-04:00",
+ "generated_at": "2026-12-10T16:17:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-10 16:14:19"
+  "title": "Mainstream Media",
+  "started": "2026-12-10 16:17:31"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-10 16:14:19"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-10 16:11:16"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-12-10 15:59:40"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-10 15:54:43"
   }
  ]
 }
