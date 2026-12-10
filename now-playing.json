@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T04:23:38-04:00",
+ "generated_at": "2026-12-10T04:28:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-10 04:23:38"
+  "title": "Weed Coughs",
+  "started": "2026-12-10 04:28:00"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-10 04:23:38"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-10 04:19:26"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-10 04:07:14"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-10 04:03:56"
   }
  ]
 }
