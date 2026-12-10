@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T17:17:15-04:00",
+ "generated_at": "2026-12-10T17:21:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-10 17:17:14"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-10 17:21:13"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-10 17:17:14"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-10 17:13:23"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-10 17:01:05"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-10 16:56:42"
   }
  ]
 }
