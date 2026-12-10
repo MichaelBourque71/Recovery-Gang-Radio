@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T16:04:05-04:00",
+ "generated_at": "2026-12-10T16:07:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-10 16:04:02"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-10 16:07:51"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-10 16:04:02"
+  },
   {
    "title": "Man With the Backbone",
    "started": "2026-12-10 15:59:40"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-10 15:46:29"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-10 15:40:34"
   }
  ]
 }
