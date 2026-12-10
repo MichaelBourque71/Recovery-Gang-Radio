@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T02:42:45-04:00",
+ "generated_at": "2026-12-10T02:46:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-10 02:42:45"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-10 02:46:40"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-10 02:42:45"
+  },
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-10 02:37:29"
@@ -21,10 +25,6 @@
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-10 02:22:54"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-10 02:19:34"
   }
  ]
 }
