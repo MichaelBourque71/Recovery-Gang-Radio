@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T14:59:15-04:00",
+ "generated_at": "2026-12-10T15:01:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-10 14:59:14"
+  "title": "I Think My Ex Rides A Broom",
+  "started": "2026-12-10 15:01:46"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-10 14:59:14"
+  },
   {
    "title": "You",
    "started": "2026-12-10 14:55:57"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-10 14:42:07"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-10 14:37:59"
   }
  ]
 }
