@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T18:52:30-04:00",
+ "generated_at": "2026-12-10T18:56:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-10 18:52:30"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-10 18:56:11"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-10 18:52:30"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-10 18:48:35"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-10 18:35:38"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-10 18:31:06"
   }
  ]
 }
