@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T10:51:33-04:00",
+ "generated_at": "2026-12-10T10:54:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks",
-  "started": "2026-12-10 10:51:32"
+  "title": "GUMMERS",
+  "started": "2026-12-10 10:54:34"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks",
+   "started": "2026-12-10 10:51:32"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-10 10:48:07"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-10 10:35:41"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-10 10:32:26"
   }
  ]
 }
