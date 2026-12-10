@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T02:01:11-04:00",
+ "generated_at": "2026-12-10T02:06:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-10 02:01:06"
+  "title": "Space Cadet",
+  "started": "2026-12-10 02:06:03"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-10 02:01:06"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-10 01:57:52"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-10 01:46:25"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-10 01:41:40"
   }
  ]
 }
