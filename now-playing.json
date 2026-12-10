@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T13:05:51-04:00",
+ "generated_at": "2026-12-10T13:09:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-10 13:05:48"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-10 13:09:41"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-10 13:05:48"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-10 13:01:33"
@@ -21,10 +25,6 @@
   {
    "title": "Mushroom Parade",
    "started": "2026-12-10 12:52:19"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-10 12:48:08"
   }
  ]
 }
