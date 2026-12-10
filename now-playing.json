@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T18:56:15-04:00",
+ "generated_at": "2026-12-10T19:01:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-10 18:56:11"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-10 19:01:44"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-10 18:56:11"
+  },
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-10 18:52:30"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-10 18:39:09"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-10 18:35:38"
   }
  ]
 }
