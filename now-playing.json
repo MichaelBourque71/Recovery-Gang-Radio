@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T06:24:07-04:00",
+ "generated_at": "2026-12-10T06:27:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-10 06:24:07"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-10 06:27:52"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-10 06:24:07"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-10 06:18:41"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-10 06:00:27"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-10 05:55:02"
   }
  ]
 }
