@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T02:06:04-04:00",
+ "generated_at": "2026-12-10T02:09:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-10 02:06:03"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-10 02:09:52"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-10 02:06:03"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-10 02:01:06"
@@ -21,10 +25,6 @@
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-10 01:50:26"
-  },
-  {
-   "title": "History Collects",
-   "started": "2026-12-10 01:46:25"
   }
  ]
 }
