@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T23:40:49-04:00",
+ "generated_at": "2026-12-09T23:46:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-09 23:40:45"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-09 23:46:09"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-09 23:40:45"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-09 23:37:10"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-09 23:27:32"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-09 23:22:10"
   }
  ]
 }
