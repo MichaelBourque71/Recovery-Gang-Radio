@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T23:54:27-04:00",
+ "generated_at": "2026-12-09T23:58:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-12-09 23:54:25"
+  "title": "Upgraded",
+  "started": "2026-12-09 23:58:27"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-09 23:54:25"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-09 23:52:10"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-09 23:37:10"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-09 23:35:03"
   }
  ]
 }
