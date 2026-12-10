@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T17:30:38-04:00",
+ "generated_at": "2026-12-10T17:35:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-10 17:30:38"
+  "title": "Start Living Again",
+  "started": "2026-12-10 17:35:47"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-10 17:30:38"
+  },
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-10 17:25:55"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-10 17:13:23"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-10 17:10:20"
   }
  ]
 }
