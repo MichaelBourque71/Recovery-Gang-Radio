@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T22:24:22-04:00",
+ "generated_at": "2026-12-09T22:28:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-09 22:24:21"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-09 22:28:43"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-09 22:24:21"
+  },
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-09 22:19:20"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-09 22:07:26"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-09 22:01:34"
   }
  ]
 }
