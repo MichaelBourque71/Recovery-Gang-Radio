@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T02:09:56-04:00",
+ "generated_at": "2026-12-10T02:14:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-10 02:09:52"
+  "title": "Greedy Bitch",
+  "started": "2026-12-10 02:14:48"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-10 02:09:52"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-10 02:06:03"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-10 01:53:52"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-10 01:50:26"
   }
  ]
 }
