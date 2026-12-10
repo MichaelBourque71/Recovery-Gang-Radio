@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T00:34:42-04:00",
+ "generated_at": "2026-12-10T00:38:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Duty Is To My Heart",
-  "started": "2026-12-10 00:34:41"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-10 00:38:13"
  },
  "previous": [
+  {
+   "title": "My Duty Is To My Heart",
+   "started": "2026-12-10 00:34:41"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-10 00:30:47"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-10 00:16:57"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-12-10 00:12:52"
   }
  ]
 }
