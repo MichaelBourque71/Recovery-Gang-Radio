@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T21:02:37-04:00",
+ "generated_at": "2026-12-09T21:08:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-09 21:02:34"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-09 21:08:25"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-09 21:02:34"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-09 20:57:56"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-09 20:47:38"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-09 20:42:03"
   }
  ]
 }
