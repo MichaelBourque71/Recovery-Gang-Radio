@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T15:46:31-04:00",
+ "generated_at": "2026-12-10T15:51:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-10 15:46:29"
+  "title": "Lines In Stone",
+  "started": "2026-12-10 15:51:49"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-10 15:46:29"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-10 15:40:34"
@@ -21,10 +25,6 @@
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-10 15:30:56"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-10 15:28:33"
   }
  ]
 }
