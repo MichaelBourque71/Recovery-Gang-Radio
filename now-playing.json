@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T19:05:54-04:00",
+ "generated_at": "2026-12-10T19:09:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-10 19:05:52"
+  "title": "Stranger Danger",
+  "started": "2026-12-10 19:08:56"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-10 19:05:52"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-10 19:01:44"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-10 18:48:35"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-10 18:44:34"
   }
  ]
 }
