@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T22:01:34-04:00",
+ "generated_at": "2026-12-09T22:07:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-09 22:01:34"
+  "title": "Follow The Trail",
+  "started": "2026-12-09 22:07:26"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-09 22:01:34"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-09 21:58:40"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-09 21:47:41"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-09 21:43:13"
   }
  ]
 }
