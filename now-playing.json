@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T17:56:58-04:00",
+ "generated_at": "2026-12-10T18:01:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-10 17:56:53"
+  "title": "Greatest Hits",
+  "started": "2026-12-10 18:01:11"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-10 17:56:53"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-10 17:52:58"
@@ -21,10 +25,6 @@
   {
    "title": "420 Twice A Day",
    "started": "2026-12-10 17:43:08"
-  },
-  {
-   "title": "Orange Rage (TDS)",
-   "started": "2026-12-10 17:39:57"
   }
  ]
 }
