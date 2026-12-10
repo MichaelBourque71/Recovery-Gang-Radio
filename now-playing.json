@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T12:33:14-04:00",
+ "generated_at": "2026-12-10T12:36:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Disobey Authority",
-  "started": "2026-12-10 12:33:08"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-10 12:36:07"
  },
  "previous": [
+  {
+   "title": "Disobey Authority",
+   "started": "2026-12-10 12:33:08"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-10 12:27:46"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-10 12:13:38"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-10 12:09:11"
   }
  ]
 }
