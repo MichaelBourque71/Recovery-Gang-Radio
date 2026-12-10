@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T21:39:06-04:00",
+ "generated_at": "2026-12-09T21:43:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-09 21:39:03"
+  "title": "Alignment",
+  "started": "2026-12-09 21:43:13"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-09 21:39:03"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-09 21:34:28"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-09 21:25:00"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-09 21:20:40"
   }
  ]
 }
