@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T09:50:40-04:00",
+ "generated_at": "2026-12-10T09:53:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-10 09:50:36"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-10 09:53:33"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-10 09:50:36"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-10 09:47:41"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-10 09:35:30"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-10 09:31:24"
   }
  ]
 }
