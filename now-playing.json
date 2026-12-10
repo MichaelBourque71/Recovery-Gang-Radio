@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T16:30:03-04:00",
+ "generated_at": "2026-12-10T16:33:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-10 16:29:59"
+  "title": "Keyboard Courage",
+  "started": "2026-12-10 16:33:03"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-10 16:29:59"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-10 16:25:56"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-10 16:14:19"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-10 16:11:16"
   }
  ]
 }
