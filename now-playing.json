@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T22:19:25-04:00",
+ "generated_at": "2026-12-09T22:24:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-09 22:19:20"
+  "title": "Killdozer Army",
+  "started": "2026-12-09 22:24:21"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-09 22:19:20"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-09 22:15:56"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-09 22:01:34"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-09 21:58:40"
   }
  ]
 }
