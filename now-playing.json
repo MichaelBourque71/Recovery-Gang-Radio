@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T12:43:28-04:00",
+ "generated_at": "2026-12-10T12:48:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Delaware Sniff (Part 2)",
-  "started": "2026-12-10 12:43:23"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-10 12:48:08"
  },
  "previous": [
+  {
+   "title": "The Delaware Sniff (Part 2)",
+   "started": "2026-12-10 12:43:23"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-10 12:40:29"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-10 12:27:46"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-10 12:23:19"
   }
  ]
 }
