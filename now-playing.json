@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T15:33:31-04:00",
+ "generated_at": "2026-12-10T15:36:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-10 15:33:28"
+  "title": "Muscle Cars & Motorcycles",
+  "started": "2026-12-10 15:36:49"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-10 15:33:28"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-10 15:30:56"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-10 15:19:19"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-10 15:15:10"
   }
  ]
 }
