@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T05:55:07-04:00",
+ "generated_at": "2026-12-10T06:00:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-10 05:55:02"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-10 06:00:27"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-10 05:55:02"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-10 05:52:58"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-10 05:38:07"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-10 05:33:37"
   }
  ]
 }
