@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T21:25:05-04:00",
+ "generated_at": "2026-12-09T21:26:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-09 21:25:00"
+  "title": "When the Wind Shifts",
+  "started": "2026-12-09 21:26:48"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-09 21:25:00"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-09 21:20:40"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-09 21:08:25"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-09 21:02:34"
   }
  ]
 }
