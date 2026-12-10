@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T03:15:13-04:00",
+ "generated_at": "2026-12-10T03:18:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-12-10 03:15:08"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-10 03:18:04"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-12-10 03:15:08"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-10 03:11:16"
@@ -21,10 +25,6 @@
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-10 03:00:12"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-10 02:56:30"
   }
  ]
 }
