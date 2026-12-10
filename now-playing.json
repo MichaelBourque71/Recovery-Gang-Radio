@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T07:47:34-04:00",
+ "generated_at": "2026-12-10T07:50:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-10 07:47:32"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-10 07:50:49"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-10 07:47:32"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-10 07:40:38"
@@ -21,10 +25,6 @@
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-10 07:30:26"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-10 07:27:06"
   }
  ]
 }
