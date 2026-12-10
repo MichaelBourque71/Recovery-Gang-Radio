@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T19:40:10-04:00",
+ "generated_at": "2026-12-10T19:44:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-10 19:40:09"
+  "title": "Southbound 737",
+  "started": "2026-12-10 19:44:26"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-10 19:40:09"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-10 19:35:42"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-10 19:23:34"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-10 19:18:10"
   }
  ]
 }
