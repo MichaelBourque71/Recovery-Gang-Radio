@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T06:00:29-04:00",
+ "generated_at": "2026-12-10T06:05:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-10 06:00:27"
+  "title": "Pair E - Yes + Your Feet On Steady Ground",
+  "started": "2026-12-10 06:05:09"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-10 06:00:27"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-10 05:55:02"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-10 05:45:26"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-10 05:38:07"
   }
  ]
 }
