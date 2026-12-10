@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T03:52:40-04:00",
+ "generated_at": "2026-12-10T03:56:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-10 03:52:36"
+  "title": "Sweetleaf Reminiscence",
+  "started": "2026-12-10 03:56:03"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-10 03:52:36"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-10 03:48:59"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-10 03:38:28"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-10 03:34:12"
   }
  ]
 }
