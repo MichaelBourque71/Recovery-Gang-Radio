@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T21:43:17-04:00",
+ "generated_at": "2026-12-09T21:47:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-12-09 21:43:13"
+  "title": "Take Your Laws",
+  "started": "2026-12-09 21:47:41"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-12-09 21:43:13"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-09 21:39:03"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-09 21:26:48"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-09 21:25:00"
   }
  ]
 }
