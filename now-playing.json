@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T20:02:26-04:00",
+ "generated_at": "2026-12-09T20:07:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-12-09 20:02:22"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-09 20:07:14"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-12-09 20:02:22"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-09 19:58:25"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-09 19:45:43"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-09 19:40:49"
   }
  ]
 }
