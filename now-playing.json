@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T14:56:02-04:00",
+ "generated_at": "2026-12-10T14:59:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-10 14:55:57"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-10 14:59:14"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-10 14:55:57"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-10 14:51:54"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-10 14:37:59"
-  },
-  {
-   "title": "Hack It Or Slash It",
-   "started": "2026-12-10 14:34:02"
   }
  ]
 }
