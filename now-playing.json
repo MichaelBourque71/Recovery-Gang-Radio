@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T05:24:18-04:00",
+ "generated_at": "2026-12-10T05:27:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-10 05:24:14"
+  "title": "Hard Way",
+  "started": "2026-12-10 05:27:43"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-10 05:24:14"
+  },
   {
    "title": "Taste Your Honey",
    "started": "2026-12-10 05:20:15"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-10 05:08:08"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-10 05:04:33"
   }
  ]
 }
