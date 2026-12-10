@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T09:47:46-04:00",
+ "generated_at": "2026-12-10T09:50:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-10 09:47:41"
+  "title": "What They Want…",
+  "started": "2026-12-10 09:50:36"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-10 09:47:41"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-10 09:44:51"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-10 09:31:24"
-  },
-  {
-   "title": "Orange Rage (TDS)",
-   "started": "2026-12-10 09:28:36"
   }
  ]
 }
