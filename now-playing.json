@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T18:19:09-04:00",
+ "generated_at": "2026-12-10T18:25:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-10 18:19:04"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-10 18:25:10"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-10 18:19:04"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-10 18:14:55"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-12-10 18:01:11"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-10 17:56:53"
   }
  ]
 }
