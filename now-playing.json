@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T10:32:29-04:00",
+ "generated_at": "2026-12-10T10:35:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-10 10:32:26"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-10 10:35:41"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-10 10:32:26"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-10 10:28:58"
@@ -21,10 +25,6 @@
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-10 10:15:15"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-10 10:11:40"
   }
  ]
 }
