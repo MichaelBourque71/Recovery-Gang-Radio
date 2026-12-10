@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T01:21:03-04:00",
+ "generated_at": "2026-12-10T01:24:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-10 01:20:59"
+  "title": "Hack It Or Slash It",
+  "started": "2026-12-10 01:24:53"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-10 01:20:59"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-10 01:17:40"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-10 01:03:58"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-10 01:00:04"
   }
  ]
 }
