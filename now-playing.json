@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T15:30:59-04:00",
+ "generated_at": "2026-12-10T15:33:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-10 15:30:56"
+  "title": "Putz in a Suit",
+  "started": "2026-12-10 15:33:28"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-10 15:30:56"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-10 15:28:33"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-10 15:15:10"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-10 15:10:48"
   }
  ]
 }
