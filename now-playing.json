@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T14:38:01-04:00",
+ "generated_at": "2026-12-10T14:42:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-10 14:37:59"
+  "title": "Clown In A Crown",
+  "started": "2026-12-10 14:42:07"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-10 14:37:59"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-10 14:34:02"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-10 14:19:26"
-  },
-  {
-   "title": "I Ain't No Saint (But I Love Jesus)",
-   "started": "2026-12-10 14:14:19"
   }
  ]
 }
