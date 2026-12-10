@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T09:10:03-04:00",
+ "generated_at": "2026-12-10T09:16:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-10 09:10:01"
+  "title": "Start Living Again",
+  "started": "2026-12-10 09:16:20"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-10 09:10:01"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-10 09:05:33"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-10 08:56:09"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-10 08:51:41"
   }
  ]
 }
