@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T21:08:28-04:00",
+ "generated_at": "2026-12-09T21:12:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-09 21:08:25"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-09 21:12:36"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-09 21:08:25"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-09 21:02:34"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-09 20:51:32"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-09 20:47:38"
   }
  ]
 }
