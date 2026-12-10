@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T14:34:08-04:00",
+ "generated_at": "2026-12-10T14:38:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-10 14:34:02"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-10 14:37:59"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-10 14:34:02"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-10 14:28:55"
@@ -21,10 +25,6 @@
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-10 14:14:19"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-10 14:10:22"
   }
  ]
 }
