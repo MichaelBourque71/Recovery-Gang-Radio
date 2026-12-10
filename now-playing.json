@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T10:58:21-04:00",
+ "generated_at": "2026-12-10T11:02:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-10 10:58:19"
+  "title": "Fuck Winter",
+  "started": "2026-12-10 11:02:25"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-10 10:58:19"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-10 10:54:34"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-10 10:43:59"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-10 10:39:58"
   }
  ]
 }
