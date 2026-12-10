@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T17:53:01-04:00",
+ "generated_at": "2026-12-10T17:56:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-10 17:52:58"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-10 17:56:53"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-10 17:52:58"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-10 17:48:03"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-10 17:39:57"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-10 17:35:47"
   }
  ]
 }
