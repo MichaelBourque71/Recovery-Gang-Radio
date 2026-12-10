@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T19:23:38-04:00",
+ "generated_at": "2026-12-10T19:27:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-10 19:23:34"
+  "title": "Upgraded",
+  "started": "2026-12-10 19:26:58"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-10 19:23:34"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-10 19:18:10"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-10 19:05:52"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-10 19:01:44"
   }
  ]
 }
