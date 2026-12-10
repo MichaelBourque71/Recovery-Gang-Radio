@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T20:21:32-04:00",
+ "generated_at": "2026-12-09T20:27:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-09 20:21:28"
+  "title": "Money & Fame",
+  "started": "2026-12-09 20:27:10"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-09 20:21:28"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-09 20:17:37"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-09 20:02:22"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-09 19:58:25"
   }
  ]
 }
