@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T21:34:30-04:00",
+ "generated_at": "2026-12-09T21:39:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-09 21:34:28"
+  "title": "So Take a Chance",
+  "started": "2026-12-09 21:39:03"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-09 21:34:28"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-09 21:30:20"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-09 21:20:40"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-09 21:15:13"
   }
  ]
 }
