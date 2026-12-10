@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T19:44:27-04:00",
+ "generated_at": "2026-12-10T19:47:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-10 19:44:26"
+  "title": "So Take a Chance",
+  "started": "2026-12-10 19:47:44"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-10 19:44:26"
+  },
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-10 19:40:09"
@@ -21,10 +25,6 @@
   {
    "title": "Upgraded",
    "started": "2026-12-10 19:26:58"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-10 19:23:34"
   }
  ]
 }
