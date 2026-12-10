@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T11:07:49-04:00",
+ "generated_at": "2026-12-10T11:12:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-10 11:07:49"
+  "title": "If You Keep on Complyin’",
+  "started": "2026-12-10 11:11:56"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-10 11:07:49"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-10 11:02:25"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-10 10:51:32"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-10 10:48:07"
   }
  ]
 }
