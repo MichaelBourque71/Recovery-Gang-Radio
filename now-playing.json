@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T12:52:23-04:00",
+ "generated_at": "2026-12-10T12:55:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mushroom Parade",
-  "started": "2026-12-10 12:52:19"
+  "title": "Time For Talking",
+  "started": "2026-12-10 12:55:08"
  },
  "previous": [
+  {
+   "title": "Mushroom Parade",
+   "started": "2026-12-10 12:52:19"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-10 12:48:08"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-10 12:36:07"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-10 12:33:08"
   }
  ]
 }
