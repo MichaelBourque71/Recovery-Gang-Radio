@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T19:09:00-04:00",
+ "generated_at": "2026-12-10T19:12:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-12-10 19:08:56"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-10 19:12:54"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-10 19:08:56"
+  },
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-10 19:05:52"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-10 18:52:30"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-10 18:48:35"
   }
  ]
 }
