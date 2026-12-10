@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T23:09:08-04:00",
+ "generated_at": "2026-12-09T23:12:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-09 23:09:03"
+  "title": "The Its And Or Thems",
+  "started": "2026-12-09 23:12:14"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-09 23:09:03"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-09 23:04:21"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-09 22:51:52"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-09 22:47:40"
   }
  ]
 }
