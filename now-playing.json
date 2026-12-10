@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T02:56:33-04:00",
+ "generated_at": "2026-12-10T03:00:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-10 02:56:30"
+  "title": "I Think My Ex Rides A Broom",
+  "started": "2026-12-10 03:00:12"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-10 02:56:30"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-10 02:52:54"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-10 02:42:45"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-10 02:37:29"
   }
  ]
 }
