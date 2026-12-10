@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T12:05:48-04:00",
+ "generated_at": "2026-12-10T12:09:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-10 12:05:46"
+  "title": "Written By The Victors",
+  "started": "2026-12-10 12:09:11"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-10 12:05:46"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-10 12:01:46"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-10 11:50:03"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-10 11:46:08"
   }
  ]
 }
