@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T11:53:41-04:00",
+ "generated_at": "2026-12-10T11:57:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-10 11:53:38"
+  "title": "Balls Intact",
+  "started": "2026-12-10 11:57:28"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-10 11:53:38"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-10 11:50:03"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-10 11:37:16"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-10 11:32:59"
   }
  ]
 }
