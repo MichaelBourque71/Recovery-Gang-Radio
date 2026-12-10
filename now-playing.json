@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-09T22:51:56-04:00",
+ "generated_at": "2026-12-09T22:56:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-09 22:51:52"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-09 22:56:45"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-09 22:51:52"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-09 22:47:40"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-09 22:33:12"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-09 22:28:43"
   }
  ]
 }
