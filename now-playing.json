@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T06:27:55-04:00",
+ "generated_at": "2026-12-10T06:32:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-10 06:27:52"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-10 06:32:19"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-10 06:27:52"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-10 06:24:07"
@@ -21,10 +25,6 @@
   {
    "title": "Pair E - Yes + Your Feet On Steady Ground",
    "started": "2026-12-10 06:05:09"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-10 06:00:27"
   }
  ]
 }
