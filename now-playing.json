@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T10:18:23-04:00",
+ "generated_at": "2026-12-10T10:24:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-10 10:18:22"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-10 10:24:28"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-10 10:18:22"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-10 10:15:15"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-10 10:02:52"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-10 09:59:53"
   }
  ]
 }
