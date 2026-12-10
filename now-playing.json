@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T12:27:50-04:00",
+ "generated_at": "2026-12-10T12:33:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-10 12:27:46"
+  "title": "Disobey Authority",
+  "started": "2026-12-10 12:33:08"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-10 12:27:46"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-10 12:23:19"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-10 12:09:11"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-10 12:05:46"
   }
  ]
 }
