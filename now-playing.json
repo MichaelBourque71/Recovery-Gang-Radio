@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T00:02:27-04:00",
+ "generated_at": "2026-12-10T00:06:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-10 00:02:23"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-12-10 00:06:31"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-10 00:02:23"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-09 23:58:27"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-09 23:46:09"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-09 23:40:45"
   }
  ]
 }
