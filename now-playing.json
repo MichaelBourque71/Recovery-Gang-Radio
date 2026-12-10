@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T00:22:12-04:00",
+ "generated_at": "2026-12-10T00:26:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Roadside Puddles",
-  "started": "2026-12-10 00:22:11"
+  "title": "LGBTQ",
+  "started": "2026-12-10 00:26:16"
  },
  "previous": [
+  {
+   "title": "Roadside Puddles",
+   "started": "2026-12-10 00:22:11"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-10 00:16:57"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-10 00:06:31"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-10 00:02:23"
   }
  ]
 }
