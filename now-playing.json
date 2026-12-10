@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T15:08:16-04:00",
+ "generated_at": "2026-12-10T15:10:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-10 15:08:13"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-10 15:10:48"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-10 15:08:13"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-10 15:04:57"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-10 14:55:57"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-10 14:51:54"
   }
  ]
 }
