@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T02:52:57-04:00",
+ "generated_at": "2026-12-10T02:56:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-10 02:52:54"
+  "title": "Duck On The Dash",
+  "started": "2026-12-10 02:56:30"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-10 02:52:54"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-10 02:50:40"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-10 02:37:29"
-  },
-  {
-   "title": "I’m Done Pretending ",
-   "started": "2026-12-10 02:33:33"
   }
  ]
 }
