@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T07:10:46-04:00",
+ "generated_at": "2026-12-10T07:13:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-10 07:10:46"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-10 07:13:38"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-10 07:10:46"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-10 07:06:58"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-10 06:53:50"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-10 06:49:11"
   }
  ]
 }
