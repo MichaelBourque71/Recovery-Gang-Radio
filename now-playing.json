@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T08:34:36-04:00",
+ "generated_at": "2026-12-11T08:39:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-11 08:34:34"
+  "title": "Sometimes It Takes A Breakdown",
+  "started": "2026-12-11 08:39:17"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-11 08:34:34"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-11 08:31:44"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-11 08:18:10"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-11 08:16:09"
   }
  ]
 }
