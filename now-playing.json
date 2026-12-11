@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T09:18:00-04:00",
+ "generated_at": "2026-12-11T09:23:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-11 09:17:58"
+  "title": "Killdozer Army",
+  "started": "2026-12-11 09:23:50"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-11 09:17:58"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-11 09:13:13"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-11 09:03:30"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-11 08:59:03"
   }
  ]
 }
