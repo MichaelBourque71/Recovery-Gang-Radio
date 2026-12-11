@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T01:32:13-04:00",
+ "generated_at": "2026-12-11T01:37:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-11 01:32:11"
+  "title": "Balls Intact",
+  "started": "2026-12-11 01:37:32"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-11 01:32:11"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-11 01:25:48"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-11 01:13:36"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-11 01:09:53"
   }
  ]
 }
