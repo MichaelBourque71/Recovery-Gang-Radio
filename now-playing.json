@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T15:15:06-04:00",
+ "generated_at": "2026-12-11T15:19:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Cougar-Beaver Hunter",
-  "started": "2026-12-11 15:15:01"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-11 15:19:50"
  },
  "previous": [
+  {
+   "title": "I’m A Cougar-Beaver Hunter",
+   "started": "2026-12-11 15:15:01"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-11 15:09:54"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-11 14:58:09"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-11 14:52:55"
   }
  ]
 }
