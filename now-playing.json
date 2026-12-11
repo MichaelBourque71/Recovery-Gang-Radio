@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T20:55:37-04:00",
+ "generated_at": "2026-12-10T21:00:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-10 20:55:35"
+  "title": "Died For Lies",
+  "started": "2026-12-10 21:00:13"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-10 20:55:35"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-10 20:52:53"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-10 20:38:15"
-  },
-  {
-   "title": "Not Enough Hours",
-   "started": "2026-12-10 20:34:52"
   }
  ]
 }
