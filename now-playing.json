@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T11:47:51-04:00",
+ "generated_at": "2026-12-11T11:52:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-11 11:47:48"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-11 11:52:14"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-11 11:47:48"
+  },
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-11 11:43:49"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-11 11:29:42"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-11 11:24:46"
   }
  ]
 }
