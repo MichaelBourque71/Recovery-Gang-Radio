@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T14:20:04-04:00",
+ "generated_at": "2026-12-11T14:25:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-11 14:20:02"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-11 14:24:56"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-11 14:20:02"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-11 14:14:40"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-11 14:01:32"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-11 13:54:25"
   }
  ]
 }
