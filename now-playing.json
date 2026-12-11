@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T07:57:26-04:00",
+ "generated_at": "2026-12-11T08:00:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-11 07:57:22"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-11 08:00:17"
  },
  "previous": [
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-11 07:57:22"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-11 07:52:38"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-11 07:41:29"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-11 07:37:44"
   }
  ]
 }
