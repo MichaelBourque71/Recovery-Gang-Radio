@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T00:23:20-04:00",
+ "generated_at": "2026-12-11T00:28:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-11 00:23:17"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-11 00:28:15"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-11 00:23:17"
+  },
   {
    "title": "Monopoly Mark",
    "started": "2026-12-11 00:20:19"
@@ -21,10 +25,6 @@
   {
    "title": "Burn It Slow",
    "started": "2026-12-11 00:05:02"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-11 00:01:13"
   }
  ]
 }
