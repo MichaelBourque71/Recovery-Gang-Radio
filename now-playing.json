@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T00:09:06-04:00",
+ "generated_at": "2026-12-11T00:15:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-11 00:09:05"
+  "title": "I Ain't No Saint (But I Love Jesus)",
+  "started": "2026-12-11 00:14:57"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-11 00:09:05"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-11 00:05:02"
@@ -21,10 +25,6 @@
   {
    "title": "Painted Signals",
    "started": "2026-12-10 23:52:54"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-12-10 23:48:59"
   }
  ]
 }
