@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T20:38:17-04:00",
+ "generated_at": "2026-12-10T20:43:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-10 20:38:15"
+  "title": "The Its And Or Thems",
+  "started": "2026-12-10 20:43:40"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-10 20:38:15"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-10 20:34:52"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-10 20:24:22"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-10 20:19:55"
   }
  ]
 }
