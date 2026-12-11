@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T09:37:05-04:00",
+ "generated_at": "2026-12-11T09:41:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-11 09:37:02"
+  "title": "The Left Lies",
+  "started": "2026-12-11 09:41:47"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-11 09:37:02"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-11 09:34:12"
@@ -21,10 +25,6 @@
   {
    "title": "Killdozer Army",
    "started": "2026-12-11 09:23:50"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-11 09:17:58"
   }
  ]
 }
