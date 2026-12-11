@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T07:41:30-04:00",
+ "generated_at": "2026-12-11T07:44:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-11 07:41:29"
+  "title": "Youth In Asia",
+  "started": "2026-12-11 07:44:49"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-11 07:41:29"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-11 07:37:44"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-11 07:28:44"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-11 07:24:46"
   }
  ]
 }
