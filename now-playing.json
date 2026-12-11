@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T17:19:32-04:00",
+ "generated_at": "2026-12-11T17:24:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-11 17:19:32"
+  "title": "Unstoppable Force",
+  "started": "2026-12-11 17:24:13"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-11 17:19:32"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-11 17:15:45"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-11 16:59:20"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-11 16:55:07"
   }
  ]
 }
