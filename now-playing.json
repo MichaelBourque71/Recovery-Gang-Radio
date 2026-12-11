@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T22:38:49-04:00",
+ "generated_at": "2026-12-10T22:42:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-10 22:38:49"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-10 22:42:17"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-10 22:38:49"
+  },
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-10 22:34:51"
@@ -21,10 +25,6 @@
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-10 22:24:48"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-12-10 22:22:10"
   }
  ]
 }
