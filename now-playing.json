@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T12:51:49-04:00",
+ "generated_at": "2026-12-11T12:54:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Cognitively Deceased",
-  "started": "2026-12-11 12:51:49"
+  "title": "Burn It Slow",
+  "started": "2026-12-11 12:54:29"
  },
  "previous": [
+  {
+   "title": "Cognitively Deceased",
+   "started": "2026-12-11 12:51:49"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-11 12:48:17"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-11 12:34:53"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-11 12:31:17"
   }
  ]
 }
