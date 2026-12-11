@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T17:55:29-04:00",
+ "generated_at": "2026-12-11T17:58:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-11 17:55:26"
+  "title": "Time For Talking",
+  "started": "2026-12-11 17:58:43"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-11 17:55:26"
+  },
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-11 17:52:16"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-11 17:39:42"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-11 17:35:36"
   }
  ]
 }
