@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T04:35:27-04:00",
+ "generated_at": "2026-12-11T04:38:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Woke Baby Sissy Dance 😂",
-  "started": "2026-12-11 04:35:24"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-11 04:38:04"
  },
  "previous": [
+  {
+   "title": "The Woke Baby Sissy Dance 😂",
+   "started": "2026-12-11 04:35:24"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-11 04:30:47"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-11 04:19:26"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-12-11 04:13:54"
   }
  ]
 }
