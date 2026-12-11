@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T18:33:01-04:00",
+ "generated_at": "2026-12-11T18:37:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-11 18:33:00"
+  "title": "Her Beaver Is Full of Ticks (Funk Version)",
+  "started": "2026-12-11 18:37:50"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-11 18:33:00"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-11 18:27:27"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-11 18:15:53"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-11 18:12:49"
   }
  ]
 }
