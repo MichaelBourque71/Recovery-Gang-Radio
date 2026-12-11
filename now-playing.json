@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T02:55:56-04:00",
+ "generated_at": "2026-12-11T03:01:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-11 02:55:55"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-11 03:01:17"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-11 02:55:55"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-11 02:51:28"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-11 02:41:12"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-11 02:38:15"
   }
  ]
 }
