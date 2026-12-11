@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T17:35:41-04:00",
+ "generated_at": "2026-12-11T17:39:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Roadside Puddles",
-  "started": "2026-12-11 17:35:36"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-11 17:39:42"
  },
  "previous": [
+  {
+   "title": "Roadside Puddles",
+   "started": "2026-12-11 17:35:36"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-11 17:31:43"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-11 17:19:32"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-11 17:15:45"
   }
  ]
 }
