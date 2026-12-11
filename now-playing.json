@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T22:19:50-04:00",
+ "generated_at": "2026-12-10T22:22:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-10 22:19:48"
+  "title": "What They Want…",
+  "started": "2026-12-10 22:22:10"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-10 22:19:48"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-10 22:15:52"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-10 22:01:29"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-10 21:55:25"
   }
  ]
 }
