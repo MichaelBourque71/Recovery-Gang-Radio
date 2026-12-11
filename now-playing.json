@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T01:21:17-04:00",
+ "generated_at": "2026-12-11T01:25:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-11 01:21:14"
+  "title": "Money & Fame",
+  "started": "2026-12-11 01:25:48"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-11 01:21:14"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-11 01:17:01"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-11 01:04:44"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-11 00:58:09"
   }
  ]
 }
