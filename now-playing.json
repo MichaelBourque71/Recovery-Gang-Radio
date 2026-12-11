@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T17:09:59-04:00",
+ "generated_at": "2026-12-11T17:15:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-11 17:09:56"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-11 17:15:45"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-11 17:09:56"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-11 17:04:23"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-11 16:50:54"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-11 16:46:46"
   }
  ]
 }
