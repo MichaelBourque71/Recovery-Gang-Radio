@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T06:30:15-04:00",
+ "generated_at": "2026-12-11T06:35:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Your Feet on Steady Ground",
-  "started": "2026-12-11 06:30:14"
+  "title": "Take Our Country Back",
+  "started": "2026-12-11 06:35:56"
  },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-11 06:30:14"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-11 06:28:11"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-11 06:13:15"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-11 06:09:21"
   }
  ]
 }
