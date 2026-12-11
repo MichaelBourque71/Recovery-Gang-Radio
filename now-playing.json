@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T09:23:54-04:00",
+ "generated_at": "2026-12-11T09:28:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-11 09:23:50"
+  "title": "Mushroom Parade",
+  "started": "2026-12-11 09:28:14"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-11 09:23:50"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-11 09:17:58"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-11 09:06:40"
-  },
-  {
-   "title": "Monopoly Mark",
-   "started": "2026-12-11 09:03:30"
   }
  ]
 }
