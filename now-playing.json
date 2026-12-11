@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T10:41:41-04:00",
+ "generated_at": "2026-12-11T10:44:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-11 10:41:39"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-12-11 10:44:49"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-11 10:41:39"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-11 10:35:06"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-11 10:22:08"
-  },
-  {
-   "title": "Invisible String",
-   "started": "2026-12-11 10:17:44"
   }
  ]
 }
