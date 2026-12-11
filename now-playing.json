@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T22:56:18-04:00",
+ "generated_at": "2026-12-10T23:00:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-10 22:56:16"
+  "title": "Heavy Denim",
+  "started": "2026-12-10 23:00:24"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-10 22:56:16"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-10 22:54:02"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-10 22:42:17"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-10 22:38:49"
   }
  ]
 }
