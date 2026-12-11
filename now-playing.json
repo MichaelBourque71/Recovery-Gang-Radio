@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T23:00:27-04:00",
+ "generated_at": "2026-12-10T23:05:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-10 23:00:24"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-10 23:05:22"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-10 23:00:24"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-10 22:56:16"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-10 22:47:28"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-10 22:42:17"
   }
  ]
 }
