@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T12:38:54-04:00",
+ "generated_at": "2026-12-11T12:43:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-11 12:38:50"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-11 12:43:28"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-11 12:38:50"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-11 12:34:53"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-11 12:23:00"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-11 12:18:29"
   }
  ]
 }
