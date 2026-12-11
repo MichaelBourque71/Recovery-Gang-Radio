@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T03:42:01-04:00",
+ "generated_at": "2026-12-11T03:45:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feeling Froggy",
-  "started": "2026-12-11 03:41:57"
+  "title": "Built To Love",
+  "started": "2026-12-11 03:45:33"
  },
  "previous": [
+  {
+   "title": "Feeling Froggy",
+   "started": "2026-12-11 03:41:57"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-11 03:37:41"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-11 03:26:38"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-11 03:22:11"
   }
  ]
 }
