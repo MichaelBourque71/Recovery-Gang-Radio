@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T03:45:38-04:00",
+ "generated_at": "2026-12-11T03:51:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-11 03:45:33"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-11 03:51:24"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-11 03:45:33"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-11 03:41:57"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-11 03:30:36"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-11 03:26:38"
   }
  ]
 }
