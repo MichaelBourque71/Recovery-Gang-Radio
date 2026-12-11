@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T09:58:45-04:00",
+ "generated_at": "2026-12-11T10:00:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-11 09:58:44"
+  "title": "Dead Ideology ",
+  "started": "2026-12-11 10:00:31"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-11 09:58:44"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-11 09:54:44"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-11 09:41:47"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-11 09:37:02"
   }
  ]
 }
