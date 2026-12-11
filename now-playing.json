@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-10T20:43:42-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "The Its And Or Thems",
-  "started": "2026-12-10 20:43:40"
- },
+ "generated_at": "2026-12-10T20:47:00-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "The Its And Or Thems",
+   "started": "2026-12-10 20:43:40"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-10 20:38:15"
@@ -21,10 +22,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-10 20:26:09"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-10 20:24:22"
   }
  ]
 }
