@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T02:38:20-04:00",
+ "generated_at": "2026-12-11T02:41:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-12-11 02:38:15"
+  "title": "Mailer Demon",
+  "started": "2026-12-11 02:41:12"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-12-11 02:38:15"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-11 02:34:56"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-11 02:22:40"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-11 02:18:26"
   }
  ]
 }
