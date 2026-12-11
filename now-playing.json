@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T14:46:02-04:00",
+ "generated_at": "2026-12-11T14:48:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Woke Baby Sissy Dance 😂",
-  "started": "2026-12-11 14:45:59"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-11 14:48:39"
  },
  "previous": [
+  {
+   "title": "The Woke Baby Sissy Dance 😂",
+   "started": "2026-12-11 14:45:59"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-12-11 14:40:54"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-11 14:29:14"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-11 14:24:56"
   }
  ]
 }
