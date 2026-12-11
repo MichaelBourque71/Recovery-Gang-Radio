@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T18:15:53-04:00",
+ "generated_at": "2026-12-11T18:19:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-11 18:15:53"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-11 18:19:17"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-11 18:15:53"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-11 18:12:49"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-11 18:01:54"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-11 17:58:43"
   }
  ]
 }
