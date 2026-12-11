@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T22:15:55-04:00",
+ "generated_at": "2026-12-10T22:19:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-10 22:15:52"
+  "title": "Acid Freak",
+  "started": "2026-12-10 22:19:48"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-10 22:15:52"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-10 22:12:07"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-10 21:55:25"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-10 21:50:58"
   }
  ]
 }
