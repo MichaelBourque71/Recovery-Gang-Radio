@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T09:03:32-04:00",
+ "generated_at": "2026-12-11T09:06:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-11 09:03:30"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-11 09:06:40"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-11 09:03:30"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-11 08:59:03"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-11 08:49:07"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-11 08:45:29"
   }
  ]
 }
