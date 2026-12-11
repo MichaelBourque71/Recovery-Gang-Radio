@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T09:48:09-04:00",
+ "generated_at": "2026-12-11T09:54:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-11 09:48:04"
+  "title": "Written By The Victors",
+  "started": "2026-12-11 09:54:44"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-11 09:48:04"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-11 09:44:01"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-11 09:34:12"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-12-11 09:31:07"
   }
  ]
 }
