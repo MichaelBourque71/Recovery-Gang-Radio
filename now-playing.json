@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T03:12:08-04:00",
+ "generated_at": "2026-12-11T03:18:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-11 03:12:07"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-11 03:17:43"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-11 03:12:07"
+  },
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-11 03:05:54"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-11 02:51:28"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-11 02:49:09"
   }
  ]
 }
