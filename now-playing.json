@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T06:41:24-04:00",
+ "generated_at": "2026-12-11T06:45:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-11 06:41:23"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-11 06:45:27"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-11 06:41:23"
+  },
   {
    "title": "Take Our Country Back",
    "started": "2026-12-11 06:35:56"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-11 06:23:02"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-11 06:18:32"
   }
  ]
 }
