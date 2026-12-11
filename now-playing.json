@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T22:34:56-04:00",
+ "generated_at": "2026-12-10T22:38:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-10 22:34:51"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-10 22:38:49"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-10 22:34:51"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-10 22:31:37"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-10 22:22:10"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-10 22:19:48"
   }
  ]
 }
