@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T17:52:21-04:00",
+ "generated_at": "2026-12-11T17:55:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Neurotic Kitty",
-  "started": "2026-12-11 17:52:16"
+  "title": "Running With Scissors",
+  "started": "2026-12-11 17:55:26"
  },
  "previous": [
+  {
+   "title": "Neurotic Kitty",
+   "started": "2026-12-11 17:52:16"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-11 17:47:21"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-11 17:35:36"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-11 17:31:43"
   }
  ]
 }
