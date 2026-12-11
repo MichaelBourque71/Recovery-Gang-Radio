@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T08:11:42-04:00",
+ "generated_at": "2026-12-11T08:16:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-11 08:11:41"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-12-11 08:16:09"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-11 08:11:41"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-11 08:06:57"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-11 07:57:22"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-11 07:52:38"
   }
  ]
 }
