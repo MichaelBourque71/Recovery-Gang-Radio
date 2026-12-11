@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T04:52:25-04:00",
+ "generated_at": "2026-12-11T04:57:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-11 04:52:24"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-11 04:57:47"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-11 04:52:24"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-11 04:49:43"
@@ -21,10 +25,6 @@
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-11 04:38:04"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-11 04:35:24"
   }
  ]
 }
