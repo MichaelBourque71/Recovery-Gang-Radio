@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T18:19:17-04:00",
+ "generated_at": "2026-12-11T18:23:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-11 18:19:17"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-11 18:23:15"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-11 18:19:17"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-11 18:15:53"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-11 18:06:19"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-11 18:01:54"
   }
  ]
 }
