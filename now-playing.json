@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T21:44:32-04:00",
+ "generated_at": "2026-12-10T21:51:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-10 21:44:30"
+  "title": "Greedy Bitch",
+  "started": "2026-12-10 21:50:58"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-10 21:44:30"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-10 21:39:25"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-10 21:28:31"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-10 21:24:43"
   }
  ]
 }
