@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-10T20:47:00-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-10T20:52:32-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Take Our Country Back",
+  "started": "2026-12-10 20:47:00"
+ },
  "previous": [
   {
    "title": "The Its And Or Thems",
