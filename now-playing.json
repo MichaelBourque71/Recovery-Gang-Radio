@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T14:25:01-04:00",
+ "generated_at": "2026-12-11T14:29:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-11 14:24:56"
+  "title": "Sometimes It Takes A Breakdown",
+  "started": "2026-12-11 14:29:14"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-11 14:24:56"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-11 14:20:02"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-11 14:04:52"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-11 14:01:32"
   }
  ]
 }
