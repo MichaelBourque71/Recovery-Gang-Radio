@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T22:54:03-04:00",
+ "generated_at": "2026-12-10T22:56:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-10 22:54:02"
+  "title": "GUMMERS",
+  "started": "2026-12-10 22:56:16"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-10 22:54:02"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-10 22:50:38"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-10 22:38:49"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-10 22:34:51"
   }
  ]
 }
