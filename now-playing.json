@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T17:58:47-04:00",
+ "generated_at": "2026-12-11T18:01:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-11 17:58:43"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-12-11 18:01:54"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-11 17:58:43"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-11 17:55:26"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-11 17:43:57"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-11 17:39:42"
   }
  ]
 }
