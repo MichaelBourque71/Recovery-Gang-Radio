@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T22:06:45-04:00",
+ "generated_at": "2026-12-10T22:12:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-10 22:06:44"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-10 22:12:07"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-10 22:06:44"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-10 22:01:29"
@@ -21,10 +25,6 @@
   {
    "title": "Nature Is Talking",
    "started": "2026-12-10 21:44:30"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-10 21:39:25"
   }
  ]
 }
