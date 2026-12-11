@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T22:12:08-04:00",
+ "generated_at": "2026-12-10T22:15:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-10 22:12:07"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-10 22:15:52"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-10 22:12:07"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-10 22:06:44"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-10 21:50:58"
-  },
-  {
-   "title": "Nature Is Talking",
-   "started": "2026-12-10 21:44:30"
   }
  ]
 }
