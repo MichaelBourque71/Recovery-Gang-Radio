@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T17:27:56-04:00",
+ "generated_at": "2026-12-11T17:31:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-11 17:27:52"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-11 17:31:43"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-11 17:27:52"
+  },
   {
    "title": "Unstoppable Force",
    "started": "2026-12-11 17:24:13"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-11 17:09:56"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-11 17:04:23"
   }
  ]
 }
