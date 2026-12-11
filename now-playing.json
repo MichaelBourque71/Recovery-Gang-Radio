@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T23:35:52-04:00",
+ "generated_at": "2026-12-10T23:39:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-10 23:35:51"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-10 23:39:39"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-10 23:35:51"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-10 23:32:57"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-10 23:21:16"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-10 23:16:58"
   }
  ]
 }
