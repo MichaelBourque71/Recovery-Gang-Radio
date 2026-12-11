@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T12:34:36-04:00",
+ "generated_at": "2026-12-11T12:34:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-11 12:31:17"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-11 12:34:53"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-11 12:31:17"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-11 12:25:41"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-11 12:15:57"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-11 12:12:02"
   }
  ]
 }
