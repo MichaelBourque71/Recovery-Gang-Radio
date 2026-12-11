@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T15:58:35-04:00",
+ "generated_at": "2026-12-11T16:04:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-11 15:58:30"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-11 16:04:53"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-11 15:58:30"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-11 15:55:06"
@@ -21,10 +25,6 @@
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-11 15:42:26"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-11 15:38:00"
   }
  ]
 }
