@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T14:29:16-04:00",
+ "generated_at": "2026-12-11T14:32:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-11 14:29:14"
+  "title": "Weed Coughs",
+  "started": "2026-12-11 14:32:41"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-11 14:29:14"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-11 14:24:56"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-11 14:07:47"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-12-11 14:04:52"
   }
  ]
 }
