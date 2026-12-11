@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T02:06:50-04:00",
+ "generated_at": "2026-12-11T02:10:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-11 02:06:49"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-11 02:10:48"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-11 02:06:49"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-11 02:02:19"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-11 01:49:17"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-11 01:45:32"
   }
  ]
 }
