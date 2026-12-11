@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T07:34:47-04:00",
+ "generated_at": "2026-12-11T07:37:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Here’s a Stack",
-  "started": "2026-12-11 07:34:44"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-11 07:37:44"
  },
  "previous": [
+  {
+   "title": "Here’s a Stack",
+   "started": "2026-12-11 07:34:44"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-11 07:31:32"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-11 07:19:50"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-11 07:16:27"
   }
  ]
 }
