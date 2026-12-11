@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T11:52:18-04:00",
+ "generated_at": "2026-12-11T11:57:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-11 11:52:14"
+  "title": "Take Your Laws",
+  "started": "2026-12-11 11:57:45"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-11 11:52:14"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-11 11:47:48"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-11 11:33:01"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-11 11:29:42"
   }
  ]
 }
