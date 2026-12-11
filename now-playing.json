@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T15:23:01-04:00",
+ "generated_at": "2026-12-11T15:27:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-11 15:23:01"
+  "title": "Orange Rage (TDS)",
+  "started": "2026-12-11 15:27:39"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-11 15:23:01"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-11 15:19:50"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-11 15:05:46"
-  },
-  {
-   "title": "Vibrators And Spatulas",
-   "started": "2026-12-11 15:01:34"
   }
  ]
 }
