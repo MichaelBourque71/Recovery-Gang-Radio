@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T06:51:09-04:00",
+ "generated_at": "2026-12-11T06:54:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-12-11 06:51:07"
+  "title": "Stolen Democracy",
+  "started": "2026-12-11 06:54:41"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-12-11 06:51:07"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-11 06:45:27"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-11 06:30:14"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-11 06:28:11"
   }
  ]
 }
