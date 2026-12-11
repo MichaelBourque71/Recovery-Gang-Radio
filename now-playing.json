@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T13:08:27-04:00",
+ "generated_at": "2026-12-11T13:14:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-11 13:08:25"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-11 13:14:17"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-11 13:08:25"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-11 13:04:48"
@@ -21,10 +25,6 @@
   {
    "title": "Burn It Slow",
    "started": "2026-12-11 12:54:29"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-11 12:51:49"
   }
  ]
 }
