@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T07:31:34-04:00",
+ "generated_at": "2026-12-11T07:34:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-11 07:31:32"
+  "title": "Here’s a Stack",
+  "started": "2026-12-11 07:34:44"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-11 07:31:32"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-11 07:28:44"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-11 07:16:27"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-11 07:12:11"
   }
  ]
 }
