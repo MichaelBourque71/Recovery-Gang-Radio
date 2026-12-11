@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T21:03:37-04:00",
+ "generated_at": "2026-12-10T21:08:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Land, Free People",
-  "started": "2026-12-10 21:03:37"
+  "title": "It Was Time",
+  "started": "2026-12-10 21:08:55"
  },
  "previous": [
+  {
+   "title": "Hard Land, Free People",
+   "started": "2026-12-10 21:03:37"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-10 21:00:13"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-10 20:47:00"
-  },
-  {
-   "title": "The Its And Or Thems",
-   "started": "2026-12-10 20:43:40"
   }
  ]
 }
