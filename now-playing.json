@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T01:37:35-04:00",
+ "generated_at": "2026-12-11T01:42:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-11 01:37:32"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-11 01:42:15"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-11 01:37:32"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-11 01:32:11"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-11 01:17:01"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-11 01:13:36"
   }
  ]
 }
