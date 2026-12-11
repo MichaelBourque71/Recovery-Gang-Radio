@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T10:14:00-04:00",
+ "generated_at": "2026-12-11T10:17:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-11 10:13:59"
+  "title": "Invisible String",
+  "started": "2026-12-11 10:17:44"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-11 10:13:59"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-11 10:08:53"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-11 09:58:44"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-11 09:54:44"
   }
  ]
 }
