@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T11:37:25-04:00",
+ "generated_at": "2026-12-11T11:43:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-11 11:37:23"
+  "title": "My Duty Is To My Heart",
+  "started": "2026-12-11 11:43:49"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-11 11:37:23"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-11 11:33:01"
@@ -21,10 +25,6 @@
   {
    "title": "Taste Your Honey",
    "started": "2026-12-11 11:20:49"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-11 11:16:51"
   }
  ]
 }
