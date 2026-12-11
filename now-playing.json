@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T21:24:44-04:00",
+ "generated_at": "2026-12-10T21:28:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-10 21:24:43"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-10 21:28:31"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-10 21:24:43"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-10 21:21:18"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-10 21:08:55"
-  },
-  {
-   "title": "Hard Land, Free People",
-   "started": "2026-12-10 21:03:37"
   }
  ]
 }
