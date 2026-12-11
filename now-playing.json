@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T05:47:26-04:00",
+ "generated_at": "2026-12-11T05:51:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-11 05:47:24"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-11 05:51:44"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-11 05:47:24"
+  },
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-11 05:42:26"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-11 05:25:40"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-11 05:22:52"
   }
  ]
 }
