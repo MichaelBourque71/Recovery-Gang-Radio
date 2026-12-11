@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T04:13:58-04:00",
+ "generated_at": "2026-12-11T04:19:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Have Something to Say",
-  "started": "2026-12-11 04:13:54"
+  "title": "Some People",
+  "started": "2026-12-11 04:19:26"
  },
  "previous": [
+  {
+   "title": "I Have Something to Say",
+   "started": "2026-12-11 04:13:54"
+  },
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-11 04:10:44"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-11 03:59:54"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-11 03:56:17"
   }
  ]
 }
