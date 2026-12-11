@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T23:48:59-04:00",
+ "generated_at": "2026-12-10T23:52:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-12-10 23:48:59"
+  "title": "Painted Signals",
+  "started": "2026-12-10 23:52:54"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-12-10 23:48:59"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-10 23:43:26"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-10 23:32:57"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-10 23:29:37"
   }
  ]
 }
