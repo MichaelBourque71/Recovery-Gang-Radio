@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T08:39:18-04:00",
+ "generated_at": "2026-12-11T08:42:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-11 08:39:17"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-11 08:42:45"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-11 08:39:17"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-11 08:34:34"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-11 08:24:23"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-12-11 08:18:10"
   }
  ]
 }
