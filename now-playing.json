@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T16:24:55-04:00",
+ "generated_at": "2026-12-11T16:30:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corporate Unaccountability ",
-  "started": "2026-12-11 16:24:52"
+  "title": "GUMMERS",
+  "started": "2026-12-11 16:29:59"
  },
  "previous": [
+  {
+   "title": "Corporate Unaccountability ",
+   "started": "2026-12-11 16:24:52"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-11 16:20:53"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-11 16:07:30"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-11 16:04:53"
   }
  ]
 }
