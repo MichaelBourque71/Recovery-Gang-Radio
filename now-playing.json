@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T21:21:20-04:00",
+ "generated_at": "2026-12-10T21:24:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-10 21:21:18"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-10 21:24:43"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-10 21:21:18"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-10 21:18:05"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-10 21:03:37"
-  },
-  {
-   "title": "Died For Lies",
-   "started": "2026-12-10 21:00:13"
   }
  ]
 }
