@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T17:15:47-04:00",
+ "generated_at": "2026-12-11T17:19:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-11 17:15:45"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-11 17:19:32"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-11 17:15:45"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-11 17:09:56"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-11 16:55:07"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-11 16:50:54"
   }
  ]
 }
