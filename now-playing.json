@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T21:51:02-04:00",
+ "generated_at": "2026-12-10T21:55:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-10 21:50:58"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-10 21:55:25"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-10 21:50:58"
+  },
   {
    "title": "Nature Is Talking",
    "started": "2026-12-10 21:44:30"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-10 21:32:46"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-10 21:28:31"
   }
  ]
 }
