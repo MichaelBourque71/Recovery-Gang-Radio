@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T08:16:13-04:00",
+ "generated_at": "2026-12-11T08:18:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-11 08:16:09"
+  "title": "Out There",
+  "started": "2026-12-11 08:18:10"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-11 08:16:09"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-11 08:11:41"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-11 08:00:17"
-  },
-  {
-   "title": "Lines In Stone",
-   "started": "2026-12-11 07:57:22"
   }
  ]
 }
