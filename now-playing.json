@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T16:11:16-04:00",
+ "generated_at": "2026-12-11T16:16:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-11 16:11:14"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-11 16:16:35"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-11 16:11:14"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-11 16:07:30"
@@ -21,10 +25,6 @@
   {
    "title": "Died For Lies",
    "started": "2026-12-11 15:55:06"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-11 15:52:12"
   }
  ]
 }
