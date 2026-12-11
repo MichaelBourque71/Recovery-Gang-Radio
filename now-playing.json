@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T22:01:29-04:00",
+ "generated_at": "2026-12-10T22:06:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-10 22:01:29"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-10 22:06:44"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-10 22:01:29"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-10 21:55:25"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-10 21:39:25"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-10 21:36:10"
   }
  ]
 }
