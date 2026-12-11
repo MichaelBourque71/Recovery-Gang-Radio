@@ -1,10 +1,7 @@
 {
- "generated_at": "2026-12-11T00:54:30-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-11 00:54:29"
- },
+ "generated_at": "2026-12-11T00:57:48-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
   {
    "title": "Putz in a Suit",
