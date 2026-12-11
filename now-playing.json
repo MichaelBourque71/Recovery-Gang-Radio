@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T18:01:56-04:00",
+ "generated_at": "2026-12-11T18:06:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-11 18:01:54"
+  "title": "What They Want…",
+  "started": "2026-12-11 18:06:19"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-11 18:01:54"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-11 17:58:43"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-11 17:47:21"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-11 17:43:57"
   }
  ]
 }
