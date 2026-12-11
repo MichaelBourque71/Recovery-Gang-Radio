@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T14:52:56-04:00",
+ "generated_at": "2026-12-11T14:58:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-11 14:52:55"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-11 14:58:09"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-11 14:52:55"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-11 14:48:39"
@@ -21,10 +25,6 @@
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-11 14:37:27"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-11 14:32:41"
   }
  ]
 }
