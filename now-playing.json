@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T23:56:33-04:00",
+ "generated_at": "2026-12-11T00:01:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-10 23:56:31"
+  "title": "Yes",
+  "started": "2026-12-11 00:01:13"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-10 23:56:31"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-10 23:52:54"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-10 23:39:39"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-10 23:35:51"
   }
  ]
 }
