@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T18:27:29-04:00",
+ "generated_at": "2026-12-11T18:33:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-11 18:27:27"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-11 18:33:00"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-11 18:27:27"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-11 18:23:15"
@@ -21,10 +25,6 @@
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-11 18:12:49"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-11 18:08:54"
   }
  ]
 }
