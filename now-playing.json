@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T00:51:13-04:00",
+ "generated_at": "2026-12-11T00:54:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-11 00:51:09"
+  "title": "Southbound 737",
+  "started": "2026-12-11 00:54:29"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-11 00:51:09"
+  },
   {
    "title": "SKY ON FIRE",
    "started": "2026-12-11 00:46:39"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-11 00:33:48"
-  },
-  {
-   "title": "Corporate Unaccountability ",
-   "started": "2026-12-11 00:28:15"
   }
  ]
 }
