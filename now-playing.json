@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T02:31:26-04:00",
+ "generated_at": "2026-12-11T02:34:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-11 02:31:26"
+  "title": "Glazed Meat (alternate)",
+  "started": "2026-12-11 02:34:56"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-11 02:31:26"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-11 02:27:18"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-11 02:13:53"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-11 02:10:48"
   }
  ]
 }
