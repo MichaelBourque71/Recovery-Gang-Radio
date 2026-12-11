@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T16:04:55-04:00",
+ "generated_at": "2026-12-11T16:07:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-11 16:04:53"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-11 16:07:30"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-11 16:04:53"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-11 15:58:30"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-11 15:47:44"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-11 15:42:26"
   }
  ]
 }
