@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T03:56:20-04:00",
+ "generated_at": "2026-12-11T03:59:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-11 03:56:17"
+  "title": "Stand for Freedom",
+  "started": "2026-12-11 03:59:54"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-11 03:56:17"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-11 03:51:24"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-11 03:37:41"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-11 03:33:40"
   }
  ]
 }
