@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T05:01:38-04:00",
+ "generated_at": "2026-12-11T05:06:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-11 05:01:37"
+  "title": "History Collects",
+  "started": "2026-12-11 05:06:13"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-11 05:01:37"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-11 04:57:47"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-11 04:46:53"
-  },
-  {
-   "title": "I Don’t Care Who You Love",
-   "started": "2026-12-11 04:42:13"
   }
  ]
 }
