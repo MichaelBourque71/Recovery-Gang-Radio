@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T12:54:35-04:00",
+ "generated_at": "2026-12-11T12:58:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-11 12:54:29"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-11 12:58:48"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-11 12:54:29"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-11 12:51:49"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-11 12:38:50"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-11 12:34:53"
   }
  ]
 }
