@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T23:12:40-04:00",
+ "generated_at": "2026-12-10T23:17:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-10 23:12:38"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-10 23:16:58"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-10 23:12:38"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-10 23:09:19"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-10 22:56:16"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-10 22:54:02"
   }
  ]
 }
