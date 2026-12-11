@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T04:25:53-04:00",
+ "generated_at": "2026-12-11T04:30:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can",
-  "started": "2026-12-11 04:25:51"
+  "title": "Start Living Again",
+  "started": "2026-12-11 04:30:47"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can",
+   "started": "2026-12-11 04:25:51"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-11 04:22:55"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-11 04:10:44"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-11 04:06:54"
   }
  ]
 }
