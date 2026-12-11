@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T14:14:40-04:00",
+ "generated_at": "2026-12-11T14:20:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-11 14:14:40"
+  "title": "Day And Night",
+  "started": "2026-12-11 14:20:02"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-11 14:14:40"
+  },
   {
    "title": "There's Still Hope",
    "started": "2026-12-11 14:07:47"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-11 13:54:25"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-11 13:51:49"
   }
  ]
 }
