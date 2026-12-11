@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T03:33:43-04:00",
+ "generated_at": "2026-12-11T03:37:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-12-11 03:33:40"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-11 03:37:41"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-12-11 03:33:40"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-11 03:30:36"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-11 03:17:43"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-11 03:12:07"
   }
  ]
 }
