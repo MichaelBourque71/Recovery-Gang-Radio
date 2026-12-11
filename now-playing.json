@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T07:02:32-04:00",
+ "generated_at": "2026-12-11T07:07:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-11 07:02:30"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-11 07:07:52"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-11 07:02:30"
+  },
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-11 06:57:52"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-11 06:45:27"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-11 06:41:23"
   }
  ]
 }
