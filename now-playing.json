@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T04:57:48-04:00",
+ "generated_at": "2026-12-11T05:01:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-11 04:57:47"
+  "title": "Day And Night",
+  "started": "2026-12-11 05:01:37"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-11 04:57:47"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-11 04:52:24"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-11 04:42:13"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-11 04:38:04"
   }
  ]
 }
