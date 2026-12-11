@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T22:42:20-04:00",
+ "generated_at": "2026-12-10T22:47:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-10 22:42:17"
+  "title": "Freedom Wave",
+  "started": "2026-12-10 22:47:28"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-10 22:42:17"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-10 22:38:49"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-10 22:28:07"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-10 22:24:48"
   }
  ]
 }
