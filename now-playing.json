@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T23:09:23-04:00",
+ "generated_at": "2026-12-10T23:12:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-10 23:09:19"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-10 23:12:38"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-10 23:09:19"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-10 23:05:22"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-10 22:54:02"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-10 22:50:38"
   }
  ]
 }
