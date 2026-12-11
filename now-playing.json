@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T04:42:16-04:00",
+ "generated_at": "2026-12-11T04:46:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-11 04:42:13"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-11 04:46:53"
  },
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-11 04:42:13"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-11 04:38:04"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-11 04:25:51"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-12-11 04:22:55"
   }
  ]
 }
