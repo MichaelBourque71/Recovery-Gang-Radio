@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T00:05:06-04:00",
+ "generated_at": "2026-12-11T00:09:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-11 00:05:02"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-11 00:09:05"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-11 00:05:02"
+  },
   {
    "title": "Yes",
    "started": "2026-12-11 00:01:13"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-10 23:48:59"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-10 23:43:26"
   }
  ]
 }
