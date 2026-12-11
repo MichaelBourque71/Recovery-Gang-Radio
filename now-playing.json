@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T16:33:48-04:00",
+ "generated_at": "2026-12-11T16:36:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Not Enough Hours",
-  "started": "2026-12-11 16:33:45"
+  "title": "Acid Freak",
+  "started": "2026-12-11 16:36:51"
  },
  "previous": [
+  {
+   "title": "Not Enough Hours",
+   "started": "2026-12-11 16:33:45"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-11 16:29:59"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-11 16:16:35"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-11 16:11:14"
   }
  ]
 }
