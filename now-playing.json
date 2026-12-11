@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T13:01:24-04:00",
+ "generated_at": "2026-12-11T13:04:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-11 13:01:23"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-12-11 13:04:48"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-11 13:01:23"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-11 12:58:48"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-11 12:48:17"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-11 12:43:28"
   }
  ]
 }
