@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T01:09:57-04:00",
+ "generated_at": "2026-12-11T01:13:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-11 01:09:53"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-11 01:13:36"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-11 01:09:53"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-11 01:04:44"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-11 00:51:09"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-11 00:46:39"
   }
  ]
 }
