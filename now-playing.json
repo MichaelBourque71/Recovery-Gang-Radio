@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T16:07:32-04:00",
+ "generated_at": "2026-12-11T16:11:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-11 16:07:30"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-11 16:11:14"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-11 16:07:30"
+  },
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-11 16:04:53"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-11 15:52:12"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-11 15:47:44"
   }
  ]
 }
