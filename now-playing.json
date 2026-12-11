@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T18:57:26-04:00",
+ "generated_at": "2026-12-11T19:01:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-11 18:57:21"
+  "title": "Sweetleaf Reminiscence",
+  "started": "2026-12-11 19:01:21"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-11 18:57:21"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-11 18:53:46"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-11 18:42:52"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-12-11 18:37:50"
   }
  ]
 }
