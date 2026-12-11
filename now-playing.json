@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T01:45:36-04:00",
+ "generated_at": "2026-12-11T01:49:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-11 01:45:32"
+  "title": "Time For Talking",
+  "started": "2026-12-11 01:49:17"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-11 01:45:32"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-11 01:42:15"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-11 01:25:48"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-11 01:21:14"
   }
  ]
 }
