@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T11:33:04-04:00",
+ "generated_at": "2026-12-11T11:37:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-11 11:33:01"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-11 11:37:23"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-11 11:33:01"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-11 11:29:42"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-11 11:16:51"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-11 11:13:36"
   }
  ]
 }
