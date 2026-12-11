@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T10:56:00-04:00",
+ "generated_at": "2026-12-11T11:01:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-11 10:56:00"
+  "title": "Sweetleaf Reminiscence",
+  "started": "2026-12-11 11:01:01"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-11 10:56:00"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-11 10:53:01"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-11 10:41:39"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-11 10:35:06"
   }
  ]
 }
