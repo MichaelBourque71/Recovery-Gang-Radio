@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T08:45:33-04:00",
+ "generated_at": "2026-12-11T08:49:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "How Many Times Can You Patch A Road",
-  "started": "2026-12-11 08:45:29"
+  "title": "Some People",
+  "started": "2026-12-11 08:49:07"
  },
  "previous": [
+  {
+   "title": "How Many Times Can You Patch A Road",
+   "started": "2026-12-11 08:45:29"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-11 08:42:45"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-11 08:31:44"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-11 08:27:45"
   }
  ]
 }
