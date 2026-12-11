@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T03:37:44-04:00",
+ "generated_at": "2026-12-11T03:42:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-11 03:37:41"
+  "title": "Feeling Froggy",
+  "started": "2026-12-11 03:41:57"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-11 03:37:41"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-11 03:33:40"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-11 03:22:11"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-11 03:17:43"
   }
  ]
 }
