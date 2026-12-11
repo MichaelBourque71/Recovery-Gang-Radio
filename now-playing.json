@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T16:55:09-04:00",
+ "generated_at": "2026-12-11T16:59:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-11 16:55:07"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-11 16:59:20"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-11 16:55:07"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-11 16:50:54"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-11 16:39:34"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-11 16:36:51"
   }
  ]
 }
