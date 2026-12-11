@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T08:31:49-04:00",
+ "generated_at": "2026-12-11T08:34:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-11 08:31:44"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-11 08:34:34"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-11 08:31:44"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-11 08:27:45"
@@ -21,10 +25,6 @@
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-11 08:16:09"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-11 08:11:41"
   }
  ]
 }
