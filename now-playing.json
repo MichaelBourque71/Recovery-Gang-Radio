@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T10:27:15-04:00",
+ "generated_at": "2026-12-11T10:31:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-11 10:27:13"
+  "title": "One More Night",
+  "started": "2026-12-11 10:31:10"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-11 10:27:13"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-11 10:22:08"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-11 10:08:53"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-11 10:03:59"
   }
  ]
 }
