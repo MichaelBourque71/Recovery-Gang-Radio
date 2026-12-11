@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T14:07:48-04:00",
+ "generated_at": "2026-12-11T14:14:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There's Still Hope",
-  "started": "2026-12-11 14:07:47"
+  "title": "Feel Alright",
+  "started": "2026-12-11 14:14:40"
  },
  "previous": [
+  {
+   "title": "There's Still Hope",
+   "started": "2026-12-11 14:07:47"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-11 14:04:52"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-11 13:51:49"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-11 13:48:23"
   }
  ]
 }
