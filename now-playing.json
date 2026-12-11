@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-11T00:15:00-04:00",
+ "generated_at": "2026-12-11T00:23:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Ain't No Saint (But I Love Jesus)",
-  "started": "2026-12-11 00:14:57"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-11 00:23:17"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-11 00:20:19"
+  },
+  {
+   "title": "I Ain't No Saint (But I Love Jesus)",
+   "started": "2026-12-11 00:14:57"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-11 00:09:05"
@@ -17,14 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-11 00:01:13"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-10 23:56:31"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-10 23:52:54"
   }
  ]
 }
