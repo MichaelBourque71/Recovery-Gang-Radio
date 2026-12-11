@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T20:07:58-04:00",
+ "generated_at": "2026-12-10T20:12:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-10 20:07:53"
+  "title": "Follow The Trail",
+  "started": "2026-12-10 20:12:28"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-10 20:07:53"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-10 20:04:01"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-10 19:51:55"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-10 19:47:44"
   }
  ]
 }
