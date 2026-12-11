@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T17:24:17-04:00",
+ "generated_at": "2026-12-11T17:27:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Unstoppable Force",
-  "started": "2026-12-11 17:24:13"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-11 17:27:52"
  },
  "previous": [
+  {
+   "title": "Unstoppable Force",
+   "started": "2026-12-11 17:24:13"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-11 17:19:32"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-11 17:04:23"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-11 16:59:20"
   }
  ]
 }
