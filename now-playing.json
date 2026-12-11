@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T08:18:15-04:00",
+ "generated_at": "2026-12-11T08:24:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-11 08:18:10"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-11 08:24:23"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-11 08:18:10"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-11 08:16:09"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-11 08:04:14"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-11 08:00:17"
   }
  ]
 }
