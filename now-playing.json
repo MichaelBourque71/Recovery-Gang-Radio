@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T19:01:24-04:00",
+ "generated_at": "2026-12-11T19:04:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sweetleaf Reminiscence",
-  "started": "2026-12-11 19:01:21"
+  "title": "Fuck Winter",
+  "started": "2026-12-11 19:04:23"
  },
  "previous": [
+  {
+   "title": "Sweetleaf Reminiscence",
+   "started": "2026-12-11 19:01:21"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-11 18:57:21"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-11 18:45:25"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-11 18:42:52"
   }
  ]
 }
