@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T10:48:35-04:00",
+ "generated_at": "2026-12-11T10:53:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-11 10:48:31"
+  "title": "Disobey Authority",
+  "started": "2026-12-11 10:53:01"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-11 10:48:31"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-11 10:44:49"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-11 10:31:10"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-11 10:27:13"
   }
  ]
 }
