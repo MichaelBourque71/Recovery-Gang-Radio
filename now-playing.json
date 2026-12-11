@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T00:01:14-04:00",
+ "generated_at": "2026-12-11T00:05:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-11 00:01:13"
+  "title": "Burn It Slow",
+  "started": "2026-12-11 00:05:02"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-11 00:01:13"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-10 23:56:31"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-10 23:43:26"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-10 23:39:39"
   }
  ]
 }
