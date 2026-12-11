@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T11:07:38-04:00",
+ "generated_at": "2026-12-11T11:09:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Keep on Complyin’",
-  "started": "2026-12-11 11:07:37"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-11 11:09:37"
  },
  "previous": [
+  {
+   "title": "If You Keep on Complyin’",
+   "started": "2026-12-11 11:07:37"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-11 11:04:17"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-11 10:53:01"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-11 10:48:31"
   }
  ]
 }
