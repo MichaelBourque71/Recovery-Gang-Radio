@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T02:27:19-04:00",
+ "generated_at": "2026-12-11T02:31:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-11 02:27:18"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-11 02:31:26"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-11 02:27:18"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-11 02:22:40"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-11 02:10:48"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-11 02:06:49"
   }
  ]
 }
