@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T07:37:45-04:00",
+ "generated_at": "2026-12-11T07:41:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-11 07:37:44"
+  "title": "Time For Talking",
+  "started": "2026-12-11 07:41:29"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-11 07:37:44"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-11 07:34:44"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-11 07:24:46"
-  },
-  {
-   "title": "Heavy Denim",
-   "started": "2026-12-11 07:19:50"
   }
  ]
 }
