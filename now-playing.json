@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T19:31:49-04:00",
+ "generated_at": "2026-12-11T19:38:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-11 19:31:48"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-11 19:38:05"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-11 19:31:48"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-11 19:27:48"
@@ -21,10 +25,6 @@
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-11 19:16:40"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-11 19:13:37"
   }
  ]
 }
