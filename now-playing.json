@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T05:37:06-04:00",
+ "generated_at": "2026-12-11T05:42:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Puma-Beaver On The Prowl",
-  "started": "2026-12-11 05:37:01"
+  "title": "I Ain't No Saint (But I Love Jesus)",
+  "started": "2026-12-11 05:42:26"
  },
  "previous": [
+  {
+   "title": "Puma-Beaver On The Prowl",
+   "started": "2026-12-11 05:37:01"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-11 05:31:26"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-11 05:17:53"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-11 05:13:33"
   }
  ]
 }
