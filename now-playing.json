@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T21:18:07-04:00",
+ "generated_at": "2026-12-10T21:21:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-10 21:18:05"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-10 21:21:18"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-10 21:18:05"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-10 21:13:13"
@@ -21,10 +25,6 @@
   {
    "title": "Died For Lies",
    "started": "2026-12-10 21:00:13"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-12-10 20:55:35"
   }
  ]
 }
