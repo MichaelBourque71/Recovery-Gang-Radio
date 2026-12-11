@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-10T23:39:39-04:00",
+ "generated_at": "2026-12-10T23:43:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-10 23:39:39"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-10 23:43:26"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-10 23:39:39"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-10 23:35:51"
@@ -21,10 +25,6 @@
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-10 23:25:42"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-10 23:21:16"
   }
  ]
 }
