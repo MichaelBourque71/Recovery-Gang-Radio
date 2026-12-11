@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T06:45:31-04:00",
+ "generated_at": "2026-12-11T06:51:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-11 06:45:27"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-11 06:51:07"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-11 06:45:27"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-11 06:41:23"
@@ -21,10 +25,6 @@
   {
    "title": "420 Twice A Day",
    "started": "2026-12-11 06:28:11"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-11 06:23:02"
   }
  ]
 }
