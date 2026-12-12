@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T05:10:41-04:00",
+ "generated_at": "2026-12-12T05:14:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Vibrators And Spatulas",
-  "started": "2026-12-12 05:10:39"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-12-12 05:14:41"
  },
  "previous": [
+  {
+   "title": "Vibrators And Spatulas",
+   "started": "2026-12-12 05:10:39"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-12 05:06:28"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-12 04:51:12"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-12 04:45:20"
   }
  ]
 }
