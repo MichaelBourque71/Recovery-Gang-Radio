@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T02:38:41-04:00",
+ "generated_at": "2026-12-12T02:42:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-12 02:38:38"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-12 02:42:04"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-12 02:38:38"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-12 02:35:39"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-12 02:22:06"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-12 02:18:22"
   }
  ]
 }
