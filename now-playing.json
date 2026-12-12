@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T21:34:05-04:00",
+ "generated_at": "2026-12-11T21:36:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-11 21:34:05"
+  "title": "Blurred Meridian Lines",
+  "started": "2026-12-11 21:36:57"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-11 21:34:05"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-11 21:30:53"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-11 21:19:13"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-11 21:13:22"
   }
  ]
 }
