@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T08:27:57-04:00",
+ "generated_at": "2026-12-12T08:33:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-12 08:27:54"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-12 08:33:45"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-12 08:27:54"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-12 08:23:54"
@@ -21,10 +25,6 @@
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-12 08:12:53"
-  },
-  {
-   "title": "It Was Time",
-   "started": "2026-12-12 08:08:08"
   }
  ]
 }
