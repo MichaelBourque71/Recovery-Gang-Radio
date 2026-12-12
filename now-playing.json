@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T20:01:39-04:00",
+ "generated_at": "2026-12-11T20:06:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can (Alt version)",
-  "started": "2026-12-11 20:01:35"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-11 20:06:17"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can (Alt version)",
+   "started": "2026-12-11 20:01:35"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-11 19:57:59"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-11 19:46:18"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-11 19:41:58"
   }
  ]
 }
