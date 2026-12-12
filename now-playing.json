@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T18:50:55-04:00",
+ "generated_at": "2026-12-12T18:55:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-12 18:50:51"
+  "title": "Greatest Hits",
+  "started": "2026-12-12 18:55:10"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-12 18:50:51"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-12 18:47:39"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-12 18:35:29"
-  },
-  {
-   "title": "Intolerant Tolerance",
-   "started": "2026-12-12 18:31:45"
   }
  ]
 }
