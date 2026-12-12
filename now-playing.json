@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T19:55:05-04:00",
+ "generated_at": "2026-12-12T19:59:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-  "started": "2026-12-12 19:54:35"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-12 19:58:31"
  },
  "previous": [
+  {
+   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+   "started": "2026-12-12 19:54:35"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-12 19:48:44"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-12 19:34:07"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-12 19:30:53"
   }
  ]
 }
