@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T16:59:04-04:00",
+ "generated_at": "2026-12-12T17:03:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-12 16:59:02"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-12 17:03:12"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-12 16:59:02"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-12 16:56:40"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-12 16:44:46"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-12-12 16:39:50"
   }
  ]
 }
