@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T05:33:26-04:00",
+ "generated_at": "2026-12-12T05:37:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-12 05:33:22"
+  "title": "Mainstream Media",
+  "started": "2026-12-12 05:37:05"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-12 05:33:22"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-12 05:28:39"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-12 05:19:36"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-12 05:14:41"
   }
  ]
 }
