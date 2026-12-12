@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T05:54:22-04:00",
+ "generated_at": "2026-12-12T05:58:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right",
-  "started": "2026-12-12 05:54:17"
+  "title": "One Brain Cell",
+  "started": "2026-12-12 05:58:04"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right",
+   "started": "2026-12-12 05:54:17"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-12 05:49:48"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-12 05:37:05"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-12 05:33:22"
   }
  ]
 }
