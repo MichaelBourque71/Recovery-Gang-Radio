@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:15:46-04:00",
+ "generated_at": "2026-12-12T15:20:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-12 15:15:45"
+  "title": "It Was Time",
+  "started": "2026-12-12 15:20:33"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-12 15:15:45"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-12 15:12:21"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-12 15:01:24"
-  },
-  {
-   "title": "The Its And Or Thems",
-   "started": "2026-12-12 14:58:04"
   }
  ]
 }
