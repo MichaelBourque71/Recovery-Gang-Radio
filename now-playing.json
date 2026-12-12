@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T19:31:19-04:00",
+ "generated_at": "2026-12-12T19:35:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-12 19:30:53"
+  "title": "Mainstream Media",
+  "started": "2026-12-12 19:34:07"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-12 19:30:53"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-12 19:26:24"
@@ -21,10 +25,6 @@
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-12 19:15:38"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-12 19:11:43"
   }
  ]
 }
