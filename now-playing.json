@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T05:14:46-04:00",
+ "generated_at": "2026-12-12T05:19:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Delaware Sniff (Part 2)",
-  "started": "2026-12-12 05:14:41"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-12-12 05:19:36"
  },
  "previous": [
+  {
+   "title": "The Delaware Sniff (Part 2)",
+   "started": "2026-12-12 05:14:41"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-12 05:10:39"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-12 04:56:21"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-12 04:51:12"
   }
  ]
 }
