@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T04:24:36-04:00",
+ "generated_at": "2026-12-12T04:30:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-12 04:24:32"
+  "title": "Greedy Bitch",
+  "started": "2026-12-12 04:30:03"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-12 04:24:32"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-12 04:21:21"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-12 04:06:29"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-12 04:01:31"
   }
  ]
 }
