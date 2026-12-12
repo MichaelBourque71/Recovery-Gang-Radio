@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T01:11:23-04:00",
+ "generated_at": "2026-12-12T01:16:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-12 01:11:22"
+  "title": "Southbound 737",
+  "started": "2026-12-12 01:16:44"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-12 01:11:22"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-12 01:06:05"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-12 00:53:06"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-12 00:47:54"
   }
  ]
 }
