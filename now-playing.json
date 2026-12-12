@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T05:19:38-04:00",
+ "generated_at": "2026-12-12T05:23:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-12 05:19:36"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-12 05:23:13"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-12 05:19:36"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-12 05:14:41"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-12 05:01:06"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-12 04:56:21"
   }
  ]
 }
