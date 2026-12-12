@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T01:50:29-04:00",
+ "generated_at": "2026-12-12T01:53:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Woke Baby Sissy Dance 😂",
-  "started": "2026-12-12 01:50:26"
+  "title": "Some People",
+  "started": "2026-12-12 01:53:07"
  },
  "previous": [
+  {
+   "title": "The Woke Baby Sissy Dance 😂",
+   "started": "2026-12-12 01:50:26"
+  },
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-12 01:46:53"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-12 01:35:04"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-12 01:32:00"
   }
  ]
 }
