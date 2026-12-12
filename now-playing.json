@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T08:42:37-04:00",
+ "generated_at": "2026-12-12T08:47:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Your Feet on Steady Ground",
-  "started": "2026-12-12 08:42:35"
+  "title": "Her Beaver Is Full of Ticks (Funk Version)",
+  "started": "2026-12-12 08:47:54"
  },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-12 08:42:35"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-12 08:38:18"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-12 08:23:54"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-12 08:20:34"
   }
  ]
 }
