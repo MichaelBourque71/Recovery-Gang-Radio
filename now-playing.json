@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T03:32:33-04:00",
+ "generated_at": "2026-12-12T03:38:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-12 03:32:33"
+  "title": "Stand for Freedom",
+  "started": "2026-12-12 03:38:04"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-12 03:32:33"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-12 03:29:08"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-12 03:17:47"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-12 03:13:58"
   }
  ]
 }
