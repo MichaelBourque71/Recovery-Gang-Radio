@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T23:14:14-04:00",
+ "generated_at": "2026-12-11T23:18:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-11 23:14:13"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-11 23:18:21"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-11 23:14:13"
+  },
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-11 23:09:03"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-11 22:58:02"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-11 22:55:26"
   }
  ]
 }
