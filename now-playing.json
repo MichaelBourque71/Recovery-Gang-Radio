@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T21:36:58-04:00",
+ "generated_at": "2026-12-11T21:41:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-11 21:36:57"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-11 21:41:19"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-11 21:36:57"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-11 21:34:05"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-11 21:22:25"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-11 21:19:13"
   }
  ]
 }
