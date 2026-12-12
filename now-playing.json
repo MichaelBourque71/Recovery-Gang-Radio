@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T20:28:28-04:00",
+ "generated_at": "2026-12-11T20:32:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-11 20:28:26"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-11 20:32:24"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-11 20:28:26"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-11 20:25:22"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-11 20:14:07"
-  },
-  {
-   "title": "The Its And Or Thems",
-   "started": "2026-12-11 20:10:47"
   }
  ]
 }
