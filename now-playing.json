@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T22:50:31-04:00",
+ "generated_at": "2026-12-11T22:55:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-11 22:50:30"
+  "title": "The Left Lies",
+  "started": "2026-12-11 22:55:26"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-11 22:50:30"
+  },
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-11 22:47:12"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-11 22:37:38"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-11 22:34:03"
   }
  ]
 }
