@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T21:07:37-04:00",
+ "generated_at": "2026-12-11T21:13:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-11 21:07:33"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-11 21:13:22"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-11 21:07:33"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-11 21:02:55"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-11 20:54:18"
-  },
-  {
-   "title": "Clown In A Crown",
-   "started": "2026-12-11 20:50:59"
   }
  ]
 }
