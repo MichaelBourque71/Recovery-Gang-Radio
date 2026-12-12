@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T19:44:59-04:00",
+ "generated_at": "2026-12-12T19:50:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-12 19:43:10"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-12 19:48:44"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-12 19:43:10"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-12 19:38:47"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-12 19:26:24"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-12 19:23:26"
   }
  ]
 }
