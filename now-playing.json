@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T13:24:01-04:00",
+ "generated_at": "2026-12-12T13:26:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mushroom Parade",
-  "started": "2026-12-12 13:24:00"
+  "title": "What They Want…",
+  "started": "2026-12-12 13:26:49"
  },
  "previous": [
+  {
+   "title": "Mushroom Parade",
+   "started": "2026-12-12 13:24:00"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-12 13:19:11"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-12 13:07:12"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-12 13:02:16"
   }
  ]
 }
