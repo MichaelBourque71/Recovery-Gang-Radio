@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T10:59:25-04:00",
+ "generated_at": "2026-12-12T11:03:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-12 10:59:21"
+  "title": "You",
+  "started": "2026-12-12 11:03:18"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-12 10:59:21"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-12 10:55:48"
@@ -21,10 +25,6 @@
   {
    "title": "Feeling Froggy",
    "started": "2026-12-12 10:45:23"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-12 10:40:57"
   }
  ]
 }
