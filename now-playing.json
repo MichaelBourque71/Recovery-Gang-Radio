@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T07:06:27-04:00",
+ "generated_at": "2026-12-12T07:10:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feeling Froggy",
-  "started": "2026-12-12 07:06:27"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-12 07:10:11"
  },
  "previous": [
+  {
+   "title": "Feeling Froggy",
+   "started": "2026-12-12 07:06:27"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-12 07:02:35"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-12 06:52:23"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-12 06:45:30"
   }
  ]
 }
