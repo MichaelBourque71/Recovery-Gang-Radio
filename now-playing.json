@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:20:34-04:00",
+ "generated_at": "2026-12-12T15:24:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-12 15:20:33"
+  "title": "Running With Scissors",
+  "started": "2026-12-12 15:24:51"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-12 15:20:33"
+  },
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-12 15:15:45"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-12 15:04:53"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-12 15:01:24"
   }
  ]
 }
