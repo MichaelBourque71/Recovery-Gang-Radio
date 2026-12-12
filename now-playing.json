@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T07:20:00-04:00",
+ "generated_at": "2026-12-12T07:24:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-12 07:20:00"
+  "title": "Disobey Authority",
+  "started": "2026-12-12 07:24:14"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-12 07:20:00"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-12 07:14:40"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-12 07:02:35"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-12 06:58:21"
   }
  ]
 }
