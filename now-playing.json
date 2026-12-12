@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T14:20:15-04:00",
+ "generated_at": "2026-12-12T14:23:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-12 14:20:13"
+  "title": "Delaware Sniff",
+  "started": "2026-12-12 14:23:09"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-12 14:20:13"
+  },
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-12 14:15:28"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-12 14:04:37"
-  },
-  {
-   "title": "Clown In A Crown",
-   "started": "2026-12-12 14:01:03"
   }
  ]
 }
