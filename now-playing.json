@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T01:41:58-04:00",
+ "generated_at": "2026-12-12T01:46:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-12 01:41:54"
+  "title": "My Duty Is To My Heart",
+  "started": "2026-12-12 01:46:53"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-12 01:41:54"
+  },
   {
    "title": "Low-End Disorder",
    "started": "2026-12-12 01:37:36"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-12 01:25:54"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-12 01:20:02"
   }
  ]
 }
