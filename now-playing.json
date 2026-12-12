@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T13:33:44-04:00",
+ "generated_at": "2026-12-12T13:38:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-12 13:33:40"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-12 13:38:33"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-12 13:33:40"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-12 13:29:53"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-12 13:19:11"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-12 13:15:14"
   }
  ]
 }
