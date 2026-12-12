@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-11T23:09:03-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-11T23:13:25-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-11 23:09:03"
+ },
  "previous": [
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
