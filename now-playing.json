@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T08:16:59-04:00",
+ "generated_at": "2026-12-12T08:20:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-12 08:16:54"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-12 08:20:34"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-12 08:16:54"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-12 08:12:53"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-12 08:00:27"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-12 07:56:57"
   }
  ]
 }
