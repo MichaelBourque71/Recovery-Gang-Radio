@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T18:44:13-04:00",
+ "generated_at": "2026-12-12T18:48:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-12 18:43:23"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-12 18:47:39"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-12 18:43:23"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-12 18:39:39"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-12 18:27:32"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-12 18:23:19"
   }
  ]
 }
