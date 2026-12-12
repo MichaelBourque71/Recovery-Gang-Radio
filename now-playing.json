@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T06:34:54-04:00",
+ "generated_at": "2026-12-12T06:38:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Youth In Asia",
-  "started": "2026-12-12 06:34:52"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-12 06:38:24"
  },
  "previous": [
+  {
+   "title": "Youth In Asia",
+   "started": "2026-12-12 06:34:52"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-12 06:31:37"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-12 06:19:09"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-12 06:14:36"
   }
  ]
 }
