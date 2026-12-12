@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T09:14:28-04:00",
+ "generated_at": "2026-12-12T09:18:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-12 09:14:27"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-12 09:18:34"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-12 09:14:27"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-12 09:11:39"
@@ -21,10 +25,6 @@
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-12 09:01:23"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-12 08:57:06"
   }
  ]
 }
