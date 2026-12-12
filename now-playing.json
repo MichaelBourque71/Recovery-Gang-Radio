@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T02:35:43-04:00",
+ "generated_at": "2026-12-12T02:38:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Here’s a Stack",
-  "started": "2026-12-12 02:35:39"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-12 02:38:38"
  },
  "previous": [
+  {
+   "title": "Here’s a Stack",
+   "started": "2026-12-12 02:35:39"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-12 02:30:50"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-12 02:18:22"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-12 02:13:12"
   }
  ]
 }
