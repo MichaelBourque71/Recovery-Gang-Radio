@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:04:54-04:00",
+ "generated_at": "2026-12-12T15:08:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-12 15:04:53"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-12 15:08:03"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-12 15:04:53"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-12 15:01:24"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-12-12 14:49:53"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-12 14:44:08"
   }
  ]
 }
