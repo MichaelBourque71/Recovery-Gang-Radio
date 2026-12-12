@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T19:40:21-04:00",
+ "generated_at": "2026-12-12T19:44:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-12 19:38:47"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-12 19:43:10"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-12 19:38:47"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-12 19:34:07"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-12 19:23:26"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-12 19:19:47"
   }
  ]
 }
