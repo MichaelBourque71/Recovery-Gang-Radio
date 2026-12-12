@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T00:44:31-04:00",
+ "generated_at": "2026-12-12T00:47:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-12 00:44:29"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-12 00:47:54"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-12 00:44:29"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-12 00:38:59"
@@ -21,10 +25,6 @@
   {
    "title": "SKY ON FIRE",
    "started": "2026-12-12 00:26:53"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-12 00:24:16"
   }
  ]
 }
