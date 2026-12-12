@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T10:45:25-04:00",
+ "generated_at": "2026-12-12T10:49:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feeling Froggy",
-  "started": "2026-12-12 10:45:23"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-12-12 10:49:00"
  },
  "previous": [
+  {
+   "title": "Feeling Froggy",
+   "started": "2026-12-12 10:45:23"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-12 10:40:57"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-12 10:27:57"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-12 10:23:42"
   }
  ]
 }
