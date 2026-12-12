@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T14:15:33-04:00",
+ "generated_at": "2026-12-12T14:20:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Puma-Beaver On The Prowl",
-  "started": "2026-12-12 14:15:28"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-12 14:20:13"
  },
  "previous": [
+  {
+   "title": "Puma-Beaver On The Prowl",
+   "started": "2026-12-12 14:15:28"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-12 14:12:36"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-12 14:01:03"
-  },
-  {
-   "title": "Corporate Unaccountability ",
-   "started": "2026-12-12 13:55:56"
   }
  ]
 }
