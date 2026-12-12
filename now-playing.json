@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T00:39:01-04:00",
+ "generated_at": "2026-12-12T00:44:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-12 00:38:59"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-12 00:44:29"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-12 00:38:59"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-12 00:35:02"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-12 00:24:16"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-12 00:17:33"
   }
  ]
 }
