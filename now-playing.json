@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T06:11:08-04:00",
+ "generated_at": "2026-12-12T06:14:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-12 06:11:04"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-12 06:14:36"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-12 06:11:04"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-12 06:06:38"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-12 05:54:17"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-12 05:49:48"
   }
  ]
 }
