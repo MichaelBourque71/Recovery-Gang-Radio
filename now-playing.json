@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T21:22:26-04:00",
+ "generated_at": "2026-12-11T21:26:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-11 21:22:25"
+  "title": "So Take a Chance",
+  "started": "2026-12-11 21:26:42"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-11 21:22:25"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-11 21:19:13"
@@ -21,10 +25,6 @@
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-11 21:02:55"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-11 20:59:50"
   }
  ]
 }
