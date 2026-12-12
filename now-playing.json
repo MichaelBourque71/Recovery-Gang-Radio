@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:08:07-04:00",
+ "generated_at": "2026-12-12T15:12:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-12 15:08:03"
+  "title": "Duck On The Dash",
+  "started": "2026-12-12 15:12:21"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-12 15:08:03"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-12 15:04:53"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-12 14:54:28"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-12 14:49:53"
   }
  ]
 }
