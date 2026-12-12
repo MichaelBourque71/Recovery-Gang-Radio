@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T22:41:43-04:00",
+ "generated_at": "2026-12-11T22:43:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-11 22:41:41"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-11 22:43:57"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-11 22:41:41"
+  },
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-11 22:37:38"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-11 22:26:23"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-11 22:22:36"
   }
  ]
 }
