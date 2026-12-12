@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T23:45:54-04:00",
+ "generated_at": "2026-12-11T23:51:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-11 23:45:49"
+  "title": "Hack It Or Slash It",
+  "started": "2026-12-11 23:51:37"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-11 23:45:49"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-11 23:41:16"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-11 23:27:49"
-  },
-  {
-   "title": "History Collects",
-   "started": "2026-12-11 23:24:12"
   }
  ]
 }
