@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T09:11:40-04:00",
+ "generated_at": "2026-12-12T09:14:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Orange Rage (TDS)",
-  "started": "2026-12-12 09:11:39"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-12 09:14:27"
  },
  "previous": [
+  {
+   "title": "Orange Rage (TDS)",
+   "started": "2026-12-12 09:11:39"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-12 09:07:41"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-12 08:57:06"
-  },
-  {
-   "title": "Day And Night",
-   "started": "2026-12-12 08:52:31"
   }
  ]
 }
