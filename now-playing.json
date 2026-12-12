@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T19:26:56-04:00",
+ "generated_at": "2026-12-12T19:31:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Allah Abracadabra",
-  "started": "2026-12-12 19:26:24"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-12 19:30:53"
  },
  "previous": [
+  {
+   "title": "Allah Abracadabra",
+   "started": "2026-12-12 19:26:24"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-12 19:23:26"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-12 19:11:43"
-  },
-  {
-   "title": "Unstoppable Force",
-   "started": "2026-12-12 19:08:17"
   }
  ]
 }
