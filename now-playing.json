@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T09:22:49-04:00",
+ "generated_at": "2026-12-12T09:27:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Ain't No Saint (But I Love Jesus)",
-  "started": "2026-12-12 09:22:45"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-12 09:27:52"
  },
  "previous": [
+  {
+   "title": "I Ain't No Saint (But I Love Jesus)",
+   "started": "2026-12-12 09:22:45"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-12 09:18:34"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-12 09:07:41"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-12 09:04:27"
   }
  ]
 }
