@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T00:47:54-04:00",
+ "generated_at": "2026-12-12T00:53:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-12 00:47:54"
+  "title": "Balls Intact",
+  "started": "2026-12-12 00:53:06"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-12 00:47:54"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-12 00:44:29"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-12 00:31:23"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-12 00:26:53"
   }
  ]
 }
