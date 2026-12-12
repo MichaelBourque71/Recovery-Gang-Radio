@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T02:58:45-04:00",
+ "generated_at": "2026-12-12T03:02:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-12 02:58:43"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-12 03:01:59"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-12 02:58:43"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-12 02:54:54"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-12 02:42:04"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-12 02:38:38"
   }
  ]
 }
