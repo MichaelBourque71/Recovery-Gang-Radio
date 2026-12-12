@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T06:42:17-04:00",
+ "generated_at": "2026-12-12T06:45:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-12 06:42:14"
+  "title": "There's Still Hope",
+  "started": "2026-12-12 06:45:30"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-12 06:42:14"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-12 06:38:24"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-12 06:26:31"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-12 06:22:04"
   }
  ]
 }
