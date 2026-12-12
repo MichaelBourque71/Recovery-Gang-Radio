@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T21:13:25-04:00",
+ "generated_at": "2026-12-11T21:19:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-11 21:13:22"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-11 21:19:13"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-11 21:13:22"
+  },
   {
    "title": "Take Our Country Back",
    "started": "2026-12-11 21:07:33"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-11 20:58:02"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-11 20:54:18"
   }
  ]
 }
