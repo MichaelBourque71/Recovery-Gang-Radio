@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T11:41:41-04:00",
+ "generated_at": "2026-12-12T11:45:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-12-12 11:41:39"
+  "title": "I Have Something to Say",
+  "started": "2026-12-12 11:45:48"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-12-12 11:41:39"
+  },
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-12 11:36:01"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-12 11:22:19"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-12 11:17:31"
   }
  ]
 }
