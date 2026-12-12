@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T13:55:58-04:00",
+ "generated_at": "2026-12-12T14:01:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corporate Unaccountability ",
-  "started": "2026-12-12 13:55:56"
+  "title": "Clown In A Crown",
+  "started": "2026-12-12 14:01:03"
  },
  "previous": [
+  {
+   "title": "Corporate Unaccountability ",
+   "started": "2026-12-12 13:55:56"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-12 13:52:08"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-12 13:38:33"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-12 13:33:40"
   }
  ]
 }
