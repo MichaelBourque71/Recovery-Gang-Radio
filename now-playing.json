@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T18:59:49-04:00",
+ "generated_at": "2026-12-12T19:06:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Last of the Highwaymen",
-  "started": "2026-12-12 18:58:48"
+  "title": "Stand Up And Shout",
+  "started": "2026-12-12 19:04:44"
  },
  "previous": [
+  {
+   "title": "The Last of the Highwaymen",
+   "started": "2026-12-12 18:58:48"
+  },
   {
    "title": "Greatest Hits",
    "started": "2026-12-12 18:55:10"
@@ -21,10 +25,6 @@
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-12 18:43:23"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-12 18:39:39"
   }
  ]
 }
