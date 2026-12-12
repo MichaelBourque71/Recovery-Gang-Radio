@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:52:49-04:00",
+ "generated_at": "2026-12-12T15:56:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-12 15:52:45"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-12 15:56:22"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-12 15:52:45"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-12 15:48:57"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-12 15:37:40"
-  },
-  {
-   "title": "Killdozer Army",
-   "started": "2026-12-12 15:33:37"
   }
  ]
 }
