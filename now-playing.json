@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T18:41:59-04:00",
+ "generated_at": "2026-12-12T18:44:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-12 18:39:39"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-12 18:43:23"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-12 18:39:39"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-12 18:35:29"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-12 18:23:19"
-  },
-  {
-   "title": "Fuck Winter",
-   "started": "2026-12-12 18:17:54"
   }
  ]
 }
