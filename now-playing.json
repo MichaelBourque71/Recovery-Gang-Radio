@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T11:30:14-04:00",
+ "generated_at": "2026-12-12T11:36:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-12 11:30:11"
+  "title": "Will The World Ever Be Decent Again",
+  "started": "2026-12-12 11:36:01"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-12 11:30:11"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-12 11:26:08"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-12 11:14:40"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-12 11:10:54"
   }
  ]
 }
