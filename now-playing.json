@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T03:02:01-04:00",
+ "generated_at": "2026-12-12T03:06:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-12-12 03:01:59"
+  "title": "Alignment",
+  "started": "2026-12-12 03:05:56"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-12-12 03:01:59"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-12 02:58:43"
@@ -21,10 +25,6 @@
   {
    "title": "Delaware Sniff",
    "started": "2026-12-12 02:47:28"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-12 02:42:04"
   }
  ]
 }
