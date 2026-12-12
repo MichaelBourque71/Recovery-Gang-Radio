@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T22:58:07-04:00",
+ "generated_at": "2026-12-11T23:01:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-11 22:58:02"
+  "title": "Start Living Again",
+  "started": "2026-12-11 23:01:07"
  },
  "previous": [
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-11 22:58:02"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-11 22:55:26"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-11 22:43:57"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-11 22:41:41"
   }
  ]
 }
