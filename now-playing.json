@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T07:32:28-04:00",
+ "generated_at": "2026-12-12T07:36:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-12 07:32:26"
+  "title": "Killdozer Army",
+  "started": "2026-12-12 07:36:03"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-12 07:32:26"
+  },
   {
    "title": "Man With the Backbone",
    "started": "2026-12-12 07:27:14"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-12 07:14:40"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-12 07:10:11"
   }
  ]
 }
