@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T08:33:47-04:00",
+ "generated_at": "2026-12-12T08:38:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-12 08:33:45"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-12 08:38:18"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-12 08:33:45"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-12 08:27:54"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-12 08:16:54"
-  },
-  {
-   "title": "Vibrators And Spatulas",
-   "started": "2026-12-12 08:12:53"
   }
  ]
 }
