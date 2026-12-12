@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T10:27:59-04:00",
+ "generated_at": "2026-12-12T10:32:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-12 10:27:57"
+  "title": "Taste Your Honey",
+  "started": "2026-12-12 10:32:24"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-12 10:27:57"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-12 10:23:42"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-12 10:11:27"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-12 10:07:25"
   }
  ]
 }
