@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T08:47:54-04:00",
+ "generated_at": "2026-12-12T08:52:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-12 08:47:54"
+  "title": "Day And Night",
+  "started": "2026-12-12 08:52:31"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-12 08:47:54"
+  },
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-12 08:42:35"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-12 08:27:54"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-12-12 08:23:54"
   }
  ]
 }
