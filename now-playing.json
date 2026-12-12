@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T23:01:09-04:00",
+ "generated_at": "2026-12-11T23:05:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-11 23:01:07"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-11 23:05:18"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-11 23:01:07"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-11 22:58:02"
@@ -21,10 +25,6 @@
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-11 22:47:12"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-11 22:43:57"
   }
  ]
 }
