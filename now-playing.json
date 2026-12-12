@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T11:59:44-04:00",
+ "generated_at": "2026-12-12T12:05:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-12 11:59:40"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-12-12 12:05:08"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-12 11:59:40"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-12 11:56:50"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-12 11:41:39"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-12 11:36:01"
   }
  ]
 }
