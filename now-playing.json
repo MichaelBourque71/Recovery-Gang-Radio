@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T13:38:35-04:00",
+ "generated_at": "2026-12-12T13:43:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-12 13:38:33"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-12 13:43:13"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-12 13:38:33"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-12 13:33:40"
@@ -21,10 +25,6 @@
   {
    "title": "Mushroom Parade",
    "started": "2026-12-12 13:24:00"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-12 13:19:11"
   }
  ]
 }
