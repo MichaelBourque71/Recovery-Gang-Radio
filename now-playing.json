@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T23:27:51-04:00",
+ "generated_at": "2026-12-11T23:32:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-11 23:27:49"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-11 23:32:06"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-11 23:27:49"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-11 23:24:12"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-11 23:09:03"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-11 23:05:18"
   }
  ]
 }
