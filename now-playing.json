@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T10:20:11-04:00",
+ "generated_at": "2026-12-12T10:23:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-12 10:20:10"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-12 10:23:42"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-12 10:20:10"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-12 10:17:22"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-12 10:02:02"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-12 09:58:58"
   }
  ]
 }
