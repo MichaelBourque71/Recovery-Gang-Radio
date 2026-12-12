@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T04:01:34-04:00",
+ "generated_at": "2026-12-12T04:06:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-12 04:01:31"
+  "title": "Cognitively Deceased",
+  "started": "2026-12-12 04:06:29"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-12 04:01:31"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-12 03:56:57"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-12 03:45:11"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-12 03:40:58"
   }
  ]
 }
