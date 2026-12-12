@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T05:06:30-04:00",
+ "generated_at": "2026-12-12T05:10:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-12 05:06:28"
+  "title": "Vibrators And Spatulas",
+  "started": "2026-12-12 05:10:39"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-12 05:06:28"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-12 05:01:06"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-12 04:45:20"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-12 04:42:29"
   }
  ]
 }
