@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T11:56:51-04:00",
+ "generated_at": "2026-12-12T11:59:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-12 11:56:50"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-12 11:59:40"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-12 11:56:50"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-12-12 11:51:46"
@@ -21,10 +25,6 @@
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-12 11:36:01"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-12-12 11:30:11"
   }
  ]
 }
