@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T07:14:43-04:00",
+ "generated_at": "2026-12-12T07:20:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can",
-  "started": "2026-12-12 07:14:40"
+  "title": "Mean Francine",
+  "started": "2026-12-12 07:20:00"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can",
+   "started": "2026-12-12 07:14:40"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-12 07:10:11"
@@ -21,10 +25,6 @@
   {
    "title": "There Was A Time",
    "started": "2026-12-12 06:58:21"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-12 06:56:34"
   }
  ]
 }
