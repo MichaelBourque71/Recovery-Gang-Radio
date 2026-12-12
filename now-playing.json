@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T02:42:05-04:00",
+ "generated_at": "2026-12-12T02:47:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-12 02:42:04"
+  "title": "Delaware Sniff",
+  "started": "2026-12-12 02:47:28"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-12 02:42:04"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-12 02:38:38"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-12 02:28:05"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-12 02:22:06"
   }
  ]
 }
