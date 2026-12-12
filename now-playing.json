@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T18:55:22-04:00",
+ "generated_at": "2026-12-12T18:59:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greatest Hits",
-  "started": "2026-12-12 18:55:10"
+  "title": "The Last of the Highwaymen",
+  "started": "2026-12-12 18:58:48"
  },
  "previous": [
+  {
+   "title": "Greatest Hits",
+   "started": "2026-12-12 18:55:10"
+  },
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-12 18:50:51"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-12 18:39:39"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-12 18:35:29"
   }
  ]
 }
