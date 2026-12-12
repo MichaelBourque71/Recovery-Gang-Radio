@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T07:36:07-04:00",
+ "generated_at": "2026-12-12T07:40:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-12 07:36:03"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-12 07:40:08"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-12 07:36:03"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-12 07:32:26"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-12 07:20:00"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-12 07:14:40"
   }
  ]
 }
