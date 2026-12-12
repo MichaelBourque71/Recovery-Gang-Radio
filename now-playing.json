@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:45:21-04:00",
+ "generated_at": "2026-12-12T15:49:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-12 15:45:16"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-12 15:48:57"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-12 15:45:16"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-12 15:41:25"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-12 15:27:52"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-12 15:24:51"
   }
  ]
 }
