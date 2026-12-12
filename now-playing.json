@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T18:31:51-04:00",
+ "generated_at": "2026-12-12T18:36:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-12 18:31:45"
+  "title": "Start Living Again",
+  "started": "2026-12-12 18:35:29"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-12 18:31:45"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-12 18:27:32"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-12 18:14:42"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-12 18:09:15"
   }
  ]
 }
