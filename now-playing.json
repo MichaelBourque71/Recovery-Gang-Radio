@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T23:13:25-04:00",
+ "generated_at": "2026-12-11T23:14:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-11 23:09:03"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-11 23:14:13"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-11 23:09:03"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-11 23:05:18"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-11 22:55:26"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-12-11 22:50:30"
   }
  ]
 }
