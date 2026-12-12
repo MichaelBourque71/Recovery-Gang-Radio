@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:24:52-04:00",
+ "generated_at": "2026-12-12T15:27:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-12 15:24:51"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-12 15:27:52"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-12 15:24:51"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-12 15:20:33"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-12 15:08:03"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-12 15:04:53"
   }
  ]
 }
