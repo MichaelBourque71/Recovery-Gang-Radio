@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T10:02:03-04:00",
+ "generated_at": "2026-12-12T10:07:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-12 10:02:02"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-12-12 10:07:25"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-12 10:02:02"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-12 09:58:58"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-12 09:49:30"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-12 09:45:16"
   }
  ]
 }
