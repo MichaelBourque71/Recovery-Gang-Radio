@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T16:01:25-04:00",
+ "generated_at": "2026-12-12T16:04:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-12 16:01:23"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-12 16:04:17"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-12 16:01:23"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-12 15:56:22"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-12 15:45:16"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-12 15:41:25"
   }
  ]
 }
