@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T17:56:03-04:00",
+ "generated_at": "2026-12-12T18:00:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-12 17:55:00"
+  "title": "Written By The Victors",
+  "started": "2026-12-12 17:58:35"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-12 17:55:00"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-12 17:53:01"
@@ -21,10 +25,6 @@
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-12 17:43:07"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-12 17:38:22"
   }
  ]
 }
