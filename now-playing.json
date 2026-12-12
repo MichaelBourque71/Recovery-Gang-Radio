@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T03:45:15-04:00",
+ "generated_at": "2026-12-12T03:47:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-12 03:45:11"
+  "title": "Weed Coughs",
+  "started": "2026-12-12 03:47:46"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-12 03:45:11"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-12 03:40:58"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-12 03:29:08"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-12 03:25:51"
   }
  ]
 }
