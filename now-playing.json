@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T20:32:28-04:00",
+ "generated_at": "2026-12-11T20:36:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-11 20:32:24"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-11 20:36:53"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-11 20:32:24"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-11 20:28:26"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-11 20:19:17"
-  },
-  {
-   "title": "Heavy Denim",
-   "started": "2026-12-11 20:14:07"
   }
  ]
 }
