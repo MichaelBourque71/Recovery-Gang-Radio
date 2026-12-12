@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:27:55-04:00",
+ "generated_at": "2026-12-12T15:33:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-12 15:27:52"
+  "title": "Killdozer Army",
+  "started": "2026-12-12 15:33:37"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-12 15:27:52"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-12 15:24:51"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-12 15:12:21"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-12 15:08:03"
   }
  ]
 }
