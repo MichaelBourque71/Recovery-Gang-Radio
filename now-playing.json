@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T17:39:50-04:00",
+ "generated_at": "2026-12-12T17:44:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Shoulder To Shoulder",
-  "started": "2026-12-12 17:38:22"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-12 17:43:07"
  },
  "previous": [
+  {
+   "title": "Shoulder To Shoulder",
+   "started": "2026-12-12 17:38:22"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-12 17:31:36"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-12 17:19:28"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-12 17:12:05"
   }
  ]
 }
