@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T18:09:32-04:00",
+ "generated_at": "2026-12-12T18:16:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-12 18:09:15"
+  "title": "Weaponized Children",
+  "started": "2026-12-12 18:14:42"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-12 18:09:15"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-12 18:05:48"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-12 17:55:00"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-12 17:53:01"
   }
  ]
 }
