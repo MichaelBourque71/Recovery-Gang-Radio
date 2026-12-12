@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T09:07:45-04:00",
+ "generated_at": "2026-12-12T09:11:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-12 09:07:41"
+  "title": "Orange Rage (TDS)",
+  "started": "2026-12-12 09:11:39"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-12 09:07:41"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-12 09:04:27"
@@ -21,10 +25,6 @@
   {
    "title": "Day And Night",
    "started": "2026-12-12 08:52:31"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-12-12 08:47:54"
   }
  ]
 }
