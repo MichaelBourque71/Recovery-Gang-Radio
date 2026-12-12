@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T11:22:20-04:00",
+ "generated_at": "2026-12-12T11:26:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-12 11:22:19"
+  "title": "Burn It Slow",
+  "started": "2026-12-12 11:26:08"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-12 11:22:19"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-12 11:17:31"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-12 11:06:35"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-12 11:03:18"
   }
  ]
 }
