@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T08:00:30-04:00",
+ "generated_at": "2026-12-12T08:04:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-12 08:00:27"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-12 08:04:54"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-12 08:00:27"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-12-12 07:56:57"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-12 07:48:05"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-12 07:44:48"
   }
  ]
 }
