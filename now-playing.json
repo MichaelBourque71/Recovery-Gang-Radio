@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T03:40:59-04:00",
+ "generated_at": "2026-12-12T03:45:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-12 03:40:58"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-12 03:45:11"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-12 03:40:58"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-12 03:38:04"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-12 03:25:51"
-  },
-  {
-   "title": "I Don’t Care Who You Love",
-   "started": "2026-12-12 03:21:22"
   }
  ]
 }
