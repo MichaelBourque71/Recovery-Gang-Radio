@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T09:45:16-04:00",
+ "generated_at": "2026-12-12T09:49:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-12 09:45:16"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-12 09:49:30"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-12 09:45:16"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-12 09:39:55"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-12 09:27:52"
-  },
-  {
-   "title": "I Ain't No Saint (But I Love Jesus)",
-   "started": "2026-12-12 09:22:45"
   }
  ]
 }
