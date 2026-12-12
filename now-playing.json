@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T14:40:57-04:00",
+ "generated_at": "2026-12-12T14:44:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-12 14:40:56"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-12 14:44:08"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-12 14:40:56"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-12 14:38:42"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-12 14:27:28"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-12 14:23:09"
   }
  ]
 }
