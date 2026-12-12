@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T16:46:06-04:00",
+ "generated_at": "2026-12-12T16:48:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-12 16:44:46"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-12-12 16:48:02"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-12 16:44:46"
+  },
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-12 16:39:50"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-12 16:28:58"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-12 16:25:25"
   }
  ]
 }
