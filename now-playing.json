@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T20:54:21-04:00",
+ "generated_at": "2026-12-11T20:58:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-11 20:54:18"
+  "title": "Doughnut Doug",
+  "started": "2026-12-11 20:58:02"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-11 20:54:18"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-11 20:50:59"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-11 20:36:53"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-11 20:32:24"
   }
  ]
 }
