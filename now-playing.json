@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-12T11:06:39-04:00",
+ "generated_at": "2026-12-12T11:14:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-12 11:06:35"
+  "title": "You Don’t Own Me",
+  "started": "2026-12-12 11:14:40"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-12 11:10:54"
+  },
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-12 11:06:35"
+  },
   {
    "title": "You",
    "started": "2026-12-12 11:03:18"
@@ -17,14 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-12 10:55:48"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-12 10:51:56"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-12 10:49:00"
   }
  ]
 }
