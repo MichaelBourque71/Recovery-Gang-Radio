@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T11:36:03-04:00",
+ "generated_at": "2026-12-12T11:41:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-12 11:36:01"
+  "title": "Alignment",
+  "started": "2026-12-12 11:41:39"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-12 11:36:01"
+  },
   {
    "title": "Out There",
    "started": "2026-12-12 11:30:11"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-12 11:17:31"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-12 11:14:40"
   }
  ]
 }
