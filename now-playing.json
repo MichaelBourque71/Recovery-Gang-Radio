@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T23:55:32-04:00",
+ "generated_at": "2026-12-11T23:58:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-11 23:55:32"
+  "title": "I Do What I Want",
+  "started": "2026-12-11 23:58:42"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-11 23:55:32"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-11 23:51:37"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-11 23:36:10"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-11 23:32:06"
   }
  ]
 }
