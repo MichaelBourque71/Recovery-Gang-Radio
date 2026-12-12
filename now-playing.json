@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T00:14:26-04:00",
+ "generated_at": "2026-12-12T00:17:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-12 00:14:24"
+  "title": "Money & Fame",
+  "started": "2026-12-12 00:17:33"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-12 00:14:24"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-12 00:10:19"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-11 23:55:32"
-  },
-  {
-   "title": "Hack It Or Slash It",
-   "started": "2026-12-11 23:51:37"
   }
  ]
 }
