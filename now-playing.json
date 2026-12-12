@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T04:34:30-04:00",
+ "generated_at": "2026-12-12T04:37:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-12 04:34:29"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-12 04:37:24"
  },
  "previous": [
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-12 04:34:29"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-12 04:30:03"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-12 04:15:23"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-12 04:09:11"
   }
  ]
 }
