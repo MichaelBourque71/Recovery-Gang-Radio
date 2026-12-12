@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T22:30:47-04:00",
+ "generated_at": "2026-12-11T22:34:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glazed Meat (alternate)",
-  "started": "2026-12-11 22:30:44"
+  "title": "Greatest Hits",
+  "started": "2026-12-11 22:34:03"
  },
  "previous": [
+  {
+   "title": "Glazed Meat (alternate)",
+   "started": "2026-12-11 22:30:44"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-11 22:26:23"
@@ -21,10 +25,6 @@
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-11 22:14:31"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-11 22:09:56"
   }
  ]
 }
