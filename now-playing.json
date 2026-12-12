@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T03:38:06-04:00",
+ "generated_at": "2026-12-12T03:40:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-12 03:38:04"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-12 03:40:58"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-12 03:38:04"
+  },
   {
    "title": "Out There",
    "started": "2026-12-12 03:32:33"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-12 03:21:22"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-12 03:17:47"
   }
  ]
 }
