@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T14:58:05-04:00",
+ "generated_at": "2026-12-12T15:01:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Its And Or Thems",
-  "started": "2026-12-12 14:58:04"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-12 15:01:24"
  },
  "previous": [
+  {
+   "title": "The Its And Or Thems",
+   "started": "2026-12-12 14:58:04"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-12 14:54:28"
@@ -21,10 +25,6 @@
   {
    "title": "Died For Lies",
    "started": "2026-12-12 14:40:56"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-12 14:38:42"
   }
  ]
 }
