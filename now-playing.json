@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T23:24:17-04:00",
+ "generated_at": "2026-12-11T23:27:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-11 23:24:12"
+  "title": "It Was Time",
+  "started": "2026-12-11 23:27:49"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-11 23:24:12"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-11 23:18:21"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-11 23:05:18"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-11 23:01:07"
   }
  ]
 }
