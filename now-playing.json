@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T20:58:02-04:00",
+ "generated_at": "2026-12-11T20:59:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-11 20:58:02"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-11 20:59:50"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-11 20:58:02"
+  },
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-11 20:54:18"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-11 20:40:47"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-11 20:36:53"
   }
  ]
 }
