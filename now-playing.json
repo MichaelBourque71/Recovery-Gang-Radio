@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T00:24:18-04:00",
+ "generated_at": "2026-12-12T00:26:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-12-12 00:24:16"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-12 00:26:53"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-12-12 00:24:16"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-12 00:17:33"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-12 00:03:12"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-11 23:58:42"
   }
  ]
 }
