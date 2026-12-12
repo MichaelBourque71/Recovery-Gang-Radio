@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T03:56:58-04:00",
+ "generated_at": "2026-12-12T04:01:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-12 03:56:57"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-12 04:01:31"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-12 03:56:57"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-12 03:52:48"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-12 03:40:58"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-12 03:38:04"
   }
  ]
 }
