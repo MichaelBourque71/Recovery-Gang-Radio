@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T13:19:15-04:00",
+ "generated_at": "2026-12-12T13:24:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-12 13:19:11"
+  "title": "Mushroom Parade",
+  "started": "2026-12-12 13:24:00"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-12 13:19:11"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-12 13:15:14"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-12 13:02:16"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-12 12:56:19"
   }
  ]
 }
