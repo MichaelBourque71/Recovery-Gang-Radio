@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T19:08:46-04:00",
+ "generated_at": "2026-12-12T19:13:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Unstoppable Force",
-  "started": "2026-12-12 19:08:17"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-12 19:11:43"
  },
  "previous": [
+  {
+   "title": "Unstoppable Force",
+   "started": "2026-12-12 19:08:17"
+  },
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-12 19:04:44"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-12 18:50:51"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-12 18:47:39"
   }
  ]
 }
