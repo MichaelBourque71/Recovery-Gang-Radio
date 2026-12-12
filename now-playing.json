@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T07:54:29-04:00",
+ "generated_at": "2026-12-12T07:57:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-12 07:54:25"
+  "title": "Freedom Wave",
+  "started": "2026-12-12 07:56:57"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-12 07:54:25"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-12 07:50:55"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-12 07:40:08"
-  },
-  {
-   "title": "Killdozer Army",
-   "started": "2026-12-12 07:36:03"
   }
  ]
 }
