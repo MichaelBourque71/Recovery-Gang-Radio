@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T06:31:38-04:00",
+ "generated_at": "2026-12-12T06:34:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-12 06:31:37"
+  "title": "Youth In Asia",
+  "started": "2026-12-12 06:34:52"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-12 06:31:37"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-12 06:26:31"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-12 06:14:36"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-12 06:11:04"
   }
  ]
 }
