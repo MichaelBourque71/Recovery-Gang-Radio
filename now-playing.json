@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T23:18:23-04:00",
+ "generated_at": "2026-12-11T23:24:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-11 23:18:21"
+  "title": "History Collects",
+  "started": "2026-12-11 23:24:12"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-11 23:18:21"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-11 23:14:13"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-11 23:01:07"
-  },
-  {
-   "title": "Lines In Stone",
-   "started": "2026-12-11 22:58:02"
   }
  ]
 }
