@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:49:00-04:00",
+ "generated_at": "2026-12-12T15:52:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-12 15:48:57"
+  "title": "Painted Signals",
+  "started": "2026-12-12 15:52:45"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-12 15:48:57"
+  },
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-12 15:45:16"
@@ -21,10 +25,6 @@
   {
    "title": "Killdozer Army",
    "started": "2026-12-12 15:33:37"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-12 15:27:52"
   }
  ]
 }
