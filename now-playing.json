@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T04:06:31-04:00",
+ "generated_at": "2026-12-12T04:09:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Cognitively Deceased",
-  "started": "2026-12-12 04:06:29"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-12 04:09:11"
  },
  "previous": [
+  {
+   "title": "Cognitively Deceased",
+   "started": "2026-12-12 04:06:29"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-12 04:01:31"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-12 03:47:46"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-12 03:45:11"
   }
  ]
 }
