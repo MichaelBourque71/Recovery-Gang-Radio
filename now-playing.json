@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T04:30:04-04:00",
+ "generated_at": "2026-12-12T04:34:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-12 04:30:03"
+  "title": "Lines In Stone",
+  "started": "2026-12-12 04:34:29"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-12 04:30:03"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-12 04:24:32"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-12 04:09:11"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-12 04:06:29"
   }
  ]
 }
