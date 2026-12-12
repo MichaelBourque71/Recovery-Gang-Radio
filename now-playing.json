@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T13:07:16-04:00",
+ "generated_at": "2026-12-12T13:11:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Do What I Want",
-  "started": "2026-12-12 13:07:12"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-12 13:11:43"
  },
  "previous": [
+  {
+   "title": "I Do What I Want",
+   "started": "2026-12-12 13:07:12"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-12 13:02:16"
@@ -21,10 +25,6 @@
   {
    "title": "Day And Night",
    "started": "2026-12-12 12:45:10"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-12 12:40:54"
   }
  ]
 }
