@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T12:40:58-04:00",
+ "generated_at": "2026-12-12T12:45:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-12 12:40:54"
+  "title": "Day And Night",
+  "started": "2026-12-12 12:45:10"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-12 12:40:54"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-12 12:37:29"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-12 12:24:12"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-12 12:19:03"
   }
  ]
 }
