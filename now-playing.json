@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T16:21:49-04:00",
+ "generated_at": "2026-12-12T16:25:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-12 16:21:47"
+  "title": "My Duty Is To My Heart",
+  "started": "2026-12-12 16:25:25"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-12 16:21:47"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-12 16:17:53"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-12 16:07:52"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-12 16:04:17"
   }
  ]
 }
