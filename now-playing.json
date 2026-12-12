@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:56:23-04:00",
+ "generated_at": "2026-12-12T16:01:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-12 15:56:22"
+  "title": "Stand for Freedom",
+  "started": "2026-12-12 16:01:23"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-12 15:56:22"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-12 15:52:45"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-12 15:41:25"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-12 15:37:40"
   }
  ]
 }
