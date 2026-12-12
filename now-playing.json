@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T15:37:41-04:00",
+ "generated_at": "2026-12-12T15:41:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-12 15:37:40"
+  "title": "Living For Peace",
+  "started": "2026-12-12 15:41:25"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-12 15:37:40"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-12 15:33:37"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-12 15:20:33"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-12 15:15:45"
   }
  ]
 }
