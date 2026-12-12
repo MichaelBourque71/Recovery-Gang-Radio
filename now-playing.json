@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T17:08:42-04:00",
+ "generated_at": "2026-12-12T17:12:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Its And Or Thems",
-  "started": "2026-12-12 17:08:40"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-12 17:12:05"
  },
  "previous": [
+  {
+   "title": "The Its And Or Thems",
+   "started": "2026-12-12 17:08:40"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-12 17:03:12"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-12 16:52:29"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-12 16:48:02"
   }
  ]
 }
