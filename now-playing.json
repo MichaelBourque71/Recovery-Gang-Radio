@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T10:55:51-04:00",
+ "generated_at": "2026-12-12T10:59:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-12 10:55:48"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-12 10:59:21"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-12 10:55:48"
+  },
   {
    "title": "Yes",
    "started": "2026-12-12 10:51:56"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-12 10:40:57"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-12 10:36:29"
   }
  ]
 }
