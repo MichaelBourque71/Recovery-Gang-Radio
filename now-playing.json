@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T03:21:25-04:00",
+ "generated_at": "2026-12-12T03:25:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-12 03:21:22"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-12 03:25:51"
  },
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-12 03:21:22"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-12 03:17:47"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-12 03:05:56"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-12 03:01:59"
   }
  ]
 }
