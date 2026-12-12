@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T10:11:30-04:00",
+ "generated_at": "2026-12-12T10:17:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-12 10:11:27"
+  "title": "I Think My Ex Rides A Broom",
+  "started": "2026-12-12 10:17:22"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-12 10:11:27"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-12 10:07:25"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-12 09:55:36"
-  },
-  {
-   "title": "Southbound 737",
-   "started": "2026-12-12 09:52:18"
   }
  ]
 }
