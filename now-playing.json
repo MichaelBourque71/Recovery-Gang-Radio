@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T12:45:11-04:00",
+ "generated_at": "2026-12-12T12:50:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-12 12:45:10"
+  "title": "Nature Is Talking",
+  "started": "2026-12-12 12:50:01"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-12 12:45:10"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-12 12:40:54"
@@ -21,10 +25,6 @@
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-12 12:27:47"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-12 12:24:12"
   }
  ]
 }
