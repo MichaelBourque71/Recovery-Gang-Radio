@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T18:36:21-04:00",
+ "generated_at": "2026-12-12T18:41:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-12 18:35:29"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-12 18:39:39"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-12 18:35:29"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-12 18:31:45"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-12 18:17:54"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-12 18:14:42"
   }
  ]
 }
