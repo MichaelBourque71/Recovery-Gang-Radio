@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T16:12:51-04:00",
+ "generated_at": "2026-12-12T16:14:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-12 16:12:47"
+  "title": "History Collects",
+  "started": "2026-12-12 16:14:43"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-12 16:12:47"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-12 16:07:52"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-12 15:56:22"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-12 15:52:45"
   }
  ]
 }
