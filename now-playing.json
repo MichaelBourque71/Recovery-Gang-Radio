@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-11T22:47:12-04:00",
+ "generated_at": "2026-12-11T22:50:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Won't Stop Being Me",
-  "started": "2026-12-11 22:47:12"
+  "title": "Wrong Hole, Wrong Goal (Reggae version)",
+  "started": "2026-12-11 22:50:30"
  },
  "previous": [
+  {
+   "title": "Won't Stop Being Me",
+   "started": "2026-12-11 22:47:12"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-11 22:43:57"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-12-11 22:34:03"
-  },
-  {
-   "title": "Glazed Meat (alternate)",
-   "started": "2026-12-11 22:30:44"
   }
  ]
 }
