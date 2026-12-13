@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T08:54:50-04:00",
+ "generated_at": "2026-12-13T08:57:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-13 08:52:44"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-13 08:57:02"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-13 08:52:44"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-13 08:48:48"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-13 08:36:29"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-13 08:33:05"
   }
  ]
 }
