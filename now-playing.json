@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T12:36:03-04:00",
+ "generated_at": "2026-12-13T12:39:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-13 12:36:02"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-13 12:39:22"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-13 12:36:02"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-13 12:31:24"
@@ -21,10 +25,6 @@
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-13 12:20:06"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-13 12:16:46"
   }
  ]
 }
