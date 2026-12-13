@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T02:34:26-04:00",
+ "generated_at": "2026-12-13T02:37:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-13 02:33:41"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-13 02:36:23"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-13 02:33:41"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-13 02:30:41"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-13 02:17:38"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-13 02:14:10"
   }
  ]
 }
