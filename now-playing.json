@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T19:40:47-04:00",
+ "generated_at": "2026-12-13T19:44:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-13 19:40:45"
+  "title": "Delaware Sniff",
+  "started": "2026-12-13 19:44:21"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-13 19:40:45"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-13 19:35:12"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-13 19:26:44"
-  },
-  {
-   "title": "Invisible String",
-   "started": "2026-12-13 19:22:25"
   }
  ]
 }
