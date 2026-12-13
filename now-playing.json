@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T08:50:20-04:00",
+ "generated_at": "2026-12-13T08:54:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-13 08:48:48"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-13 08:52:44"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-13 08:48:48"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-13 08:43:44"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-13 08:33:05"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-12-13 08:28:09"
   }
  ]
 }
