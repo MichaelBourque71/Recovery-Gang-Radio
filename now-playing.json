@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T01:09:41-04:00",
+ "generated_at": "2026-12-13T01:15:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-13 01:09:41"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-13 01:15:34"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-13 01:09:41"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-13 01:05:24"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-13 00:52:31"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-13 00:48:15"
   }
  ]
 }
