@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T16:28:32-04:00",
+ "generated_at": "2026-12-13T16:31:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-13 16:28:28"
+  "title": "Dead Ideology ",
+  "started": "2026-12-13 16:31:36"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-13 16:28:28"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-13 16:25:17"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-13 16:13:41"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-13 16:10:53"
   }
  ]
 }
