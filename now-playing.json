@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T23:55:54-04:00",
+ "generated_at": "2026-12-13T00:01:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-12 23:54:42"
+  "title": "Man With the Backbone",
+  "started": "2026-12-12 23:59:18"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-12 23:54:42"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-12 23:51:57"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-12 23:39:50"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-12 23:30:33"
   }
  ]
 }
