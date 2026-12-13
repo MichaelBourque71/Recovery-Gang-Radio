@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T22:47:32-04:00",
+ "generated_at": "2026-12-12T22:52:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-12 22:47:11"
+  "title": "Puma-Beaver On The Prowl",
+  "started": "2026-12-12 22:52:54"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-12 22:47:11"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-12 22:41:28"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-12 22:26:51"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-12 22:22:54"
   }
  ]
 }
