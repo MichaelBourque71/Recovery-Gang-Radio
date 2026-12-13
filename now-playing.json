@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T14:08:25-04:00",
+ "generated_at": "2026-12-13T14:12:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-13 14:08:21"
+  "title": "Cognitively Deceased",
+  "started": "2026-12-13 14:12:11"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-13 14:08:21"
+  },
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-13 14:05:26"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-13 13:52:47"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-13 13:50:46"
   }
  ]
 }
