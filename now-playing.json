@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T21:34:05-04:00",
+ "generated_at": "2026-12-12T21:38:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-12 21:33:23"
+  "title": "The Storm Rolls In",
+  "started": "2026-12-12 21:38:41"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-12 21:33:23"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-12 21:29:06"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-12 21:19:53"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-12 21:16:35"
   }
  ]
 }
