@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-13T02:59:23-04:00",
+ "generated_at": "2026-12-13T03:05:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-13 02:58:57"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-13 03:05:45"
  },
  "previous": [
+  {
+   "title": "Here’s a Stack",
+   "started": "2026-12-13 03:02:47"
+  },
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-13 02:58:57"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-13 02:55:20"
@@ -17,14 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-13 02:46:29"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-13 02:42:02"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-13 02:40:02"
   }
  ]
 }
