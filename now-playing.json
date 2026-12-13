@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T23:44:18-04:00",
+ "generated_at": "2026-12-12T23:48:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-12 23:43:53"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-12-12 23:48:47"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-12 23:43:53"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-12 23:39:50"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-12 23:24:28"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-12 23:20:15"
   }
  ]
 }
