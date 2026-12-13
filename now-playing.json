@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T12:12:14-04:00",
+ "generated_at": "2026-12-13T12:16:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-13 12:12:12"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-13 12:16:46"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-13 12:12:12"
+  },
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-13 12:08:40"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-13 11:53:06"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-13 11:48:16"
   }
  ]
 }
