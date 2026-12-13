@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T01:32:43-04:00",
+ "generated_at": "2026-12-13T01:37:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greatest Hits",
-  "started": "2026-12-13 01:32:08"
+  "title": "Alignment",
+  "started": "2026-12-13 01:35:58"
  },
  "previous": [
+  {
+   "title": "Greatest Hits",
+   "started": "2026-12-13 01:32:08"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-13 01:24:39"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-13 01:09:41"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-13 01:05:24"
   }
  ]
 }
