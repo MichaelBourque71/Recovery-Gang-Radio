@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T16:21:35-04:00",
+ "generated_at": "2026-12-13T16:25:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It's Not Happy Holidays, It's Merry Christmas",
-  "started": "2026-12-13 16:21:32"
+  "title": "One Brain Cell",
+  "started": "2026-12-13 16:25:17"
  },
  "previous": [
+  {
+   "title": "It's Not Happy Holidays, It's Merry Christmas",
+   "started": "2026-12-13 16:21:32"
+  },
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-13 16:18:53"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-13 16:05:46"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-13 16:02:12"
   }
  ]
 }
