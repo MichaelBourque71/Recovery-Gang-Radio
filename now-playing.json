@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T02:57:10-04:00",
+ "generated_at": "2026-12-13T02:59:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feeling Froggy",
-  "started": "2026-12-13 02:55:20"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-13 02:58:57"
  },
  "previous": [
+  {
+   "title": "Feeling Froggy",
+   "started": "2026-12-13 02:55:20"
+  },
   {
    "title": "Yes",
    "started": "2026-12-13 02:51:28"
@@ -21,10 +25,6 @@
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-13 02:40:02"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-13 02:36:23"
   }
  ]
 }
