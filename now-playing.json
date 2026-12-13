@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T18:49:01-04:00",
+ "generated_at": "2026-12-13T18:53:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-13 18:48:59"
+  "title": "I Think My Ex Rides A Broom",
+  "started": "2026-12-13 18:53:52"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-13 18:48:59"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-13 18:45:45"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-13 18:34:32"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-13 18:28:13"
   }
  ]
 }
