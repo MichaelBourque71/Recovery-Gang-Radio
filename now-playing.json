@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T03:52:17-04:00",
+ "generated_at": "2026-12-13T03:57:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "LGBTQ",
-  "started": "2026-12-13 03:51:13"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-13 03:55:26"
  },
  "previous": [
+  {
+   "title": "LGBTQ",
+   "started": "2026-12-13 03:51:13"
+  },
   {
    "title": "Southbound 737",
    "started": "2026-12-13 03:47:55"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-13 03:36:15"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-13 03:32:34"
   }
  ]
 }
