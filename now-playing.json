@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T22:07:32-04:00",
+ "generated_at": "2026-12-12T22:12:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-12 22:06:24"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-12 22:10:40"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-12 22:06:24"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-12 22:03:05"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-12 21:51:33"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-12 21:47:47"
   }
  ]
 }
