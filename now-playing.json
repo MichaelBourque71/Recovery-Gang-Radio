@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T04:43:38-04:00",
+ "generated_at": "2026-12-13T04:45:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-13 04:41:54"
+  "title": "Breath Of Policy",
+  "started": "2026-12-13 04:45:41"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-13 04:41:54"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-13 04:38:54"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-12-13 04:27:41"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-13 04:21:32"
   }
  ]
 }
