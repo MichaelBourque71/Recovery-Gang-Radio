@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T13:03:38-04:00",
+ "generated_at": "2026-12-13T13:06:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-13 13:03:33"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-13 13:06:45"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-13 13:03:33"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-13 13:00:50"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-13 12:47:49"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-13 12:43:23"
   }
  ]
 }
