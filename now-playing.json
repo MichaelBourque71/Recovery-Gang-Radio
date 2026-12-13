@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T13:52:52-04:00",
+ "generated_at": "2026-12-13T13:57:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-13 13:52:47"
+  "title": "I'm Ready For This",
+  "started": "2026-12-13 13:57:40"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-13 13:52:47"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-13 13:50:46"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-13 13:38:34"
-  },
-  {
-   "title": "Heavy Denim",
-   "started": "2026-12-13 13:33:12"
   }
  ]
 }
