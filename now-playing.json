@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T16:35:05-04:00",
+ "generated_at": "2026-12-13T16:39:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-12-13 16:35:03"
+  "title": "Orange Rage (TDS)",
+  "started": "2026-12-13 16:39:31"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-12-13 16:35:03"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-13 16:31:36"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-13 16:21:32"
-  },
-  {
-   "title": "The Magic Of Christmas",
-   "started": "2026-12-13 16:18:53"
   }
  ]
 }
