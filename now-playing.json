@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T06:15:06-04:00",
+ "generated_at": "2026-12-13T06:19:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-13 06:14:17"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-13 06:19:13"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-13 06:14:17"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-13 06:09:44"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-13 05:54:42"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-13 05:52:32"
   }
  ]
 }
