@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-13T10:30:29-04:00",
+ "generated_at": "2026-12-13T10:35:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-13 10:29:14"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-13 10:35:26"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-13 10:31:27"
+  },
+  {
+   "title": "What They Want…",
+   "started": "2026-12-13 10:29:14"
+  },
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-13 10:25:42"
@@ -17,14 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-13 10:17:11"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-13 10:12:49"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-13 10:07:33"
   }
  ]
 }
