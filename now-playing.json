@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T13:00:55-04:00",
+ "generated_at": "2026-12-13T13:03:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-13 13:00:50"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-13 13:03:33"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-13 13:00:50"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-13 12:56:25"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-13 12:43:23"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-13 12:39:22"
   }
  ]
 }
