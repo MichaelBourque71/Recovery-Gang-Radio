@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T05:03:49-04:00",
+ "generated_at": "2026-12-13T05:10:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-13 05:02:17"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-12-13 05:07:53"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-13 05:02:17"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-13 04:59:13"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-13 04:45:41"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-13 04:41:54"
   }
  ]
 }
