@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T14:29:00-04:00",
+ "generated_at": "2026-12-13T14:31:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-13 14:28:57"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-13 14:31:11"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-13 14:28:57"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-13 14:23:51"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-13 14:12:11"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-13 14:08:21"
   }
  ]
 }
