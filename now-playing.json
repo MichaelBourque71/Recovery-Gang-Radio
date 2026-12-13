@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T03:21:54-04:00",
+ "generated_at": "2026-12-13T03:24:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-12-13 03:20:00"
+  "title": "Nature Is Talking",
+  "started": "2026-12-13 03:22:56"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-12-13 03:20:00"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-13 03:16:11"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-13 03:02:47"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-13 02:58:57"
   }
  ]
 }
