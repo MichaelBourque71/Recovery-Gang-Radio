@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T21:29:26-04:00",
+ "generated_at": "2026-12-12T21:34:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-12 21:29:06"
+  "title": "Hard Way",
+  "started": "2026-12-12 21:33:23"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-12 21:29:06"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-12 21:26:35"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-12 21:16:35"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-12 21:13:30"
   }
  ]
 }
