@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T20:53:00-04:00",
+ "generated_at": "2026-12-12T20:57:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-12 20:51:55"
+  "title": "Low-End Disorder",
+  "started": "2026-12-12 20:56:43"
  },
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-12 20:51:55"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-12 20:49:13"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-12 20:38:53"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-12-12 20:35:44"
   }
  ]
 }
