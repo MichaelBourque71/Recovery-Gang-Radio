@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T17:53:16-04:00",
+ "generated_at": "2026-12-13T17:58:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can",
-  "started": "2026-12-13 17:53:12"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-13 17:58:13"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can",
+   "started": "2026-12-13 17:53:12"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-13 17:49:06"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-13 17:38:58"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-13 17:34:02"
   }
  ]
 }
