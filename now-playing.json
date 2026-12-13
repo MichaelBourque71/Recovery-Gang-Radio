@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T07:16:07-04:00",
+ "generated_at": "2026-12-13T07:20:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-13 07:15:23"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-12-13 07:18:29"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-13 07:15:23"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-13 07:12:05"
@@ -21,10 +25,6 @@
   {
    "title": "Painted Signals",
    "started": "2026-12-13 06:59:37"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-13 06:54:39"
   }
  ]
 }
