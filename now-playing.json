@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T08:05:49-04:00",
+ "generated_at": "2026-12-13T08:08:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-13 08:04:02"
+  "title": "Mushroom Parade",
+  "started": "2026-12-13 08:07:08"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-13 08:04:02"
+  },
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-13 08:00:31"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-13 07:50:14"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-13 07:44:27"
   }
  ]
 }
