@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T18:02:34-04:00",
+ "generated_at": "2026-12-13T18:07:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-13 18:02:31"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-13 18:07:36"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-13 18:02:31"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-13 17:58:13"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-13 17:47:14"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-13 17:44:10"
   }
  ]
 }
