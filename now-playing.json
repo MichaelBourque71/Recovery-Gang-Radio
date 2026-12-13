@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T22:34:01-04:00",
+ "generated_at": "2026-12-12T22:38:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-12 22:32:44"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-12 22:37:41"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-12 22:32:44"
+  },
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-12 22:26:51"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-12 22:13:13"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-12 22:10:40"
   }
  ]
 }
