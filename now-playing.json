@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T18:26:12-04:00",
+ "generated_at": "2026-12-13T18:28:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-13 18:26:09"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-13 18:28:13"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-13 18:26:09"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-13 18:23:07"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-13 18:11:18"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-13 18:07:36"
   }
  ]
 }
