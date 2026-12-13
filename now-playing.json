@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T07:08:17-04:00",
+ "generated_at": "2026-12-13T07:13:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Man With the Backbone",
-  "started": "2026-12-13 07:07:40"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-13 07:12:05"
  },
  "previous": [
+  {
+   "title": "Man With the Backbone",
+   "started": "2026-12-13 07:07:40"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-13 07:03:14"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-13 06:51:20"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-13 06:47:43"
   }
  ]
 }
