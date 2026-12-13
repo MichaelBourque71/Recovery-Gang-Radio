@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T00:10:52-04:00",
+ "generated_at": "2026-12-13T00:15:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-13 00:09:32"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-13 00:13:47"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-13 00:09:32"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-13 00:07:45"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-12 23:54:42"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-12-12 23:51:57"
   }
  ]
 }
