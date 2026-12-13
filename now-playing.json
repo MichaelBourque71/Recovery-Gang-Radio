@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T10:02:09-04:00",
+ "generated_at": "2026-12-13T10:04:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-13 10:00:31"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-13 10:03:51"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-13 10:00:31"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-13 09:58:38"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-13 09:45:12"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-13 09:41:45"
   }
  ]
 }
