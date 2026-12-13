@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T09:31:41-04:00",
+ "generated_at": "2026-12-13T09:36:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-13 09:30:10"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-12-13 09:34:29"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-13 09:30:10"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-13 09:26:42"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-13 09:14:10"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-13 09:09:53"
   }
  ]
 }
