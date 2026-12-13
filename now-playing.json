@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T20:03:59-04:00",
+ "generated_at": "2026-12-12T20:06:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-12 20:02:31"
+  "title": "Monopoly Mark",
+  "started": "2026-12-12 20:05:52"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-12 20:02:31"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-12 19:58:31"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-12 19:43:10"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-12 19:38:47"
   }
  ]
 }
