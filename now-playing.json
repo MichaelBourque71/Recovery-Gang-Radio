@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T10:09:17-04:00",
+ "generated_at": "2026-12-13T10:13:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-13 10:07:33"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-13 10:12:49"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-13 10:07:33"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-13 10:03:51"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-13 09:52:49"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-13 09:49:09"
   }
  ]
 }
