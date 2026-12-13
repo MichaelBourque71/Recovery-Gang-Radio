@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T22:38:58-04:00",
+ "generated_at": "2026-12-12T22:43:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-12 22:37:41"
+  "title": "Mystical Journey",
+  "started": "2026-12-12 22:41:28"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-12 22:37:41"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-12 22:32:44"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-12 22:18:04"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-12 22:13:13"
   }
  ]
 }
