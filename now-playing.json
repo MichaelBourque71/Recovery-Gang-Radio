@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T08:45:46-04:00",
+ "generated_at": "2026-12-13T08:50:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-13 08:43:44"
+  "title": "Upgraded",
+  "started": "2026-12-13 08:48:48"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-13 08:43:44"
+  },
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-13 08:40:25"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-13 08:28:09"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-13 08:23:49"
   }
  ]
 }
