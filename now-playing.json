@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T08:00:56-04:00",
+ "generated_at": "2026-12-13T08:05:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-13 08:00:31"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-13 08:04:02"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-13 08:00:31"
+  },
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-13 07:57:08"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-13 07:44:27"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-13 07:40:08"
   }
  ]
 }
