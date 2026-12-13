@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T01:59:39-04:00",
+ "generated_at": "2026-12-13T02:04:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Delaware Sniff (Part 2)",
-  "started": "2026-12-13 01:58:37"
+  "title": "Day And Night",
+  "started": "2026-12-13 02:03:10"
  },
  "previous": [
+  {
+   "title": "The Delaware Sniff (Part 2)",
+   "started": "2026-12-13 01:58:37"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-13 01:55:03"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-13 01:43:57"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-13 01:39:53"
   }
  ]
 }
