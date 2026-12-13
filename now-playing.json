@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T12:43:27-04:00",
+ "generated_at": "2026-12-13T12:47:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-13 12:43:23"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-13 12:47:49"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-13 12:43:23"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-13 12:39:22"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-13 12:28:33"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-13 12:24:16"
   }
  ]
 }
