@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T05:42:00-04:00",
+ "generated_at": "2026-12-13T05:44:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-13 05:39:43"
+  "title": "Won't Stop Being Me",
+  "started": "2026-12-13 05:44:01"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-13 05:39:43"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-13 05:37:10"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-13 05:26:49"
-  },
-  {
-   "title": "Killdozer Army",
-   "started": "2026-12-13 05:22:47"
   }
  ]
 }
