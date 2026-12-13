@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T22:43:51-04:00",
+ "generated_at": "2026-12-12T22:47:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-12 22:41:28"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-12 22:47:11"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-12 22:41:28"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-12 22:37:41"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-12 22:22:54"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-12 22:18:04"
   }
  ]
 }
