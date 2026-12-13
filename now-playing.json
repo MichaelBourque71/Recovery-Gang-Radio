@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T17:04:04-04:00",
+ "generated_at": "2026-12-13T17:08:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-13 17:04:03"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-13 17:08:06"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-13 17:04:03"
+  },
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-13 16:59:48"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-13 16:47:22"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-13 16:42:41"
   }
  ]
 }
