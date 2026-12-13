@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T05:10:17-04:00",
+ "generated_at": "2026-12-13T05:12:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right",
-  "started": "2026-12-13 05:07:53"
+  "title": "Money & Fame",
+  "started": "2026-12-13 05:11:17"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right",
+   "started": "2026-12-13 05:07:53"
+  },
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-13 05:02:17"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-13 04:50:52"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-13 04:45:41"
   }
  ]
 }
