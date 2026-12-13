@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T05:52:34-04:00",
+ "generated_at": "2026-12-13T05:54:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-13 05:52:32"
+  "title": "Invisible String",
+  "started": "2026-12-13 05:54:42"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-13 05:52:32"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-13 05:47:19"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-12-13 05:37:10"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-13 05:33:45"
   }
  ]
 }
