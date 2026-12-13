@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T06:19:36-04:00",
+ "generated_at": "2026-12-13T06:24:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-13 06:19:13"
+  "title": "Glazed Meat (alternate)",
+  "started": "2026-12-13 06:22:28"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-13 06:19:13"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-13 06:14:17"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-13 05:58:44"
-  },
-  {
-   "title": "Invisible String",
-   "started": "2026-12-13 05:54:42"
   }
  ]
 }
