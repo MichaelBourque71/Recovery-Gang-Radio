@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T17:47:19-04:00",
+ "generated_at": "2026-12-13T17:49:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-13 17:47:14"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-13 17:49:06"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-13 17:47:14"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-13 17:44:10"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-13 17:30:47"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-13 17:25:35"
   }
  ]
 }
