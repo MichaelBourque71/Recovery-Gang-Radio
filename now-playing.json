@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T16:25:18-04:00",
+ "generated_at": "2026-12-13T16:28:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-13 16:25:17"
+  "title": "Stolen Democracy",
+  "started": "2026-12-13 16:28:28"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-13 16:25:17"
+  },
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-13 16:21:32"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-13 16:10:53"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-13 16:05:46"
   }
  ]
 }
