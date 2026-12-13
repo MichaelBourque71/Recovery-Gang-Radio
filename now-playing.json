@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T08:41:03-04:00",
+ "generated_at": "2026-12-13T08:45:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Its And Or Thems",
-  "started": "2026-12-13 08:40:25"
+  "title": "Fuck Winter",
+  "started": "2026-12-13 08:43:44"
  },
  "previous": [
+  {
+   "title": "The Its And Or Thems",
+   "started": "2026-12-13 08:40:25"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-13 08:36:29"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-13 08:23:49"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-13 08:19:40"
   }
  ]
 }
