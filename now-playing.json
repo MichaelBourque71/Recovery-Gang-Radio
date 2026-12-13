@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T14:48:26-04:00",
+ "generated_at": "2026-12-13T14:53:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-13 14:48:21"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-13 14:53:21"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-13 14:48:21"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-13 14:44:23"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-13 14:34:17"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-13 14:31:11"
   }
  ]
 }
