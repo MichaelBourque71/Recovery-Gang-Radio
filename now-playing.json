@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T05:28:20-04:00",
+ "generated_at": "2026-12-13T05:30:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-13 05:26:49"
+  "title": "Blurred Meridian Lines",
+  "started": "2026-12-13 05:29:53"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-13 05:26:49"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-13 05:22:47"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-13 05:07:53"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-13 05:02:17"
   }
  ]
 }
