@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T18:45:47-04:00",
+ "generated_at": "2026-12-13T18:49:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-13 18:45:45"
+  "title": "It Was Time",
+  "started": "2026-12-13 18:48:59"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-13 18:45:45"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-13 18:42:38"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-13 18:28:13"
-  },
-  {
-   "title": "Silent Night",
-   "started": "2026-12-13 18:26:09"
   }
  ]
 }
