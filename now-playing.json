@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T19:19:28-04:00",
+ "generated_at": "2026-12-13T19:20:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "O Little Town of Bethlehem",
-  "started": "2026-12-13 19:19:27"
+  "title": "It Came Upon a Midnight Clear",
+  "started": "2026-12-13 19:20:37"
  },
  "previous": [
+  {
+   "title": "O Little Town of Bethlehem",
+   "started": "2026-12-13 19:19:27"
+  },
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-13 19:16:14"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-13 19:01:48"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-13 18:57:24"
   }
  ]
 }
