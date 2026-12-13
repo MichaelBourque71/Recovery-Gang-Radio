@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T13:12:45-04:00",
+ "generated_at": "2026-12-13T13:17:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-13 13:12:41"
+  "title": "Killdozer Army",
+  "started": "2026-12-13 13:17:16"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-13 13:12:41"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-13 13:06:45"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-13 12:56:25"
-  },
-  {
-   "title": "Clown In A Crown",
-   "started": "2026-12-13 12:53:05"
   }
  ]
 }
