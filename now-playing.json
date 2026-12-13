@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T21:09:27-04:00",
+ "generated_at": "2026-12-12T21:14:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-12 21:09:01"
+  "title": "Follow The Trail",
+  "started": "2026-12-12 21:13:30"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-12 21:09:01"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-12 21:04:50"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-12 20:51:55"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-12 20:49:13"
   }
  ]
 }
