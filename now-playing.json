@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T19:59:32-04:00",
+ "generated_at": "2026-12-12T20:03:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-12 19:58:31"
+  "title": "Putz in a Suit",
+  "started": "2026-12-12 20:02:31"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-12 19:58:31"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-12 19:54:35"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-12 19:38:47"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-12 19:34:07"
   }
  ]
 }
