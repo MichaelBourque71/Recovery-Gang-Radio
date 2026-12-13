@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T12:53:10-04:00",
+ "generated_at": "2026-12-13T12:56:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-13 12:53:05"
+  "title": "So Take a Chance",
+  "started": "2026-12-13 12:56:25"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-13 12:53:05"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-13 12:47:49"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-13 12:36:02"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-12-13 12:31:24"
   }
  ]
 }
