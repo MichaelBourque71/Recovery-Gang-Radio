@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T02:08:46-04:00",
+ "generated_at": "2026-12-13T02:11:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-13 02:07:58"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-12-13 02:10:47"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-13 02:07:58"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-13 02:03:10"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-13 01:49:31"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-13 01:46:31"
   }
  ]
 }
