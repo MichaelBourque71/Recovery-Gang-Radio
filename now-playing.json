@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T11:02:01-04:00",
+ "generated_at": "2026-12-13T11:05:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-13 11:01:56"
+  "title": "History Collects",
+  "started": "2026-12-13 11:05:22"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-13 11:01:56"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-13 10:57:53"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-13 10:44:38"
-  },
-  {
-   "title": "I Don’t Care Who You Love",
-   "started": "2026-12-13 10:39:56"
   }
  ]
 }
