@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T07:30:26-04:00",
+ "generated_at": "2026-12-13T07:35:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-13 07:30:15"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-13 07:34:44"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-13 07:30:15"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-12-13 07:27:05"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-13 07:15:23"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-13 07:12:05"
   }
  ]
 }
