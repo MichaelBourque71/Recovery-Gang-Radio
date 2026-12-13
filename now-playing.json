@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T18:07:39-04:00",
+ "generated_at": "2026-12-13T18:11:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-13 18:07:36"
+  "title": "Dead Ideology ",
+  "started": "2026-12-13 18:11:18"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-13 18:07:36"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-13 18:02:31"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-13 17:49:06"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-13 17:47:14"
   }
  ]
 }
