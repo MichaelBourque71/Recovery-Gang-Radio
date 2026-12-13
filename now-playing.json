@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T22:26:52-04:00",
+ "generated_at": "2026-12-12T22:34:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-12 22:26:51"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-12 22:32:44"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-12 22:26:51"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-12 22:22:54"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-12 22:10:40"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-12 22:06:24"
   }
  ]
 }
