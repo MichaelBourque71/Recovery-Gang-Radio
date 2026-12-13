@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T07:58:39-04:00",
+ "generated_at": "2026-12-13T08:00:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-13 07:57:08"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-13 08:00:31"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-13 07:57:08"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-13 07:53:11"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-13 07:40:08"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-13 07:34:44"
   }
  ]
 }
