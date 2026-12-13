@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T16:31:37-04:00",
+ "generated_at": "2026-12-13T16:35:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-13 16:31:36"
+  "title": "Outlaws And Oddballs",
+  "started": "2026-12-13 16:35:03"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-13 16:31:36"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-13 16:28:28"
@@ -21,10 +25,6 @@
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-13 16:18:53"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-13 16:13:41"
   }
  ]
 }
