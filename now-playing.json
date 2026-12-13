@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T17:16:16-04:00",
+ "generated_at": "2026-12-13T17:21:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-13 17:16:15"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-13 17:21:34"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-13 17:16:15"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-13 17:13:48"
@@ -21,10 +25,6 @@
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-13 16:59:48"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-13 16:54:53"
   }
  ]
 }
