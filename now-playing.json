@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T14:34:21-04:00",
+ "generated_at": "2026-12-13T14:37:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-13 14:34:17"
+  "title": "History Collects",
+  "started": "2026-12-13 14:37:07"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-13 14:34:17"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-13 14:31:11"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-13 14:19:39"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-13 14:14:52"
   }
  ]
 }
