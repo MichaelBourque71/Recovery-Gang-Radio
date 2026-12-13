@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T18:53:53-04:00",
+ "generated_at": "2026-12-13T18:57:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Think My Ex Rides A Broom",
-  "started": "2026-12-13 18:53:52"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-13 18:57:24"
  },
  "previous": [
+  {
+   "title": "I Think My Ex Rides A Broom",
+   "started": "2026-12-13 18:53:52"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-13 18:48:59"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-13 18:38:43"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-13 18:34:32"
   }
  ]
 }
