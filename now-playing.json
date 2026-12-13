@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T12:20:11-04:00",
+ "generated_at": "2026-12-13T12:24:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Straight Ahead Jed",
-  "started": "2026-12-13 12:20:06"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-13 12:24:16"
  },
  "previous": [
+  {
+   "title": "Straight Ahead Jed",
+   "started": "2026-12-13 12:20:06"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-13 12:16:46"
@@ -21,10 +25,6 @@
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-13 12:03:21"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-13 11:58:36"
   }
  ]
 }
