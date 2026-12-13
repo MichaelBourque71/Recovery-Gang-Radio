@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T19:33:13-04:00",
+ "generated_at": "2026-12-13T19:35:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Keep on Complyin’",
-  "started": "2026-12-13 19:33:12"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-13 19:35:12"
  },
  "previous": [
+  {
+   "title": "If You Keep on Complyin’",
+   "started": "2026-12-13 19:33:12"
+  },
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-13 19:29:46"
@@ -21,10 +25,6 @@
   {
    "title": "It Came Upon a Midnight Clear",
    "started": "2026-12-13 19:20:37"
-  },
-  {
-   "title": "O Little Town of Bethlehem",
-   "started": "2026-12-13 19:19:27"
   }
  ]
 }
