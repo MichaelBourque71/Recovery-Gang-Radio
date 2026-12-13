@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T12:31:27-04:00",
+ "generated_at": "2026-12-13T12:36:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-13 12:31:24"
+  "title": "Putz in a Suit",
+  "started": "2026-12-13 12:36:02"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-13 12:31:24"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-13 12:28:33"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-13 12:16:46"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-13 12:12:12"
   }
  ]
 }
