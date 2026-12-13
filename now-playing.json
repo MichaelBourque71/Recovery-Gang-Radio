@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T09:50:42-04:00",
+ "generated_at": "2026-12-13T09:53:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-13 09:49:09"
+  "title": "Built To Love",
+  "started": "2026-12-13 09:52:49"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-13 09:49:09"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-13 09:45:12"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-13 09:34:29"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-13 09:30:10"
   }
  ]
 }
