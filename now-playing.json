@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T06:52:06-04:00",
+ "generated_at": "2026-12-13T06:56:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-13 06:51:20"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-13 06:54:39"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-13 06:51:20"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-13 06:47:43"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-13 06:36:55"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-13 06:30:54"
   }
  ]
 }
