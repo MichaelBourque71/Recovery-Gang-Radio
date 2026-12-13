@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T00:20:05-04:00",
+ "generated_at": "2026-12-13T00:24:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-13 00:17:58"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-13 00:22:59"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-13 00:17:58"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-13 00:13:47"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-13 00:03:48"
-  },
-  {
-   "title": "Man With the Backbone",
-   "started": "2026-12-12 23:59:18"
   }
  ]
 }
