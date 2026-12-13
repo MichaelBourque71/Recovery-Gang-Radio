@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T22:02:49-04:00",
+ "generated_at": "2026-12-12T22:05:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hip-hop Saved My Life",
-  "started": "2026-12-12 22:00:29"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-12 22:03:05"
  },
  "previous": [
+  {
+   "title": "Hip-hop Saved My Life",
+   "started": "2026-12-12 22:00:29"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-12 21:56:01"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-12 21:43:48"
-  },
-  {
-   "title": "The Storm Rolls In",
-   "started": "2026-12-12 21:38:41"
   }
  ]
 }
