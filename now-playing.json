@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T05:37:20-04:00",
+ "generated_at": "2026-12-13T05:42:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-13 05:37:10"
+  "title": "It Was Time",
+  "started": "2026-12-13 05:39:43"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-13 05:37:10"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-13 05:33:45"
@@ -21,10 +25,6 @@
   {
    "title": "Killdozer Army",
    "started": "2026-12-13 05:22:47"
-  },
-  {
-   "title": "I Ain't No Saint (But I Love Jesus)",
-   "started": "2026-12-13 05:17:40"
   }
  ]
 }
