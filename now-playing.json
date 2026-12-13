@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T06:56:54-04:00",
+ "generated_at": "2026-12-13T07:01:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-13 06:54:39"
+  "title": "Painted Signals",
+  "started": "2026-12-13 06:59:37"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-13 06:54:39"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-13 06:51:20"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-13 06:39:45"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-13 06:36:55"
   }
  ]
 }
