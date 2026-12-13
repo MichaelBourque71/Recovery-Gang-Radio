@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T01:41:41-04:00",
+ "generated_at": "2026-12-13T01:46:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-13 01:39:53"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-13 01:43:57"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-13 01:39:53"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-13 01:35:58"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-13 01:20:45"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-13 01:15:34"
   }
  ]
 }
