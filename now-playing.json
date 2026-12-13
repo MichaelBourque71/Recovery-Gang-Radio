@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T14:53:23-04:00",
+ "generated_at": "2026-12-13T14:57:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-13 14:53:21"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-13 14:57:32"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-13 14:53:21"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-13 14:48:21"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-13 14:37:07"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-13 14:34:17"
   }
  ]
 }
