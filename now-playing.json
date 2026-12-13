@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T06:33:22-04:00",
+ "generated_at": "2026-12-13T06:37:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-13 06:30:54"
+  "title": "Follow The Trail",
+  "started": "2026-12-13 06:36:55"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-13 06:30:54"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-13 06:25:47"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-13 06:14:17"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-13 06:09:44"
   }
  ]
 }
