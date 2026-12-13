@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T02:29:36-04:00",
+ "generated_at": "2026-12-13T02:32:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-13 02:27:47"
+  "title": "Stolen Democracy",
+  "started": "2026-12-13 02:30:41"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-13 02:27:47"
+  },
   {
    "title": "Out There",
    "started": "2026-12-13 02:22:05"
@@ -21,10 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-13 02:10:47"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-13 02:07:58"
   }
  ]
 }
