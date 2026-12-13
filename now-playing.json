@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T10:28:09-04:00",
+ "generated_at": "2026-12-13T10:30:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Neurotic Kitty",
-  "started": "2026-12-13 10:25:42"
+  "title": "What They Want…",
+  "started": "2026-12-13 10:29:14"
  },
  "previous": [
+  {
+   "title": "Neurotic Kitty",
+   "started": "2026-12-13 10:25:42"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-13 10:23:41"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-13 10:07:33"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-13 10:03:51"
   }
  ]
 }
