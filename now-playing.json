@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T10:04:33-04:00",
+ "generated_at": "2026-12-13T10:09:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-13 10:03:51"
+  "title": "Hard Way",
+  "started": "2026-12-13 10:07:33"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-13 10:03:51"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-13 10:00:31"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-13 09:49:09"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-13 09:45:12"
   }
  ]
 }
