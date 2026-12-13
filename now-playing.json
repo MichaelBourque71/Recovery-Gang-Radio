@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T09:15:22-04:00",
+ "generated_at": "2026-12-13T09:20:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-13 09:14:10"
+  "title": "Allah Abracadabra",
+  "started": "2026-12-13 09:18:46"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-13 09:14:10"
+  },
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-13 09:09:53"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-13 08:57:02"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-13 08:52:44"
   }
  ]
 }
