@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T01:37:13-04:00",
+ "generated_at": "2026-12-13T01:41:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-12-13 01:35:58"
+  "title": "Burn It Slow",
+  "started": "2026-12-13 01:39:53"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-12-13 01:35:58"
+  },
   {
    "title": "Greatest Hits",
    "started": "2026-12-13 01:32:08"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-13 01:15:34"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-13 01:09:41"
   }
  ]
 }
