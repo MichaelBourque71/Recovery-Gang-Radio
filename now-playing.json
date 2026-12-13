@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T21:53:17-04:00",
+ "generated_at": "2026-12-12T21:57:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-12 21:51:33"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-12 21:56:01"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-12 21:51:33"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-12 21:47:47"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-12 21:33:23"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-12 21:29:06"
   }
  ]
 }
