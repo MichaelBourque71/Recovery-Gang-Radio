@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T23:30:21-04:00",
+ "generated_at": "2026-12-12T23:32:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-12 23:28:32"
+  "title": "Your Feet on Steady Ground",
+  "started": "2026-12-12 23:30:33"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-12 23:28:32"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-12 23:24:28"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-12 23:14:11"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-12 23:10:30"
   }
  ]
 }
