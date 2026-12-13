@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T03:57:55-04:00",
+ "generated_at": "2026-12-13T04:02:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-13 03:55:26"
+  "title": "Greedy Bitch",
+  "started": "2026-12-13 04:01:02"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-13 03:55:26"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-13 03:51:13"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-13 03:40:59"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-13 03:36:15"
   }
  ]
 }
