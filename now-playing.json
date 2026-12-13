@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T03:24:16-04:00",
+ "generated_at": "2026-12-13T03:31:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-13 03:22:56"
+  "title": "Time For Talking",
+  "started": "2026-12-13 03:29:23"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-13 03:22:56"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-13 03:20:00"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-13 03:05:45"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-13 03:02:47"
   }
  ]
 }
