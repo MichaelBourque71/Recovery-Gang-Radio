@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T01:15:50-04:00",
+ "generated_at": "2026-12-13T01:22:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-13 01:15:34"
+  "title": "Space Cadet",
+  "started": "2026-12-13 01:20:45"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-13 01:15:34"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-13 01:09:41"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-13 00:56:11"
-  },
-  {
-   "title": "It's Not Happy Holidays, It's Merry Christmas",
-   "started": "2026-12-13 00:52:31"
   }
  ]
 }
