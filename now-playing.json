@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T22:14:48-04:00",
+ "generated_at": "2026-12-12T22:19:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-12-12 22:13:13"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-12 22:18:04"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-12-12 22:13:13"
+  },
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-12 22:10:40"
@@ -21,10 +25,6 @@
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-12 22:00:29"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-12 21:56:01"
   }
  ]
 }
