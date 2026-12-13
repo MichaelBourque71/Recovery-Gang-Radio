@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T20:37:48-04:00",
+ "generated_at": "2026-12-12T20:40:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-12 20:35:44"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-12 20:38:53"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-12 20:35:44"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-12 20:31:06"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-12 20:16:38"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-12 20:12:47"
   }
  ]
 }
