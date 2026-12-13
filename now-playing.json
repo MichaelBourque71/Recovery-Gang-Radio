@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T21:43:48-04:00",
+ "generated_at": "2026-12-12T21:48:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-12 21:43:48"
+  "title": "GUMMERS",
+  "started": "2026-12-12 21:47:47"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-12 21:43:48"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-12 21:38:41"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-12 21:26:35"
-  },
-  {
-   "title": "Youth In Asia",
-   "started": "2026-12-12 21:23:21"
   }
  ]
 }
