@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T17:13:49-04:00",
+ "generated_at": "2026-12-13T17:16:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-13 17:13:48"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-13 17:16:15"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-13 17:13:48"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-13 17:08:06"
@@ -21,10 +25,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-13 16:54:53"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-13 16:51:42"
   }
  ]
 }
