@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T08:28:14-04:00",
+ "generated_at": "2026-12-13T08:33:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-13 08:28:09"
+  "title": "Duck On The Dash",
+  "started": "2026-12-13 08:33:05"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-13 08:28:09"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-13 08:23:49"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-13 08:09:57"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-13 08:07:08"
   }
  ]
 }
