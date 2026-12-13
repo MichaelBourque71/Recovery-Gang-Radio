@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T03:33:44-04:00",
+ "generated_at": "2026-12-13T03:36:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-13 03:32:34"
+  "title": "Weed Coughs",
+  "started": "2026-12-13 03:36:15"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-13 03:32:34"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-13 03:29:23"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-13 03:16:11"
-  },
-  {
-   "title": "Hard Land, Free People",
-   "started": "2026-12-13 03:11:04"
   }
  ]
 }
