@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T01:05:26-04:00",
+ "generated_at": "2026-12-13T01:09:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-13 01:05:24"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-13 01:09:41"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-13 01:05:24"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-13 01:01:33"
@@ -21,10 +25,6 @@
   {
    "title": "Delaware Sniff",
    "started": "2026-12-13 00:48:15"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-13 00:44:48"
   }
  ]
 }
