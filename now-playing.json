@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T22:12:23-04:00",
+ "generated_at": "2026-12-12T22:14:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-12 22:10:40"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-12 22:13:13"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-12 22:10:40"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-12 22:06:24"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-12 21:56:01"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-12 21:51:33"
   }
  ]
 }
