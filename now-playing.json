@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T02:23:00-04:00",
+ "generated_at": "2026-12-13T02:29:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-13 02:22:05"
+  "title": "Stand for Freedom",
+  "started": "2026-12-13 02:27:47"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-13 02:22:05"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-13 02:17:38"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-13 02:07:58"
-  },
-  {
-   "title": "Day And Night",
-   "started": "2026-12-13 02:03:10"
   }
  ]
 }
