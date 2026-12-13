@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T20:25:15-04:00",
+ "generated_at": "2026-12-12T20:31:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-12 20:25:15"
+  "title": "Her Beaver Is Full of Ticks (Funk Version)",
+  "started": "2026-12-12 20:31:06"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-12 20:25:15"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-12 20:20:44"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-12 20:08:49"
-  },
-  {
-   "title": "Monopoly Mark",
-   "started": "2026-12-12 20:05:52"
   }
  ]
 }
