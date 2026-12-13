@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-12T22:57:45-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-12T23:00:22-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Feel Alright",
+  "started": "2026-12-12 22:57:38"
+ },
  "previous": [
   {
    "title": "Puma-Beaver On The Prowl",
