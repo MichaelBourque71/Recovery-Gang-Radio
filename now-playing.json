@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T00:06:06-04:00",
+ "generated_at": "2026-12-13T00:08:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Muscle Cars & Motorcycles",
-  "started": "2026-12-13 00:03:48"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-13 00:07:45"
  },
  "previous": [
+  {
+   "title": "Muscle Cars & Motorcycles",
+   "started": "2026-12-13 00:03:48"
+  },
   {
    "title": "Man With the Backbone",
    "started": "2026-12-12 23:59:18"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-12 23:48:47"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-12 23:43:53"
   }
  ]
 }
