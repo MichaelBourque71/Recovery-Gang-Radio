@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T12:28:34-04:00",
+ "generated_at": "2026-12-13T12:31:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-13 12:28:33"
+  "title": "Her Beaver Is Full of Ticks (Funk Version)",
+  "started": "2026-12-13 12:31:24"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-13 12:28:33"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-13 12:24:16"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-13 12:12:12"
-  },
-  {
-   "title": "Stand Up And Shout",
-   "started": "2026-12-13 12:08:40"
   }
  ]
 }
