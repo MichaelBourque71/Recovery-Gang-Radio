@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T01:24:57-04:00",
+ "generated_at": "2026-12-13T01:32:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Prayer In The Noise",
-  "started": "2026-12-13 01:24:39"
+  "title": "Greatest Hits",
+  "started": "2026-12-13 01:32:08"
  },
  "previous": [
+  {
+   "title": "The Prayer In The Noise",
+   "started": "2026-12-13 01:24:39"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-13 01:20:45"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-13 01:05:24"
-  },
-  {
-   "title": "Vibrators And Spatulas",
-   "started": "2026-12-13 01:01:33"
   }
  ]
 }
