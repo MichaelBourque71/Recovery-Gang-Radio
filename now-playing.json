@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T18:28:18-04:00",
+ "generated_at": "2026-12-13T18:34:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-13 18:28:13"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-13 18:34:32"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-13 18:28:13"
+  },
   {
    "title": "Silent Night",
    "started": "2026-12-13 18:26:09"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-13 18:14:52"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-13 18:11:18"
   }
  ]
 }
