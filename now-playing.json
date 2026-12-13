@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T09:10:52-04:00",
+ "generated_at": "2026-12-13T09:15:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-13 09:09:53"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-12-13 09:14:10"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-13 09:09:53"
+  },
   {
    "title": "Take Our Country Back",
    "started": "2026-12-13 09:04:25"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-13 08:52:44"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-13 08:48:48"
   }
  ]
 }
