@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T04:18:10-04:00",
+ "generated_at": "2026-12-13T04:23:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-13 04:16:50"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-13 04:21:32"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-13 04:16:50"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-13 04:11:48"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-13 04:01:02"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-13 03:55:26"
   }
  ]
 }
