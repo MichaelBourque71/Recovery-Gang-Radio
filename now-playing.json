@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T12:16:46-04:00",
+ "generated_at": "2026-12-13T12:20:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-13 12:16:46"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-13 12:20:06"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-13 12:16:46"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-13 12:12:12"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-13 11:58:36"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-13 11:53:06"
   }
  ]
 }
