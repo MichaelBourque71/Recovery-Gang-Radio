@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T23:32:39-04:00",
+ "generated_at": "2026-12-12T23:37:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Your Feet on Steady Ground",
-  "started": "2026-12-12 23:30:33"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-12 23:35:51"
  },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-12 23:30:33"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-12 23:28:32"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-12 23:17:06"
-  },
-  {
-   "title": "Lines In Stone",
-   "started": "2026-12-12 23:14:11"
   }
  ]
 }
