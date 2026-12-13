@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T13:46:40-04:00",
+ "generated_at": "2026-12-13T13:50:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-13 13:46:38"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-12-13 13:50:46"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-13 13:46:38"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-13 13:42:41"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-13 13:28:23"
-  },
-  {
-   "title": "Intolerant Tolerance",
-   "started": "2026-12-13 13:24:23"
   }
  ]
 }
