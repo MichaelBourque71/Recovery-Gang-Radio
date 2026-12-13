@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-12T21:07:03-04:00",
+ "generated_at": "2026-12-12T21:09:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-12 21:04:50"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-12 21:09:01"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-12 21:04:50"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-12 21:00:45"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-12 20:49:13"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-12 20:45:10"
   }
  ]
 }
