@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T01:25:23-04:00",
+ "generated_at": "2026-12-14T01:31:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-14 01:25:18"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-14 01:31:14"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-14 01:25:18"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-14 01:21:34"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-14 01:11:51"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-14 01:08:52"
   }
  ]
 }
