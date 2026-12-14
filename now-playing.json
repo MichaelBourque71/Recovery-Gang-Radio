@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T14:53:46-04:00",
+ "generated_at": "2026-12-14T14:58:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-14 14:53:41"
+  "title": "The Its And Or Thems",
+  "started": "2026-12-14 14:58:30"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-14 14:53:41"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-14 14:50:58"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-14 14:38:16"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-14 14:33:22"
   }
  ]
 }
