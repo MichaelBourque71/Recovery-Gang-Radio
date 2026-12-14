@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T03:14:41-04:00",
+ "generated_at": "2026-12-14T03:19:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-14 03:10:51"
+  "title": "Weed Coughs",
+  "started": "2026-12-14 03:15:06"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-14 03:10:51"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-14 03:07:40"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-14 02:55:15"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-14 02:51:30"
   }
  ]
 }
