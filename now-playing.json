@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T00:48:13-04:00",
+ "generated_at": "2026-12-14T00:51:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-14 00:48:12"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-14 00:51:22"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-14 00:48:12"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-14 00:43:49"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-14 00:30:51"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-14 00:25:47"
   }
  ]
 }
