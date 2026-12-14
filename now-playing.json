@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T19:15:40-04:00",
+ "generated_at": "2026-12-14T19:18:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-14 19:15:37"
+  "title": "Here’s a Stack",
+  "started": "2026-12-14 19:18:35"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-14 19:15:37"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-14 19:09:52"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-14 18:58:27"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-14 18:54:51"
   }
  ]
 }
