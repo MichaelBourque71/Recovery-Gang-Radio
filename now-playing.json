@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T04:58:38-04:00",
+ "generated_at": "2026-12-14T05:02:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-14 04:58:37"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-14 05:02:18"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-14 04:58:37"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-14 04:54:52"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-14 04:43:27"
-  },
-  {
-   "title": "I Saw Three Ships - O Come All Ye Faithful",
-   "started": "2026-12-14 04:40:14"
   }
  ]
 }
