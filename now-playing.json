@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T11:03:52-04:00",
+ "generated_at": "2026-12-14T11:07:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-14 11:03:47"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-14 11:07:05"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-14 11:03:47"
+  },
   {
    "title": "Joy to the World",
    "started": "2026-12-14 11:02:07"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-14 10:48:42"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-14 10:44:14"
   }
  ]
 }
