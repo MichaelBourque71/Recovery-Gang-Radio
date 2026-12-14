@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T16:34:16-04:00",
+ "generated_at": "2026-12-14T16:38:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-14 16:34:14"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-14 16:38:13"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-14 16:34:14"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-14 16:30:01"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-14 16:15:48"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-14 16:10:46"
   }
  ]
 }
