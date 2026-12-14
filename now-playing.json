@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T21:10:26-04:00",
+ "generated_at": "2026-12-13T21:14:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-13 21:10:25"
+  "title": "Joy to the World",
+  "started": "2026-12-13 21:14:01"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-13 21:10:25"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-13 21:04:48"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-13 20:50:05"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-12-13 20:46:12"
   }
  ]
 }
