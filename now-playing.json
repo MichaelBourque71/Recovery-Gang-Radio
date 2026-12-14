@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T16:52:22-04:00",
+ "generated_at": "2026-12-14T16:56:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-14 16:52:17"
+  "title": "It's Not Happy Holidays, It's Merry Christmas",
+  "started": "2026-12-14 16:56:01"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-14 16:52:17"
+  },
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-14 16:46:59"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-14 16:34:14"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-14 16:30:01"
   }
  ]
 }
