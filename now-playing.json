@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T14:03:54-04:00",
+ "generated_at": "2026-12-14T14:09:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-14 14:03:53"
+  "title": "FUCK CARNEY!!",
+  "started": "2026-12-14 14:09:42"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-14 14:03:53"
+  },
   {
    "title": "What They Want…",
    "started": "2026-12-14 14:01:25"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-14 13:48:25"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-14 13:45:06"
   }
  ]
 }
