@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T21:43:56-04:00",
+ "generated_at": "2026-12-13T21:50:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Last of the Highwaymen",
-  "started": "2026-12-13 21:43:54"
+  "title": "Day And Night",
+  "started": "2026-12-13 21:50:20"
  },
  "previous": [
+  {
+   "title": "The Last of the Highwaymen",
+   "started": "2026-12-13 21:43:54"
+  },
   {
    "title": "You",
    "started": "2026-12-13 21:40:29"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-13 21:28:37"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-13 21:22:14"
   }
  ]
 }
