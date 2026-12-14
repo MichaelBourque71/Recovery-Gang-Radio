@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T19:02:01-04:00",
+ "generated_at": "2026-12-14T19:04:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hip-hop Saved My Life",
-  "started": "2026-12-14 19:01:59"
+  "title": "Breath Of Policy",
+  "started": "2026-12-14 19:04:36"
  },
  "previous": [
+  {
+   "title": "Hip-hop Saved My Life",
+   "started": "2026-12-14 19:01:59"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-14 18:58:27"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-14 18:46:17"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-14 18:40:12"
   }
  ]
 }
