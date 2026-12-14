@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T19:04:37-04:00",
+ "generated_at": "2026-12-14T19:09:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Breath Of Policy",
-  "started": "2026-12-14 19:04:36"
+  "title": "Feel Alright",
+  "started": "2026-12-14 19:09:52"
  },
  "previous": [
+  {
+   "title": "Breath Of Policy",
+   "started": "2026-12-14 19:04:36"
+  },
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-14 19:01:59"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-14 18:50:38"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-14 18:46:17"
   }
  ]
 }
