@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T07:03:31-04:00",
+ "generated_at": "2026-12-14T07:09:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-14 07:03:31"
+  "title": "One More Night",
+  "started": "2026-12-14 07:09:28"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-14 07:03:31"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-14 07:01:37"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-14 06:48:06"
-  },
-  {
-   "title": "Angels We Have Heard on High",
-   "started": "2026-12-14 06:47:22"
   }
  ]
 }
