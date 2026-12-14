@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T14:58:32-04:00",
+ "generated_at": "2026-12-14T15:01:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Its And Or Thems",
-  "started": "2026-12-14 14:58:30"
+  "title": "Space Cadet",
+  "started": "2026-12-14 15:01:50"
  },
  "previous": [
+  {
+   "title": "The Its And Or Thems",
+   "started": "2026-12-14 14:58:30"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-14 14:53:41"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-14 14:42:19"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-14 14:38:16"
   }
  ]
 }
