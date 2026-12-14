@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T04:07:15-04:00",
+ "generated_at": "2026-12-14T04:11:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-14 04:07:12"
+  "title": "Keyboard Courage",
+  "started": "2026-12-14 04:11:48"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-14 04:07:12"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-14 04:02:35"
@@ -21,10 +25,6 @@
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-14 03:51:45"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-14 03:46:54"
   }
  ]
 }
