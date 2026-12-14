@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T04:40:18-04:00",
+ "generated_at": "2026-12-14T04:43:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Saw Three Ships - O Come All Ye Faithful",
-  "started": "2026-12-14 04:40:14"
+  "title": "Weaponized Children",
+  "started": "2026-12-14 04:43:27"
  },
  "previous": [
+  {
+   "title": "I Saw Three Ships - O Come All Ye Faithful",
+   "started": "2026-12-14 04:40:14"
+  },
   {
    "title": "It Came Upon a Midnight Clear",
    "started": "2026-12-14 04:38:00"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-14 04:23:40"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-14 04:19:59"
   }
  ]
 }
