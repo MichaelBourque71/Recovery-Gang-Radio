@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T00:43:50-04:00",
+ "generated_at": "2026-12-14T00:48:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-14 00:43:49"
+  "title": "History Collects",
+  "started": "2026-12-14 00:48:12"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-14 00:43:49"
+  },
   {
    "title": "Southbound 737",
    "started": "2026-12-14 00:40:17"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-14 00:25:47"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-14 00:22:51"
   }
  ]
 }
