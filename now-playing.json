@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T05:46:48-04:00",
+ "generated_at": "2026-12-14T05:52:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-14 05:46:46"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-14 05:52:36"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-14 05:46:46"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-14 05:42:41"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-14 05:31:19"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-14 05:27:13"
   }
  ]
 }
