@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T22:44:05-04:00",
+ "generated_at": "2026-12-13T22:47:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-13 22:44:01"
+  "title": "Muscle Cars & Motorcycles",
+  "started": "2026-12-13 22:47:42"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-13 22:44:01"
+  },
   {
    "title": "Out There",
    "started": "2026-12-13 22:38:10"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-13 22:26:28"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-13 22:21:15"
   }
  ]
 }
