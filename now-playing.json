@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T15:54:49-04:00",
+ "generated_at": "2026-12-14T16:00:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-14 15:54:47"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-14 16:00:46"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-14 15:54:47"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-14 15:51:12"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-12-14 15:38:14"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks",
-   "started": "2026-12-14 15:35:01"
   }
  ]
 }
