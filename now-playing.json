@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T02:06:30-04:00",
+ "generated_at": "2026-12-14T02:10:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-14 02:06:27"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-14 02:10:15"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-14 02:06:27"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-14 02:01:02"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-14 01:50:47"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-14 01:47:10"
   }
  ]
 }
