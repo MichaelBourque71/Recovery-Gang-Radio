@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T04:20:02-04:00",
+ "generated_at": "2026-12-14T04:23:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-14 04:19:59"
+  "title": "Heavy Denim",
+  "started": "2026-12-14 04:23:40"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-14 04:19:59"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-14 04:16:22"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-14 04:02:35"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-14 03:59:42"
   }
  ]
 }
