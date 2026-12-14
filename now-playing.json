@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T01:35:06-04:00",
+ "generated_at": "2026-12-14T01:38:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-14 01:35:04"
+  "title": "Acid Freak",
+  "started": "2026-12-14 01:38:08"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-14 01:35:04"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-14 01:31:14"
@@ -21,10 +25,6 @@
   {
    "title": "Died For Lies",
    "started": "2026-12-14 01:18:35"
-  },
-  {
-   "title": "Hip-hop Saved My Life",
-   "started": "2026-12-14 01:15:58"
   }
  ]
 }
