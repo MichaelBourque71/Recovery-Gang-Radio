@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T19:34:44-04:00",
+ "generated_at": "2026-12-14T19:40:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-14 19:34:39"
+  "title": "Duck On The Dash",
+  "started": "2026-12-14 19:40:17"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-14 19:34:39"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-14 19:30:02"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-14 19:18:35"
-  },
-  {
-   "title": "Monopoly Mark",
-   "started": "2026-12-14 19:15:37"
   }
  ]
 }
