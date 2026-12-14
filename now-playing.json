@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T09:25:53-04:00",
+ "generated_at": "2026-12-14T09:30:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-14 09:25:49"
+  "title": "It Was Time",
+  "started": "2026-12-14 09:30:34"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-14 09:25:49"
+  },
   {
    "title": "Silent Night",
    "started": "2026-12-14 09:23:53"
@@ -21,10 +25,6 @@
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-14 09:13:43"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-14 09:09:32"
   }
  ]
 }
