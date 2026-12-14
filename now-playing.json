@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T09:59:29-04:00",
+ "generated_at": "2026-12-14T10:04:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-14 09:59:29"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-14 10:04:51"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-14 09:59:29"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-14 09:56:03"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-14 09:42:03"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-14 09:37:40"
   }
  ]
 }
