@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T14:28:59-04:00",
+ "generated_at": "2026-12-14T14:33:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-14 14:28:55"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-12-14 14:33:22"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-14 14:28:55"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-14 14:24:40"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-14 14:09:42"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-12-14 14:03:53"
   }
  ]
 }
