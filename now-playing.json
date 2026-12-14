@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T06:07:19-04:00",
+ "generated_at": "2026-12-14T06:11:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-14 06:07:16"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-14 06:11:52"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-14 06:07:16"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-14 06:04:11"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-14 05:52:36"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-14 05:46:46"
   }
  ]
 }
