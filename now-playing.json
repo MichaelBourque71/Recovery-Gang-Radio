@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T17:26:22-04:00",
+ "generated_at": "2026-12-14T17:32:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-14 17:26:22"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-14 17:32:07"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-14 17:26:22"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-14 17:22:25"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-14 17:08:31"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-14 17:03:28"
   }
  ]
 }
