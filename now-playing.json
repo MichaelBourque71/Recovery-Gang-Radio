@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T09:05:22-04:00",
+ "generated_at": "2026-12-14T09:07:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Keep on Complyin’",
-  "started": "2026-12-14 09:05:18"
+  "title": "The Left Lies",
+  "started": "2026-12-14 09:07:18"
  },
  "previous": [
+  {
+   "title": "If You Keep on Complyin’",
+   "started": "2026-12-14 09:05:18"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-14 09:01:34"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-14 08:50:54"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-14 08:47:21"
   }
  ]
 }
