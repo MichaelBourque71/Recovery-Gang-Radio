@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T00:25:51-04:00",
+ "generated_at": "2026-12-14T00:30:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Breath Of Policy",
-  "started": "2026-12-14 00:25:47"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-14 00:30:51"
  },
  "previous": [
+  {
+   "title": "Breath Of Policy",
+   "started": "2026-12-14 00:25:47"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-14 00:22:51"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-14 00:09:49"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-14 00:04:59"
   }
  ]
 }
