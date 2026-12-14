@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T12:24:52-04:00",
+ "generated_at": "2026-12-14T12:31:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There's Still Hope",
-  "started": "2026-12-14 12:24:48"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-14 12:31:45"
  },
  "previous": [
+  {
+   "title": "There's Still Hope",
+   "started": "2026-12-14 12:24:48"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-14 12:19:50"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-14 12:06:10"
-  },
-  {
-   "title": "Fuck Winter",
-   "started": "2026-12-14 12:00:33"
   }
  ]
 }
