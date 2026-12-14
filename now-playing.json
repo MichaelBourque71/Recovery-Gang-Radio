@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T14:19:20-04:00",
+ "generated_at": "2026-12-14T14:24:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-14 14:19:19"
+  "title": "Gaslight Halo",
+  "started": "2026-12-14 14:24:40"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-14 14:19:19"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-14 14:13:56"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-14 14:01:25"
-  },
-  {
-   "title": "Man With the Backbone",
-   "started": "2026-12-14 13:56:55"
   }
  ]
 }
