@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T00:40:22-04:00",
+ "generated_at": "2026-12-14T00:43:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-14 00:40:17"
+  "title": "Killdozer Army",
+  "started": "2026-12-14 00:43:49"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-14 00:40:17"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-14 00:35:52"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-14 00:22:51"
-  },
-  {
-   "title": "Glazed Meat (alternate)",
-   "started": "2026-12-14 00:19:14"
   }
  ]
 }
