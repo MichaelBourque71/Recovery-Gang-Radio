@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T15:10:03-04:00",
+ "generated_at": "2026-12-14T15:13:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-14 15:10:00"
+  "title": "Freedom Wave",
+  "started": "2026-12-14 15:13:37"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-14 15:10:00"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-14 15:06:05"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-14 14:53:41"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-14 14:50:58"
   }
  ]
 }
