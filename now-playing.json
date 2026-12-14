@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T04:51:13-04:00",
+ "generated_at": "2026-12-14T04:54:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand Up And Shout",
-  "started": "2026-12-14 04:51:09"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-14 04:54:52"
  },
  "previous": [
+  {
+   "title": "Stand Up And Shout",
+   "started": "2026-12-14 04:51:09"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-14 04:47:10"
@@ -21,10 +25,6 @@
   {
    "title": "It Came Upon a Midnight Clear",
    "started": "2026-12-14 04:38:00"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-14 04:34:50"
   }
  ]
 }
