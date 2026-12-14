@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T16:59:48-04:00",
+ "generated_at": "2026-12-14T17:03:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right",
-  "started": "2026-12-14 16:59:46"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-14 17:03:28"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right",
+   "started": "2026-12-14 16:59:46"
+  },
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-14 16:56:01"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-14 16:41:53"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-14 16:38:13"
   }
  ]
 }
