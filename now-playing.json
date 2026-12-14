@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-14T07:13:04-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-14 07:13:02"
- },
+ "generated_at": "2026-12-14T07:16:00-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-14 07:13:02"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-14 07:09:28"
@@ -21,10 +22,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-14 06:56:43"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-14 06:52:45"
   }
  ]
 }
