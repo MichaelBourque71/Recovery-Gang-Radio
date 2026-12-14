@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T15:24:01-04:00",
+ "generated_at": "2026-12-14T15:30:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-14 15:23:58"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-14 15:30:16"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-14 15:23:58"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-14 15:21:22"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-14 15:10:00"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-14 15:06:05"
   }
  ]
 }
