@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T16:38:13-04:00",
+ "generated_at": "2026-12-14T16:41:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-14 16:38:13"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-14 16:41:53"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-14 16:38:13"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-14 16:34:14"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-14 16:19:08"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-14 16:15:48"
   }
  ]
 }
