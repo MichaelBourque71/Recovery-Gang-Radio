@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T20:00:16-04:00",
+ "generated_at": "2026-12-13T20:06:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-13 20:00:16"
+  "title": "Greatest Hits",
+  "started": "2026-12-13 20:06:08"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-13 20:00:16"
+  },
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-13 19:56:58"
@@ -21,10 +25,6 @@
   {
    "title": "Delaware Sniff",
    "started": "2026-12-13 19:44:21"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-13 19:40:45"
   }
  ]
 }
