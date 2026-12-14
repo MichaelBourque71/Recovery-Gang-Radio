@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T11:37:19-04:00",
+ "generated_at": "2026-12-14T11:41:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Vibrators And Spatulas",
-  "started": "2026-12-14 11:37:16"
+  "title": "Invisible String",
+  "started": "2026-12-14 11:41:08"
  },
  "previous": [
+  {
+   "title": "Vibrators And Spatulas",
+   "started": "2026-12-14 11:37:16"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-14 11:34:36"
@@ -21,10 +25,6 @@
   {
    "title": "Unstoppable Force",
    "started": "2026-12-14 11:23:42"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-14 11:18:01"
   }
  ]
 }
