@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T21:16:03-04:00",
+ "generated_at": "2026-12-13T21:18:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hark! The Herald Angels Sing",
-  "started": "2026-12-13 21:16:00"
+  "title": "It's Not Happy Holidays, It's Merry Christmas",
+  "started": "2026-12-13 21:18:18"
  },
  "previous": [
+  {
+   "title": "Hark! The Herald Angels Sing",
+   "started": "2026-12-13 21:16:00"
+  },
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-13 21:15:16"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-13 21:04:48"
-  },
-  {
-   "title": "Nature Is Talking",
-   "started": "2026-12-13 20:57:48"
   }
  ]
 }
