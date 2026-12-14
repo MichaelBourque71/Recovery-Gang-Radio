@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T21:50:21-04:00",
+ "generated_at": "2026-12-13T21:55:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-13 21:50:20"
+  "title": "Written By The Victors",
+  "started": "2026-12-13 21:55:13"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-13 21:50:20"
+  },
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-13 21:43:54"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-13 21:33:11"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-13 21:28:37"
   }
  ]
 }
