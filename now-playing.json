@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T21:18:22-04:00",
+ "generated_at": "2026-12-13T21:22:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It's Not Happy Holidays, It's Merry Christmas",
-  "started": "2026-12-13 21:18:18"
+  "title": "Money & Fame",
+  "started": "2026-12-13 21:22:14"
  },
  "previous": [
+  {
+   "title": "It's Not Happy Holidays, It's Merry Christmas",
+   "started": "2026-12-13 21:18:18"
+  },
   {
    "title": "Hark! The Herald Angels Sing",
    "started": "2026-12-13 21:16:00"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-13 21:10:25"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-13 21:04:48"
   }
  ]
 }
