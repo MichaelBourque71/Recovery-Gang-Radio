@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T14:13:58-04:00",
+ "generated_at": "2026-12-14T14:19:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-14 14:13:56"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-14 14:19:19"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-14 14:13:56"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-14 14:09:42"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-12-14 13:56:55"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-14 13:51:42"
   }
  ]
 }
