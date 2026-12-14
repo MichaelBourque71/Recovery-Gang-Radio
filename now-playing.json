@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T03:35:01-04:00",
+ "generated_at": "2026-12-14T03:37:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-14 03:35:01"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-14 03:37:32"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-14 03:35:01"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-14 03:31:02"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-14 03:15:06"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-14 03:10:51"
   }
  ]
 }
