@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T02:41:55-04:00",
+ "generated_at": "2026-12-14T02:46:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-14 02:41:53"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-14 02:46:30"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-14 02:41:53"
+  },
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-14 02:38:29"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-14 02:28:18"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-14 02:23:51"
   }
  ]
 }
