@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T03:09:18-04:00",
+ "generated_at": "2026-12-14T03:14:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-14 03:07:40"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-14 03:10:51"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-14 03:07:40"
+  },
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-14 03:02:55"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-14 02:51:30"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-14 02:46:30"
   }
  ]
 }
