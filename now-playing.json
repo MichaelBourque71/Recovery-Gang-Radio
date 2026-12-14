@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T16:30:03-04:00",
+ "generated_at": "2026-12-14T16:34:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-14 16:30:01"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-14 16:34:14"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-14 16:30:01"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-14 16:22:34"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-14 16:10:46"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-14 16:06:46"
   }
  ]
 }
