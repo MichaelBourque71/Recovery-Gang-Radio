@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T17:53:46-04:00",
+ "generated_at": "2026-12-14T17:58:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-14 17:53:42"
+  "title": "Youth In Asia",
+  "started": "2026-12-14 17:58:03"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-14 17:53:42"
+  },
   {
    "title": "O Little Town of Bethlehem",
    "started": "2026-12-14 17:52:31"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-14 17:40:12"
-  },
-  {
-   "title": "I Ain't No Saint (But I Love Jesus)",
-   "started": "2026-12-14 17:35:10"
   }
  ]
 }
