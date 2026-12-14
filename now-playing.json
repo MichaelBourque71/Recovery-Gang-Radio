@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T03:19:37-04:00",
+ "generated_at": "2026-12-14T03:19:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-14 03:15:06"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-14 03:19:54"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-14 03:15:06"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-14 03:10:51"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-14 02:59:15"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-14 02:55:15"
   }
  ]
 }
