@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T01:18:38-04:00",
+ "generated_at": "2026-12-14T01:21:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-14 01:18:35"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-14 01:21:34"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-14 01:18:35"
+  },
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-14 01:15:58"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-14 01:03:49"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-14 00:56:24"
   }
  ]
 }
