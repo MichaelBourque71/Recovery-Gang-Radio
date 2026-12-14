@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T17:17:16-04:00",
+ "generated_at": "2026-12-14T17:22:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-14 17:17:12"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-14 17:22:25"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-14 17:17:12"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-14 17:13:11"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-14 16:59:46"
-  },
-  {
-   "title": "It's Not Happy Holidays, It's Merry Christmas",
-   "started": "2026-12-14 16:56:01"
   }
  ]
 }
