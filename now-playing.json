@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T13:56:55-04:00",
+ "generated_at": "2026-12-14T14:01:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Man With the Backbone",
-  "started": "2026-12-14 13:56:55"
+  "title": "What They Want…",
+  "started": "2026-12-14 14:01:25"
  },
  "previous": [
+  {
+   "title": "Man With the Backbone",
+   "started": "2026-12-14 13:56:55"
+  },
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-14 13:51:42"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-14 13:40:15"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-14 13:36:36"
   }
  ]
 }
