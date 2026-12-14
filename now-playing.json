@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T02:01:06-04:00",
+ "generated_at": "2026-12-14T02:06:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-14 02:01:02"
+  "title": "Yes",
+  "started": "2026-12-14 02:06:27"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-14 02:01:02"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-14 01:58:03"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-14 01:47:10"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-14 01:44:16"
   }
  ]
 }
