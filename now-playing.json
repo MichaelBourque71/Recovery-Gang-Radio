@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T19:09:57-04:00",
+ "generated_at": "2026-12-14T19:15:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-14 19:09:52"
+  "title": "Monopoly Mark",
+  "started": "2026-12-14 19:15:37"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-14 19:09:52"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-12-14 19:04:36"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-14 18:54:51"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-14 18:50:38"
   }
  ]
 }
