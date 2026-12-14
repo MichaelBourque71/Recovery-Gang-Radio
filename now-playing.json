@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T17:47:49-04:00",
+ "generated_at": "2026-12-14T17:52:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-14 17:47:49"
+  "title": "O Little Town of Bethlehem",
+  "started": "2026-12-14 17:52:31"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-14 17:47:49"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-14 17:44:45"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-14 17:32:07"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-14 17:26:22"
   }
  ]
 }
