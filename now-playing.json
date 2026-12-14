@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T12:00:35-04:00",
+ "generated_at": "2026-12-14T12:06:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-14 12:00:33"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-14 12:06:10"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-14 12:00:33"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-14 11:57:07"
@@ -21,10 +25,6 @@
   {
    "title": "Mushroom Parade",
    "started": "2026-12-14 11:45:21"
-  },
-  {
-   "title": "Invisible String",
-   "started": "2026-12-14 11:41:08"
   }
  ]
 }
