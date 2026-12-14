@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T18:18:41-04:00",
+ "generated_at": "2026-12-14T18:22:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-14 18:18:37"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-14 18:22:33"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-14 18:18:37"
+  },
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-14 18:15:24"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-14 18:01:25"
-  },
-  {
-   "title": "Youth In Asia",
-   "started": "2026-12-14 17:58:03"
   }
  ]
 }
