@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T18:15:27-04:00",
+ "generated_at": "2026-12-14T18:18:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Saw Three Ships - O Come All Ye Faithful",
-  "started": "2026-12-14 18:15:24"
+  "title": "Living For Peace",
+  "started": "2026-12-14 18:18:37"
  },
  "previous": [
+  {
+   "title": "I Saw Three Ships - O Come All Ye Faithful",
+   "started": "2026-12-14 18:15:24"
+  },
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-14 18:10:57"
@@ -21,10 +25,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-14 17:58:03"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-14 17:53:42"
   }
  ]
 }
