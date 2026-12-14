@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T14:24:44-04:00",
+ "generated_at": "2026-12-14T14:28:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-14 14:24:40"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-14 14:28:55"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-14 14:24:40"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-14 14:19:19"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-14 14:03:53"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-12-14 14:01:25"
   }
  ]
 }
