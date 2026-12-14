@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T09:35:07-04:00",
+ "generated_at": "2026-12-14T09:37:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-14 09:35:02"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-14 09:37:40"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-14 09:35:02"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-14 09:30:34"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-14 09:21:03"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-14 09:17:04"
   }
  ]
 }
