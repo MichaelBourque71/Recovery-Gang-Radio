@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T17:44:47-04:00",
+ "generated_at": "2026-12-14T17:47:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-14 17:44:45"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-14 17:47:49"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-14 17:44:45"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-14 17:40:12"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-14 17:26:22"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-14 17:22:25"
   }
  ]
 }
