@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T08:54:29-04:00",
+ "generated_at": "2026-12-14T08:57:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Magic Of Christmas",
-  "started": "2026-12-14 08:54:28"
+  "title": "LGBTQ",
+  "started": "2026-12-14 08:57:05"
  },
  "previous": [
+  {
+   "title": "The Magic Of Christmas",
+   "started": "2026-12-14 08:54:28"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-14 08:50:54"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-14 08:38:15"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-12-14 08:34:30"
   }
  ]
 }
