@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T05:15:04-04:00",
+ "generated_at": "2026-12-14T05:17:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hark! The Herald Angels Sing",
-  "started": "2026-12-14 05:15:03"
+  "title": "Duck On The Dash",
+  "started": "2026-12-14 05:17:26"
  },
  "previous": [
+  {
+   "title": "Hark! The Herald Angels Sing",
+   "started": "2026-12-14 05:15:03"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-14 05:12:21"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-14 05:02:18"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-14 04:58:37"
   }
  ]
 }
