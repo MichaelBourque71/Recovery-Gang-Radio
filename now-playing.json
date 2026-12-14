@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T15:13:40-04:00",
+ "generated_at": "2026-12-14T15:16:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-14 15:13:37"
+  "title": "Mean Francine",
+  "started": "2026-12-14 15:16:48"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-14 15:13:37"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-14 15:10:00"
@@ -21,10 +25,6 @@
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-14 14:58:30"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-14 14:53:41"
   }
  ]
 }
