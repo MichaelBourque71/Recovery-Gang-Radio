@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T07:22:51-04:00",
+ "generated_at": "2026-12-14T07:27:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-14 07:22:48"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-14 07:27:44"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-14 07:22:48"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-14 07:19:49"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-14 07:09:28"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-14 07:03:31"
   }
  ]
 }
