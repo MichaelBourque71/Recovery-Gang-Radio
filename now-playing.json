@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T21:22:17-04:00",
+ "generated_at": "2026-12-13T21:28:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-13 21:22:14"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-13 21:28:37"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-13 21:22:14"
+  },
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-13 21:18:18"
@@ -21,10 +25,6 @@
   {
    "title": "Joy to the World",
    "started": "2026-12-13 21:14:01"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-13 21:10:25"
   }
  ]
 }
