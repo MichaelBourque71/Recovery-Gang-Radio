@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T22:10:13-04:00",
+ "generated_at": "2026-12-13T22:14:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-13 22:10:10"
+  "title": "Mean Francine",
+  "started": "2026-12-13 22:14:24"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-13 22:10:10"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-13 22:07:18"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-13 21:55:13"
-  },
-  {
-   "title": "Day And Night",
-   "started": "2026-12-13 21:50:20"
   }
  ]
 }
