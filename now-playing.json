@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T18:27:43-04:00",
+ "generated_at": "2026-12-14T18:31:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-14 18:27:40"
+  "title": "Yes",
+  "started": "2026-12-14 18:31:53"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-14 18:27:40"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-14 18:25:18"
@@ -21,10 +25,6 @@
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-14 18:15:24"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-14 18:10:57"
   }
  ]
 }
