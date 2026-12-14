@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T05:39:07-04:00",
+ "generated_at": "2026-12-14T05:42:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-14 05:39:05"
+  "title": "Upgraded",
+  "started": "2026-12-14 05:42:41"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-14 05:39:05"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-14 05:34:54"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-14 05:24:04"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-14 05:20:49"
   }
  ]
 }
