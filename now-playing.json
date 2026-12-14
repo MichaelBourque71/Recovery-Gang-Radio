@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T16:19:09-04:00",
+ "generated_at": "2026-12-14T16:22:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-14 16:19:08"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-14 16:22:34"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-14 16:19:08"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-14 16:15:48"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-14 16:00:46"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-14 15:54:47"
   }
  ]
 }
