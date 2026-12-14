@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T19:26:05-04:00",
+ "generated_at": "2026-12-14T19:34:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-14 19:26:00"
+  "title": "Invisible String",
+  "started": "2026-12-14 19:30:02"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-14 19:26:00"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-14 19:21:34"
@@ -21,10 +25,6 @@
   {
    "title": "Feel Alright",
    "started": "2026-12-14 19:09:52"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-14 19:04:36"
   }
  ]
 }
