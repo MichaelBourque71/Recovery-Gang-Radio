@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T07:27:48-04:00",
+ "generated_at": "2026-12-14T07:31:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-14 07:27:44"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-14 07:31:10"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-14 07:27:44"
+  },
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-14 07:22:48"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-14 07:13:02"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-14 07:09:28"
   }
  ]
 }
