@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T03:37:33-04:00",
+ "generated_at": "2026-12-14T03:42:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corporate Unaccountability ",
-  "started": "2026-12-14 03:37:32"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-14 03:42:42"
  },
  "previous": [
+  {
+   "title": "Corporate Unaccountability ",
+   "started": "2026-12-14 03:37:32"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-14 03:35:01"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-14 03:19:54"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-14 03:15:06"
   }
  ]
 }
