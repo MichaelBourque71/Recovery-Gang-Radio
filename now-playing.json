@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T16:22:36-04:00",
+ "generated_at": "2026-12-14T16:30:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Prayer In The Noise",
-  "started": "2026-12-14 16:22:34"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-12-14 16:30:01"
  },
  "previous": [
+  {
+   "title": "The Prayer In The Noise",
+   "started": "2026-12-14 16:22:34"
+  },
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-14 16:19:08"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-14 16:06:46"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-14 16:00:46"
   }
  ]
 }
