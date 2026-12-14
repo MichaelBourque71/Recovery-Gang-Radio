@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T12:54:48-04:00",
+ "generated_at": "2026-12-14T12:59:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-14 12:54:43"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-12-14 12:59:42"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-14 12:54:43"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-14 12:50:40"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-14 12:37:08"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-14 12:31:45"
   }
  ]
 }
