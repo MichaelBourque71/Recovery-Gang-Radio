@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-13T21:14:04-04:00",
+ "generated_at": "2026-12-13T21:16:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Joy to the World",
-  "started": "2026-12-13 21:14:01"
+  "title": "Hark! The Herald Angels Sing",
+  "started": "2026-12-13 21:16:00"
  },
  "previous": [
+  {
+   "title": "Angels We Have Heard on High",
+   "started": "2026-12-13 21:15:16"
+  },
+  {
+   "title": "Joy to the World",
+   "started": "2026-12-13 21:14:01"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-13 21:10:25"
@@ -17,14 +25,6 @@
   {
    "title": "Nature Is Talking",
    "started": "2026-12-13 20:57:48"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-13 20:54:32"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-13 20:50:05"
   }
  ]
 }
