@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T03:31:06-04:00",
+ "generated_at": "2026-12-14T03:35:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-14 03:31:02"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-14 03:35:01"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-14 03:31:02"
+  },
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-14 03:25:46"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-14 03:10:51"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-14 03:07:40"
   }
  ]
 }
