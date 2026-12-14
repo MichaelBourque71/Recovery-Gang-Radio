@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T10:27:24-04:00",
+ "generated_at": "2026-12-14T10:33:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-14 10:27:20"
+  "title": "Some People",
+  "started": "2026-12-14 10:33:11"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-14 10:27:20"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-14 10:24:35"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-14 10:13:31"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-14 10:09:20"
   }
  ]
 }
