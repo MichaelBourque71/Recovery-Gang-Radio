@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T18:11:02-04:00",
+ "generated_at": "2026-12-14T18:15:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-14 18:10:57"
+  "title": "I Saw Three Ships - O Come All Ye Faithful",
+  "started": "2026-12-14 18:15:24"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-14 18:10:57"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-14 18:06:12"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-14 17:53:42"
-  },
-  {
-   "title": "O Little Town of Bethlehem",
-   "started": "2026-12-14 17:52:31"
   }
  ]
 }
