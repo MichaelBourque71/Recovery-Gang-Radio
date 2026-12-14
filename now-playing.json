@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T07:31:12-04:00",
+ "generated_at": "2026-12-14T07:34:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-14 07:31:10"
+  "title": "Take Our Country Back",
+  "started": "2026-12-14 07:34:49"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-14 07:31:10"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-14 07:27:44"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-14 07:15:58"
-  },
-  {
-   "title": "Lines In Stone",
-   "started": "2026-12-14 07:13:02"
   }
  ]
 }
