@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T21:55:13-04:00",
+ "generated_at": "2026-12-13T21:59:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-13 21:55:13"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-12-13 21:59:13"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-13 21:55:13"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-13 21:50:20"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-13 21:36:40"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-13 21:33:11"
   }
  ]
 }
