@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T13:40:17-04:00",
+ "generated_at": "2026-12-14T13:45:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-14 13:40:15"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-14 13:45:06"
  },
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-14 13:40:15"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-14 13:36:36"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-14 13:25:43"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-14 13:21:58"
   }
  ]
 }
