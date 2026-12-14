@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T20:10:15-04:00",
+ "generated_at": "2026-12-13T20:13:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-13 20:10:11"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-13 20:13:25"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-13 20:10:11"
+  },
   {
    "title": "Greatest Hits",
    "started": "2026-12-13 20:06:08"
@@ -21,10 +25,6 @@
   {
    "title": "Southbound 737",
    "started": "2026-12-13 19:53:39"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-13 19:48:40"
   }
  ]
 }
