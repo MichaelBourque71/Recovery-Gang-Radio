@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T10:24:37-04:00",
+ "generated_at": "2026-12-14T10:27:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-  "started": "2026-12-14 10:24:35"
+  "title": "Built To Love",
+  "started": "2026-12-14 10:27:20"
  },
  "previous": [
+  {
+   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
+   "started": "2026-12-14 10:24:35"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-14 10:21:21"
@@ -21,10 +25,6 @@
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-14 10:09:20"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-14 10:04:51"
   }
  ]
 }
