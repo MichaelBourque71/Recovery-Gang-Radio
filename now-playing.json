@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T13:48:30-04:00",
+ "generated_at": "2026-12-14T13:51:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-14 13:48:25"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-14 13:51:42"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-14 13:48:25"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-14 13:45:06"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-14 13:33:15"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-14 13:29:59"
   }
  ]
 }
