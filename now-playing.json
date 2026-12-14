@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T18:25:22-04:00",
+ "generated_at": "2026-12-14T18:27:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-14 18:25:18"
+  "title": "There Was A Time",
+  "started": "2026-12-14 18:27:40"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-14 18:25:18"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-14 18:22:33"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-14 18:10:57"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-14 18:06:12"
   }
  ]
 }
