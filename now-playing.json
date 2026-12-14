@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T18:31:53-04:00",
+ "generated_at": "2026-12-14T18:36:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-14 18:31:53"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-14 18:36:15"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-14 18:31:53"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-14 18:27:40"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-14 18:18:37"
-  },
-  {
-   "title": "I Saw Three Ships - O Come All Ye Faithful",
-   "started": "2026-12-14 18:15:24"
   }
  ]
 }
