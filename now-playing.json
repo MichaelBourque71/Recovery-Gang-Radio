@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T01:40:50-04:00",
+ "generated_at": "2026-12-14T01:44:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-12-14 01:40:48"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-12-14 01:44:16"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-12-14 01:40:48"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-14 01:38:08"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-14 01:25:18"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-14 01:21:34"
   }
  ]
 }
