@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T12:31:49-04:00",
+ "generated_at": "2026-12-14T12:37:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-14 12:31:45"
+  "title": "Start Living Again",
+  "started": "2026-12-14 12:37:08"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-14 12:31:45"
+  },
   {
    "title": "There's Still Hope",
    "started": "2026-12-14 12:24:48"
@@ -21,10 +25,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-14 12:11:02"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-12-14 12:06:10"
   }
  ]
 }
