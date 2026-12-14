@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T08:38:19-04:00",
+ "generated_at": "2026-12-14T08:42:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-14 08:38:15"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-14 08:42:55"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-14 08:38:15"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-14 08:34:30"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-14 08:23:05"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-14 08:19:18"
   }
  ]
 }
