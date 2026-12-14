@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T09:01:37-04:00",
+ "generated_at": "2026-12-14T09:05:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-14 09:01:34"
+  "title": "If You Keep on Complyin’",
+  "started": "2026-12-14 09:05:18"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-14 09:01:34"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-14 08:57:05"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-14 08:47:21"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-14 08:42:55"
   }
  ]
 }
