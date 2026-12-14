@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T08:34:34-04:00",
+ "generated_at": "2026-12-14T08:38:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Muscle Cars & Motorcycles",
-  "started": "2026-12-14 08:34:30"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-14 08:38:15"
  },
  "previous": [
+  {
+   "title": "Muscle Cars & Motorcycles",
+   "started": "2026-12-14 08:34:30"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-14 08:29:53"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-14 08:19:18"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-14 08:15:47"
   }
  ]
 }
