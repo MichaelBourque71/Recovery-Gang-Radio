@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T03:54:27-04:00",
+ "generated_at": "2026-12-14T03:59:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-14 03:54:22"
+  "title": "Running With Scissors",
+  "started": "2026-12-14 03:59:42"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-14 03:54:22"
+  },
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-14 03:51:45"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-14 03:37:32"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-14 03:35:01"
   }
  ]
 }
