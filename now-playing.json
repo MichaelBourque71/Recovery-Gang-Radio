@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T20:30:30-04:00",
+ "generated_at": "2026-12-13T20:36:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-13 20:30:26"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-13 20:36:35"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-13 20:30:26"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-13 20:26:13"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-13 20:13:25"
-  },
-  {
-   "title": "Died For Lies",
-   "started": "2026-12-13 20:10:11"
   }
  ]
 }
