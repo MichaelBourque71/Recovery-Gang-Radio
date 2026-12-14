@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T13:17:07-04:00",
+ "generated_at": "2026-12-14T13:21:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can",
-  "started": "2026-12-14 13:17:02"
+  "title": "GUMMERS",
+  "started": "2026-12-14 13:21:58"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can",
+   "started": "2026-12-14 13:17:02"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-14 13:12:40"
@@ -21,10 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-14 12:59:42"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-14 12:54:43"
   }
  ]
 }
