@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T22:07:19-04:00",
+ "generated_at": "2026-12-13T22:10:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-13 22:07:18"
+  "title": "Burn It Slow",
+  "started": "2026-12-13 22:10:10"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-13 22:07:18"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-13 22:02:50"
@@ -21,10 +25,6 @@
   {
    "title": "Day And Night",
    "started": "2026-12-13 21:50:20"
-  },
-  {
-   "title": "The Last of the Highwaymen",
-   "started": "2026-12-13 21:43:54"
   }
  ]
 }
