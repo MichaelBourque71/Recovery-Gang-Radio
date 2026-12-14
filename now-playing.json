@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T04:54:54-04:00",
+ "generated_at": "2026-12-14T04:58:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-14 04:54:52"
+  "title": "Putz in a Suit",
+  "started": "2026-12-14 04:58:37"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-14 04:54:52"
+  },
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-14 04:51:09"
@@ -21,10 +25,6 @@
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-14 04:40:14"
-  },
-  {
-   "title": "It Came Upon a Midnight Clear",
-   "started": "2026-12-14 04:38:00"
   }
  ]
 }
