@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T01:38:08-04:00",
+ "generated_at": "2026-12-14T01:40:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-14 01:38:08"
+  "title": "Slow Down, Rider",
+  "started": "2026-12-14 01:40:48"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-14 01:38:08"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-14 01:35:04"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-14 01:21:34"
-  },
-  {
-   "title": "Died For Lies",
-   "started": "2026-12-14 01:18:35"
   }
  ]
 }
