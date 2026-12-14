@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-13T23:17:38-04:00",
+ "generated_at": "2026-12-13T23:23:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-13 23:17:33"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-13 23:22:55"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-13 23:17:33"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-13 23:14:08"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-13 23:00:03"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-13 22:55:37"
   }
  ]
 }
