@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T15:35:03-04:00",
+ "generated_at": "2026-12-14T15:38:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks",
-  "started": "2026-12-14 15:35:01"
+  "title": "Greatest Hits",
+  "started": "2026-12-14 15:38:14"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks",
+   "started": "2026-12-14 15:35:01"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-14 15:30:16"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-14 15:16:48"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-14 15:13:37"
   }
  ]
 }
