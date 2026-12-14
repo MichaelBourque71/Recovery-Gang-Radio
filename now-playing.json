@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T16:10:47-04:00",
+ "generated_at": "2026-12-14T16:15:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-14 16:10:46"
+  "title": "Putz in a Suit",
+  "started": "2026-12-14 16:15:48"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-14 16:10:46"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-14 16:06:46"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-14 15:51:12"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-14 15:46:55"
   }
  ]
 }
