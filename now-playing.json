@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T08:51:00-04:00",
+ "generated_at": "2026-12-14T08:54:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-14 08:50:54"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-14 08:54:28"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-14 08:50:54"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-14 08:47:21"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-14 08:34:30"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-14 08:29:53"
   }
  ]
 }
