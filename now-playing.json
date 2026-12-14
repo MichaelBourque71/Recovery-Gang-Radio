@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T06:04:16-04:00",
+ "generated_at": "2026-12-14T06:07:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-14 06:04:11"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-14 06:07:16"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-14 06:04:11"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-14 06:00:03"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-14 05:46:46"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-14 05:42:41"
   }
  ]
 }
