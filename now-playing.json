@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T11:07:05-04:00",
+ "generated_at": "2026-12-14T11:11:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-14 11:07:05"
+  "title": "Her Beaver Is Full of Ticks (Funk Version)",
+  "started": "2026-12-14 11:11:22"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-14 11:07:05"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-14 11:03:47"
@@ -21,10 +25,6 @@
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-14 10:51:59"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-14 10:48:42"
   }
  ]
 }
