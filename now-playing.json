@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T06:33:18-04:00",
+ "generated_at": "2026-12-14T06:36:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-14 06:33:16"
+  "title": "Money & Fame",
+  "started": "2026-12-14 06:35:57"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-14 06:33:16"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-14 06:29:03"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-14 06:16:01"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-14 06:11:52"
   }
  ]
 }
