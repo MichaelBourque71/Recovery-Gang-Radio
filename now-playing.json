@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T13:33:19-04:00",
+ "generated_at": "2026-12-14T13:36:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Have To Hide Your Identity",
-  "started": "2026-12-14 13:33:15"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-14 13:36:36"
  },
  "previous": [
+  {
+   "title": "If You Have To Hide Your Identity",
+   "started": "2026-12-14 13:33:15"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-14 13:29:59"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-14 13:17:02"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-14 13:12:40"
   }
  ]
 }
