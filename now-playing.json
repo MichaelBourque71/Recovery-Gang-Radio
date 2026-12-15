@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T16:53:40-04:00",
+ "generated_at": "2026-12-15T16:57:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-12-15 16:53:37"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-15 16:57:32"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-12-15 16:53:37"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-15 16:48:26"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-15 16:35:28"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-15 16:30:39"
   }
  ]
 }
