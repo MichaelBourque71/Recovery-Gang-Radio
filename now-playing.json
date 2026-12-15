@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T12:57:20-04:00",
+ "generated_at": "2026-12-15T13:00:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-15 12:57:18"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-15 13:00:50"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-15 12:57:18"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-15 12:52:31"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-15 12:40:19"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-15 12:35:57"
   }
  ]
 }
