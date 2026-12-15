@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T07:49:49-04:00",
+ "generated_at": "2026-12-15T07:53:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-15 07:49:48"
+  "title": "My Harley Waits",
+  "started": "2026-12-15 07:53:07"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-15 07:49:48"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-15 07:45:10"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-15 07:32:43"
-  },
-  {
-   "title": "Clown In A Crown",
-   "started": "2026-12-15 07:28:51"
   }
  ]
 }
