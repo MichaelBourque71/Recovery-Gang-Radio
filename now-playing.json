@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T15:35:26-04:00",
+ "generated_at": "2026-12-15T15:40:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-15 15:35:25"
+  "title": "Invisible String",
+  "started": "2026-12-15 15:40:00"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-15 15:35:25"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-15 15:32:00"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-15 15:21:27"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-15 15:17:44"
   }
  ]
 }
