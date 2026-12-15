@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T16:07:43-04:00",
+ "generated_at": "2026-12-15T16:10:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-15 16:07:38"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-15 16:10:12"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-15 16:07:38"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-15 16:04:39"
@@ -21,10 +25,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-15 15:55:26"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-15 15:49:50"
   }
  ]
 }
