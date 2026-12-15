@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T03:16:06-04:00",
+ "generated_at": "2026-12-15T03:20:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Vibrators And Spatulas",
-  "started": "2026-12-15 03:16:04"
+  "title": "Duck On The Dash",
+  "started": "2026-12-15 03:20:30"
  },
  "previous": [
+  {
+   "title": "Vibrators And Spatulas",
+   "started": "2026-12-15 03:16:04"
+  },
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-15 03:10:22"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-15 02:57:00"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-15 02:55:12"
   }
  ]
 }
