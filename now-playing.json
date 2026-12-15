@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T19:20:02-04:00",
+ "generated_at": "2026-12-15T19:24:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-15 19:20:01"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-15 19:23:57"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-15 19:20:01"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-15 19:18:01"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-15 19:05:09"
-  },
-  {
-   "title": "Fuck Winter",
-   "started": "2026-12-15 18:59:50"
   }
  ]
 }
