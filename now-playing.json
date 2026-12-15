@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T11:02:44-04:00",
+ "generated_at": "2026-12-15T11:06:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-15 11:02:39"
+  "title": "Silent Night",
+  "started": "2026-12-15 11:06:37"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-15 11:02:39"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-15 10:58:54"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-15 10:48:29"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-15 10:44:48"
   }
  ]
 }
