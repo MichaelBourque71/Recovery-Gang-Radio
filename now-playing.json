@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T10:21:32-04:00",
+ "generated_at": "2026-12-15T10:24:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-15 10:21:31"
+  "title": "Out There",
+  "started": "2026-12-15 10:24:10"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-15 10:21:31"
+  },
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-15 10:17:59"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-15 10:08:09"
-  },
-  {
-   "title": "The Magic Of Christmas",
-   "started": "2026-12-15 10:05:36"
   }
  ]
 }
