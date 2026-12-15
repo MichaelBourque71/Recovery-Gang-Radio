@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T01:36:26-04:00",
+ "generated_at": "2026-12-15T01:39:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-15 01:36:24"
+  "title": "Space Cadet",
+  "started": "2026-12-15 01:39:23"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-15 01:36:24"
+  },
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-15 01:32:39"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-15 01:22:11"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-15 01:18:04"
   }
  ]
 }
