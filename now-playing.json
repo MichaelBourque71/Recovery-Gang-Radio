@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T04:07:17-04:00",
+ "generated_at": "2026-12-15T04:11:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-15 04:07:12"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-15 04:11:35"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-15 04:07:12"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-15 04:03:31"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-15 03:50:52"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-15 03:46:34"
   }
  ]
 }
