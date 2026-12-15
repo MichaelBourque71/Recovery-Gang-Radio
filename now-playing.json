@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T14:33:46-04:00",
+ "generated_at": "2026-12-15T14:38:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Allah Abracadabra",
-  "started": "2026-12-15 14:33:42"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-15 14:38:33"
  },
  "previous": [
+  {
+   "title": "Allah Abracadabra",
+   "started": "2026-12-15 14:33:42"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-15 14:29:34"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-15 14:17:20"
-  },
-  {
-   "title": "Feeling Froggy",
-   "started": "2026-12-15 14:13:43"
   }
  ]
 }
