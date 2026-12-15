@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T13:19:21-04:00",
+ "generated_at": "2026-12-15T13:23:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-15 13:19:20"
+  "title": "Written By The Victors",
+  "started": "2026-12-15 13:23:14"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-15 13:19:20"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-15 13:16:05"
@@ -21,10 +25,6 @@
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-15 13:08:26"
-  },
-  {
-   "title": "Man With the Backbone",
-   "started": "2026-12-15 13:04:04"
   }
  ]
 }
