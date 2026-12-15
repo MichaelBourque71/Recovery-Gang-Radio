@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T02:34:16-04:00",
+ "generated_at": "2026-12-15T02:38:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-15 02:34:12"
+  "title": "Youth In Asia",
+  "started": "2026-12-15 02:37:59"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-15 02:34:12"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-15 02:31:32"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-15 02:22:16"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-15 02:17:39"
   }
  ]
 }
