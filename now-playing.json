@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T01:18:09-04:00",
+ "generated_at": "2026-12-15T01:22:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-15 01:18:04"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-12-15 01:22:11"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-15 01:18:04"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-15 01:14:53"
@@ -21,10 +25,6 @@
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-15 01:04:36"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-15 01:00:09"
   }
  ]
 }
