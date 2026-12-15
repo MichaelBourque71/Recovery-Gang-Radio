@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T15:44:26-04:00",
+ "generated_at": "2026-12-15T15:49:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-15 15:44:23"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-15 15:49:50"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-15 15:44:23"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-15 15:40:00"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-15 15:27:59"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-15 15:24:10"
   }
  ]
 }
