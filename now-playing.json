@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T01:14:54-04:00",
+ "generated_at": "2026-12-15T01:18:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-15 01:14:53"
+  "title": "Delaware Sniff",
+  "started": "2026-12-15 01:18:04"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-15 01:14:53"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-15 01:10:43"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-15 01:00:09"
-  },
-  {
-   "title": "Corporate Unaccountability ",
-   "started": "2026-12-15 00:54:37"
   }
  ]
 }
