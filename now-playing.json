@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T15:40:04-04:00",
+ "generated_at": "2026-12-15T15:44:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-12-15 15:40:00"
+  "title": "Take Our Country Back",
+  "started": "2026-12-15 15:44:23"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-12-15 15:40:00"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-15 15:35:25"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-15 15:24:10"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-15 15:21:27"
   }
  ]
 }
