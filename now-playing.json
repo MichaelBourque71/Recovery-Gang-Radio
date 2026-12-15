@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T18:53:16-04:00",
+ "generated_at": "2026-12-15T18:56:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mushroom Parade",
-  "started": "2026-12-15 18:53:16"
+  "title": "It's Not Happy Holidays, It's Merry Christmas",
+  "started": "2026-12-15 18:56:05"
  },
  "previous": [
+  {
+   "title": "Mushroom Parade",
+   "started": "2026-12-15 18:53:16"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-15 18:48:32"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-15 18:33:27"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-15 18:29:24"
   }
  ]
 }
