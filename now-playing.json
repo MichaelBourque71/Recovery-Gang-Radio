@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T11:36:09-04:00",
+ "generated_at": "2026-12-15T11:39:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-15 11:36:08"
+  "title": "Slow Down, Rider",
+  "started": "2026-12-15 11:39:25"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-15 11:36:08"
+  },
   {
    "title": "You",
    "started": "2026-12-15 11:32:52"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-15 11:19:53"
-  },
-  {
-   "title": "Unstoppable Force",
-   "started": "2026-12-15 11:16:05"
   }
  ]
 }
