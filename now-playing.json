@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T09:08:54-04:00",
+ "generated_at": "2026-12-15T09:13:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-15 09:08:52"
+  "title": "Painted Signals",
+  "started": "2026-12-15 09:13:00"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-15 09:08:52"
+  },
   {
    "title": "Hark! The Herald Angels Sing",
    "started": "2026-12-15 09:07:00"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-15 08:55:54"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-15 08:53:02"
   }
  ]
 }
