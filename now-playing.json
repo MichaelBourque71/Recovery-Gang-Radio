@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T13:33:57-04:00",
+ "generated_at": "2026-12-15T13:38:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-15 13:33:55"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-15 13:38:38"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-15 13:33:55"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-15 13:27:14"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-15 13:16:05"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-15 13:12:13"
   }
  ]
 }
