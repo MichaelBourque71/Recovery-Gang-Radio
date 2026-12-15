@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T18:59:51-04:00",
+ "generated_at": "2026-12-15T19:05:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-15 18:59:50"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-15 19:05:09"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-15 18:59:50"
+  },
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-15 18:56:05"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-15 18:41:57"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-12-15 18:38:18"
   }
  ]
 }
