@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T08:12:13-04:00",
+ "generated_at": "2026-12-15T08:19:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There's Still Hope",
-  "started": "2026-12-15 08:12:12"
+  "title": "Follow The Trail",
+  "started": "2026-12-15 08:18:58"
  },
  "previous": [
+  {
+   "title": "There's Still Hope",
+   "started": "2026-12-15 08:12:12"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-15 08:06:03"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-15 07:53:07"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-15 07:49:48"
   }
  ]
 }
