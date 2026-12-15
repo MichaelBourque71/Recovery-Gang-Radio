@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T00:07:51-04:00",
+ "generated_at": "2026-12-15T00:11:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-  "started": "2026-12-15 00:07:49"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-15 00:11:44"
  },
  "previous": [
+  {
+   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+   "started": "2026-12-15 00:07:49"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-15 00:04:43"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-14 23:51:35"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-14 23:47:10"
   }
  ]
 }
