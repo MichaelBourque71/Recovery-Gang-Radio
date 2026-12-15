@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T12:36:02-04:00",
+ "generated_at": "2026-12-15T12:40:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-15 12:35:57"
+  "title": "Putz in a Suit",
+  "started": "2026-12-15 12:40:19"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-15 12:35:57"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-15 12:33:09"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-15 12:22:30"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-15 12:18:08"
   }
  ]
 }
