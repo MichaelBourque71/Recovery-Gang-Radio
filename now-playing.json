@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T21:13:46-04:00",
+ "generated_at": "2026-12-14T21:17:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-12-14 21:13:45"
+  "title": "Dead Ideology ",
+  "started": "2026-12-14 21:17:13"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-12-14 21:13:45"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-14 21:09:38"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-14 20:55:35"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-14 20:52:34"
   }
  ]
 }
