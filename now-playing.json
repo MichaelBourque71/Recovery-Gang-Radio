@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T23:36:33-04:00",
+ "generated_at": "2026-12-14T23:39:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-14 23:36:31"
+  "title": "One More Night",
+  "started": "2026-12-14 23:39:37"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-14 23:36:31"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-14 23:31:07"
@@ -21,10 +25,6 @@
   {
    "title": "Southbound 737",
    "started": "2026-12-14 23:20:15"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-12-14 23:14:43"
   }
  ]
 }
