@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T23:47:12-04:00",
+ "generated_at": "2026-12-14T23:51:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-14 23:47:10"
+  "title": "Clown In A Crown",
+  "started": "2026-12-14 23:51:35"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-14 23:47:10"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-14 23:43:12"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-14 23:31:07"
-  },
-  {
-   "title": "Unstoppable Force",
-   "started": "2026-12-14 23:27:31"
   }
  ]
 }
