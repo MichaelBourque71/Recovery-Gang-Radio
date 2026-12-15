@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T19:13:29-04:00",
+ "generated_at": "2026-12-15T19:18:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-15 19:13:27"
+  "title": "If You Keep on Complyin’",
+  "started": "2026-12-15 19:18:01"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-15 19:13:27"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-15 19:08:58"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-15 18:56:05"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-15 18:53:16"
   }
  ]
 }
