@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T07:59:04-04:00",
+ "generated_at": "2026-12-15T08:00:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Came Upon a Midnight Clear",
-  "started": "2026-12-15 07:59:03"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-15 08:00:52"
  },
  "previous": [
+  {
+   "title": "It Came Upon a Midnight Clear",
+   "started": "2026-12-15 07:59:03"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-15 07:53:07"
@@ -21,10 +25,6 @@
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-15 07:41:19"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-15 07:36:51"
   }
  ]
 }
