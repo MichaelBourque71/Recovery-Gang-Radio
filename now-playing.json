@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T03:42:35-04:00",
+ "generated_at": "2026-12-15T03:46:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-15 03:42:32"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-15 03:46:34"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-15 03:42:32"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-15 03:36:59"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-15 03:23:54"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-15 03:20:30"
   }
  ]
 }
