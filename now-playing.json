@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T11:59:14-04:00",
+ "generated_at": "2026-12-15T12:04:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-15 11:59:12"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-15 12:04:53"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-15 11:59:12"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-15 11:54:49"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-15 11:43:36"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-12-15 11:39:25"
   }
  ]
 }
