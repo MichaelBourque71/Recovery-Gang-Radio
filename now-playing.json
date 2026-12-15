@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T05:25:22-04:00",
+ "generated_at": "2026-12-15T05:31:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-15 05:25:20"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-15 05:31:43"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-15 05:25:20"
+  },
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-15 05:20:37"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-15 05:09:22"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-15 05:04:24"
   }
  ]
 }
