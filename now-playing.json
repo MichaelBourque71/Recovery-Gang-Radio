@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T12:40:24-04:00",
+ "generated_at": "2026-12-15T12:43:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-15 12:40:19"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-15 12:43:39"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-15 12:40:19"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-15 12:35:57"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-15 12:26:49"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-15 12:22:30"
   }
  ]
 }
