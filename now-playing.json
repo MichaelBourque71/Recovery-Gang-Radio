@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T19:05:13-04:00",
+ "generated_at": "2026-12-15T19:09:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-15 19:05:09"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-15 19:08:58"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-15 19:05:09"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-15 18:59:50"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-15 18:48:32"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-15 18:41:57"
   }
  ]
 }
