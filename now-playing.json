@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T11:19:55-04:00",
+ "generated_at": "2026-12-15T11:24:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-15 11:19:53"
+  "title": "LGBTQ",
+  "started": "2026-12-15 11:24:13"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-15 11:19:53"
+  },
   {
    "title": "Unstoppable Force",
    "started": "2026-12-15 11:16:05"
@@ -21,10 +25,6 @@
   {
    "title": "Silent Night",
    "started": "2026-12-15 11:06:37"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-15 11:02:39"
   }
  ]
 }
