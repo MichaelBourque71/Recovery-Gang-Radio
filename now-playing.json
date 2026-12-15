@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T16:10:15-04:00",
+ "generated_at": "2026-12-15T16:16:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-15 16:10:12"
+  "title": "Stand for Freedom",
+  "started": "2026-12-15 16:16:19"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-15 16:10:12"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-15 16:07:38"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-15 15:58:57"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-15 15:55:26"
   }
  ]
 }
