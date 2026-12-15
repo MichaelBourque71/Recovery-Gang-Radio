@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T05:31:48-04:00",
+ "generated_at": "2026-12-15T05:36:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-15 05:31:43"
+  "title": "O Little Town of Bethlehem",
+  "started": "2026-12-15 05:36:53"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-15 05:31:43"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-15 05:25:20"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-15 05:12:21"
-  },
-  {
-   "title": "Not Enough Hours",
-   "started": "2026-12-15 05:09:22"
   }
  ]
 }
