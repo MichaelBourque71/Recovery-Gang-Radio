@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T01:47:39-04:00",
+ "generated_at": "2026-12-15T01:52:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Cougar-Beaver Hunter",
-  "started": "2026-12-15 01:47:38"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-15 01:52:34"
  },
  "previous": [
+  {
+   "title": "I’m A Cougar-Beaver Hunter",
+   "started": "2026-12-15 01:47:38"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-15 01:43:12"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-15 01:32:39"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-15 01:28:35"
   }
  ]
 }
