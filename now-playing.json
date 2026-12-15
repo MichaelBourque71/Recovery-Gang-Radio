@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T13:04:04-04:00",
+ "generated_at": "2026-12-15T13:08:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Man With the Backbone",
-  "started": "2026-12-15 13:04:04"
+  "title": "Angels We Have Heard on High",
+  "started": "2026-12-15 13:08:26"
  },
  "previous": [
+  {
+   "title": "Man With the Backbone",
+   "started": "2026-12-15 13:04:04"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-15 13:00:50"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-15 12:49:04"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-15 12:43:39"
   }
  ]
 }
