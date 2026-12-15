@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T00:54:40-04:00",
+ "generated_at": "2026-12-15T01:00:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corporate Unaccountability ",
-  "started": "2026-12-15 00:54:37"
+  "title": "Outlaws And Oddballs",
+  "started": "2026-12-15 01:00:09"
  },
  "previous": [
+  {
+   "title": "Corporate Unaccountability ",
+   "started": "2026-12-15 00:54:37"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-15 00:51:33"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-15 00:40:03"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-15 00:35:11"
   }
  ]
 }
