@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T11:16:09-04:00",
+ "generated_at": "2026-12-15T11:19:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Unstoppable Force",
-  "started": "2026-12-15 11:16:05"
+  "title": "GUMMERS",
+  "started": "2026-12-15 11:19:53"
  },
  "previous": [
+  {
+   "title": "Unstoppable Force",
+   "started": "2026-12-15 11:16:05"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-15 11:12:07"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-15 11:02:39"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-15 10:58:54"
   }
  ]
 }
