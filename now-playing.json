@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T20:55:35-04:00",
+ "generated_at": "2026-12-14T21:01:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-14 20:55:35"
+  "title": "Running With Scissors",
+  "started": "2026-12-14 21:00:57"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-14 20:55:35"
+  },
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-14 20:52:34"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-14 20:41:00"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-14 20:37:50"
   }
  ]
 }
