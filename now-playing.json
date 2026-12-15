@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T11:43:38-04:00",
+ "generated_at": "2026-12-15T11:46:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-15 11:43:36"
+  "title": "Orange Rage (TDS)",
+  "started": "2026-12-15 11:46:34"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-15 11:43:36"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-15 11:39:25"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-15 11:28:26"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-15 11:24:13"
   }
  ]
 }
