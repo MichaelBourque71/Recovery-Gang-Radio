@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T13:12:15-04:00",
+ "generated_at": "2026-12-15T13:16:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-15 13:12:13"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-15 13:16:05"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-15 13:12:13"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-15 13:09:10"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-15 13:00:50"
-  },
-  {
-   "title": "Southbound 737",
-   "started": "2026-12-15 12:57:18"
   }
  ]
 }
