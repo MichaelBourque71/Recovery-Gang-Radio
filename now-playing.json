@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T03:01:40-04:00",
+ "generated_at": "2026-12-15T03:06:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-15 03:01:39"
+  "title": "Muscle Cars & Motorcycles",
+  "started": "2026-12-15 03:06:37"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-15 03:01:39"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-15 02:57:00"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-15 02:49:02"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-15 02:45:26"
   }
  ]
 }
