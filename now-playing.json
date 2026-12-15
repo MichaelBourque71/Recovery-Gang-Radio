@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T03:37:01-04:00",
+ "generated_at": "2026-12-15T03:42:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-15 03:36:59"
+  "title": "Glaze On The Meat",
+  "started": "2026-12-15 03:42:32"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-15 03:36:59"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-15 03:33:53"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-15 03:20:30"
-  },
-  {
-   "title": "Vibrators And Spatulas",
-   "started": "2026-12-15 03:16:04"
   }
  ]
 }
