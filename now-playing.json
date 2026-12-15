@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T23:04:35-04:00",
+ "generated_at": "2026-12-14T23:07:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-14 23:04:31"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-14 23:07:22"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-14 23:04:31"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-14 23:00:13"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-14 22:48:26"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-14 22:44:50"
   }
  ]
 }
