@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T10:01:51-04:00",
+ "generated_at": "2026-12-15T10:05:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-15 10:01:50"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-15 10:05:36"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-15 10:01:50"
+  },
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-15 09:56:46"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-15 09:47:03"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-15 09:43:48"
   }
  ]
 }
