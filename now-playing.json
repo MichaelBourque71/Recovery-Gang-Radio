@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T15:17:48-04:00",
+ "generated_at": "2026-12-15T15:21:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-12-15 15:17:44"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-12-15 15:21:27"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-12-15 15:17:44"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-15 15:12:23"
@@ -21,10 +25,6 @@
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-15 14:58:35"
-  },
-  {
-   "title": "Glazed Meat (alternate)",
-   "started": "2026-12-15 14:55:16"
   }
  ]
 }
