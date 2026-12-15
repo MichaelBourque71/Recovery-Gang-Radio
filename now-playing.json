@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T07:45:13-04:00",
+ "generated_at": "2026-12-15T07:49:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-15 07:45:10"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-15 07:49:48"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-15 07:45:10"
+  },
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-15 07:41:19"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-15 07:28:51"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-15 07:25:06"
   }
  ]
 }
