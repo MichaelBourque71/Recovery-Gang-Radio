@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T09:49:22-04:00",
+ "generated_at": "2026-12-15T09:52:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-15 09:49:17"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-15 09:52:29"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-15 09:49:17"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-15 09:47:03"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-15 09:37:07"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-12-15 09:32:29"
   }
  ]
 }
