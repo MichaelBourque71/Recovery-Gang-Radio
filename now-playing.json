@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T07:36:54-04:00",
+ "generated_at": "2026-12-15T07:41:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-15 07:36:51"
+  "title": "Won't Stop Being Me",
+  "started": "2026-12-15 07:41:19"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-15 07:36:51"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-15 07:32:43"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-15 07:20:40"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-15 07:17:20"
   }
  ]
 }
