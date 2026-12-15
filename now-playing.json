@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T20:14:22-04:00",
+ "generated_at": "2026-12-14T20:18:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-14 20:14:21"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-14 20:18:26"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-14 20:14:21"
+  },
   {
    "title": "Take Our Country Back",
    "started": "2026-12-14 20:08:33"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-14 19:55:32"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-14 19:51:12"
   }
  ]
 }
