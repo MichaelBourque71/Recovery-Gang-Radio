@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T06:55:10-04:00",
+ "generated_at": "2026-12-15T06:59:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-15 06:55:06"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-15 06:59:15"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-15 06:55:06"
+  },
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-15 06:51:11"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-15 06:38:42"
-  },
-  {
-   "title": "Hard Land, Free People",
-   "started": "2026-12-15 06:33:07"
   }
  ]
 }
