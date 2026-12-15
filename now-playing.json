@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T00:24:14-04:00",
+ "generated_at": "2026-12-15T00:29:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-15 00:24:13"
+  "title": "Mystical Journey",
+  "started": "2026-12-15 00:29:38"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-15 00:24:13"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-15 00:20:23"
@@ -21,10 +25,6 @@
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-15 00:07:49"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-15 00:04:43"
   }
  ]
 }
