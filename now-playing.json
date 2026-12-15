@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T23:00:14-04:00",
+ "generated_at": "2026-12-14T23:04:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-14 23:00:13"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-12-14 23:04:31"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-14 23:00:13"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-14 22:56:09"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-14 22:44:50"
-  },
-  {
-   "title": "Man With the Backbone",
-   "started": "2026-12-14 22:40:05"
   }
  ]
 }
