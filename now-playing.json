@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T17:21:00-04:00",
+ "generated_at": "2026-12-15T17:25:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-15 17:20:59"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-15 17:25:41"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-15 17:20:59"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-12-15 17:16:12"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-15 17:04:52"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-15 17:01:31"
   }
  ]
 }
