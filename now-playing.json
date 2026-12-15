@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T02:26:12-04:00",
+ "generated_at": "2026-12-15T02:28:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-  "started": "2026-12-15 02:26:11"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-15 02:28:56"
  },
  "previous": [
+  {
+   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
+   "started": "2026-12-15 02:26:11"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-15 02:22:16"
@@ -21,10 +25,6 @@
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-15 02:10:42"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-15 02:04:27"
   }
  ]
 }
