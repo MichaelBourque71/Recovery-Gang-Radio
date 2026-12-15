@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T12:08:25-04:00",
+ "generated_at": "2026-12-15T12:13:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Keyboard Courage",
-  "started": "2026-12-15 12:08:21"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-15 12:13:19"
  },
  "previous": [
+  {
+   "title": "Keyboard Courage",
+   "started": "2026-12-15 12:08:21"
+  },
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-15 12:04:53"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-15 11:49:22"
-  },
-  {
-   "title": "Orange Rage (TDS)",
-   "started": "2026-12-15 11:46:34"
   }
  ]
 }
