@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T12:13:22-04:00",
+ "generated_at": "2026-12-15T12:18:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-15 12:13:19"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-15 12:18:08"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-15 12:13:19"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-15 12:08:21"
@@ -21,10 +25,6 @@
   {
    "title": "Killdozer Army",
    "started": "2026-12-15 11:54:49"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-15 11:49:22"
   }
  ]
 }
