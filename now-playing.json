@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T04:33:18-04:00",
+ "generated_at": "2026-12-15T04:36:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-15 04:33:14"
+  "title": "Fuck Winter",
+  "started": "2026-12-15 04:36:35"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-15 04:33:14"
+  },
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-15 04:29:43"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-12-15 04:18:22"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-15 04:11:35"
   }
  ]
 }
