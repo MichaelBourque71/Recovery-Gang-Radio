@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T20:31:57-04:00",
+ "generated_at": "2026-12-14T20:34:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-14 20:31:52"
+  "title": "Died For Lies",
+  "started": "2026-12-14 20:34:51"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-14 20:31:52"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-14 20:27:28"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-14 20:14:21"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-14 20:08:33"
   }
  ]
 }
