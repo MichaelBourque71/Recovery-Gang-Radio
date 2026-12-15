@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T20:27:30-04:00",
+ "generated_at": "2026-12-14T20:31:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-12-14 20:27:28"
+  "title": "Stolen Democracy",
+  "started": "2026-12-14 20:31:52"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-12-14 20:27:28"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-14 20:22:38"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-14 20:08:33"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-14 20:04:15"
   }
  ]
 }
