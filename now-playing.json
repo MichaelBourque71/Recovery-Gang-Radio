@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T17:04:53-04:00",
+ "generated_at": "2026-12-15T17:09:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can (Alt version)",
-  "started": "2026-12-15 17:04:52"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-15 17:09:19"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can (Alt version)",
+   "started": "2026-12-15 17:04:52"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-15 17:01:31"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-15 16:48:26"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-12-15 16:45:28"
   }
  ]
 }
