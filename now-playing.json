@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T07:53:08-04:00",
+ "generated_at": "2026-12-15T07:59:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-15 07:53:07"
+  "title": "It Came Upon a Midnight Clear",
+  "started": "2026-12-15 07:59:03"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-15 07:53:07"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-15 07:49:48"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-15 07:36:51"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-15 07:32:43"
   }
  ]
 }
