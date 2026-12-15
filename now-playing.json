@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T21:27:19-04:00",
+ "generated_at": "2026-12-14T21:31:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-14 21:27:15"
+  "title": "Glazed Meat (alternate)",
+  "started": "2026-12-14 21:31:44"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-14 21:27:15"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-14 21:24:19"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-14 21:13:45"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-14 21:09:38"
   }
  ]
 }
