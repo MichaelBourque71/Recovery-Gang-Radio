@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T00:40:03-04:00",
+ "generated_at": "2026-12-15T00:43:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-15 00:40:03"
+  "title": "Sometimes It Takes A Breakdown",
+  "started": "2026-12-15 00:43:29"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-15 00:40:03"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-15 00:35:11"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-15 00:20:23"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-15 00:18:16"
   }
  ]
 }
