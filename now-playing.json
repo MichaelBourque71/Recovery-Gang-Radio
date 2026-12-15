@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T13:27:17-04:00",
+ "generated_at": "2026-12-15T13:33:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-15 13:27:14"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-15 13:33:55"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-15 13:27:14"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-15 13:23:14"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-15 13:12:13"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-15 13:09:10"
   }
  ]
 }
