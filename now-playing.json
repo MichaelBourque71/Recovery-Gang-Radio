@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T11:49:27-04:00",
+ "generated_at": "2026-12-15T11:54:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-15 11:49:22"
+  "title": "Killdozer Army",
+  "started": "2026-12-15 11:54:49"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-15 11:49:22"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-15 11:46:34"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-15 11:36:08"
-  },
-  {
-   "title": "You",
-   "started": "2026-12-15 11:32:52"
   }
  ]
 }
