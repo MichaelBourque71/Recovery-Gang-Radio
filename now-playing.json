@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T22:56:10-04:00",
+ "generated_at": "2026-12-14T23:00:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-14 22:56:09"
+  "title": "It Was Time",
+  "started": "2026-12-14 23:00:13"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-14 22:56:09"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-14 22:51:45"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-12-14 22:40:05"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-14 22:37:24"
   }
  ]
 }
