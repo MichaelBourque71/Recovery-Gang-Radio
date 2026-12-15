@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T18:08:19-04:00",
+ "generated_at": "2026-12-15T18:12:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-15 18:08:15"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-15 18:12:43"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-15 18:08:15"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-15 18:03:08"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-15 17:48:07"
-  },
-  {
-   "title": "Hip-hop Saved My Life",
-   "started": "2026-12-15 17:45:31"
   }
  ]
 }
