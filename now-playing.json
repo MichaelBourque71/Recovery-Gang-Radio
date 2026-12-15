@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T02:57:05-04:00",
+ "generated_at": "2026-12-15T03:01:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-15 02:57:00"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-15 03:01:39"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-15 02:57:00"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-12-15 02:55:12"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-15 02:45:26"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-15 02:41:13"
   }
  ]
 }
