@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T06:33:08-04:00",
+ "generated_at": "2026-12-15T06:38:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Land, Free People",
-  "started": "2026-12-15 06:33:07"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-15 06:38:42"
  },
  "previous": [
+  {
+   "title": "Hard Land, Free People",
+   "started": "2026-12-15 06:33:07"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-15 06:29:39"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-15 06:17:14"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-15 06:11:57"
   }
  ]
 }
