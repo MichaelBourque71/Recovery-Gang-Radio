@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T16:35:31-04:00",
+ "generated_at": "2026-12-15T16:41:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-15 16:35:28"
+  "title": "Gaslight Halo",
+  "started": "2026-12-15 16:41:23"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-15 16:35:28"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-15 16:30:39"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-15 16:16:19"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-15 16:10:12"
   }
  ]
 }
