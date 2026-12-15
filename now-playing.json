@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T18:56:06-04:00",
+ "generated_at": "2026-12-15T18:59:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It's Not Happy Holidays, It's Merry Christmas",
-  "started": "2026-12-15 18:56:05"
+  "title": "Fuck Winter",
+  "started": "2026-12-15 18:59:50"
  },
  "previous": [
+  {
+   "title": "It's Not Happy Holidays, It's Merry Christmas",
+   "started": "2026-12-15 18:56:05"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-12-15 18:53:16"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-15 18:38:18"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-15 18:33:27"
   }
  ]
 }
