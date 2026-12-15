@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T19:37:04-04:00",
+ "generated_at": "2026-12-15T19:39:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-15 19:37:01"
+  "title": "Taste Your Honey",
+  "started": "2026-12-15 19:38:56"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-15 19:37:01"
+  },
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-15 19:32:04"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-15 19:20:01"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-15 19:18:01"
   }
  ]
 }
