@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T01:58:02-04:00",
+ "generated_at": "2026-12-15T02:04:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-15 01:58:00"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-15 02:04:27"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-15 01:58:00"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-15 01:52:34"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-15 01:39:23"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-15 01:36:24"
   }
  ]
 }
