@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T04:29:48-04:00",
+ "generated_at": "2026-12-15T04:33:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Its And Or Thems",
-  "started": "2026-12-15 04:29:43"
+  "title": "Monopoly Mark",
+  "started": "2026-12-15 04:33:14"
  },
  "previous": [
+  {
+   "title": "The Its And Or Thems",
+   "started": "2026-12-15 04:29:43"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-15 04:25:17"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-15 04:11:35"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-15 04:07:12"
   }
  ]
 }
