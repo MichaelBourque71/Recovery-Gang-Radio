@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T01:22:16-04:00",
+ "generated_at": "2026-12-15T01:26:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-15 01:22:11"
+  "title": "420 Twice A Day",
+  "started": "2026-12-15 01:26:37"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-15 01:22:11"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-15 01:18:04"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-15 01:07:26"
-  },
-  {
-   "title": "Hip-hop Saved My Life",
-   "started": "2026-12-15 01:04:36"
   }
  ]
 }
