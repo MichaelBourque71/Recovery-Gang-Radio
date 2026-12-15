@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T20:22:41-04:00",
+ "generated_at": "2026-12-14T20:27:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-12-14 20:22:38"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-14 20:27:28"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-12-14 20:22:38"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-14 20:18:26"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-14 20:04:15"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-14 19:59:43"
   }
  ]
 }
