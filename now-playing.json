@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T12:33:11-04:00",
+ "generated_at": "2026-12-15T12:36:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Think My Ex Rides A Broom",
-  "started": "2026-12-15 12:33:09"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-15 12:35:57"
  },
  "previous": [
+  {
+   "title": "I Think My Ex Rides A Broom",
+   "started": "2026-12-15 12:33:09"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-15 12:29:59"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-15 12:18:08"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-15 12:13:19"
   }
  ]
 }
