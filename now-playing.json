@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T10:14:29-04:00",
+ "generated_at": "2026-12-15T10:18:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-15 10:14:24"
+  "title": "Stand Up And Shout",
+  "started": "2026-12-15 10:17:59"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-15 10:14:24"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-15 10:11:30"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-15 10:01:50"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-12-15 09:56:46"
   }
  ]
 }
