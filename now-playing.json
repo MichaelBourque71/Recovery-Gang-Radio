@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T06:17:15-04:00",
+ "generated_at": "2026-12-15T06:20:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-15 06:17:14"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-15 06:20:27"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-15 06:17:14"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-15 06:11:57"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-15 05:58:11"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-15 05:52:44"
   }
  ]
 }
