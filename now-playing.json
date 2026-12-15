@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T14:55:16-04:00",
+ "generated_at": "2026-12-15T14:58:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glazed Meat (alternate)",
-  "started": "2026-12-15 14:55:16"
+  "title": "Will The World Ever Be Decent Again",
+  "started": "2026-12-15 14:58:35"
  },
  "previous": [
+  {
+   "title": "Glazed Meat (alternate)",
+   "started": "2026-12-15 14:55:16"
+  },
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-15 14:52:32"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-15 14:38:33"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-15 14:33:42"
   }
  ]
 }
