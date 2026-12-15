@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T14:47:38-04:00",
+ "generated_at": "2026-12-15T14:52:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-15 14:47:37"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-15 14:52:32"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-15 14:47:37"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-15 14:43:42"
@@ -21,10 +25,6 @@
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-15 14:29:34"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-15 14:25:31"
   }
  ]
 }
