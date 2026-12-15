@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T06:08:47-04:00",
+ "generated_at": "2026-12-15T06:12:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-15 06:08:41"
+  "title": "Hard Way",
+  "started": "2026-12-15 06:11:57"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-15 06:08:41"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-12-15 06:03:22"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-15 05:49:30"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-15 05:46:40"
   }
  ]
 }
