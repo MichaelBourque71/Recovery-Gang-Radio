@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T07:32:44-04:00",
+ "generated_at": "2026-12-15T07:36:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-15 07:32:43"
+  "title": "Weed Coughs",
+  "started": "2026-12-15 07:36:51"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-15 07:32:43"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-15 07:28:51"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-15 07:17:20"
-  },
-  {
-   "title": "Nature Is Talking",
-   "started": "2026-12-15 07:10:30"
   }
  ]
 }
