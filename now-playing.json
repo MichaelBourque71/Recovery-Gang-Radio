@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T07:03:50-04:00",
+ "generated_at": "2026-12-15T07:07:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-15 07:03:46"
+  "title": "Cognitively Deceased",
+  "started": "2026-12-15 07:07:49"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-15 07:03:46"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-15 06:59:15"
@@ -21,10 +25,6 @@
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-15 06:48:00"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-15 06:43:56"
   }
  ]
 }
