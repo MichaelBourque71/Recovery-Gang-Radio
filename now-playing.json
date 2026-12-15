@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T12:04:57-04:00",
+ "generated_at": "2026-12-15T12:08:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-15 12:04:53"
+  "title": "Keyboard Courage",
+  "started": "2026-12-15 12:08:21"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-15 12:04:53"
+  },
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-15 11:59:12"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-15 11:46:34"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-15 11:43:36"
   }
  ]
 }
