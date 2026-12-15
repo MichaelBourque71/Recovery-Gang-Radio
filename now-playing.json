@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T23:59:19-04:00",
+ "generated_at": "2026-12-15T00:04:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Land, Free People",
-  "started": "2026-12-14 23:59:16"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-15 00:04:43"
  },
  "previous": [
+  {
+   "title": "Hard Land, Free People",
+   "started": "2026-12-14 23:59:16"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-14 23:55:05"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-14 23:43:12"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-14 23:39:37"
   }
  ]
 }
