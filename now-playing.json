@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T05:16:34-04:00",
+ "generated_at": "2026-12-15T05:20:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-15 05:16:30"
+  "title": "Shoulder To Shoulder",
+  "started": "2026-12-15 05:20:37"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-15 05:16:30"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-15 05:12:21"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-15 05:00:30"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-15 04:56:22"
   }
  ]
 }
