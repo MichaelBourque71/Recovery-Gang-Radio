@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T08:00:52-04:00",
+ "generated_at": "2026-12-15T08:06:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-15 08:00:52"
+  "title": "Feel Alright",
+  "started": "2026-12-15 08:06:03"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-15 08:00:52"
+  },
   {
    "title": "It Came Upon a Midnight Clear",
    "started": "2026-12-15 07:59:03"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-15 07:45:10"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-15 07:41:19"
   }
  ]
 }
