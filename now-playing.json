@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T17:59:00-04:00",
+ "generated_at": "2026-12-15T18:03:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-15 17:58:58"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-15 18:03:08"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-15 17:58:58"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-15 17:53:10"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-15 17:40:15"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-15 17:36:26"
   }
  ]
 }
