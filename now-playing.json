@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T08:55:55-04:00",
+ "generated_at": "2026-12-15T09:00:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Roadside Puddles",
-  "started": "2026-12-15 08:55:54"
+  "title": "Yes",
+  "started": "2026-12-15 09:00:09"
  },
  "previous": [
+  {
+   "title": "Roadside Puddles",
+   "started": "2026-12-15 08:55:54"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-15 08:53:02"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-15 08:44:22"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-15 08:39:45"
   }
  ]
 }
