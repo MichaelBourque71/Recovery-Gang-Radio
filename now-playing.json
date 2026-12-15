@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T05:20:41-04:00",
+ "generated_at": "2026-12-15T05:25:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Shoulder To Shoulder",
-  "started": "2026-12-15 05:20:37"
+  "title": "Built To Love",
+  "started": "2026-12-15 05:25:20"
  },
  "previous": [
+  {
+   "title": "Shoulder To Shoulder",
+   "started": "2026-12-15 05:20:37"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-15 05:16:30"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-15 05:04:24"
-  },
-  {
-   "title": "Low-End Disorder",
-   "started": "2026-12-15 05:00:30"
   }
  ]
 }
