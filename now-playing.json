@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T04:25:17-04:00",
+ "generated_at": "2026-12-15T04:29:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-15 04:25:17"
+  "title": "The Its And Or Thems",
+  "started": "2026-12-15 04:29:43"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-15 04:25:17"
+  },
   {
    "title": "Some People",
    "started": "2026-12-15 04:22:17"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-15 04:07:12"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-15 04:03:31"
   }
  ]
 }
