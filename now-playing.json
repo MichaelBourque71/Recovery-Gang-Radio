@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T16:30:42-04:00",
+ "generated_at": "2026-12-15T16:35:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-15 16:30:39"
+  "title": "Mystical Journey",
+  "started": "2026-12-15 16:35:28"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-15 16:30:39"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-15 16:25:13"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-15 16:10:12"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-15 16:07:38"
   }
  ]
 }
