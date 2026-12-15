@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T13:00:51-04:00",
+ "generated_at": "2026-12-15T13:04:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-15 13:00:50"
+  "title": "Man With the Backbone",
+  "started": "2026-12-15 13:04:04"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-15 13:00:50"
+  },
   {
    "title": "Southbound 737",
    "started": "2026-12-15 12:57:18"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-15 12:43:39"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-15 12:40:19"
   }
  ]
 }
