@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T13:08:31-04:00",
+ "generated_at": "2026-12-15T13:09:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Angels We Have Heard on High",
-  "started": "2026-12-15 13:08:26"
+  "title": "Running With Scissors",
+  "started": "2026-12-15 13:09:10"
  },
  "previous": [
+  {
+   "title": "Angels We Have Heard on High",
+   "started": "2026-12-15 13:08:26"
+  },
   {
    "title": "Man With the Backbone",
    "started": "2026-12-15 13:04:04"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-15 12:52:31"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-15 12:49:04"
   }
  ]
 }
