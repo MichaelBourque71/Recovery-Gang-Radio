@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T15:21:31-04:00",
+ "generated_at": "2026-12-15T15:24:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-15 15:21:27"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-15 15:24:10"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-15 15:21:27"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-15 15:17:44"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-15 15:04:33"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-15 14:58:35"
   }
  ]
 }
