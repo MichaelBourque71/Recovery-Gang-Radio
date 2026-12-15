@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T18:29:27-04:00",
+ "generated_at": "2026-12-15T18:33:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-15 18:29:24"
+  "title": "Outlaws And Oddballs",
+  "started": "2026-12-15 18:33:27"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-15 18:29:24"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-15 18:27:04"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-15 18:16:54"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-15 18:12:43"
   }
  ]
 }
