@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T17:45:34-04:00",
+ "generated_at": "2026-12-15T17:48:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hip-hop Saved My Life",
-  "started": "2026-12-15 17:45:31"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-15 17:48:07"
  },
  "previous": [
+  {
+   "title": "Hip-hop Saved My Life",
+   "started": "2026-12-15 17:45:31"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-15 17:40:15"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-15 17:29:05"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-15 17:25:41"
   }
  ]
 }
