@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T07:25:10-04:00",
+ "generated_at": "2026-12-15T07:28:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-15 07:25:06"
+  "title": "Clown In A Crown",
+  "started": "2026-12-15 07:28:51"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-15 07:25:06"
+  },
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-15 07:20:40"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-15 07:07:49"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-15 07:03:46"
   }
  ]
 }
