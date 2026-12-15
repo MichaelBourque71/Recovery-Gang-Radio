@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T19:18:06-04:00",
+ "generated_at": "2026-12-15T19:20:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Keep on Complyin’",
-  "started": "2026-12-15 19:18:01"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-15 19:20:01"
  },
  "previous": [
+  {
+   "title": "If You Keep on Complyin’",
+   "started": "2026-12-15 19:18:01"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-15 19:13:27"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-15 18:59:50"
-  },
-  {
-   "title": "It's Not Happy Holidays, It's Merry Christmas",
-   "started": "2026-12-15 18:56:05"
   }
  ]
 }
