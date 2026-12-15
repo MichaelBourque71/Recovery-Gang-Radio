@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T04:11:36-04:00",
+ "generated_at": "2026-12-15T04:18:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Prayer In The Noise",
-  "started": "2026-12-15 04:11:35"
+  "title": "Greatest Hits",
+  "started": "2026-12-15 04:18:22"
  },
  "previous": [
+  {
+   "title": "The Prayer In The Noise",
+   "started": "2026-12-15 04:11:35"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-15 04:07:12"
@@ -21,10 +25,6 @@
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-15 03:55:11"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-12-15 03:50:52"
   }
  ]
 }
