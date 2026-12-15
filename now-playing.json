@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T19:27:41-04:00",
+ "generated_at": "2026-12-15T19:32:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-15 19:27:40"
+  "title": "Wrong Hole, Wrong Goal (Reggae version)",
+  "started": "2026-12-15 19:32:04"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-15 19:27:40"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-15 19:23:57"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-15 19:13:27"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-15 19:08:58"
   }
  ]
 }
