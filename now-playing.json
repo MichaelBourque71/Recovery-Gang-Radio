@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T22:51:49-04:00",
+ "generated_at": "2026-12-14T22:56:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-14 22:51:45"
+  "title": "Burn It Slow",
+  "started": "2026-12-14 22:56:09"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-14 22:51:45"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-14 22:48:26"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-14 22:37:24"
-  },
-  {
-   "title": "Blurred Meridian Lines",
-   "started": "2026-12-14 22:33:26"
   }
  ]
 }
