@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T11:32:56-04:00",
+ "generated_at": "2026-12-15T11:36:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-15 11:32:52"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-15 11:36:08"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-15 11:32:52"
+  },
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-15 11:28:26"
@@ -21,10 +25,6 @@
   {
    "title": "Unstoppable Force",
    "started": "2026-12-15 11:16:05"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-15 11:12:07"
   }
  ]
 }
