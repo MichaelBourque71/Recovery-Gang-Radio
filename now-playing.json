@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T12:18:08-04:00",
+ "generated_at": "2026-12-15T12:22:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-15 12:18:08"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-15 12:22:30"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-15 12:18:08"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-15 12:13:19"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-15 11:59:12"
-  },
-  {
-   "title": "Killdozer Army",
-   "started": "2026-12-15 11:54:49"
   }
  ]
 }
