@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T16:02:01-04:00",
+ "generated_at": "2026-12-15T16:04:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-15 16:01:56"
+  "title": "Died For Lies",
+  "started": "2026-12-15 16:04:39"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-15 16:01:56"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-15 15:58:57"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-15 15:44:23"
-  },
-  {
-   "title": "Invisible String",
-   "started": "2026-12-15 15:40:00"
   }
  ]
 }
