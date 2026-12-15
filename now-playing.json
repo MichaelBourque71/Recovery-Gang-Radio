@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T18:48:33-04:00",
+ "generated_at": "2026-12-15T18:53:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-15 18:48:32"
+  "title": "Mushroom Parade",
+  "started": "2026-12-15 18:53:16"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-15 18:48:32"
+  },
   {
    "title": "There's Still Hope",
    "started": "2026-12-15 18:41:57"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-15 18:29:24"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-15 18:27:04"
   }
  ]
 }
