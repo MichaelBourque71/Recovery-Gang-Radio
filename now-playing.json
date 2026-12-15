@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T01:39:24-04:00",
+ "generated_at": "2026-12-15T01:43:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-15 01:39:23"
+  "title": "Balls Intact",
+  "started": "2026-12-15 01:43:12"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-15 01:39:23"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-15 01:36:24"
@@ -21,10 +25,6 @@
   {
    "title": "420 Twice A Day",
    "started": "2026-12-15 01:26:37"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-15 01:22:11"
   }
  ]
 }
