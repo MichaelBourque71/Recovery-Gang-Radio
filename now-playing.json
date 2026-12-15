@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T11:46:39-04:00",
+ "generated_at": "2026-12-15T11:49:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Orange Rage (TDS)",
-  "started": "2026-12-15 11:46:34"
+  "title": "Take Our Country Back",
+  "started": "2026-12-15 11:49:22"
  },
  "previous": [
+  {
+   "title": "Orange Rage (TDS)",
+   "started": "2026-12-15 11:46:34"
+  },
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-15 11:43:36"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-15 11:32:52"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-15 11:28:26"
   }
  ]
 }
