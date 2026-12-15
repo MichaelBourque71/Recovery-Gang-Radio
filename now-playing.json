@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T11:12:12-04:00",
+ "generated_at": "2026-12-15T11:16:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-15 11:12:07"
+  "title": "Unstoppable Force",
+  "started": "2026-12-15 11:16:05"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-15 11:12:07"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-15 11:08:33"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-15 10:58:54"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-15 10:54:36"
   }
  ]
 }
