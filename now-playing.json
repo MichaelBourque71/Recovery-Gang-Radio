@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T22:16:24-04:00",
+ "generated_at": "2026-12-14T22:21:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-14 22:16:22"
+  "title": "Disobey Authority",
+  "started": "2026-12-14 22:20:57"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-14 22:16:22"
+  },
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-14 22:15:38"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-14 22:04:24"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-14 22:01:14"
   }
  ]
 }
