@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-14T20:34:55-04:00",
+ "generated_at": "2026-12-14T20:37:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-14 20:34:51"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-14 20:37:50"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-14 20:34:51"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-14 20:31:52"
@@ -21,10 +25,6 @@
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-14 20:18:26"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-14 20:14:21"
   }
  ]
 }
