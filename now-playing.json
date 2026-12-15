@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T13:09:16-04:00",
+ "generated_at": "2026-12-15T13:12:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-15 13:09:10"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-15 13:12:13"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-15 13:09:10"
+  },
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-15 13:08:26"
@@ -21,10 +25,6 @@
   {
    "title": "Southbound 737",
    "started": "2026-12-15 12:57:18"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-15 12:52:31"
   }
  ]
 }
