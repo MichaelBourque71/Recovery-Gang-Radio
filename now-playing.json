@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T03:18:16-04:00",
+ "generated_at": "2026-12-16T03:21:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-16 03:18:14"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-16 03:21:54"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-16 03:18:14"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-16 03:14:09"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-16 03:03:17"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-16 03:00:56"
   }
  ]
 }
