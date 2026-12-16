@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T00:40:04-04:00",
+ "generated_at": "2026-12-16T00:42:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-16 00:40:01"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-16 00:42:16"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-16 00:40:01"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-16 00:36:25"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-16 00:23:47"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-16 00:18:33"
   }
  ]
 }
