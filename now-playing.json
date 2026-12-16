@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T17:42:12-04:00",
+ "generated_at": "2026-12-16T17:46:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-16 17:42:07"
+  "title": "Weaponized Children",
+  "started": "2026-12-16 17:46:55"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-16 17:42:07"
+  },
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-16 17:36:48"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-16 17:25:44"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-16 17:21:15"
   }
  ]
 }
