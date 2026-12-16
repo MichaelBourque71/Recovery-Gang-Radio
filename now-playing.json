@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T04:54:24-04:00",
+ "generated_at": "2026-12-16T04:58:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-12-16 04:54:23"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-16 04:58:25"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-12-16 04:54:23"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-16 04:49:41"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-16 04:37:02"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-16 04:32:29"
   }
  ]
 }
