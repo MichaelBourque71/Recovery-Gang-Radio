@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T10:26:51-04:00",
+ "generated_at": "2026-12-16T10:30:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-16 10:26:49"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-16 10:30:41"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-16 10:26:49"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-16 10:22:50"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-16 10:10:17"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-16 10:05:57"
   }
  ]
 }
