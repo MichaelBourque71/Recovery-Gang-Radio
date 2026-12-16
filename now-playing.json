@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T18:02:36-04:00",
+ "generated_at": "2026-12-16T18:07:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-16 18:02:33"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-16 18:07:01"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-16 18:02:33"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-16 17:58:15"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-16 17:46:55"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-16 17:42:07"
   }
  ]
 }
