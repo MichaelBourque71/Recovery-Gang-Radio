@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T09:43:12-04:00",
+ "generated_at": "2026-12-16T09:47:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-16 09:43:08"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-16 09:47:10"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-16 09:43:08"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-16 09:38:42"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-16 09:23:07"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-16 09:19:43"
   }
  ]
 }
