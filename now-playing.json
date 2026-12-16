@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T10:05:59-04:00",
+ "generated_at": "2026-12-16T10:10:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Vagitarian",
-  "started": "2026-12-16 10:05:57"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-16 10:10:17"
  },
  "previous": [
+  {
+   "title": "I’m A Vagitarian",
+   "started": "2026-12-16 10:05:57"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-16 10:02:09"
@@ -21,10 +25,6 @@
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-16 09:50:35"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-16 09:47:10"
   }
  ]
 }
