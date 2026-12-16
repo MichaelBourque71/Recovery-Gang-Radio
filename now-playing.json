@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T18:56:16-04:00",
+ "generated_at": "2026-12-16T19:02:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-16 18:56:12"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-16 19:02:29"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-16 18:56:12"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-16 18:51:30"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-16 18:37:13"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-16 18:33:04"
   }
  ]
 }
