@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T22:35:42-04:00",
+ "generated_at": "2026-12-15T22:39:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-15 22:35:37"
+  "title": "Some People",
+  "started": "2026-12-15 22:39:13"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-15 22:35:37"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-15 22:31:07"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-15 22:21:13"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-15 22:17:26"
   }
  ]
 }
