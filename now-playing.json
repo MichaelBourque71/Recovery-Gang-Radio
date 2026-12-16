@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T02:52:51-04:00",
+ "generated_at": "2026-12-16T02:56:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-16 02:52:49"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-16 02:56:47"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-16 02:52:49"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-16 02:47:04"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-16 02:34:25"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-16 02:29:26"
   }
  ]
 }
