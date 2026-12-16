@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T01:52:10-04:00",
+ "generated_at": "2026-12-16T01:56:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-16 01:52:05"
+  "title": "I Have Something to Say",
+  "started": "2026-12-16 01:56:31"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-16 01:52:05"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-16 01:47:32"
@@ -21,10 +25,6 @@
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-16 01:35:15"
-  },
-  {
-   "title": "Nature Is Talking",
-   "started": "2026-12-16 01:28:57"
   }
  ]
 }
