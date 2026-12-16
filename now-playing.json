@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T05:37:08-04:00",
+ "generated_at": "2026-12-16T05:42:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-16 05:37:05"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-16 05:42:12"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-16 05:37:05"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-16 05:33:30"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-16 05:23:42"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-16 05:19:57"
   }
  ]
 }
