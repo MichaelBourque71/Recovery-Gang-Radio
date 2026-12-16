@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T15:17:23-04:00",
+ "generated_at": "2026-12-16T15:22:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-16 15:17:18"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-16 15:22:19"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-16 15:17:18"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-16 15:13:15"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-12-16 15:00:30"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-16 14:56:33"
   }
  ]
 }
