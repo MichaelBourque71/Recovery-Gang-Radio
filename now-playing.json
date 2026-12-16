@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T19:44:49-04:00",
+ "generated_at": "2026-12-16T19:48:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-16 19:44:48"
+  "title": "Dead Ideology ",
+  "started": "2026-12-16 19:48:53"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-16 19:44:48"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-16 19:41:01"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-16 19:30:11"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-16 19:25:22"
   }
  ]
 }
