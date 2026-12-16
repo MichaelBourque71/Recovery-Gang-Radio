@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T11:17:08-04:00",
+ "generated_at": "2026-12-16T11:20:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-16 11:17:07"
+  "title": "Written By The Victors",
+  "started": "2026-12-16 11:20:05"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-16 11:17:07"
+  },
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-16 11:13:57"
@@ -21,10 +25,6 @@
   {
    "title": "Mushroom Parade",
    "started": "2026-12-16 11:02:17"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-16 10:59:57"
   }
  ]
 }
