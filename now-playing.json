@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T11:20:06-04:00",
+ "generated_at": "2026-12-16T11:24:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-16 11:20:05"
+  "title": "Burn It Slow",
+  "started": "2026-12-16 11:24:04"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-16 11:20:05"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-16 11:17:07"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-16 11:05:44"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-16 11:02:17"
   }
  ]
 }
