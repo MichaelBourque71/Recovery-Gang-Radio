@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T19:41:05-04:00",
+ "generated_at": "2026-12-16T19:44:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-16 19:41:01"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-16 19:44:48"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-16 19:41:01"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-16 19:37:24"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-16 19:25:22"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-12-16 19:22:55"
   }
  ]
 }
