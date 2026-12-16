@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T21:28:30-04:00",
+ "generated_at": "2026-12-15T21:33:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-15 21:28:29"
+  "title": "Living For Peace",
+  "started": "2026-12-15 21:33:12"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-15 21:28:29"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-15 21:23:56"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-15 21:11:02"
-  },
-  {
-   "title": "Stand Up And Shout",
-   "started": "2026-12-15 21:07:16"
   }
  ]
 }
