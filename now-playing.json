@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T12:44:55-04:00",
+ "generated_at": "2026-12-16T12:48:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-16 12:44:53"
+  "title": "The Fuck-Knuckle Shuffle",
+  "started": "2026-12-16 12:48:12"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-16 12:44:53"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-16 12:39:02"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-16 12:29:22"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-16 12:25:31"
   }
  ]
 }
