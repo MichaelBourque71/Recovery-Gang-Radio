@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T18:51:34-04:00",
+ "generated_at": "2026-12-16T18:56:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-16 18:51:30"
+  "title": "Nature Is Talking",
+  "started": "2026-12-16 18:56:12"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-16 18:51:30"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-16 18:47:04"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-16 18:33:04"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-16 18:30:05"
   }
  ]
 }
