@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T07:33:23-04:00",
+ "generated_at": "2026-12-16T07:37:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-16 07:33:21"
+  "title": "Greatest Hits",
+  "started": "2026-12-16 07:37:25"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-16 07:33:21"
+  },
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-16 07:30:41"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-16 07:19:11"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-16 07:15:10"
   }
  ]
 }
