@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T04:18:35-04:00",
+ "generated_at": "2026-12-16T04:23:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-16 04:18:34"
+  "title": "Hard Land, Free People",
+  "started": "2026-12-16 04:23:46"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-16 04:18:34"
+  },
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-16 04:15:14"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-16 04:04:35"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-16 04:00:07"
   }
  ]
 }
