@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T02:42:57-04:00",
+ "generated_at": "2026-12-16T02:47:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-16 02:42:53"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-16 02:47:04"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-16 02:42:53"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-16 02:38:16"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-16 02:24:04"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-16 02:20:25"
   }
  ]
 }
