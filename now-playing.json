@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T07:10:45-04:00",
+ "generated_at": "2026-12-16T07:15:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-16 07:10:45"
+  "title": "Upgraded",
+  "started": "2026-12-16 07:15:10"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-16 07:10:45"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-16 07:08:23"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-16 06:55:22"
-  },
-  {
-   "title": "Low-End Disorder",
-   "started": "2026-12-16 06:50:57"
   }
  ]
 }
