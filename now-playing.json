@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T03:49:59-04:00",
+ "generated_at": "2026-12-16T03:56:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-16 03:49:57"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-16 03:56:20"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-16 03:49:57"
+  },
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-16 03:46:05"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-16 03:34:11"
-  },
-  {
-   "title": "I’m Done Pretending ",
-   "started": "2026-12-16 03:30:14"
   }
  ]
 }
