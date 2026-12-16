@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T18:19:09-04:00",
+ "generated_at": "2026-12-16T18:24:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-16 18:13:43"
+  "title": "I Have Something to Say",
+  "started": "2026-12-16 18:19:10"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-16 18:13:43"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-16 18:11:21"
@@ -21,10 +25,6 @@
   {
    "title": "Painted Signals",
    "started": "2026-12-16 17:58:15"
-  },
-  {
-   "title": "Youth In Asia",
-   "started": "2026-12-16 17:54:43"
   }
  ]
 }
