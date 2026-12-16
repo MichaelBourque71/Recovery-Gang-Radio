@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T06:36:56-04:00",
+ "generated_at": "2026-12-16T06:40:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-16 06:36:51"
+  "title": "Not Enough Hours",
+  "started": "2026-12-16 06:40:14"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-16 06:36:51"
+  },
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-16 06:33:18"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-16 06:22:46"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-16 06:19:35"
   }
  ]
 }
