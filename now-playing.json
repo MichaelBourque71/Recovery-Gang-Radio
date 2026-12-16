@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T13:20:52-04:00",
+ "generated_at": "2026-12-16T13:24:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-16 13:20:48"
+  "title": "Disobey Authority",
+  "started": "2026-12-16 13:24:38"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-16 13:20:48"
+  },
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-16 13:17:29"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-16 13:06:16"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-16 13:01:34"
   }
  ]
 }
