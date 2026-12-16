@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T02:34:29-04:00",
+ "generated_at": "2026-12-16T02:38:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-16 02:34:25"
+  "title": "Greedy Bitch",
+  "started": "2026-12-16 02:38:16"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-16 02:34:25"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-16 02:29:26"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-16 02:16:31"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-16 02:11:40"
   }
  ]
 }
