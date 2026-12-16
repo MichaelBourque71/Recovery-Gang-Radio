@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T13:53:12-04:00",
+ "generated_at": "2026-12-16T13:56:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-16 13:53:07"
+  "title": "It Came Upon a Midnight Clear",
+  "started": "2026-12-16 13:56:19"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-16 13:53:07"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-16 13:49:09"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-16 13:34:51"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-16 13:27:52"
   }
  ]
 }
