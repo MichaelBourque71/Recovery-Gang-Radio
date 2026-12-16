@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T10:48:13-04:00",
+ "generated_at": "2026-12-16T10:53:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-16 10:48:10"
+  "title": "Living For Peace",
+  "started": "2026-12-16 10:53:15"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-16 10:48:10"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-16 10:44:42"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-16 10:30:41"
-  },
-  {
-   "title": "Intolerant Tolerance",
-   "started": "2026-12-16 10:26:49"
   }
  ]
 }
