@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T14:52:38-04:00",
+ "generated_at": "2026-12-16T14:56:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-16 14:52:35"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-16 14:56:33"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-16 14:52:35"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-16 14:49:36"
@@ -21,10 +25,6 @@
   {
    "title": "Silent Night",
    "started": "2026-12-16 14:38:19"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-16 14:34:44"
   }
  ]
 }
