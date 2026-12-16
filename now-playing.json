@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T15:09:43-04:00",
+ "generated_at": "2026-12-16T15:13:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand Up And Shout",
-  "started": "2026-12-16 15:09:42"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-12-16 15:13:15"
  },
  "previous": [
+  {
+   "title": "Stand Up And Shout",
+   "started": "2026-12-16 15:09:42"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-16 15:05:13"
@@ -21,10 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-16 14:52:35"
-  },
-  {
-   "title": "Died For Lies",
-   "started": "2026-12-16 14:49:36"
   }
  ]
 }
