@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T10:19:26-04:00",
+ "generated_at": "2026-12-16T10:22:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-16 10:19:24"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-16 10:22:50"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-16 10:19:24"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-16 10:14:10"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-16 10:02:09"
-  },
-  {
-   "title": "Feeling Froggy",
-   "started": "2026-12-16 09:58:32"
   }
  ]
 }
