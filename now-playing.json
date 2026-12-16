@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T11:36:19-04:00",
+ "generated_at": "2026-12-16T11:39:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-12-16 11:36:15"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-16 11:39:11"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-12-16 11:36:15"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-16 11:31:25"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-16 11:20:05"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-16 11:17:07"
   }
  ]
 }
