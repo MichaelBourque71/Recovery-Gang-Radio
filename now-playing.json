@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T22:07:15-04:00",
+ "generated_at": "2026-12-15T22:11:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-15 22:07:12"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-15 22:11:49"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-15 22:07:12"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-15 22:03:08"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-15 21:51:21"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-15 21:46:31"
   }
  ]
 }
