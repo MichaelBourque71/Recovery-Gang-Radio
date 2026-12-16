@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T15:00:34-04:00",
+ "generated_at": "2026-12-16T15:05:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Keyboard Courage",
-  "started": "2026-12-16 15:00:30"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-16 15:05:13"
  },
  "previous": [
+  {
+   "title": "Keyboard Courage",
+   "started": "2026-12-16 15:00:30"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-16 14:56:33"
@@ -21,10 +25,6 @@
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-16 14:47:36"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-16 14:40:39"
   }
  ]
 }
