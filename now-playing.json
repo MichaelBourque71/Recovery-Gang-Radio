@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T13:49:11-04:00",
+ "generated_at": "2026-12-16T13:53:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-16 13:49:09"
+  "title": "Some People",
+  "started": "2026-12-16 13:53:07"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-16 13:49:09"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-16 13:44:11"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-16 13:27:52"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-16 13:24:38"
   }
  ]
 }
