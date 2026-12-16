@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T23:44:22-04:00",
+ "generated_at": "2026-12-15T23:46:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Keep on Complyin’",
-  "started": "2026-12-15 23:44:18"
+  "title": "Stand for Freedom",
+  "started": "2026-12-15 23:46:28"
  },
  "previous": [
+  {
+   "title": "If You Keep on Complyin’",
+   "started": "2026-12-15 23:44:18"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-15 23:40:05"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-15 23:26:07"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-15 23:22:57"
   }
  ]
 }
