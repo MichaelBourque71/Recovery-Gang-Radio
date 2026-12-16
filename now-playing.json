@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T12:02:09-04:00",
+ "generated_at": "2026-12-16T12:05:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-16 12:02:07"
+  "title": "Stranger Danger",
+  "started": "2026-12-16 12:05:47"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-16 12:02:07"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-16 11:56:49"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-16 11:45:51"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-16 11:42:15"
   }
  ]
 }
