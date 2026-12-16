@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T08:53:38-04:00",
+ "generated_at": "2026-12-16T08:59:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-16 08:53:35"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-16 08:59:27"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-16 08:53:35"
+  },
   {
    "title": "O Little Town of Bethlehem",
    "started": "2026-12-16 08:52:17"
@@ -21,10 +25,6 @@
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-16 08:38:13"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-16 08:34:27"
   }
  ]
 }
