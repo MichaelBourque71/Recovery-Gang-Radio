@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T15:33:41-04:00",
+ "generated_at": "2026-12-16T15:38:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-16 15:33:40"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-16 15:38:31"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-16 15:33:40"
+  },
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-16 15:32:56"
@@ -21,10 +25,6 @@
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-16 15:22:19"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-12-16 15:17:18"
   }
  ]
 }
