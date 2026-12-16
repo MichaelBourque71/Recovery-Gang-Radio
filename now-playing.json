@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T18:07:01-04:00",
+ "generated_at": "2026-12-16T18:11:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-16 18:07:01"
+  "title": "Acid Freak",
+  "started": "2026-12-16 18:11:21"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-16 18:07:01"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-16 18:02:33"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-16 17:50:08"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-16 17:46:55"
   }
  ]
 }
