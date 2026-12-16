@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T03:21:54-04:00",
+ "generated_at": "2026-12-16T03:25:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-16 03:21:54"
+  "title": "There Was A Time",
+  "started": "2026-12-16 03:25:40"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-16 03:21:54"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-16 03:18:14"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-16 03:06:21"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-16 03:03:17"
   }
  ]
 }
