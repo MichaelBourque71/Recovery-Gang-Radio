@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T02:02:52-04:00",
+ "generated_at": "2026-12-16T02:06:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-16 02:02:48"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-16 02:06:08"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-16 02:02:48"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-16 01:56:31"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-16 01:43:06"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-16 01:39:13"
   }
  ]
 }
