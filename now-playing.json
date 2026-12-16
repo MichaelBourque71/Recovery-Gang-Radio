@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T12:09:48-04:00",
+ "generated_at": "2026-12-16T12:15:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-12-16 12:09:46"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-12-16 12:15:00"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-12-16 12:09:46"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-12-16 12:05:47"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-16 11:52:21"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-16 11:48:56"
   }
  ]
 }
