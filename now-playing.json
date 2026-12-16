@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T22:57:05-04:00",
+ "generated_at": "2026-12-15T23:00:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mailer Demon",
-  "started": "2026-12-15 22:57:01"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-15 23:00:06"
  },
  "previous": [
+  {
+   "title": "Mailer Demon",
+   "started": "2026-12-15 22:57:01"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-15 22:54:39"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-15 22:42:34"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-15 22:39:13"
   }
  ]
 }
