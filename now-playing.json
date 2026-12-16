@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T20:40:09-04:00",
+ "generated_at": "2026-12-15T20:43:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-15 20:40:04"
+  "title": "Freedom Wave",
+  "started": "2026-12-15 20:43:27"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-15 20:40:04"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-15 20:36:37"
@@ -21,10 +25,6 @@
   {
    "title": "Joy to the World",
    "started": "2026-12-15 20:27:52"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-12-15 20:22:00"
   }
  ]
 }
