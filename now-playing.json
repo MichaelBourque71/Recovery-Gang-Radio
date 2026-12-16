@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T14:38:22-04:00",
+ "generated_at": "2026-12-16T14:40:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-16 14:38:19"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-16 14:40:39"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-16 14:38:19"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-16 14:34:44"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-16 14:21:43"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-16 14:18:53"
   }
  ]
 }
