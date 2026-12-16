@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T07:49:16-04:00",
+ "generated_at": "2026-12-16T07:52:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-16 07:49:11"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-16 07:52:24"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-16 07:49:11"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-16 07:44:41"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-16 07:33:21"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-16 07:30:41"
   }
  ]
 }
