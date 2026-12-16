@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T08:10:12-04:00",
+ "generated_at": "2026-12-16T08:13:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-16 08:10:08"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-16 08:13:39"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-16 08:10:08"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-16 08:06:50"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-16 07:52:24"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-16 07:49:11"
   }
  ]
 }
