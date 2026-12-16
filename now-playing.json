@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T02:06:10-04:00",
+ "generated_at": "2026-12-16T02:11:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-16 02:06:08"
+  "title": "Shoulder To Shoulder",
+  "started": "2026-12-16 02:11:40"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-16 02:06:08"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-16 02:02:48"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-16 01:47:32"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-16 01:43:06"
   }
  ]
 }
