@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T08:18:06-04:00",
+ "generated_at": "2026-12-16T08:22:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-16 08:18:06"
+  "title": "Man With the Backbone",
+  "started": "2026-12-16 08:22:10"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-16 08:18:06"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-16 08:13:39"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-16 08:02:52"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-16 07:59:11"
   }
  ]
 }
