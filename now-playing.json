@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T11:52:24-04:00",
+ "generated_at": "2026-12-16T11:56:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Allah Abracadabra",
-  "started": "2026-12-16 11:52:21"
+  "title": "Fuck Winter",
+  "started": "2026-12-16 11:56:49"
  },
  "previous": [
+  {
+   "title": "Allah Abracadabra",
+   "started": "2026-12-16 11:52:21"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-16 11:48:56"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-16 11:39:11"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-16 11:36:15"
   }
  ]
 }
