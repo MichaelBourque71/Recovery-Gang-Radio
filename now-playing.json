@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T04:12:18-04:00",
+ "generated_at": "2026-12-16T04:15:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-16 04:12:16"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-16 04:15:14"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-16 04:12:16"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-16 04:07:45"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-16 03:56:20"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-16 03:49:57"
   }
  ]
 }
