@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T13:27:52-04:00",
+ "generated_at": "2026-12-16T13:34:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There's Still Hope",
-  "started": "2026-12-16 13:27:52"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-16 13:34:51"
  },
  "previous": [
+  {
+   "title": "There's Still Hope",
+   "started": "2026-12-16 13:27:52"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-16 13:24:38"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-16 13:13:48"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-12-16 13:10:42"
   }
  ]
 }
