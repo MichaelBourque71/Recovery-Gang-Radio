@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T06:33:22-04:00",
+ "generated_at": "2026-12-16T06:36:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-16 06:33:18"
+  "title": "Running With Scissors",
+  "started": "2026-12-16 06:36:51"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-16 06:33:18"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-16 06:30:23"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-16 06:19:35"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-16 06:14:00"
   }
  ]
 }
