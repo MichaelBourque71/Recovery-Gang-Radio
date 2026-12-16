@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T19:23:00-04:00",
+ "generated_at": "2026-12-16T19:25:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-16 19:22:55"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-16 19:25:22"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-16 19:22:55"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-16 19:18:49"
@@ -21,10 +25,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-16 19:07:25"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-16 19:02:29"
   }
  ]
 }
