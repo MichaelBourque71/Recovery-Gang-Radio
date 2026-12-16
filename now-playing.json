@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T07:19:15-04:00",
+ "generated_at": "2026-12-16T07:22:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-16 07:19:11"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-16 07:22:58"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-16 07:19:11"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-16 07:15:10"
@@ -21,10 +25,6 @@
   {
    "title": "Taste Your Honey",
    "started": "2026-12-16 07:03:54"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-16 06:59:36"
   }
  ]
 }
