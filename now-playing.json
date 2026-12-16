@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T22:29:21-04:00",
+ "generated_at": "2026-12-15T22:31:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-15 22:29:19"
+  "title": "I Do What I Want",
+  "started": "2026-12-15 22:31:07"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-15 22:29:19"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-15 22:25:51"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-15 22:11:49"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-12-15 22:07:12"
   }
  ]
 }
