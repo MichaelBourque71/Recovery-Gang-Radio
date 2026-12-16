@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T06:43:14-04:00",
+ "generated_at": "2026-12-16T06:45:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hark! The Herald Angels Sing",
-  "started": "2026-12-16 06:43:13"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-16 06:45:04"
  },
  "previous": [
+  {
+   "title": "Hark! The Herald Angels Sing",
+   "started": "2026-12-16 06:43:13"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-16 06:40:14"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-16 06:30:23"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-16 06:26:05"
   }
  ]
 }
