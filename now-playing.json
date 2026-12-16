@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T06:14:02-04:00",
+ "generated_at": "2026-12-16T06:19:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-16 06:14:00"
+  "title": "Time For Talking",
+  "started": "2026-12-16 06:19:35"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-16 06:14:00"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-16 06:08:52"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-16 05:54:44"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-16 05:51:18"
   }
  ]
 }
