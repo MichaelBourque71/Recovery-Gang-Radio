@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T02:16:34-04:00",
+ "generated_at": "2026-12-16T02:20:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-16 02:16:31"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-16 02:20:25"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-16 02:16:31"
+  },
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-16 02:11:40"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-16 01:56:31"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-16 01:52:05"
   }
  ]
 }
