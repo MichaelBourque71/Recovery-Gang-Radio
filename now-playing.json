@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T19:59:20-04:00",
+ "generated_at": "2026-12-15T20:04:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-15 19:59:15"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-15 20:04:38"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-15 19:59:15"
+  },
   {
    "title": "Low-End Disorder",
    "started": "2026-12-15 19:54:59"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-15 19:45:28"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-15 19:42:55"
   }
  ]
 }
