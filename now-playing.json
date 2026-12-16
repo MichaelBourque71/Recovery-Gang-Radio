@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T09:32:56-04:00",
+ "generated_at": "2026-12-16T09:38:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-16 09:32:51"
+  "title": "Gaslight Halo",
+  "started": "2026-12-16 09:38:42"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-16 09:32:51"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-16 09:27:27"
@@ -21,10 +25,6 @@
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-16 09:16:13"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-16 09:10:53"
   }
  ]
 }
