@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T03:56:24-04:00",
+ "generated_at": "2026-12-16T04:00:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-16 03:56:20"
+  "title": "Weed Coughs",
+  "started": "2026-12-16 04:00:07"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-16 03:56:20"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-16 03:49:57"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-16 03:38:37"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-16 03:34:11"
   }
  ]
 }
