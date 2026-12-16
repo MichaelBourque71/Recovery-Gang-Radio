@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T12:39:04-04:00",
+ "generated_at": "2026-12-16T12:44:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-16 12:39:02"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-16 12:44:53"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-16 12:39:02"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-16 12:35:32"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-16 12:25:31"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-16 12:19:58"
   }
  ]
 }
