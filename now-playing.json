@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T07:15:10-04:00",
+ "generated_at": "2026-12-16T07:19:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-16 07:15:10"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-16 07:19:11"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-16 07:15:10"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-16 07:10:45"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-16 06:59:36"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-16 06:55:22"
   }
  ]
 }
