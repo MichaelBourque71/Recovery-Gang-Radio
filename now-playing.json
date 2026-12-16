@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T16:48:10-04:00",
+ "generated_at": "2026-12-16T16:49:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-16 16:48:10"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-16 16:49:57"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-16 16:48:10"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-16 16:42:33"
@@ -21,10 +25,6 @@
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-16 16:32:37"
-  },
-  {
-   "title": "Clown In A Crown",
-   "started": "2026-12-16 16:29:17"
   }
  ]
 }
