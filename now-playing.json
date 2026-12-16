@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T01:56:35-04:00",
+ "generated_at": "2026-12-16T02:02:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Have Something to Say",
-  "started": "2026-12-16 01:56:31"
+  "title": "Clown In A Crown",
+  "started": "2026-12-16 02:02:48"
  },
  "previous": [
+  {
+   "title": "I Have Something to Say",
+   "started": "2026-12-16 01:56:31"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-16 01:52:05"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-16 01:39:13"
-  },
-  {
-   "title": "Blurred Meridian Lines",
-   "started": "2026-12-16 01:35:15"
   }
  ]
 }
