@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T15:05:14-04:00",
+ "generated_at": "2026-12-16T15:09:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-16 15:05:13"
+  "title": "Stand Up And Shout",
+  "started": "2026-12-16 15:09:42"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-16 15:05:13"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-16 15:00:30"
@@ -21,10 +25,6 @@
   {
    "title": "Died For Lies",
    "started": "2026-12-16 14:49:36"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-16 14:47:36"
   }
  ]
 }
