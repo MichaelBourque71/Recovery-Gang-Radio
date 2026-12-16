@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T20:27:55-04:00",
+ "generated_at": "2026-12-15T20:29:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Joy to the World",
-  "started": "2026-12-15 20:27:52"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-15 20:29:06"
  },
  "previous": [
+  {
+   "title": "Joy to the World",
+   "started": "2026-12-15 20:27:52"
+  },
   {
    "title": "Out There",
    "started": "2026-12-15 20:22:00"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-15 20:08:10"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-12-15 20:04:38"
   }
  ]
 }
