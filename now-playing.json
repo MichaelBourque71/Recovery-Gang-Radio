@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T07:59:13-04:00",
+ "generated_at": "2026-12-16T08:02:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-16 07:59:11"
+  "title": "I'm Ready For This",
+  "started": "2026-12-16 08:02:52"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-16 07:59:11"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-16 07:52:24"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-16 07:41:08"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-16 07:37:25"
   }
  ]
 }
