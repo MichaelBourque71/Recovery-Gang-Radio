@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T03:10:27-04:00",
+ "generated_at": "2026-12-16T03:14:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It's Not Happy Holidays, It's Merry Christmas",
-  "started": "2026-12-16 03:10:24"
+  "title": "Dead Ideology ",
+  "started": "2026-12-16 03:14:09"
  },
  "previous": [
+  {
+   "title": "It's Not Happy Holidays, It's Merry Christmas",
+   "started": "2026-12-16 03:10:24"
+  },
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-16 03:06:21"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-16 02:56:47"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-16 02:52:49"
   }
  ]
 }
