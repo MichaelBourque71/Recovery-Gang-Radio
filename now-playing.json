@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T07:03:54-04:00",
+ "generated_at": "2026-12-16T07:08:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Taste Your Honey",
-  "started": "2026-12-16 07:03:54"
+  "title": "Acid Freak",
+  "started": "2026-12-16 07:08:23"
  },
  "previous": [
+  {
+   "title": "Taste Your Honey",
+   "started": "2026-12-16 07:03:54"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-16 06:59:36"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-16 06:45:04"
-  },
-  {
-   "title": "Hark! The Herald Angels Sing",
-   "started": "2026-12-16 06:43:13"
   }
  ]
 }
