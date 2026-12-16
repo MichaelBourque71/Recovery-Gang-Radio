@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T00:45:54-04:00",
+ "generated_at": "2026-12-16T00:49:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-16 00:45:53"
+  "title": "The Last of the Highwaymen",
+  "started": "2026-12-16 00:49:27"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-16 00:45:53"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-16 00:42:16"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-16 00:31:45"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-16 00:26:37"
   }
  ]
 }
