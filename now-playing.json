@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T16:32:41-04:00",
+ "generated_at": "2026-12-16T16:35:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Magic Of Christmas",
-  "started": "2026-12-16 16:32:37"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-16 16:35:20"
  },
  "previous": [
+  {
+   "title": "The Magic Of Christmas",
+   "started": "2026-12-16 16:32:37"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-16 16:29:17"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-16 16:16:07"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-16 16:12:37"
   }
  ]
 }
