@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T02:47:06-04:00",
+ "generated_at": "2026-12-16T02:52:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-16 02:47:04"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-16 02:52:49"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-16 02:47:04"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-16 02:42:53"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-16 02:29:26"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-16 02:24:04"
   }
  ]
 }
