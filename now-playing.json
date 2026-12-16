@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T01:24:08-04:00",
+ "generated_at": "2026-12-16T01:29:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-16 01:24:03"
+  "title": "Nature Is Talking",
+  "started": "2026-12-16 01:28:57"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-16 01:24:03"
+  },
   {
    "title": "Southbound 737",
    "started": "2026-12-16 01:20:45"
@@ -21,10 +25,6 @@
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-16 01:05:42"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-16 01:02:43"
   }
  ]
 }
