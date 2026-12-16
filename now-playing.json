@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T04:00:09-04:00",
+ "generated_at": "2026-12-16T04:04:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-16 04:00:07"
+  "title": "History Collects",
+  "started": "2026-12-16 04:04:35"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-16 04:00:07"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-16 03:56:20"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-16 03:41:41"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-16 03:38:37"
   }
  ]
 }
