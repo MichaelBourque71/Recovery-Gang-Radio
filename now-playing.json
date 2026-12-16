@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T20:04:40-04:00",
+ "generated_at": "2026-12-15T20:08:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-15 20:04:38"
+  "title": "Mean Francine",
+  "started": "2026-12-15 20:08:10"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-15 20:04:38"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-15 19:59:15"
@@ -21,10 +25,6 @@
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-15 19:49:37"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-15 19:45:28"
   }
  ]
 }
