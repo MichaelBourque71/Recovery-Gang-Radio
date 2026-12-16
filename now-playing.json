@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T08:13:42-04:00",
+ "generated_at": "2026-12-16T08:18:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-  "started": "2026-12-16 08:13:39"
+  "title": "Killdozer Army",
+  "started": "2026-12-16 08:18:06"
  },
  "previous": [
+  {
+   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+   "started": "2026-12-16 08:13:39"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-16 08:10:08"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-16 07:59:11"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-16 07:52:24"
   }
  ]
 }
