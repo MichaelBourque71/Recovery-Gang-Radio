@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T20:56:34-04:00",
+ "generated_at": "2026-12-15T21:00:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-15 20:56:32"
+  "title": "Dead Ideology ",
+  "started": "2026-12-15 21:00:27"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-15 20:56:32"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-12-15 20:52:34"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-15 20:43:27"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-15 20:40:04"
   }
  ]
 }
