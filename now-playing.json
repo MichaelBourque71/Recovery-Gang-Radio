@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T00:17:21-04:00",
+ "generated_at": "2026-12-16T00:18:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Joy to the World",
-  "started": "2026-12-16 00:17:19"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-16 00:18:33"
  },
  "previous": [
+  {
+   "title": "Joy to the World",
+   "started": "2026-12-16 00:17:19"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-16 00:13:24"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-15 23:59:53"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-15 23:54:55"
   }
  ]
 }
