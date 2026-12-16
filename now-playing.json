@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T11:24:07-04:00",
+ "generated_at": "2026-12-16T11:28:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-16 11:24:04"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-16 11:28:08"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-16 11:24:04"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-16 11:20:05"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-16 11:10:49"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-16 11:05:44"
   }
  ]
 }
