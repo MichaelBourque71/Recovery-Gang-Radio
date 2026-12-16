@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T19:37:25-04:00",
+ "generated_at": "2026-12-16T19:41:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-16 19:37:24"
+  "title": "I'm Ready For This",
+  "started": "2026-12-16 19:41:01"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-16 19:37:24"
+  },
   {
    "title": "Taste Your Honey",
    "started": "2026-12-16 19:33:14"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-16 19:22:55"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-16 19:18:49"
   }
  ]
 }
