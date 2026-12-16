@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T05:02:09-04:00",
+ "generated_at": "2026-12-16T05:05:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-16 05:02:06"
+  "title": "Stand Up And Shout",
+  "started": "2026-12-16 05:05:10"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-16 05:02:06"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-16 04:58:25"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-16 04:45:13"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-16 04:41:37"
   }
  ]
 }
