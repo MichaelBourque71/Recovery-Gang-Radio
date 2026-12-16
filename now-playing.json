@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T07:22:59-04:00",
+ "generated_at": "2026-12-16T07:27:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-12-16 07:22:58"
+  "title": "Putz in a Suit",
+  "started": "2026-12-16 07:27:21"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-12-16 07:22:58"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-16 07:19:11"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-12-16 07:08:23"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-16 07:03:54"
   }
  ]
 }
