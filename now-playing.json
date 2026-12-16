@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T23:49:23-04:00",
+ "generated_at": "2026-12-15T23:54:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-15 23:49:22"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-15 23:54:55"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-15 23:49:22"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-15 23:46:28"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-15 23:34:49"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-15 23:30:04"
   }
  ]
 }
