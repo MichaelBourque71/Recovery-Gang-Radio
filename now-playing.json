@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T05:28:12-04:00",
+ "generated_at": "2026-12-16T05:30:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-16 05:28:09"
+  "title": "Her Beaver Is Full of Ticks",
+  "started": "2026-12-16 05:30:29"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-16 05:28:09"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-16 05:23:42"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-16 05:08:42"
-  },
-  {
-   "title": "Stand Up And Shout",
-   "started": "2026-12-16 05:05:10"
   }
  ]
 }
