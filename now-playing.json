@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T06:03:59-04:00",
+ "generated_at": "2026-12-16T06:08:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-16 06:03:55"
+  "title": "Day And Night",
+  "started": "2026-12-16 06:08:52"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-16 06:03:55"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-16 05:57:57"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-16 05:48:26"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-16 05:42:12"
   }
  ]
 }
