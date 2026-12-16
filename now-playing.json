@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T20:32:30-04:00",
+ "generated_at": "2026-12-15T20:36:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-15 20:32:29"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-15 20:36:37"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-15 20:32:29"
+  },
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-15 20:29:06"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-15 20:17:30"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-15 20:12:46"
   }
  ]
 }
