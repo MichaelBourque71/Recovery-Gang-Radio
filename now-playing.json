@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T23:54:57-04:00",
+ "generated_at": "2026-12-15T23:59:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-15 23:54:55"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-15 23:59:53"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-15 23:54:55"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-15 23:49:22"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-15 23:40:05"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-12-15 23:34:49"
   }
  ]
 }
