@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T16:35:25-04:00",
+ "generated_at": "2026-12-16T16:38:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-16 16:35:20"
+  "title": "Space Cadet",
+  "started": "2026-12-16 16:38:24"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-16 16:35:20"
+  },
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-16 16:32:37"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-16 16:20:25"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-16 16:16:07"
   }
  ]
 }
