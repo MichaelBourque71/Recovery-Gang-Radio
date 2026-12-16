@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T05:54:45-04:00",
+ "generated_at": "2026-12-16T05:58:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-16 05:54:44"
+  "title": "Hard Way",
+  "started": "2026-12-16 05:57:57"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-16 05:54:44"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-16 05:51:18"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-16 05:37:05"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-16 05:33:30"
   }
  ]
 }
