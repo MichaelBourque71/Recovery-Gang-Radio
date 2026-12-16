@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T10:30:46-04:00",
+ "generated_at": "2026-12-16T10:33:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-16 10:30:41"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-16 10:33:55"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-16 10:30:41"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-16 10:26:49"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-16 10:14:10"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-16 10:10:17"
   }
  ]
 }
