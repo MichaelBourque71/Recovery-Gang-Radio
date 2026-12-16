@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T21:58:40-04:00",
+ "generated_at": "2026-12-15T22:03:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-15 21:58:36"
+  "title": "Burn It Slow",
+  "started": "2026-12-15 22:03:08"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-15 21:58:36"
+  },
   {
    "title": "You",
    "started": "2026-12-15 21:55:06"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-15 21:43:34"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-15 21:40:06"
   }
  ]
 }
