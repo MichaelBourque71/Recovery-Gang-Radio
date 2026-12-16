@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T03:06:24-04:00",
+ "generated_at": "2026-12-16T03:10:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-16 03:06:21"
+  "title": "It's Not Happy Holidays, It's Merry Christmas",
+  "started": "2026-12-16 03:10:24"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-16 03:06:21"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-16 03:03:17"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-16 02:52:49"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-16 02:47:04"
   }
  ]
 }
