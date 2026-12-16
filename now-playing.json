@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T12:29:25-04:00",
+ "generated_at": "2026-12-16T12:32:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-16 12:29:22"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-16 12:32:55"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-16 12:29:22"
+  },
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-16 12:25:31"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-16 12:09:46"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-12-16 12:05:47"
   }
  ]
 }
