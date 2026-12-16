@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T21:43:39-04:00",
+ "generated_at": "2026-12-15T21:46:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-15 21:43:34"
+  "title": "Keyboard Courage",
+  "started": "2026-12-15 21:46:31"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-15 21:43:34"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-15 21:40:06"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-15 21:28:29"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-15 21:23:56"
   }
  ]
 }
