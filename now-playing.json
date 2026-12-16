@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T23:13:34-04:00",
+ "generated_at": "2026-12-15T23:16:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-15 23:13:34"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-15 23:16:57"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-15 23:13:34"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-15 23:09:13"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-15 22:57:01"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-15 22:54:39"
   }
  ]
 }
