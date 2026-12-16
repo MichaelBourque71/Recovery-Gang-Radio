@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T12:52:34-04:00",
+ "generated_at": "2026-12-16T12:56:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-16 12:52:32"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-16 12:56:45"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-16 12:52:32"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-16 12:48:12"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-16 12:35:32"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-16 12:32:55"
   }
  ]
 }
