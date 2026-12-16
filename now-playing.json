@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T15:38:32-04:00",
+ "generated_at": "2026-12-16T15:41:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "How Many Times Can You Patch A Road",
-  "started": "2026-12-16 15:38:31"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-16 15:41:55"
  },
  "previous": [
+  {
+   "title": "How Many Times Can You Patch A Road",
+   "started": "2026-12-16 15:38:31"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-16 15:33:40"
@@ -21,10 +25,6 @@
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-16 15:25:39"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-16 15:22:19"
   }
  ]
 }
