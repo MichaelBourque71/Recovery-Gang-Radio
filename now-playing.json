@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T03:25:44-04:00",
+ "generated_at": "2026-12-16T03:30:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-16 03:25:40"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-16 03:30:14"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-16 03:25:40"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-16 03:21:54"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-16 03:10:24"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-16 03:06:21"
   }
  ]
 }
