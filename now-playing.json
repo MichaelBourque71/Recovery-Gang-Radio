@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T04:15:16-04:00",
+ "generated_at": "2026-12-16T04:18:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-16 04:15:14"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-16 04:18:34"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-16 04:15:14"
+  },
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-16 04:12:16"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-16 04:00:07"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-16 03:56:20"
   }
  ]
 }
