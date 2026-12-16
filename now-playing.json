@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T00:42:20-04:00",
+ "generated_at": "2026-12-16T00:45:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-16 00:42:16"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-16 00:45:53"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-16 00:42:16"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-16 00:40:01"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-16 00:26:37"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-16 00:23:47"
   }
  ]
 }
