@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T13:01:35-04:00",
+ "generated_at": "2026-12-16T13:06:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-16 13:01:34"
+  "title": "Mean Francine",
+  "started": "2026-12-16 13:06:16"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-16 13:01:34"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-16 12:56:45"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-16 12:44:53"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-16 12:39:02"
   }
  ]
 }
