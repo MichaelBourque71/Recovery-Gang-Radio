@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T00:56:54-04:00",
+ "generated_at": "2026-12-16T01:02:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-16 00:56:49"
+  "title": "Here’s a Stack",
+  "started": "2026-12-16 01:02:43"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-16 00:56:49"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-16 00:54:55"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-16 00:42:16"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-16 00:40:01"
   }
  ]
 }
