@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-15T20:22:01-04:00",
+ "generated_at": "2026-12-15T20:27:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-15 20:22:00"
+  "title": "Joy to the World",
+  "started": "2026-12-15 20:27:52"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-15 20:22:00"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-15 20:17:30"
@@ -21,10 +25,6 @@
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-15 20:04:38"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-15 19:59:15"
   }
  ]
 }
