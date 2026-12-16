@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T01:05:46-04:00",
+ "generated_at": "2026-12-16T01:11:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-16 01:05:42"
+  "title": "Breath Of Policy",
+  "started": "2026-12-16 01:11:23"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-16 01:05:42"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-16 01:02:43"
@@ -21,10 +25,6 @@
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-16 00:49:27"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-16 00:45:53"
   }
  ]
 }
