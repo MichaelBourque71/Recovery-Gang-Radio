@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T15:49:58-04:00",
+ "generated_at": "2026-12-17T15:54:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Leftists Can Go Fuck Themselves",
-  "started": "2026-12-17 15:49:58"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-17 15:54:24"
  },
  "previous": [
+  {
+   "title": "Leftists Can Go Fuck Themselves",
+   "started": "2026-12-17 15:49:58"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-17 15:47:01"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-17 15:36:41"
-  },
-  {
-   "title": "History Collects",
-   "started": "2026-12-17 15:33:10"
   }
  ]
 }
