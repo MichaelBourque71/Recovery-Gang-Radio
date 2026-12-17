@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T00:22:32-04:00",
+ "generated_at": "2026-12-17T00:26:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand Up And Shout",
-  "started": "2026-12-17 00:22:31"
+  "title": "I Have Something to Say",
+  "started": "2026-12-17 00:26:04"
  },
  "previous": [
+  {
+   "title": "Stand Up And Shout",
+   "started": "2026-12-17 00:22:31"
+  },
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-17 00:18:33"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-17 00:05:27"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-17 00:02:34"
   }
  ]
 }
