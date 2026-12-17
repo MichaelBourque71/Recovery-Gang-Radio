@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T01:29:26-04:00",
+ "generated_at": "2026-12-17T01:32:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-17 01:29:21"
+  "title": "My Harley Waits",
+  "started": "2026-12-17 01:32:56"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-17 01:29:21"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-17 01:24:00"
@@ -21,10 +25,6 @@
   {
    "title": "Taste Your Honey",
    "started": "2026-12-17 01:10:08"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-17 01:06:55"
   }
  ]
 }
