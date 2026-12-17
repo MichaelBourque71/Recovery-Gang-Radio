@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T00:18:37-04:00",
+ "generated_at": "2026-12-17T00:22:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-17 00:18:33"
+  "title": "Stand Up And Shout",
+  "started": "2026-12-17 00:22:31"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-17 00:18:33"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-17 00:14:16"
@@ -21,10 +25,6 @@
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-17 00:02:34"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-16 23:58:04"
   }
  ]
 }
