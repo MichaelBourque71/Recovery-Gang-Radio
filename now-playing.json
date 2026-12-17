@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T03:30:40-04:00",
+ "generated_at": "2026-12-17T03:34:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-17 03:30:40"
+  "title": "I Do What I Want",
+  "started": "2026-12-17 03:34:15"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-17 03:30:40"
+  },
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-17 03:26:14"
@@ -21,10 +25,6 @@
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-17 03:15:40"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-17 03:11:05"
   }
  ]
 }
