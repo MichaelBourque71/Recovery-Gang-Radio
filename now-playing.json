@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T21:38:40-04:00",
+ "generated_at": "2026-12-16T21:43:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-16 21:38:35"
+  "title": "Weaponized Children",
+  "started": "2026-12-16 21:43:46"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-16 21:38:35"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-16 21:35:12"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-16 21:26:13"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-16 21:22:57"
   }
  ]
 }
