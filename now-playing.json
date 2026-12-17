@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T18:27:45-04:00",
+ "generated_at": "2026-12-17T18:31:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-17 18:27:40"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-17 18:31:25"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-17 18:27:40"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-17 18:24:18"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-17 18:10:24"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-17 18:03:15"
   }
  ]
 }
