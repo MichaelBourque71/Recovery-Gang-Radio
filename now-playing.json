@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T07:30:38-04:00",
+ "generated_at": "2026-12-17T07:34:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-17 07:30:36"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-17 07:34:22"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-17 07:30:36"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-17 07:27:12"
@@ -21,10 +25,6 @@
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-17 07:13:32"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-17 07:10:12"
   }
  ]
 }
