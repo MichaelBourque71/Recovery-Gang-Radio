@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-17T19:50:46-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-17 19:50:43"
- },
+ "generated_at": "2026-12-17T19:54:03-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-17 19:50:43"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-12-17 19:46:30"
@@ -21,10 +22,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-17 19:33:51"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-17 19:30:09"
   }
  ]
 }
