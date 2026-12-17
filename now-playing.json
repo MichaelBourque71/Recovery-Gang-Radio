@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-17T19:39:09-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-17 19:39:05"
- },
+ "generated_at": "2026-12-17T19:43:01-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-17 19:39:05"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-17 19:33:51"
@@ -21,10 +22,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-17 19:22:44"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-17 19:19:31"
   }
  ]
 }
