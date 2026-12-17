@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T14:18:01-04:00",
+ "generated_at": "2026-12-17T14:21:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-17 14:18:00"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-17 14:21:15"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-17 14:18:00"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-17 14:14:56"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-17 14:03:36"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-17 13:59:09"
   }
  ]
 }
