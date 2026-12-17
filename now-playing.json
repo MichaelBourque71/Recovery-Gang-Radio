@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T03:16:38-04:00",
+ "generated_at": "2026-12-17T03:20:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-17 03:16:38"
+  "title": "Will The World Ever Be Decent Again",
+  "started": "2026-12-17 03:20:36"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-17 03:16:38"
+  },
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-17 03:15:40"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-17 03:04:15"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-17 02:58:44"
   }
  ]
 }
