@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T07:20:19-04:00",
+ "generated_at": "2026-12-17T07:27:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Prayer In The Noise",
-  "started": "2026-12-17 07:20:16"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-17 07:27:12"
  },
  "previous": [
+  {
+   "title": "The Prayer In The Noise",
+   "started": "2026-12-17 07:20:16"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-17 07:16:21"
@@ -21,10 +25,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-17 07:04:26"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-17 07:01:04"
   }
  ]
 }
