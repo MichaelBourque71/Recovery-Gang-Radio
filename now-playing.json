@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T14:07:09-04:00",
+ "generated_at": "2026-12-17T14:10:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-17 14:07:07"
+  "title": "Delaware Sniff",
+  "started": "2026-12-17 14:10:26"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-17 14:07:07"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-17 14:03:36"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-17 13:51:28"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-17 13:46:56"
   }
  ]
 }
