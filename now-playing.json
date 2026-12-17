@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T06:22:41-04:00",
+ "generated_at": "2026-12-17T06:28:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-17 06:22:39"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-17 06:28:08"
  },
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-17 06:22:39"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-17 06:17:43"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-17 06:01:37"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-17 05:55:21"
   }
  ]
 }
