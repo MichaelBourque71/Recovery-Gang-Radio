@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T06:50:10-04:00",
+ "generated_at": "2026-12-17T06:53:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-17 06:50:08"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-17 06:53:28"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-17 06:50:08"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-17 06:47:16"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-17 06:32:04"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-17 06:28:08"
   }
  ]
 }
