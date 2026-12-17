@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T14:10:27-04:00",
+ "generated_at": "2026-12-17T14:14:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-17 14:10:26"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-17 14:14:56"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-17 14:10:26"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-17 14:07:07"
@@ -21,10 +25,6 @@
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-17 13:55:32"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-17 13:51:28"
   }
  ]
 }
