@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T17:57:05-04:00",
+ "generated_at": "2026-12-17T18:03:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-17 17:57:03"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-17 18:03:15"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-17 17:57:03"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-17 17:52:58"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-17 17:41:15"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-17 17:37:03"
   }
  ]
 }
