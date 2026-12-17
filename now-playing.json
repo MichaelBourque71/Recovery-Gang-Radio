@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T03:04:18-04:00",
+ "generated_at": "2026-12-17T03:07:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-17 03:04:15"
+  "title": "Glazed Meat (alternate)",
+  "started": "2026-12-17 03:07:46"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-17 03:04:15"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-17 02:58:44"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-17 02:47:05"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-17 02:43:38"
   }
  ]
 }
