@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T13:07:41-04:00",
+ "generated_at": "2026-12-17T13:11:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-17 13:07:39"
+  "title": "It Came Upon a Midnight Clear",
+  "started": "2026-12-17 13:11:03"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-17 13:07:39"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-17 13:03:37"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-17 12:52:45"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-17 12:48:47"
   }
  ]
 }
