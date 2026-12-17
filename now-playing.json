@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T18:10:27-04:00",
+ "generated_at": "2026-12-17T18:15:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-17 18:10:24"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-17 18:15:47"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-17 18:10:24"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-17 18:03:15"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-12-17 17:48:35"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-17 17:44:56"
   }
  ]
 }
