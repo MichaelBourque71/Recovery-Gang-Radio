@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T19:26:25-04:00",
+ "generated_at": "2026-12-17T19:30:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-17 19:26:23"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-17 19:30:09"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-17 19:26:23"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-17 19:22:44"
@@ -21,10 +25,6 @@
   {
    "title": "420 Twice A Day",
    "started": "2026-12-17 19:15:01"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-17 19:10:31"
   }
  ]
 }
