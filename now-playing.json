@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T05:23:52-04:00",
+ "generated_at": "2026-12-17T05:27:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-17 05:23:49"
+  "title": "Painted Signals",
+  "started": "2026-12-17 05:27:38"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-17 05:23:49"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-17 05:20:43"
@@ -21,10 +25,6 @@
   {
    "title": "Killdozer Army",
    "started": "2026-12-17 05:06:43"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-17 05:02:33"
   }
  ]
 }
