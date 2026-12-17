@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T15:33:14-04:00",
+ "generated_at": "2026-12-17T15:36:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-17 15:33:10"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-17 15:36:41"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-17 15:33:10"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-17 15:27:19"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-17 15:16:10"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-17 15:12:01"
   }
  ]
 }
