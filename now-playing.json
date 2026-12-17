@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T01:42:42-04:00",
+ "generated_at": "2026-12-17T01:47:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Cougar-Beaver Hunter",
-  "started": "2026-12-17 01:42:40"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-17 01:47:13"
  },
  "previous": [
+  {
+   "title": "I’m A Cougar-Beaver Hunter",
+   "started": "2026-12-17 01:42:40"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-17 01:38:18"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-17 01:24:00"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-17 01:18:33"
   }
  ]
 }
