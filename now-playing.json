@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T08:27:22-04:00",
+ "generated_at": "2026-12-17T08:31:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-17 08:27:19"
+  "title": "Time For Talking",
+  "started": "2026-12-17 08:31:54"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-17 08:27:19"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-12-17 08:24:50"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-17 08:11:32"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-17 08:07:14"
   }
  ]
 }
