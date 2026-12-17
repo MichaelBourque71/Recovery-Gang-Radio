@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T08:57:13-04:00",
+ "generated_at": "2026-12-17T09:01:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-17 08:57:12"
+  "title": "Stolen Democracy",
+  "started": "2026-12-17 09:01:07"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-17 08:57:12"
+  },
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-17 08:53:52"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-17 08:39:28"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-17 08:35:05"
   }
  ]
 }
