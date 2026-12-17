@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T21:47:13-04:00",
+ "generated_at": "2026-12-16T21:50:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-16 21:47:12"
+  "title": "The Its And Or Thems",
+  "started": "2026-12-16 21:50:30"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-16 21:47:12"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-16 21:43:46"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-16 21:32:08"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-16 21:28:58"
   }
  ]
 }
