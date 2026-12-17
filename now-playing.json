@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T17:27:34-04:00",
+ "generated_at": "2026-12-17T17:32:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-17 17:27:31"
+  "title": "Back Down While You Still Can",
+  "started": "2026-12-17 17:31:59"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-17 17:27:31"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-17 17:23:21"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-17 17:11:20"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-17 17:07:15"
   }
  ]
 }
