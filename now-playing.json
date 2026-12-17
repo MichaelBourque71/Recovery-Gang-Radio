@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T06:56:52-04:00",
+ "generated_at": "2026-12-17T07:01:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-17 06:56:49"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-12-17 07:01:04"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-17 06:56:49"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-17 06:53:28"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-17 06:42:49"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-17 06:38:28"
   }
  ]
 }
