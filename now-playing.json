@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T06:17:45-04:00",
+ "generated_at": "2026-12-17T06:22:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can",
-  "started": "2026-12-17 06:17:43"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-17 06:22:39"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can",
+   "started": "2026-12-17 06:17:43"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-17 06:13:34"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-17 05:55:21"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-17 05:51:42"
   }
  ]
 }
