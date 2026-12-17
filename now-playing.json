@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T12:35:49-04:00",
+ "generated_at": "2026-12-17T12:39:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-17 12:35:48"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-17 12:39:41"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-17 12:35:48"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-12-17 12:32:58"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-17 12:18:28"
-  },
-  {
-   "title": "Killdozer Army",
-   "started": "2026-12-17 12:14:12"
   }
  ]
 }
