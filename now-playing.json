@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T20:52:07-04:00",
+ "generated_at": "2026-12-16T20:57:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m Done Pretending ",
-  "started": "2026-12-16 20:52:05"
+  "title": "It's Not Happy Holidays, It's Merry Christmas",
+  "started": "2026-12-16 20:56:57"
  },
  "previous": [
+  {
+   "title": "I’m Done Pretending ",
+   "started": "2026-12-16 20:52:05"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-16 20:48:32"
@@ -21,10 +25,6 @@
   {
    "title": "Joy to the World",
    "started": "2026-12-16 20:39:00"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-16 20:36:10"
   }
  ]
 }
