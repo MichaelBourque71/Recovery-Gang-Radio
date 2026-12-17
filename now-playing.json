@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T03:43:00-04:00",
+ "generated_at": "2026-12-17T03:46:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-17 03:42:55"
+  "title": "The Left Lies",
+  "started": "2026-12-17 03:46:23"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-17 03:42:55"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-17 03:38:46"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-17 03:26:14"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-17 03:20:36"
   }
  ]
 }
