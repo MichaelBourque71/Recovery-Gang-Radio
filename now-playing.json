@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T06:42:52-04:00",
+ "generated_at": "2026-12-17T06:47:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-17 06:42:49"
+  "title": "Take Your Laws",
+  "started": "2026-12-17 06:47:16"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-17 06:42:49"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-17 06:38:28"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-17 06:22:39"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-17 06:17:43"
   }
  ]
 }
