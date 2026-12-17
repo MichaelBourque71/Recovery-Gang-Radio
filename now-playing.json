@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T16:27:52-04:00",
+ "generated_at": "2026-12-17T16:32:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-17 16:27:51"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-17 16:32:23"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-17 16:27:51"
+  },
   {
    "title": "What They Want…",
    "started": "2026-12-17 16:25:23"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-17 16:13:37"
-  },
-  {
-   "title": "Monopoly Mark",
-   "started": "2026-12-17 16:10:39"
   }
  ]
 }
