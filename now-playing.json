@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T15:36:43-04:00",
+ "generated_at": "2026-12-17T15:40:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-17 15:36:41"
+  "title": "It's Not Happy Holidays, It's Merry Christmas",
+  "started": "2026-12-17 15:40:02"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-17 15:36:41"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-17 15:33:10"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-17 15:21:01"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-17 15:16:10"
   }
  ]
 }
