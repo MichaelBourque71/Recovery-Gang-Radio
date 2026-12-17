@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T14:03:40-04:00",
+ "generated_at": "2026-12-17T14:07:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-17 14:03:36"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-17 14:07:07"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-17 14:03:36"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-17 13:59:09"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-17 13:46:56"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-17 13:43:41"
   }
  ]
 }
