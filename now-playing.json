@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T09:55:52-04:00",
+ "generated_at": "2026-12-17T10:00:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-17 09:55:48"
+  "title": "Allah Abracadabra",
+  "started": "2026-12-17 09:59:56"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-17 09:55:48"
+  },
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-17 09:51:56"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-17 09:37:43"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-17 09:32:52"
   }
  ]
 }
