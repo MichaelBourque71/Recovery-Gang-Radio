@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T01:10:12-04:00",
+ "generated_at": "2026-12-17T01:14:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Taste Your Honey",
-  "started": "2026-12-17 01:10:08"
+  "title": "LGBTQ",
+  "started": "2026-12-17 01:14:21"
  },
  "previous": [
+  {
+   "title": "Taste Your Honey",
+   "started": "2026-12-17 01:10:08"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-17 01:06:55"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-17 00:54:25"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-17 00:51:06"
   }
  ]
 }
