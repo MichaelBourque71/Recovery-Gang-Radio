@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T20:11:20-04:00",
+ "generated_at": "2026-12-16T20:15:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-16 20:11:15"
+  "title": "Wrong Hole, Wrong Goal (Reggae version)",
+  "started": "2026-12-16 20:15:20"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-16 20:11:15"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-16 20:05:24"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-16 19:52:20"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-16 19:48:53"
   }
  ]
 }
