@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T13:11:06-04:00",
+ "generated_at": "2026-12-17T13:12:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Came Upon a Midnight Clear",
-  "started": "2026-12-17 13:11:03"
+  "title": "Joy to the World",
+  "started": "2026-12-17 13:12:52"
  },
  "previous": [
+  {
+   "title": "It Came Upon a Midnight Clear",
+   "started": "2026-12-17 13:11:03"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-17 13:07:39"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-17 12:55:26"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-17 12:52:45"
   }
  ]
 }
