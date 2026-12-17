@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T17:37:08-04:00",
+ "generated_at": "2026-12-17T17:41:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "LGBTQ",
-  "started": "2026-12-17 17:37:03"
+  "title": "Putz in a Suit",
+  "started": "2026-12-17 17:41:15"
  },
  "previous": [
+  {
+   "title": "LGBTQ",
+   "started": "2026-12-17 17:37:03"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-17 17:31:59"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-17 17:18:39"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks",
-   "started": "2026-12-17 17:15:37"
   }
  ]
 }
