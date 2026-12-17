@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T02:43:43-04:00",
+ "generated_at": "2026-12-17T02:47:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-17 02:43:38"
+  "title": "When the Wind Shifts",
+  "started": "2026-12-17 02:47:05"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-17 02:43:38"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-17 02:39:52"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-17 02:27:49"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-17 02:23:55"
   }
  ]
 }
