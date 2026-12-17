@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T10:20:47-04:00",
+ "generated_at": "2026-12-17T10:24:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand for Freedom",
-  "started": "2026-12-17 10:20:43"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-12-17 10:24:05"
  },
  "previous": [
+  {
+   "title": "Stand for Freedom",
+   "started": "2026-12-17 10:20:43"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-17 10:17:44"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-17 10:04:24"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-17 09:59:56"
   }
  ]
 }
