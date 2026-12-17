@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T11:58:57-04:00",
+ "generated_at": "2026-12-17T12:03:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-17 11:58:55"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-17 12:03:10"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-17 11:58:55"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-17 11:54:40"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-17 11:40:55"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-17 11:36:13"
   }
  ]
 }
