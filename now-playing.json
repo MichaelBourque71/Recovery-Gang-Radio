@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T21:17:43-04:00",
+ "generated_at": "2026-12-16T21:21:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-16 21:17:42"
+  "title": "O Little Town of Bethlehem",
+  "started": "2026-12-16 21:21:47"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-16 21:17:42"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-16 21:12:17"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-16 21:03:44"
-  },
-  {
-   "title": "Not Enough Hours",
-   "started": "2026-12-16 21:00:42"
   }
  ]
 }
