@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T11:36:16-04:00",
+ "generated_at": "2026-12-17T11:40:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-17 11:36:13"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-17 11:40:55"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-17 11:36:13"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-17 11:33:38"
@@ -21,10 +25,6 @@
   {
    "title": "Upgraded",
    "started": "2026-12-17 11:22:47"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-17 11:19:20"
   }
  ]
 }
