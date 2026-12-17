@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T19:22:46-04:00",
+ "generated_at": "2026-12-17T19:26:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-17 19:22:44"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-17 19:26:23"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-17 19:22:44"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-17 19:19:31"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-17 19:10:31"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-17 19:05:57"
   }
  ]
 }
