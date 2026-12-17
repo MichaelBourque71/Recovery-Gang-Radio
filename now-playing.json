@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T14:14:58-04:00",
+ "generated_at": "2026-12-17T14:18:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-17 14:14:56"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-17 14:18:00"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-17 14:14:56"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-17 14:10:26"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-17 13:59:09"
-  },
-  {
-   "title": "I Saw Three Ships - O Come All Ye Faithful",
-   "started": "2026-12-17 13:55:32"
   }
  ]
 }
