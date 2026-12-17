@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T12:52:47-04:00",
+ "generated_at": "2026-12-17T12:55:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-17 12:52:45"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-17 12:55:26"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-17 12:52:45"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-17 12:48:47"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-17 12:35:48"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-17 12:32:58"
   }
  ]
 }
