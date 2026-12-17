@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T14:40:23-04:00",
+ "generated_at": "2026-12-17T14:43:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-17 14:40:20"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-17 14:43:38"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-17 14:40:20"
+  },
   {
    "title": "You",
    "started": "2026-12-17 14:36:45"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-17 14:21:15"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-17 14:18:00"
   }
  ]
 }
