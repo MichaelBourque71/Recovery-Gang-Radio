@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T08:50:47-04:00",
+ "generated_at": "2026-12-17T08:53:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-17 08:50:46"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-12-17 08:53:52"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-17 08:50:46"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-17 08:46:07"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-17 08:31:54"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-17 08:27:19"
   }
  ]
 }
