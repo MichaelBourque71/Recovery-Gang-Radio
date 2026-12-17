@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T05:48:43-04:00",
+ "generated_at": "2026-12-17T05:51:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks",
-  "started": "2026-12-17 05:48:40"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-17 05:51:42"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks",
+   "started": "2026-12-17 05:48:40"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-17 05:44:14"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-17 05:32:18"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-17 05:27:38"
   }
  ]
 }
