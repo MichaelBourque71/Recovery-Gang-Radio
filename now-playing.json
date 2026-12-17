@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T04:57:47-04:00",
+ "generated_at": "2026-12-17T05:02:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-17 04:57:46"
+  "title": "Start Living Again",
+  "started": "2026-12-17 05:02:33"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-17 04:57:46"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-17 04:52:04"
@@ -21,10 +25,6 @@
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-17 04:41:53"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-17 04:37:25"
   }
  ]
 }
