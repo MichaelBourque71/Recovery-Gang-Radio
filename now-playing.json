@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T13:43:43-04:00",
+ "generated_at": "2026-12-17T13:46:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-17 13:43:41"
+  "title": "The Delaware Sniff (Part 2)",
+  "started": "2026-12-17 13:46:56"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-17 13:43:41"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-17 13:41:19"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-17 13:27:23"
-  },
-  {
-   "title": "The Last of the Highwaymen",
-   "started": "2026-12-17 13:22:04"
   }
  ]
 }
