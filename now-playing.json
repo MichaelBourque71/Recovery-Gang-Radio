@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T05:51:43-04:00",
+ "generated_at": "2026-12-17T05:55:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-17 05:51:42"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-17 05:55:21"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-17 05:51:42"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-17 05:48:40"
@@ -21,10 +25,6 @@
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-17 05:36:28"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-17 05:32:18"
   }
  ]
 }
