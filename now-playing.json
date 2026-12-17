@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T01:18:38-04:00",
+ "generated_at": "2026-12-17T01:24:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-17 01:18:33"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-17 01:24:00"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-17 01:18:33"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-17 01:14:21"
@@ -21,10 +25,6 @@
   {
    "title": "Feel Alright",
    "started": "2026-12-17 01:01:32"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-17 00:58:20"
   }
  ]
 }
