@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T04:20:03-04:00",
+ "generated_at": "2026-12-17T04:24:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-12-17 04:19:59"
+  "title": "Fuck Winter",
+  "started": "2026-12-17 04:24:50"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-12-17 04:19:59"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-17 04:16:53"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-17 04:08:10"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-17 04:02:23"
   }
  ]
 }
