@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T06:32:05-04:00",
+ "generated_at": "2026-12-17T06:38:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-17 06:32:04"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-17 06:38:28"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-17 06:32:04"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-17 06:28:08"
@@ -21,10 +25,6 @@
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-17 06:13:34"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-17 06:06:58"
   }
  ]
 }
