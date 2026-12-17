@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T07:16:25-04:00",
+ "generated_at": "2026-12-17T07:20:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Disobey Authority",
-  "started": "2026-12-17 07:16:21"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-17 07:20:16"
  },
  "previous": [
+  {
+   "title": "Disobey Authority",
+   "started": "2026-12-17 07:16:21"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-17 07:13:32"
@@ -21,10 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-17 07:01:04"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-17 06:56:49"
   }
  ]
 }
