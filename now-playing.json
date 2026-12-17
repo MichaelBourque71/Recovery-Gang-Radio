@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T20:28:14-04:00",
+ "generated_at": "2026-12-16T20:31:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-16 20:28:12"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-16 20:31:47"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-16 20:28:12"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-16 20:24:16"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-16 20:11:15"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-16 20:05:24"
   }
  ]
 }
