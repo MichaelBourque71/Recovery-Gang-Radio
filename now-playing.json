@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T09:11:19-04:00",
+ "generated_at": "2026-12-17T09:16:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-17 09:11:17"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-17 09:16:49"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-17 09:11:17"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-17 09:07:32"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-17 08:57:12"
-  },
-  {
-   "title": "If You Have To Hide Your Identity",
-   "started": "2026-12-17 08:53:52"
   }
  ]
 }
