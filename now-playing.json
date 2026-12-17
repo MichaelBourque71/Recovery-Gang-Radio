@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T09:26:07-04:00",
+ "generated_at": "2026-12-17T09:32:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-17 09:26:04"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-17 09:32:52"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-17 09:26:04"
+  },
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-17 09:21:26"
@@ -21,10 +25,6 @@
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-17 09:07:32"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-17 09:04:07"
   }
  ]
 }
