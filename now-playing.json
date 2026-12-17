@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T11:26:34-04:00",
+ "generated_at": "2026-12-17T11:28:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-17 11:26:32"
+  "title": "Her Beaver Is Full of Ticks (Funk Version)",
+  "started": "2026-12-17 11:28:28"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-17 11:26:32"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-17 11:22:47"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-17 11:08:52"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-17 11:05:21"
   }
  ]
 }
