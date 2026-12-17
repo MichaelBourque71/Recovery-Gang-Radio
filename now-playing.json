@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T07:10:14-04:00",
+ "generated_at": "2026-12-17T07:13:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-17 07:10:12"
+  "title": "I Think My Ex Rides A Broom",
+  "started": "2026-12-17 07:13:32"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-17 07:10:12"
+  },
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-17 07:04:26"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-17 06:53:28"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-17 06:50:08"
   }
  ]
 }
