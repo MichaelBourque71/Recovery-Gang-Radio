@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T21:10:20-04:00",
+ "generated_at": "2026-12-16T21:12:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-16 21:10:17"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-16 21:12:17"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-16 21:10:17"
+  },
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-16 21:06:40"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-16 20:56:57"
-  },
-  {
-   "title": "I’m Done Pretending ",
-   "started": "2026-12-16 20:52:05"
   }
  ]
 }
