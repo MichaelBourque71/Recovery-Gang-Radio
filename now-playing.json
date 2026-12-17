@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T14:49:09-04:00",
+ "generated_at": "2026-12-17T14:51:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hip-hop Saved My Life",
-  "started": "2026-12-17 14:49:04"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-17 14:51:54"
  },
  "previous": [
+  {
+   "title": "Hip-hop Saved My Life",
+   "started": "2026-12-17 14:49:04"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-17 14:43:38"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-17 14:32:27"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-17 14:26:53"
   }
  ]
 }
