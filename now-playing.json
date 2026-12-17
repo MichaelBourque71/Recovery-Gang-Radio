@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T05:27:42-04:00",
+ "generated_at": "2026-12-17T05:32:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-17 05:27:38"
+  "title": "So Take a Chance",
+  "started": "2026-12-17 05:32:18"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-17 05:27:38"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-17 05:23:49"
@@ -21,10 +25,6 @@
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-17 05:10:47"
-  },
-  {
-   "title": "Killdozer Army",
-   "started": "2026-12-17 05:06:43"
   }
  ]
 }
