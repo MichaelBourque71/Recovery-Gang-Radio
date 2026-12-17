@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T13:51:29-04:00",
+ "generated_at": "2026-12-17T13:55:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-17 13:51:28"
+  "title": "I Saw Three Ships - O Come All Ye Faithful",
+  "started": "2026-12-17 13:55:32"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-17 13:51:28"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-17 13:46:56"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-17 13:37:30"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-17 13:32:07"
   }
  ]
 }
