@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T11:33:43-04:00",
+ "generated_at": "2026-12-17T11:36:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-17 11:33:38"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-17 11:36:13"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-17 11:33:38"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-17 11:28:28"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-17 11:19:20"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-17 11:15:16"
   }
  ]
 }
