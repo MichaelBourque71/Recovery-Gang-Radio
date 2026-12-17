@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T03:15:43-04:00",
+ "generated_at": "2026-12-17T03:16:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Angels We Have Heard on High",
-  "started": "2026-12-17 03:15:40"
+  "title": "Glaze On The Meat",
+  "started": "2026-12-17 03:16:38"
  },
  "previous": [
+  {
+   "title": "Angels We Have Heard on High",
+   "started": "2026-12-17 03:15:40"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-17 03:11:05"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-17 02:58:44"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-17 02:54:04"
   }
  ]
 }
