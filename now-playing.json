@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T07:34:27-04:00",
+ "generated_at": "2026-12-17T07:38:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-17 07:34:22"
+  "title": "Freedom Wave",
+  "started": "2026-12-17 07:38:12"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-17 07:34:22"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-17 07:30:36"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-17 07:16:21"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-17 07:13:32"
   }
  ]
 }
