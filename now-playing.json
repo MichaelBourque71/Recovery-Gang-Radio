@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T04:52:09-04:00",
+ "generated_at": "2026-12-17T04:57:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-17 04:52:04"
+  "title": "Greedy Bitch",
+  "started": "2026-12-17 04:57:46"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-17 04:52:04"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-17 04:47:50"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-17 04:37:25"
-  },
-  {
-   "title": "Lines In Stone",
-   "started": "2026-12-17 04:34:31"
   }
  ]
 }
