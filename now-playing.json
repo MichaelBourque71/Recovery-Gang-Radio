@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T18:24:20-04:00",
+ "generated_at": "2026-12-17T18:27:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-17 18:24:18"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-17 18:27:40"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-17 18:24:18"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-17 18:19:13"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-17 18:03:15"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-17 17:57:03"
   }
  ]
 }
