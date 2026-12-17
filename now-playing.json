@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T13:59:09-04:00",
+ "generated_at": "2026-12-17T14:03:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-12-17 13:59:09"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-17 14:03:36"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-12-17 13:59:09"
+  },
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-17 13:55:32"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-17 13:43:41"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-17 13:41:19"
   }
  ]
 }
