@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T20:31:48-04:00",
+ "generated_at": "2026-12-16T20:36:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Canada, Rise Up!!",
-  "started": "2026-12-16 20:31:47"
+  "title": "Follow The Trail",
+  "started": "2026-12-16 20:36:10"
  },
  "previous": [
+  {
+   "title": "Canada, Rise Up!!",
+   "started": "2026-12-16 20:31:47"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-16 20:28:12"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-16 20:15:20"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-16 20:11:15"
   }
  ]
 }
