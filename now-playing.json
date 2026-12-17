@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T15:16:14-04:00",
+ "generated_at": "2026-12-17T15:21:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-17 15:16:10"
+  "title": "Yes",
+  "started": "2026-12-17 15:21:01"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-17 15:16:10"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-17 15:12:01"
@@ -21,10 +25,6 @@
   {
    "title": "O Little Town of Bethlehem",
    "started": "2026-12-17 15:01:15"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-17 14:55:42"
   }
  ]
 }
