@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T10:17:49-04:00",
+ "generated_at": "2026-12-17T10:20:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Not Enough Hours",
-  "started": "2026-12-17 10:17:44"
+  "title": "Stand for Freedom",
+  "started": "2026-12-17 10:20:43"
  },
  "previous": [
+  {
+   "title": "Not Enough Hours",
+   "started": "2026-12-17 10:17:44"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-17 10:13:28"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-17 09:59:56"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-17 09:55:48"
   }
  ]
 }
