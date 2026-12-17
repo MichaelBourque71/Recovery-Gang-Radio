@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T22:59:36-04:00",
+ "generated_at": "2026-12-16T23:05:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-16 22:59:33"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-16 23:05:08"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-16 22:59:33"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-16 22:56:23"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-16 22:45:27"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-16 22:40:44"
   }
  ]
 }
