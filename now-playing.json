@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T13:32:08-04:00",
+ "generated_at": "2026-12-17T13:37:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-17 13:32:07"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-17 13:37:30"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-17 13:32:07"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-17 13:27:23"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-17 13:14:06"
-  },
-  {
-   "title": "Joy to the World",
-   "started": "2026-12-17 13:12:52"
   }
  ]
 }
