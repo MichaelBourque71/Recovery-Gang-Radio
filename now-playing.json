@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T08:20:50-04:00",
+ "generated_at": "2026-12-17T08:24:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-17 08:20:47"
+  "title": "Doughnut Doug",
+  "started": "2026-12-17 08:24:50"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-17 08:20:47"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-17 08:17:40"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-17 08:04:15"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-17 07:58:09"
   }
  ]
 }
