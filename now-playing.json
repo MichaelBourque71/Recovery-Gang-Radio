@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T21:12:21-04:00",
+ "generated_at": "2026-12-16T21:17:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-16 21:12:17"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-16 21:17:42"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-16 21:12:17"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-16 21:10:17"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-16 21:00:42"
-  },
-  {
-   "title": "It's Not Happy Holidays, It's Merry Christmas",
-   "started": "2026-12-16 20:56:57"
   }
  ]
 }
