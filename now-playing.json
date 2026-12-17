@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T07:58:12-04:00",
+ "generated_at": "2026-12-17T08:04:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Breath Of Policy",
-  "started": "2026-12-17 07:58:09"
+  "title": "Follow The Trail",
+  "started": "2026-12-17 08:04:15"
  },
  "previous": [
+  {
+   "title": "Breath Of Policy",
+   "started": "2026-12-17 07:58:09"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-17 07:53:51"
@@ -21,10 +25,6 @@
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-17 07:43:52"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-17 07:41:22"
   }
  ]
 }
