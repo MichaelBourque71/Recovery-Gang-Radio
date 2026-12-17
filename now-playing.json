@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-17T19:54:03-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-17T19:57:43-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-17 19:57:40"
+ },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-17 19:54:03"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-17 19:50:43"
@@ -18,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-17 19:39:05"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-17 19:33:51"
   }
  ]
 }
