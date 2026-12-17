@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T07:38:16-04:00",
+ "generated_at": "2026-12-17T07:41:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-17 07:38:12"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-17 07:41:22"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-17 07:38:12"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-17 07:34:22"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-17 07:20:16"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-17 07:16:21"
   }
  ]
 }
