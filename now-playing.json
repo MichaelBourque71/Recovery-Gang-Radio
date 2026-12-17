@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T14:26:54-04:00",
+ "generated_at": "2026-12-17T14:32:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-17 14:26:53"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-17 14:32:27"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-17 14:26:53"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-17 14:21:15"
@@ -21,10 +25,6 @@
   {
    "title": "Delaware Sniff",
    "started": "2026-12-17 14:10:26"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-17 14:07:07"
   }
  ]
 }
