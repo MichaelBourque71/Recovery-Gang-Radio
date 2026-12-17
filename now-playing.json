@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T21:29:02-04:00",
+ "generated_at": "2026-12-16T21:32:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Neurotic Kitty",
-  "started": "2026-12-16 21:28:58"
+  "title": "One Brain Cell",
+  "started": "2026-12-16 21:32:08"
  },
  "previous": [
+  {
+   "title": "Neurotic Kitty",
+   "started": "2026-12-16 21:28:58"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-16 21:26:13"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-16 21:17:42"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-16 21:12:17"
   }
  ]
 }
