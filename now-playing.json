@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T01:58:31-04:00",
+ "generated_at": "2026-12-17T02:03:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-17 01:58:29"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-17 02:03:00"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-17 01:58:29"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-17 01:55:04"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-17 01:42:40"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-17 01:38:18"
   }
  ]
 }
