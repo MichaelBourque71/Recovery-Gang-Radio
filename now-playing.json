@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T22:18:16-04:00",
+ "generated_at": "2026-12-16T22:21:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-16 22:18:12"
+  "title": "I Ain't No Saint (But I Love Jesus)",
+  "started": "2026-12-16 22:21:50"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-16 22:18:12"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-16 22:13:09"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-16 22:02:35"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-16 21:57:38"
   }
  ]
 }
