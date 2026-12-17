@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T06:38:32-04:00",
+ "generated_at": "2026-12-17T06:42:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-17 06:38:28"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-17 06:42:49"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-17 06:38:28"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-17 06:32:04"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-17 06:17:43"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-17 06:13:34"
   }
  ]
 }
