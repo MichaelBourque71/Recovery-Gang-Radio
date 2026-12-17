@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T06:07:01-04:00",
+ "generated_at": "2026-12-17T06:13:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-17 06:06:58"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-17 06:13:34"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-17 06:06:58"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-17 06:01:37"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-17 05:48:40"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-17 05:44:14"
   }
  ]
 }
