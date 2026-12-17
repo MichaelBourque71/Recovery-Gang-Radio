@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T16:56:19-04:00",
+ "generated_at": "2026-12-17T16:58:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-17 16:56:14"
+  "title": "The Woke Baby Sissy Dance 😂",
+  "started": "2026-12-17 16:58:10"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-17 16:56:14"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-17 16:53:02"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-17 16:40:38"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-17 16:36:53"
   }
  ]
 }
