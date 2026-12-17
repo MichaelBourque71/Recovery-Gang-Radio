@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T11:28:30-04:00",
+ "generated_at": "2026-12-17T11:33:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-17 11:28:28"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-17 11:33:38"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-17 11:28:28"
+  },
   {
    "title": "Silent Night",
    "started": "2026-12-17 11:26:32"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-12-17 11:15:16"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-17 11:08:52"
   }
  ]
 }
