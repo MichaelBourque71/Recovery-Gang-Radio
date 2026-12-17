@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T10:57:18-04:00",
+ "generated_at": "2026-12-17T11:00:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Unstoppable Force",
-  "started": "2026-12-17 10:57:17"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-17 11:00:51"
  },
  "previous": [
+  {
+   "title": "Unstoppable Force",
+   "started": "2026-12-17 10:57:17"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-17 10:53:24"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-17 10:40:33"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-12-17 10:37:45"
   }
  ]
 }
