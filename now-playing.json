@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T12:27:25-04:00",
+ "generated_at": "2026-12-17T12:33:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-17 12:27:21"
+  "title": "Mushroom Parade",
+  "started": "2026-12-17 12:32:58"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-17 12:27:21"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-17 12:22:33"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-17 12:07:58"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-17 12:03:10"
   }
  ]
 }
