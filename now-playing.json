@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-16T20:45:37-04:00",
+ "generated_at": "2026-12-16T20:48:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-16 20:45:37"
+  "title": "Living For Peace",
+  "started": "2026-12-16 20:48:32"
  },
  "previous": [
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-16 20:45:37"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-16 20:40:41"
@@ -21,10 +25,6 @@
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-16 20:31:47"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-16 20:28:12"
   }
  ]
 }
