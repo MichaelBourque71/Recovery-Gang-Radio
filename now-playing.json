@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T12:08:02-04:00",
+ "generated_at": "2026-12-17T12:14:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-17 12:07:58"
+  "title": "Killdozer Army",
+  "started": "2026-12-17 12:14:12"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-17 12:07:58"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-17 12:03:10"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-17 11:50:27"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-12-17 11:45:17"
   }
  ]
 }
