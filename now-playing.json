@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T07:41:23-04:00",
+ "generated_at": "2026-12-17T07:43:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Save A Motorcycle, Ride A Biker",
-  "started": "2026-12-17 07:41:22"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-17 07:43:52"
  },
  "previous": [
+  {
+   "title": "Save A Motorcycle, Ride A Biker",
+   "started": "2026-12-17 07:41:22"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-12-17 07:38:12"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-17 07:27:12"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-17 07:20:16"
   }
  ]
 }
