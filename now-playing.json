@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T05:02:33-04:00",
+ "generated_at": "2026-12-17T05:06:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-17 05:02:33"
+  "title": "Killdozer Army",
+  "started": "2026-12-17 05:06:43"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-17 05:02:33"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-17 04:57:46"
@@ -21,10 +25,6 @@
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-17 04:44:34"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-17 04:41:53"
   }
  ]
 }
