@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T12:03:12-04:00",
+ "generated_at": "2026-12-17T12:08:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-17 12:03:10"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-17 12:07:58"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-17 12:03:10"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-17 11:58:55"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-17 11:45:17"
-  },
-  {
-   "title": "I’m Done Pretending ",
-   "started": "2026-12-17 11:40:55"
   }
  ]
 }
