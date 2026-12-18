@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T21:39:29-04:00",
+ "generated_at": "2026-12-17T21:42:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-17 21:39:27"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-17 21:42:20"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-17 21:39:27"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-17 21:34:10"
@@ -21,10 +25,6 @@
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-17 21:23:46"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-17 21:19:49"
   }
  ]
 }
