@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T06:21:25-04:00",
+ "generated_at": "2026-12-18T06:26:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-18 06:21:21"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-18 06:26:29"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-18 06:21:21"
+  },
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-18 06:17:09"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-18 06:02:16"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-12-18 05:57:47"
   }
  ]
 }
