@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T23:19:42-04:00",
+ "generated_at": "2026-12-17T23:25:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corporate Unaccountability ",
-  "started": "2026-12-17 23:19:41"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-12-17 23:25:10"
  },
  "previous": [
+  {
+   "title": "Corporate Unaccountability ",
+   "started": "2026-12-17 23:19:41"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-17 23:16:17"
@@ -21,10 +25,6 @@
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-17 23:03:35"
-  },
-  {
-   "title": "I Don’t Care Who You Love",
-   "started": "2026-12-17 22:59:06"
   }
  ]
 }
