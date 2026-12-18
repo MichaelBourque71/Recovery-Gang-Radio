@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T06:46:42-04:00",
+ "generated_at": "2026-12-18T06:50:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-18 06:46:38"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-18 06:50:44"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-18 06:46:38"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-18 06:42:21"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-18 06:29:34"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-18 06:26:29"
   }
  ]
 }
