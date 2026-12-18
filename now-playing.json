@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T16:36:58-04:00",
+ "generated_at": "2026-12-18T16:40:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-18 16:36:57"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-18 16:40:24"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-18 16:36:57"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-18 16:32:48"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-18 16:23:08"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-18 16:20:09"
   }
  ]
 }
