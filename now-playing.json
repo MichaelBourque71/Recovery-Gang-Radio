@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T01:58:23-04:00",
+ "generated_at": "2026-12-18T02:03:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-18 01:58:23"
+  "title": "Slow Down, Rider",
+  "started": "2026-12-18 02:03:06"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-18 01:58:23"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-18 01:53:51"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-18 01:44:11"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-18 01:39:31"
   }
  ]
 }
