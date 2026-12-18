@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T08:34:29-04:00",
+ "generated_at": "2026-12-18T08:39:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-18 08:34:24"
+  "title": "What They Want…",
+  "started": "2026-12-18 08:39:41"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-18 08:34:24"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-18 08:31:28"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-18 08:18:51"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-18 08:14:20"
   }
  ]
 }
