@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T04:24:39-04:00",
+ "generated_at": "2026-12-18T04:27:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-18 04:24:38"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-18 04:27:37"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-18 04:24:38"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-18 04:20:25"
@@ -21,10 +25,6 @@
   {
    "title": "Joy to the World",
    "started": "2026-12-18 04:12:52"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-18 04:07:53"
   }
  ]
 }
