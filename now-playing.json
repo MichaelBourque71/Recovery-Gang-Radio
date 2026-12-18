@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T11:23:32-04:00",
+ "generated_at": "2026-12-18T11:26:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-18 11:23:31"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-18 11:26:32"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-18 11:23:31"
+  },
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-18 11:19:00"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-18 11:05:40"
-  },
-  {
-   "title": "Vibrators And Spatulas",
-   "started": "2026-12-18 11:01:49"
   }
  ]
 }
