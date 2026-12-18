@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T04:37:58-04:00",
+ "generated_at": "2026-12-18T04:41:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Its And Or Thems",
-  "started": "2026-12-18 04:37:53"
+  "title": "Money & Fame",
+  "started": "2026-12-18 04:41:12"
  },
  "previous": [
+  {
+   "title": "The Its And Or Thems",
+   "started": "2026-12-18 04:37:53"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-18 04:32:11"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-18 04:20:25"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-18 04:16:40"
   }
  ]
 }
