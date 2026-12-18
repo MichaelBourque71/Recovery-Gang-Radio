@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T21:00:39-04:00",
+ "generated_at": "2026-12-17T21:06:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-17 21:00:36"
+  "title": "Back Down While You Still Can (Alt version)",
+  "started": "2026-12-17 21:06:30"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-17 21:00:36"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-17 20:55:26"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-17 20:43:00"
-  },
-  {
-   "title": "Southbound 737",
-   "started": "2026-12-17 20:39:13"
   }
  ]
 }
