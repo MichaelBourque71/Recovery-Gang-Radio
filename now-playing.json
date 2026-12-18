@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T22:35:59-04:00",
+ "generated_at": "2026-12-17T22:41:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-17 22:35:56"
+  "title": "Written By The Victors",
+  "started": "2026-12-17 22:41:13"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-17 22:35:56"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-17 22:32:57"
@@ -21,10 +25,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-17 22:18:29"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-17 22:11:59"
   }
  ]
 }
