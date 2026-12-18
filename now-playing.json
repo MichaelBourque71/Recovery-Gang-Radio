@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T09:37:38-04:00",
+ "generated_at": "2026-12-18T09:41:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-18 09:37:34"
+  "title": "Time For Talking",
+  "started": "2026-12-18 09:41:30"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-18 09:37:34"
+  },
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-18 09:32:33"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-18 09:18:29"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-18 09:14:54"
   }
  ]
 }
