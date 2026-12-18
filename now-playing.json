@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T19:20:26-04:00",
+ "generated_at": "2026-12-18T19:24:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-18 19:20:24"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-18 19:24:08"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-18 19:20:24"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-18 19:16:04"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-18 19:04:29"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-18 19:02:28"
   }
  ]
 }
