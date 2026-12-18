@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T13:14:21-04:00",
+ "generated_at": "2026-12-18T13:18:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-18 13:14:21"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-18 13:17:58"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-18 13:14:21"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-18 13:10:45"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-18 13:00:05"
-  },
-  {
-   "title": "Southbound 737",
-   "started": "2026-12-18 12:56:12"
   }
  ]
 }
