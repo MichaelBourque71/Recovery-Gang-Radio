@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T13:56:53-04:00",
+ "generated_at": "2026-12-18T14:01:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-12-18 13:56:49"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-18 14:01:39"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-12-18 13:56:49"
+  },
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-18 13:53:47"
@@ -21,10 +25,6 @@
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-18 13:42:00"
-  },
-  {
-   "title": "Feeling Froggy",
-   "started": "2026-12-18 13:38:21"
   }
  ]
 }
