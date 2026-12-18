@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T00:43:23-04:00",
+ "generated_at": "2026-12-18T00:46:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-18 00:43:21"
+  "title": "Will The World Ever Be Decent Again",
+  "started": "2026-12-18 00:46:47"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-18 00:43:21"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-18 00:39:13"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-18 00:27:16"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-18 00:25:22"
   }
  ]
 }
