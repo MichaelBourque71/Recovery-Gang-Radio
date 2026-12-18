@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-17T20:23:57-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-17T20:28:49-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Mainstream Media",
+  "started": "2026-12-17 20:23:56"
+ },
  "previous": [
   {
    "title": "Yes",
