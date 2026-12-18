@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T18:19:06-04:00",
+ "generated_at": "2026-12-18T18:22:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-18 18:19:03"
+  "title": "Gaslight Halo",
+  "started": "2026-12-18 18:22:26"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-18 18:19:03"
+  },
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-18 18:15:22"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-18 18:03:53"
-  },
-  {
-   "title": "Fuck Winter",
-   "started": "2026-12-18 17:58:08"
   }
  ]
 }
