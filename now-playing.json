@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T05:30:54-04:00",
+ "generated_at": "2026-12-18T05:33:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-18 05:30:50"
+  "title": "Hark! The Herald Angels Sing",
+  "started": "2026-12-18 05:33:43"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-18 05:30:50"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-18 05:26:36"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-18 05:11:15"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-18 05:08:38"
   }
  ]
 }
