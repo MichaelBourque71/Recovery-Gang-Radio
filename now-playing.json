@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T20:08:50-04:00",
+ "generated_at": "2026-12-17T20:15:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-17 20:08:46"
+  "title": "I Have Something to Say",
+  "started": "2026-12-17 20:14:55"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-17 20:08:46"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-17 20:04:02"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-17 19:54:03"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-17 19:50:43"
   }
  ]
 }
