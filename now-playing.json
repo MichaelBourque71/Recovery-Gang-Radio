@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T20:51:52-04:00",
+ "generated_at": "2026-12-17T20:55:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-17 20:51:52"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-17 20:55:26"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-17 20:51:52"
+  },
   {
    "title": "Low-End Disorder",
    "started": "2026-12-17 20:47:58"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-17 20:33:26"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-17 20:28:51"
   }
  ]
 }
