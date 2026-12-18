@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T00:46:49-04:00",
+ "generated_at": "2026-12-18T00:52:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-18 00:46:47"
+  "title": "Won't Stop Being Me",
+  "started": "2026-12-18 00:52:49"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-18 00:46:47"
+  },
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-18 00:43:21"
@@ -21,10 +25,6 @@
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-18 00:30:20"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-18 00:27:16"
   }
  ]
 }
