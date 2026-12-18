@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T11:26:35-04:00",
+ "generated_at": "2026-12-18T11:29:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-18 11:26:32"
+  "title": "O Little Town of Bethlehem",
+  "started": "2026-12-18 11:29:38"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-18 11:26:32"
+  },
   {
    "title": "Some People",
    "started": "2026-12-18 11:23:31"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-18 11:10:31"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-18 11:05:40"
   }
  ]
 }
