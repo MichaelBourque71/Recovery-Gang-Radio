@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T18:26:52-04:00",
+ "generated_at": "2026-12-18T18:30:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-18 18:26:51"
+  "title": "Acid Freak",
+  "started": "2026-12-18 18:30:46"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-18 18:26:51"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-18 18:22:26"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-18 18:10:16"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-12-18 18:07:27"
   }
  ]
 }
