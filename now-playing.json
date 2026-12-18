@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T06:06:36-04:00",
+ "generated_at": "2026-12-18T06:11:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-18 06:06:34"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-18 06:11:46"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-18 06:06:34"
+  },
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-18 06:02:16"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-18 05:51:13"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-18 05:46:51"
   }
  ]
 }
