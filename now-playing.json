@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T08:46:13-04:00",
+ "generated_at": "2026-12-18T08:50:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-18 08:46:11"
+  "title": "Clown In A Crown",
+  "started": "2026-12-18 08:50:25"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-18 08:46:11"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-18 08:42:09"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-18 08:31:28"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-18 08:28:23"
   }
  ]
 }
