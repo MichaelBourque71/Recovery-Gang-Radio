@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T06:54:46-04:00",
+ "generated_at": "2026-12-18T06:58:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-18 06:54:43"
+  "title": "Start Living Again",
+  "started": "2026-12-18 06:58:17"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-18 06:54:43"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-18 06:50:44"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-18 06:38:57"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-18 06:33:45"
   }
  ]
 }
