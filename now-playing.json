@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T17:10:58-04:00",
+ "generated_at": "2026-12-18T17:14:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-18 17:10:57"
+  "title": "Follow The Trail",
+  "started": "2026-12-18 17:14:44"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-18 17:10:57"
+  },
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-18 17:06:59"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-18 16:52:36"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-18 16:46:46"
   }
  ]
 }
