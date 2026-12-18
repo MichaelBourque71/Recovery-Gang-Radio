@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T00:09:04-04:00",
+ "generated_at": "2026-12-18T00:12:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-18 00:09:03"
+  "title": "Mystical Journey",
+  "started": "2026-12-18 00:12:37"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-18 00:09:03"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-18 00:06:12"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-17 23:54:39"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-17 23:50:10"
   }
  ]
 }
