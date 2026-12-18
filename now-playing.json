@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T05:57:51-04:00",
+ "generated_at": "2026-12-18T06:02:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Muscle Cars & Motorcycles",
-  "started": "2026-12-18 05:57:47"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-18 06:02:16"
  },
  "previous": [
+  {
+   "title": "Muscle Cars & Motorcycles",
+   "started": "2026-12-18 05:57:47"
+  },
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-18 05:54:23"
@@ -21,10 +25,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-18 05:41:00"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-18 05:35:34"
   }
  ]
 }
