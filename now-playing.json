@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T08:39:41-04:00",
+ "generated_at": "2026-12-18T08:42:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-18 08:39:41"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-18 08:42:09"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-18 08:39:41"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-18 08:34:24"
@@ -21,10 +25,6 @@
   {
    "title": "Feel Alright",
    "started": "2026-12-18 08:22:11"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-18 08:18:51"
   }
  ]
 }
