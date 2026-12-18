@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T15:34:03-04:00",
+ "generated_at": "2026-12-18T15:38:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Won't Stop Being Me",
-  "started": "2026-12-18 15:33:59"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-18 15:38:05"
  },
  "previous": [
+  {
+   "title": "Won't Stop Being Me",
+   "started": "2026-12-18 15:33:59"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-18 15:30:04"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-18 15:13:50"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-18 15:08:41"
   }
  ]
 }
