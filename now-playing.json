@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T01:14:05-04:00",
+ "generated_at": "2026-12-18T01:18:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-12-18 01:14:02"
+  "title": "Dead Ideology ",
+  "started": "2026-12-18 01:18:28"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-18 01:14:02"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-18 01:11:16"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-18 01:04:10"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-18 01:01:28"
   }
  ]
 }
