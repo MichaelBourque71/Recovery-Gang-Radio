@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T03:41:15-04:00",
+ "generated_at": "2026-12-18T03:45:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-18 03:41:10"
+  "title": "Running With Scissors",
+  "started": "2026-12-18 03:44:59"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-18 03:41:10"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-18 03:37:02"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-18 03:26:51"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-18 03:22:56"
   }
  ]
 }
