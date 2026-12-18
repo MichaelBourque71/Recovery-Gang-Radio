@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T15:41:42-04:00",
+ "generated_at": "2026-12-18T15:45:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-18 15:41:37"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-18 15:45:15"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-18 15:41:37"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-18 15:38:05"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-18 15:25:15"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-18 15:19:10"
   }
  ]
 }
