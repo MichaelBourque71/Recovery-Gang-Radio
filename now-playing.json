@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T10:43:18-04:00",
+ "generated_at": "2026-12-18T10:45:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-18 10:43:13"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-18 10:45:35"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-18 10:43:13"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-18 10:39:49"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-18 10:25:49"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-18 10:22:06"
   }
  ]
 }
