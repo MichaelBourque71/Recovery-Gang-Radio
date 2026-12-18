@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T17:26:07-04:00",
+ "generated_at": "2026-12-18T17:31:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-18 17:26:06"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-18 17:31:41"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-18 17:26:06"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-18 17:21:18"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-18 17:10:57"
-  },
-  {
-   "title": "Blurred Meridian Lines",
-   "started": "2026-12-18 17:06:59"
   }
  ]
 }
