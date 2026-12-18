@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T07:51:43-04:00",
+ "generated_at": "2026-12-18T07:55:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-18 07:51:42"
+  "title": "Out There",
+  "started": "2026-12-18 07:55:56"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-18 07:51:42"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-18 07:48:42"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-18 07:35:16"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-12-18 07:28:54"
   }
  ]
 }
