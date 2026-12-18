@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T18:40:00-04:00",
+ "generated_at": "2026-12-18T18:44:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-12-18 18:39:58"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-18 18:44:24"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-12-18 18:39:58"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-18 18:36:37"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-18 18:26:51"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-18 18:22:26"
   }
  ]
 }
