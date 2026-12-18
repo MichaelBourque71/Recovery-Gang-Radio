@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T16:20:12-04:00",
+ "generated_at": "2026-12-18T16:23:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Here’s a Stack",
-  "started": "2026-12-18 16:20:09"
+  "title": "Clown In A Crown",
+  "started": "2026-12-18 16:23:08"
  },
  "previous": [
+  {
+   "title": "Here’s a Stack",
+   "started": "2026-12-18 16:20:09"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-18 16:15:48"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-18 16:03:10"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-18 15:59:57"
   }
  ]
 }
