@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T07:55:56-04:00",
+ "generated_at": "2026-12-18T08:02:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-18 07:55:56"
+  "title": "Neurotic Kitty",
+  "started": "2026-12-18 08:02:22"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-18 07:55:56"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-18 07:51:42"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-18 07:39:34"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-18 07:35:16"
   }
  ]
 }
