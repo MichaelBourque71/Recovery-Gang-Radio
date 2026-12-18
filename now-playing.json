@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T07:07:51-04:00",
+ "generated_at": "2026-12-18T07:10:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-12-18 07:07:49"
+  "title": "My Harley Waits",
+  "started": "2026-12-18 07:10:38"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-12-18 07:07:49"
+  },
   {
    "title": "SKY ON FIRE",
    "started": "2026-12-18 07:02:27"
@@ -21,10 +25,6 @@
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-18 06:50:44"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-18 06:46:38"
   }
  ]
 }
