@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T10:45:39-04:00",
+ "generated_at": "2026-12-18T10:49:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-18 10:45:35"
+  "title": "Your Feet on Steady Ground",
+  "started": "2026-12-18 10:49:08"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-18 10:45:35"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-18 10:43:13"
@@ -21,10 +25,6 @@
   {
    "title": "Delaware Sniff",
    "started": "2026-12-18 10:28:55"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-18 10:25:49"
   }
  ]
 }
