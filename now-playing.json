@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T22:54:12-04:00",
+ "generated_at": "2026-12-17T22:59:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-17 22:54:11"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-17 22:59:06"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-17 22:54:11"
+  },
   {
    "title": "Some People",
    "started": "2026-12-17 22:51:10"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-17 22:35:56"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-17 22:32:57"
   }
  ]
 }
