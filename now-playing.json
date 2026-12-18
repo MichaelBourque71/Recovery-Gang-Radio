@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T13:03:15-04:00",
+ "generated_at": "2026-12-18T13:08:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-18 13:03:14"
+  "title": "Mushroom Parade",
+  "started": "2026-12-18 13:07:56"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-18 13:03:14"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-18 13:00:05"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-18 12:50:01"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-18 12:46:20"
   }
  ]
 }
