@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T20:04:04-04:00",
+ "generated_at": "2026-12-17T20:08:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Cougar-Beaver Hunter",
-  "started": "2026-12-17 20:04:02"
+  "title": "Will The World Ever Be Decent Again",
+  "started": "2026-12-17 20:08:46"
  },
  "previous": [
+  {
+   "title": "I’m A Cougar-Beaver Hunter",
+   "started": "2026-12-17 20:04:02"
+  },
   {
    "title": "Hark! The Herald Angels Sing",
    "started": "2026-12-17 20:02:11"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-17 19:50:43"
-  },
-  {
-   "title": "Stranger Danger",
-   "started": "2026-12-17 19:46:30"
   }
  ]
 }
