@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T02:42:08-04:00",
+ "generated_at": "2026-12-18T02:46:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-18 02:42:05"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-18 02:46:03"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-18 02:42:05"
+  },
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-18 02:39:32"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-18 02:26:07"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-12-18 02:20:59"
   }
  ]
 }
