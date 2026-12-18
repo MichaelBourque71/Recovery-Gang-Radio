@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T07:23:46-04:00",
+ "generated_at": "2026-12-18T07:25:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-18 07:23:41"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-18 07:25:29"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-18 07:23:41"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-18 07:21:00"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-18 07:07:49"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-18 07:02:27"
   }
  ]
 }
