@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T12:14:24-04:00",
+ "generated_at": "2026-12-18T12:17:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Think My Ex Rides A Broom",
-  "started": "2026-12-18 12:14:23"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-18 12:17:11"
  },
  "previous": [
+  {
+   "title": "I Think My Ex Rides A Broom",
+   "started": "2026-12-18 12:14:23"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-18 12:09:40"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-18 11:56:55"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-18 11:53:21"
   }
  ]
 }
