@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T06:26:32-04:00",
+ "generated_at": "2026-12-18T06:29:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-18 06:26:29"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-18 06:29:34"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-18 06:26:29"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-18 06:21:21"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-18 06:06:34"
-  },
-  {
-   "title": "Everybody’s Twitchin’",
-   "started": "2026-12-18 06:02:16"
   }
  ]
 }
