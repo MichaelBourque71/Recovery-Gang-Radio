@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T06:38:58-04:00",
+ "generated_at": "2026-12-18T06:42:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "How Many Times Can You Patch A Road",
-  "started": "2026-12-18 06:38:57"
+  "title": "Roadside Puddles",
+  "started": "2026-12-18 06:42:21"
  },
  "previous": [
+  {
+   "title": "How Many Times Can You Patch A Road",
+   "started": "2026-12-18 06:38:57"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-18 06:33:45"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-18 06:21:21"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-18 06:17:09"
   }
  ]
 }
