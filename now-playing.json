@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T04:07:54-04:00",
+ "generated_at": "2026-12-18T04:12:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-18 04:07:53"
+  "title": "Joy to the World",
+  "started": "2026-12-18 04:12:52"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-18 04:07:53"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-18 04:04:25"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-18 03:53:08"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-18 03:48:42"
   }
  ]
 }
