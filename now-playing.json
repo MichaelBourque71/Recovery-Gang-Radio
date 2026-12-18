@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T06:29:37-04:00",
+ "generated_at": "2026-12-18T06:33:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-18 06:29:34"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-18 06:33:45"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-18 06:29:34"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-18 06:26:29"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-18 06:11:46"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-18 06:06:34"
   }
  ]
 }
