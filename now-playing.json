@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T22:41:16-04:00",
+ "generated_at": "2026-12-17T22:45:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-17 22:41:13"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-17 22:45:34"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-17 22:41:13"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-17 22:35:56"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-17 22:23:27"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-17 22:18:29"
   }
  ]
 }
