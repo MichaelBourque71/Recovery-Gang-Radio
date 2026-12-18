@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T00:23:05-04:00",
+ "generated_at": "2026-12-18T00:25:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-18 00:23:00"
+  "title": "420 Twice A Day",
+  "started": "2026-12-18 00:25:22"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-18 00:23:00"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-18 00:18:50"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-18 00:06:12"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-12-18 00:02:06"
   }
  ]
 }
