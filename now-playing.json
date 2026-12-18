@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T08:14:25-04:00",
+ "generated_at": "2026-12-18T08:18:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Do What I Want",
-  "started": "2026-12-18 08:14:20"
+  "title": "Freedom Wave",
+  "started": "2026-12-18 08:18:51"
  },
  "previous": [
+  {
+   "title": "I Do What I Want",
+   "started": "2026-12-18 08:14:20"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-18 08:09:54"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-18 07:55:56"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-18 07:51:42"
   }
  ]
 }
