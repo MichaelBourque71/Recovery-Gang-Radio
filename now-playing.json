@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T02:18:52-04:00",
+ "generated_at": "2026-12-18T02:21:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-18 02:18:51"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-18 02:20:59"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-18 02:18:51"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-18 02:15:47"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-18 02:03:06"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-18 01:58:23"
   }
  ]
 }
