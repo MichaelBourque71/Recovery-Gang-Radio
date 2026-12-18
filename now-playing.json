@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T21:19:50-04:00",
+ "generated_at": "2026-12-17T21:23:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-17 21:19:49"
+  "title": "Stand Up And Shout",
+  "started": "2026-12-17 21:23:46"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-17 21:19:49"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-17 21:16:15"
@@ -21,10 +25,6 @@
   {
    "title": "Take Our Country Back",
    "started": "2026-12-17 21:00:36"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-17 20:55:26"
   }
  ]
 }
