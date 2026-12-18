@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T06:58:19-04:00",
+ "generated_at": "2026-12-18T07:02:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-18 06:58:17"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-18 07:02:27"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-18 06:58:17"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-18 06:54:43"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-18 06:42:21"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-18 06:38:57"
   }
  ]
 }
