@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T06:50:46-04:00",
+ "generated_at": "2026-12-18T06:54:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Straight Ahead Jed",
-  "started": "2026-12-18 06:50:44"
+  "title": "Hack It Or Slash It",
+  "started": "2026-12-18 06:54:43"
  },
  "previous": [
+  {
+   "title": "Straight Ahead Jed",
+   "started": "2026-12-18 06:50:44"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-18 06:46:38"
@@ -21,10 +25,6 @@
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-18 06:33:45"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-18 06:29:34"
   }
  ]
 }
