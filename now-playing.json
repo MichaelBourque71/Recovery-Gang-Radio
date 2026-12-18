@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T14:30:01-04:00",
+ "generated_at": "2026-12-18T14:34:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-12-18 14:29:57"
+  "title": "Allah Abracadabra",
+  "started": "2026-12-18 14:34:00"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-12-18 14:29:57"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-18 14:25:38"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-18 14:12:38"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-12-18 14:09:23"
   }
  ]
 }
