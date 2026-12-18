@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T04:20:26-04:00",
+ "generated_at": "2026-12-18T04:24:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-18 04:20:25"
+  "title": "Died For Lies",
+  "started": "2026-12-18 04:24:38"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-18 04:20:25"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-18 04:16:40"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-18 04:07:53"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-18 04:04:25"
   }
  ]
 }
