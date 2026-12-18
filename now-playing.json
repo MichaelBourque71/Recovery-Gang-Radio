@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T06:02:16-04:00",
+ "generated_at": "2026-12-18T06:06:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-18 06:02:16"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-18 06:06:34"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-18 06:02:16"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-18 05:57:47"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-18 05:46:51"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-18 05:41:00"
   }
  ]
 }
