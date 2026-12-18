@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T09:56:41-04:00",
+ "generated_at": "2026-12-18T10:02:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-18 09:56:38"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-18 10:02:53"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-18 09:56:38"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-18 09:51:46"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-18 09:41:30"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-18 09:37:34"
   }
  ]
 }
