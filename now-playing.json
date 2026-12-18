@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T18:33:18-04:00",
+ "generated_at": "2026-12-18T18:36:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glazed Meat (alternate)",
-  "started": "2026-12-18 18:33:18"
+  "title": "Lines In Stone",
+  "started": "2026-12-18 18:36:37"
  },
  "previous": [
+  {
+   "title": "Glazed Meat (alternate)",
+   "started": "2026-12-18 18:33:18"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-18 18:30:46"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-18 18:19:03"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-18 18:15:22"
   }
  ]
 }
