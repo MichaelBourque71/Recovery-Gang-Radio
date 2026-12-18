@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T16:03:12-04:00",
+ "generated_at": "2026-12-18T16:08:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-18 16:03:10"
+  "title": "Written By The Victors",
+  "started": "2026-12-18 16:07:59"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-18 16:03:10"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-18 15:59:57"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-18 15:48:40"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-18 15:45:15"
   }
  ]
 }
