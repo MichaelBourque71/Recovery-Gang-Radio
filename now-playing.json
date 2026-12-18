@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T00:39:16-04:00",
+ "generated_at": "2026-12-18T00:43:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-18 00:39:13"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-18 00:43:21"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-18 00:39:13"
+  },
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-18 00:35:45"
@@ -21,10 +25,6 @@
   {
    "title": "420 Twice A Day",
    "started": "2026-12-18 00:25:22"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-18 00:23:00"
   }
  ]
 }
