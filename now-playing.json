@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T03:02:20-04:00",
+ "generated_at": "2026-12-18T03:06:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-18 03:02:19"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-18 03:06:47"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-18 03:02:19"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-18 02:58:01"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-18 02:46:03"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-18 02:42:05"
   }
  ]
 }
