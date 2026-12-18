@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T02:03:07-04:00",
+ "generated_at": "2026-12-18T02:06:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-12-18 02:03:06"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-18 02:06:34"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-12-18 02:03:06"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-18 01:58:23"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-18 01:47:58"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-18 01:44:11"
   }
  ]
 }
