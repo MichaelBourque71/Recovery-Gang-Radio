@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T09:45:10-04:00",
+ "generated_at": "2026-12-18T09:48:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-12-18 09:45:05"
+  "title": "Weaponized Children",
+  "started": "2026-12-18 09:48:33"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-12-18 09:45:05"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-18 09:41:30"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-18 09:27:00"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-18 09:23:36"
   }
  ]
 }
