@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T17:49:53-04:00",
+ "generated_at": "2026-12-18T17:53:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-18 17:49:49"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-18 17:53:23"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-18 17:49:49"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-18 17:46:57"
@@ -21,10 +25,6 @@
   {
    "title": "Taste Your Honey",
    "started": "2026-12-18 17:35:31"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-18 17:31:41"
   }
  ]
 }
