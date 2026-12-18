@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T15:59:58-04:00",
+ "generated_at": "2026-12-18T16:03:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-18 15:59:57"
+  "title": "Greedy Bitch",
+  "started": "2026-12-18 16:03:10"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-18 15:59:57"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-18 15:56:47"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-18 15:45:15"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-18 15:41:37"
   }
  ]
 }
