@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T19:31:02-04:00",
+ "generated_at": "2026-12-18T19:37:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-18 19:31:00"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-18 19:37:30"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-18 19:31:00"
+  },
   {
    "title": "You",
    "started": "2026-12-18 19:27:43"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-18 19:16:04"
-  },
-  {
-   "title": "Orange Rage (TDS)",
-   "started": "2026-12-18 19:13:12"
   }
  ]
 }
