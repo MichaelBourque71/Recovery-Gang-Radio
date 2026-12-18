@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T01:31:18-04:00",
+ "generated_at": "2026-12-18T01:35:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-18 01:31:15"
+  "title": "Killdozer Army",
+  "started": "2026-12-18 01:35:20"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-18 01:31:15"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-18 01:26:21"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-18 01:14:02"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-18 01:11:16"
   }
  ]
 }
