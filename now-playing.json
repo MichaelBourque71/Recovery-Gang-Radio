@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T01:48:01-04:00",
+ "generated_at": "2026-12-18T01:51:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-18 01:47:58"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-18 01:51:18"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-18 01:47:58"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-18 01:44:11"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-18 01:31:15"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-18 01:26:21"
   }
  ]
 }
