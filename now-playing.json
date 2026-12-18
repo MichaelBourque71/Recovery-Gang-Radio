@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T17:53:25-04:00",
+ "generated_at": "2026-12-18T17:58:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-18 17:53:23"
+  "title": "Fuck Winter",
+  "started": "2026-12-18 17:58:08"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-18 17:53:23"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-18 17:49:49"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-18 17:39:28"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-18 17:35:31"
   }
  ]
 }
