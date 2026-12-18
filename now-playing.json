@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T02:26:10-04:00",
+ "generated_at": "2026-12-18T02:31:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-18 02:26:07"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-18 02:31:49"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-18 02:26:07"
+  },
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-18 02:20:59"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-18 02:12:27"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-18 02:06:34"
   }
  ]
 }
