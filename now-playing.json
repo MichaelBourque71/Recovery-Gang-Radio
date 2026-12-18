@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T18:49:38-04:00",
+ "generated_at": "2026-12-18T18:53:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-18 18:49:33"
+  "title": "Killdozer Army",
+  "started": "2026-12-18 18:53:54"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-18 18:49:33"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-18 18:44:24"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-18 18:33:18"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-18 18:30:46"
   }
  ]
 }
