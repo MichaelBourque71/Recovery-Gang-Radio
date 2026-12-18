@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T11:05:45-04:00",
+ "generated_at": "2026-12-18T11:10:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-18 11:05:40"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-18 11:10:31"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-18 11:05:40"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-18 11:01:49"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-18 10:49:08"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-18 10:45:35"
   }
  ]
 }
