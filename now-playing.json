@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T04:51:41-04:00",
+ "generated_at": "2026-12-18T04:54:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-18 04:51:37"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-18 04:54:57"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-18 04:51:37"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-18 04:47:58"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-18 04:32:11"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-18 04:27:37"
   }
  ]
 }
