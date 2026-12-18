@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T08:18:55-04:00",
+ "generated_at": "2026-12-18T08:22:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-18 08:18:51"
+  "title": "Feel Alright",
+  "started": "2026-12-18 08:22:11"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-18 08:18:51"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-18 08:14:20"
@@ -21,10 +25,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-18 08:02:22"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-12-18 07:55:56"
   }
  ]
 }
