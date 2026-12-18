@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T08:31:31-04:00",
+ "generated_at": "2026-12-18T08:34:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-12-18 08:31:28"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-12-18 08:34:24"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-12-18 08:31:28"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-18 08:28:23"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-18 08:14:20"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-18 08:09:54"
   }
  ]
 }
