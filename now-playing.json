@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T12:33:38-04:00",
+ "generated_at": "2026-12-18T12:36:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-18 12:33:37"
+  "title": "Nature Is Talking",
+  "started": "2026-12-18 12:36:03"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-18 12:33:37"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-18 12:28:34"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-18 12:17:11"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-18 12:14:23"
   }
  ]
 }
