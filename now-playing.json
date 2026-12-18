@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T02:15:48-04:00",
+ "generated_at": "2026-12-18T02:18:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-18 02:15:47"
+  "title": "Silent Night",
+  "started": "2026-12-18 02:18:51"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-18 02:15:47"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-18 02:12:27"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-18 01:58:23"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-18 01:53:51"
   }
  ]
 }
