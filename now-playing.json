@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T04:12:57-04:00",
+ "generated_at": "2026-12-18T04:14:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Joy to the World",
-  "started": "2026-12-18 04:12:52"
+  "title": "It Came Upon a Midnight Clear",
+  "started": "2026-12-18 04:14:18"
  },
  "previous": [
+  {
+   "title": "Joy to the World",
+   "started": "2026-12-18 04:12:52"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-18 04:07:53"
@@ -21,10 +25,6 @@
   {
    "title": "Unstoppable Force",
    "started": "2026-12-18 03:56:45"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-18 03:53:08"
   }
  ]
 }
