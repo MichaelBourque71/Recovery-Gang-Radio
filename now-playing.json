@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T12:46:21-04:00",
+ "generated_at": "2026-12-18T12:50:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-18 12:46:20"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-12-18 12:50:01"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-18 12:46:20"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-18 12:42:20"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-18 12:28:34"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-18 12:25:53"
   }
  ]
 }
