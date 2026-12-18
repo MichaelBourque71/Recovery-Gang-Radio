@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T10:39:54-04:00",
+ "generated_at": "2026-12-18T10:43:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Not Enough Hours",
-  "started": "2026-12-18 10:39:49"
+  "title": "Acid Freak",
+  "started": "2026-12-18 10:43:13"
  },
  "previous": [
+  {
+   "title": "Not Enough Hours",
+   "started": "2026-12-18 10:39:49"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-18 10:33:02"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-18 10:22:06"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-18 10:16:56"
   }
  ]
 }
