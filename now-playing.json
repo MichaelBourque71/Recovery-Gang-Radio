@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T12:01:51-04:00",
+ "generated_at": "2026-12-18T12:06:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-18 12:01:49"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-18 12:06:08"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-18 12:01:49"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-18 11:56:55"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-12-18 11:45:17"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-18 11:40:19"
   }
  ]
 }
