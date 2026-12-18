@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T04:54:59-04:00",
+ "generated_at": "2026-12-18T05:00:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-18 04:54:57"
+  "title": "History Collects",
+  "started": "2026-12-18 05:00:42"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-18 04:54:57"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-18 04:51:37"
@@ -21,10 +25,6 @@
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-18 04:37:53"
-  },
-  {
-   "title": "The Storm Rolls In",
-   "started": "2026-12-18 04:32:11"
   }
  ]
 }
