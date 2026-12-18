@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T03:33:27-04:00",
+ "generated_at": "2026-12-18T03:37:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-18 03:33:26"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-18 03:37:02"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-18 03:33:26"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-18 03:29:11"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-18 03:16:53"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-18 03:12:04"
   }
  ]
 }
