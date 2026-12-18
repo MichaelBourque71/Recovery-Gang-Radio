@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-17T21:47:23-04:00",
+ "generated_at": "2026-12-17T21:51:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-17 21:47:21"
+  "title": "Weed Coughs",
+  "started": "2026-12-17 21:51:18"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-17 21:47:21"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-17 21:42:20"
@@ -21,10 +25,6 @@
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-17 21:32:09"
-  },
-  {
-   "title": "Heavy Denim",
-   "started": "2026-12-17 21:27:19"
   }
  ]
 }
