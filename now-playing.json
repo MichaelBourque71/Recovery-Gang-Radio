@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T00:27:18-04:00",
+ "generated_at": "2026-12-18T00:30:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mailer Demon",
-  "started": "2026-12-18 00:27:16"
+  "title": "I Ain't No Saint (But I Love Jesus)",
+  "started": "2026-12-18 00:30:20"
  },
  "previous": [
+  {
+   "title": "Mailer Demon",
+   "started": "2026-12-18 00:27:16"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-18 00:25:22"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-18 00:12:37"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-18 00:09:03"
   }
  ]
 }
