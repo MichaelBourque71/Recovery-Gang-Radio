@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-17T20:20:31-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-17 20:20:28"
- },
+ "generated_at": "2026-12-17T20:23:57-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-17 20:20:28"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-17 20:14:55"
@@ -21,10 +22,6 @@
   {
    "title": "Hark! The Herald Angels Sing",
    "started": "2026-12-17 20:02:11"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-17 19:57:40"
   }
  ]
 }
