@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T08:53:46-04:00",
+ "generated_at": "2026-12-18T08:57:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand Up And Shout",
-  "started": "2026-12-18 08:53:45"
+  "title": "Mean Francine",
+  "started": "2026-12-18 08:57:17"
  },
  "previous": [
+  {
+   "title": "Stand Up And Shout",
+   "started": "2026-12-18 08:53:45"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-18 08:50:25"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-18 08:39:41"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-18 08:34:24"
   }
  ]
 }
