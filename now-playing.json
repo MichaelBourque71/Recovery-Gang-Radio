@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T13:34:29-04:00",
+ "generated_at": "2026-12-19T13:39:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Your Feet on Steady Ground",
-  "started": "2026-12-19 13:34:28"
+  "title": "Yes",
+  "started": "2026-12-19 13:39:30"
  },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-19 13:34:28"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-19 13:31:36"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-19 13:17:59"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-19 13:14:17"
   }
  ]
 }
