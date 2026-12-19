@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T07:34:43-04:00",
+ "generated_at": "2026-12-19T07:39:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-19 07:34:43"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-19 07:39:42"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-19 07:34:43"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-19 07:31:28"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-19 07:21:00"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-19 07:16:55"
   }
  ]
 }
