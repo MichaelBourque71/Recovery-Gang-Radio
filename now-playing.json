@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T05:28:28-04:00",
+ "generated_at": "2026-12-19T05:31:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-19 05:28:23"
+  "title": "It Was Time",
+  "started": "2026-12-19 05:31:50"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-19 05:28:23"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-19 05:24:43"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-19 05:12:51"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-19 05:09:01"
   }
  ]
 }
