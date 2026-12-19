@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T10:50:00-04:00",
+ "generated_at": "2026-12-19T10:53:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-19 10:49:59"
+  "title": "Mystical Journey",
+  "started": "2026-12-19 10:53:58"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-19 10:49:59"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-19 10:46:16"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-19 10:35:20"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-19 10:32:24"
   }
  ]
 }
