@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T05:38:44-04:00",
+ "generated_at": "2026-12-19T05:44:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-19 05:38:40"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-19 05:44:17"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-19 05:38:40"
+  },
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-19 05:36:08"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-19 05:24:43"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-19 05:20:54"
   }
  ]
 }
