@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T16:54:32-04:00",
+ "generated_at": "2026-12-19T16:58:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-19 16:54:32"
+  "title": "Joy to the World",
+  "started": "2026-12-19 16:58:06"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-19 16:54:32"
+  },
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-19 16:53:48"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-19 16:41:03"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-19 16:38:51"
   }
  ]
 }
