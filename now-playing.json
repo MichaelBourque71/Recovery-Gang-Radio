@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T16:49:54-04:00",
+ "generated_at": "2026-12-19T16:53:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Wings and a Rudder",
-  "started": "2026-12-19 16:49:51"
+  "title": "Angels We Have Heard on High",
+  "started": "2026-12-19 16:53:48"
  },
  "previous": [
+  {
+   "title": "Two Wings and a Rudder",
+   "started": "2026-12-19 16:49:51"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-19 16:45:06"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-19 16:34:49"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-19 16:30:51"
   }
  ]
 }
