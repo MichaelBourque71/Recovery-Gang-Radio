@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T21:26:10-04:00",
+ "generated_at": "2026-12-18T21:29:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-18 21:26:08"
+  "title": "Mystical Journey",
+  "started": "2026-12-18 21:29:45"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-18 21:26:08"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-18 21:23:34"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-18 21:10:34"
-  },
-  {
-   "title": "The Its And Or Thems",
-   "started": "2026-12-18 21:06:53"
   }
  ]
 }
