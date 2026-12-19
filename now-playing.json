@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T15:21:14-04:00",
+ "generated_at": "2026-12-19T15:24:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Slow Down, Rider",
-  "started": "2026-12-19 15:21:14"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-19 15:24:42"
  },
  "previous": [
+  {
+   "title": "Slow Down, Rider",
+   "started": "2026-12-19 15:21:14"
+  },
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-19 15:17:56"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-19 15:03:39"
-  },
-  {
-   "title": "Hack It Or Slash It",
-   "started": "2026-12-19 15:00:05"
   }
  ]
 }
