@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T18:46:51-04:00",
+ "generated_at": "2026-12-19T18:51:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "LGBTQ",
-  "started": "2026-12-19 18:46:48"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-12-19 18:51:01"
  },
  "previous": [
+  {
+   "title": "LGBTQ",
+   "started": "2026-12-19 18:46:48"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-19 18:42:23"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-12-19 18:31:35"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-19 18:28:36"
   }
  ]
 }
