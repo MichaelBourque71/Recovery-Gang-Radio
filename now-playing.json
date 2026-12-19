@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T15:48:05-04:00",
+ "generated_at": "2026-12-19T15:54:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Prayer In The Noise",
-  "started": "2026-12-19 15:48:04"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-19 15:54:51"
  },
  "previous": [
+  {
+   "title": "The Prayer In The Noise",
+   "started": "2026-12-19 15:48:04"
+  },
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-19 15:42:32"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-19 15:31:23"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-19 15:27:19"
   }
  ]
 }
