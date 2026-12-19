@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T09:59:46-04:00",
+ "generated_at": "2026-12-19T10:02:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-19 09:59:45"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-19 10:02:35"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-19 09:59:45"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-19 09:56:53"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-19 09:46:12"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-19 09:40:52"
   }
  ]
 }
