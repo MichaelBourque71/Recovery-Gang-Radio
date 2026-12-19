@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T23:33:42-04:00",
+ "generated_at": "2026-12-18T23:38:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-18 23:33:41"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-18 23:37:59"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-18 23:33:41"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-18 23:30:54"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-18 23:20:14"
-  },
-  {
-   "title": "Joy to the World",
-   "started": "2026-12-18 23:18:59"
   }
  ]
 }
