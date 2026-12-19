@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T05:48:24-04:00",
+ "generated_at": "2026-12-19T05:52:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-19 05:48:22"
+  "title": "The Left Lies",
+  "started": "2026-12-19 05:51:59"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-19 05:48:22"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-19 05:44:17"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-19 05:31:50"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-19 05:28:23"
   }
  ]
 }
