@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T09:56:56-04:00",
+ "generated_at": "2026-12-19T09:59:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-19 09:56:53"
+  "title": "Follow The Trail",
+  "started": "2026-12-19 09:59:45"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-19 09:56:53"
+  },
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-19 09:53:48"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-19 09:40:52"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-19 09:36:08"
   }
  ]
 }
