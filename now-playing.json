@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T21:03:40-04:00",
+ "generated_at": "2026-12-18T21:06:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-18 21:03:35"
+  "title": "The Its And Or Thems",
+  "started": "2026-12-18 21:06:53"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-18 21:03:35"
+  },
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-18 21:00:33"
@@ -21,10 +25,6 @@
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-18 20:50:11"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-18 20:47:10"
   }
  ]
 }
