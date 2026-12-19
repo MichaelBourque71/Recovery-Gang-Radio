@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T07:27:18-04:00",
+ "generated_at": "2026-12-19T07:31:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-19 07:27:18"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-19 07:31:28"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-19 07:27:18"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-19 07:23:59"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-19 07:12:21"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-12-19 07:06:50"
   }
  ]
 }
