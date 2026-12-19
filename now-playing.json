@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T15:58:08-04:00",
+ "generated_at": "2026-12-19T16:03:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-19 15:58:05"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-12-19 16:03:19"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-19 15:58:05"
+  },
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-19 15:54:51"
@@ -21,10 +25,6 @@
   {
    "title": "Burn It Slow",
    "started": "2026-12-19 15:38:29"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-19 15:34:40"
   }
  ]
 }
