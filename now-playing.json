@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T06:46:55-04:00",
+ "generated_at": "2026-12-19T06:51:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Keyboard Courage",
-  "started": "2026-12-19 06:46:54"
+  "title": "Living For Peace",
+  "started": "2026-12-19 06:51:28"
  },
  "previous": [
+  {
+   "title": "Keyboard Courage",
+   "started": "2026-12-19 06:46:54"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-19 06:41:45"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-19 06:29:21"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-19 06:25:53"
   }
  ]
 }
