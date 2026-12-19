@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T21:23:38-04:00",
+ "generated_at": "2026-12-18T21:26:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-18 21:23:34"
+  "title": "Time For Talking",
+  "started": "2026-12-18 21:26:08"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-18 21:23:34"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-18 21:19:09"
@@ -21,10 +25,6 @@
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-18 21:06:53"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-18 21:03:35"
   }
  ]
 }
