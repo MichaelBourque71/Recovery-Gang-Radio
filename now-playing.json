@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T15:42:33-04:00",
+ "generated_at": "2026-12-19T15:48:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-19 15:42:32"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-19 15:48:04"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-19 15:42:32"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-19 15:38:29"
@@ -21,10 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-19 15:27:19"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-19 15:24:42"
   }
  ]
 }
