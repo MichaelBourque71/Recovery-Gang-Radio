@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T05:31:53-04:00",
+ "generated_at": "2026-12-19T05:36:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-19 05:31:50"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-19 05:36:08"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-19 05:31:50"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-19 05:28:23"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-19 05:17:09"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-19 05:12:51"
   }
  ]
 }
