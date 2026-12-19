@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T13:11:31-04:00",
+ "generated_at": "2026-12-19T13:14:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mushroom Parade",
-  "started": "2026-12-19 13:11:28"
+  "title": "Stand for Freedom",
+  "started": "2026-12-19 13:14:17"
  },
  "previous": [
+  {
+   "title": "Mushroom Parade",
+   "started": "2026-12-19 13:11:28"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-19 13:07:05"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-19 12:53:31"
-  },
-  {
-   "title": "It's Not Happy Holidays, It's Merry Christmas",
-   "started": "2026-12-19 12:49:46"
   }
  ]
 }
