@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T17:27:32-04:00",
+ "generated_at": "2026-12-19T17:32:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-19 17:27:27"
+  "title": "Breath Of Policy",
+  "started": "2026-12-19 17:32:01"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-19 17:27:27"
+  },
   {
    "title": "Low-End Disorder",
    "started": "2026-12-19 17:23:23"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-19 17:10:11"
-  },
-  {
-   "title": "Hark! The Herald Angels Sing",
-   "started": "2026-12-19 17:08:20"
   }
  ]
 }
