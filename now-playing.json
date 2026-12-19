@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T12:04:31-04:00",
+ "generated_at": "2026-12-19T12:08:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-19 12:04:26"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-19 12:08:00"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-19 12:04:26"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-19 12:00:59"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-19 11:47:33"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-19 11:43:52"
   }
  ]
 }
