@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T05:56:52-04:00",
+ "generated_at": "2026-12-19T06:00:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Youth In Asia",
-  "started": "2026-12-19 05:56:50"
+  "title": "Start Living Again",
+  "started": "2026-12-19 06:00:18"
  },
  "previous": [
+  {
+   "title": "Youth In Asia",
+   "started": "2026-12-19 05:56:50"
+  },
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-19 05:54:13"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-19 05:44:17"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-19 05:38:40"
   }
  ]
 }
