@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T10:35:22-04:00",
+ "generated_at": "2026-12-19T10:39:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-19 10:35:20"
+  "title": "The Its And Or Thems",
+  "started": "2026-12-19 10:38:57"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-19 10:35:20"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-19 10:32:24"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-19 10:21:06"
-  },
-  {
-   "title": "We Are Done Being Silent",
-   "started": "2026-12-19 10:15:14"
   }
  ]
 }
