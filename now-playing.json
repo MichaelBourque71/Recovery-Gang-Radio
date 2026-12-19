@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T08:05:32-04:00",
+ "generated_at": "2026-12-19T08:09:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-19 08:05:27"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-19 08:09:30"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-19 08:05:27"
+  },
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-19 08:00:48"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-19 07:48:02"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-19 07:42:48"
   }
  ]
 }
