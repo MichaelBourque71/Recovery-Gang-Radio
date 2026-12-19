@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T04:16:46-04:00",
+ "generated_at": "2026-12-19T04:20:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-19 04:16:43"
+  "title": "Nature Is Talking",
+  "started": "2026-12-19 04:20:40"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-19 04:16:43"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-19 04:13:07"
@@ -21,10 +25,6 @@
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-19 04:02:45"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-19 03:59:57"
   }
  ]
 }
