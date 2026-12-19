@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T20:50:15-04:00",
+ "generated_at": "2026-12-18T20:52:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Magic Of Christmas",
-  "started": "2026-12-18 20:50:11"
+  "title": "Southbound 737",
+  "started": "2026-12-18 20:52:44"
  },
  "previous": [
+  {
+   "title": "The Magic Of Christmas",
+   "started": "2026-12-18 20:50:11"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-18 20:47:10"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-18 20:33:40"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-18 20:31:09"
   }
  ]
 }
