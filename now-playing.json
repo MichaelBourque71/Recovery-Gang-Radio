@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T16:58:11-04:00",
+ "generated_at": "2026-12-19T16:59:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Joy to the World",
-  "started": "2026-12-19 16:58:06"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-19 16:59:21"
  },
  "previous": [
+  {
+   "title": "Joy to the World",
+   "started": "2026-12-19 16:58:06"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-19 16:54:32"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-19 16:45:06"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-19 16:41:03"
   }
  ]
 }
