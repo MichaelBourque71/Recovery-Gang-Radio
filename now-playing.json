@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-19T09:26:34-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Mailer Demon",
-  "started": "2026-12-19 09:26:31"
- },
+ "generated_at": "2026-12-19T09:29:37-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Mailer Demon",
+   "started": "2026-12-19 09:26:31"
+  },
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-19 09:23:26"
@@ -21,10 +22,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-19 09:09:46"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-19 09:04:58"
   }
  ]
 }
