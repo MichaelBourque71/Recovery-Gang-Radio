@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T16:06:18-04:00",
+ "generated_at": "2026-12-19T16:09:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-19 16:06:15"
+  "title": "Time For Talking",
+  "started": "2026-12-19 16:09:34"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-19 16:06:15"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-19 16:03:19"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-19 15:48:04"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-19 15:42:32"
   }
  ]
 }
