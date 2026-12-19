@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T08:23:09-04:00",
+ "generated_at": "2026-12-19T08:27:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-19 08:23:07"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-19 08:27:38"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-19 08:23:07"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-19 08:18:49"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-19 08:05:27"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-19 08:00:48"
   }
  ]
 }
