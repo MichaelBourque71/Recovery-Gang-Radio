@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T08:00:49-04:00",
+ "generated_at": "2026-12-19T08:05:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-19 08:00:48"
+  "title": "Honourable, My Ass!! (silentH)",
+  "started": "2026-12-19 08:05:27"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-19 08:00:48"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-19 07:57:49"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-19 07:42:48"
-  },
-  {
-   "title": "There’s Some Truth To The Lies",
-   "started": "2026-12-19 07:39:42"
   }
  ]
 }
