@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T06:09:04-04:00",
+ "generated_at": "2026-12-19T06:13:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-19 06:09:03"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-19 06:13:38"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-19 06:09:03"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-19 06:05:11"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-19 05:54:13"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-19 05:51:59"
   }
  ]
 }
