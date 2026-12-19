@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T10:21:08-04:00",
+ "generated_at": "2026-12-19T10:26:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Allah Abracadabra",
-  "started": "2026-12-19 10:21:06"
+  "title": "Some People",
+  "started": "2026-12-19 10:26:03"
  },
  "previous": [
+  {
+   "title": "Allah Abracadabra",
+   "started": "2026-12-19 10:21:06"
+  },
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-19 10:15:14"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-19 10:02:35"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-19 09:59:45"
   }
  ]
 }
