@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T19:55:33-04:00",
+ "generated_at": "2026-12-18T20:01:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Our Country Back",
-  "started": "2026-12-18 19:55:28"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-18 20:01:14"
  },
  "previous": [
+  {
+   "title": "Take Our Country Back",
+   "started": "2026-12-18 19:55:28"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-18 19:51:24"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-18 19:42:05"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-18 19:37:30"
   }
  ]
 }
