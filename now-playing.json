@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T01:39:31-04:00",
+ "generated_at": "2026-12-19T01:41:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-19 01:39:30"
+  "title": "Lines In Stone",
+  "started": "2026-12-19 01:41:33"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-19 01:39:30"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-19 01:35:03"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-19 01:24:23"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-19 01:19:11"
   }
  ]
 }
