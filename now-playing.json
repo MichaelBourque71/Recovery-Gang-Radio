@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T06:41:48-04:00",
+ "generated_at": "2026-12-19T06:46:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-19 06:41:45"
+  "title": "Keyboard Courage",
+  "started": "2026-12-19 06:46:54"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-19 06:41:45"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-19 06:36:06"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-19 06:25:53"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-19 06:18:47"
   }
  ]
 }
