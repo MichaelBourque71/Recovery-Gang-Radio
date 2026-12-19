@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T05:07:13-04:00",
+ "generated_at": "2026-12-19T05:09:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Came Upon a Midnight Clear",
-  "started": "2026-12-19 05:07:12"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-12-19 05:09:01"
  },
  "previous": [
+  {
+   "title": "It Came Upon a Midnight Clear",
+   "started": "2026-12-19 05:07:12"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-19 05:02:16"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-19 04:52:29"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-19 04:48:20"
   }
  ]
 }
