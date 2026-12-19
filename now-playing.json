@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T13:31:39-04:00",
+ "generated_at": "2026-12-19T13:34:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-19 13:31:36"
+  "title": "Your Feet on Steady Ground",
+  "started": "2026-12-19 13:34:28"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-19 13:31:36"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-19 13:27:08"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-19 13:14:17"
-  },
-  {
-   "title": "Mushroom Parade",
-   "started": "2026-12-19 13:11:28"
   }
  ]
 }
