@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T07:57:51-04:00",
+ "generated_at": "2026-12-19T08:00:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-19 07:57:49"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-19 08:00:48"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-19 07:57:49"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-19 07:54:37"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-19 07:39:42"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-19 07:34:43"
   }
  ]
 }
