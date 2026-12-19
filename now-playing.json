@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T10:39:01-04:00",
+ "generated_at": "2026-12-19T10:42:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Its And Or Thems",
-  "started": "2026-12-19 10:38:57"
+  "title": "Written By The Victors",
+  "started": "2026-12-19 10:42:17"
  },
  "previous": [
+  {
+   "title": "The Its And Or Thems",
+   "started": "2026-12-19 10:38:57"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-19 10:35:20"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-19 10:26:03"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-19 10:21:06"
   }
  ]
 }
