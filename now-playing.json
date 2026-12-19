@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T08:18:54-04:00",
+ "generated_at": "2026-12-19T08:23:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-19 08:18:49"
+  "title": "Gaslight Halo",
+  "started": "2026-12-19 08:23:07"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-19 08:18:49"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-19 08:14:16"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-19 08:00:48"
-  },
-  {
-   "title": "Died For Lies",
-   "started": "2026-12-19 07:57:49"
   }
  ]
 }
