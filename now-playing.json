@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T22:39:10-04:00",
+ "generated_at": "2026-12-18T22:41:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hip-hop Saved My Life",
-  "started": "2026-12-18 22:39:06"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-18 22:41:43"
  },
  "previous": [
+  {
+   "title": "Hip-hop Saved My Life",
+   "started": "2026-12-18 22:39:06"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-18 22:33:43"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-18 22:22:57"
-  },
-  {
-   "title": "Medicated Zeal (HEAVY Country Version)",
-   "started": "2026-12-18 22:18:16"
   }
  ]
 }
