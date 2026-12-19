@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T04:37:01-04:00",
+ "generated_at": "2026-12-19T04:40:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-19 04:36:59"
+  "title": "Stand for Freedom",
+  "started": "2026-12-19 04:40:43"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-19 04:36:59"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-19 04:33:44"
@@ -21,10 +25,6 @@
   {
    "title": "Nature Is Talking",
    "started": "2026-12-19 04:20:40"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-19 04:16:43"
   }
  ]
 }
