@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T06:05:15-04:00",
+ "generated_at": "2026-12-19T06:09:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Vibrators And Spatulas",
-  "started": "2026-12-19 06:05:11"
+  "title": "Day And Night",
+  "started": "2026-12-19 06:09:03"
  },
  "previous": [
+  {
+   "title": "Vibrators And Spatulas",
+   "started": "2026-12-19 06:05:11"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-19 06:00:18"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-19 05:51:59"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-19 05:48:22"
   }
  ]
 }
