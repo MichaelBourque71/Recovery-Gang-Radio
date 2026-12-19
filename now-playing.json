@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T01:53:24-04:00",
+ "generated_at": "2026-12-19T01:57:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stranger Danger",
-  "started": "2026-12-19 01:53:20"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-12-19 01:57:43"
  },
  "previous": [
+  {
+   "title": "Stranger Danger",
+   "started": "2026-12-19 01:53:20"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-19 01:49:33"
@@ -21,10 +25,6 @@
   {
    "title": "Silent Night",
    "started": "2026-12-19 01:39:30"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-19 01:35:03"
   }
  ]
 }
