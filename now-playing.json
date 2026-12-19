@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T04:13:08-04:00",
+ "generated_at": "2026-12-19T04:16:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-19 04:13:07"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-19 04:16:43"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-19 04:13:07"
+  },
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-19 04:07:47"
@@ -21,10 +25,6 @@
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-19 03:59:57"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-19 03:53:13"
   }
  ]
 }
