@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T06:18:49-04:00",
+ "generated_at": "2026-12-19T06:25:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Prayer In The Noise",
-  "started": "2026-12-19 06:18:47"
+  "title": "Yes",
+  "started": "2026-12-19 06:25:53"
  },
  "previous": [
+  {
+   "title": "The Prayer In The Noise",
+   "started": "2026-12-19 06:18:47"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-19 06:13:38"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-19 06:00:18"
-  },
-  {
-   "title": "Youth In Asia",
-   "started": "2026-12-19 05:56:50"
   }
  ]
 }
