@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T18:09:30-04:00",
+ "generated_at": "2026-12-19T18:14:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-19 18:09:25"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-19 18:14:51"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-19 18:09:25"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-19 18:03:34"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-19 17:51:32"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-19 17:46:42"
   }
  ]
 }
