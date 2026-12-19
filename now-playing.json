@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T18:42:25-04:00",
+ "generated_at": "2026-12-19T18:46:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-19 18:42:23"
+  "title": "LGBTQ",
+  "started": "2026-12-19 18:46:48"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-19 18:42:23"
+  },
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-19 18:39:38"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-19 18:28:36"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-19 18:25:32"
   }
  ]
 }
