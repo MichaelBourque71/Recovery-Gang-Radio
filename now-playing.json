@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T07:23:59-04:00",
+ "generated_at": "2026-12-19T07:27:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-19 07:23:59"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-19 07:27:18"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-19 07:23:59"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-19 07:21:00"
@@ -21,10 +25,6 @@
   {
    "title": "Out There",
    "started": "2026-12-19 07:06:50"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-19 07:01:14"
   }
  ]
 }
