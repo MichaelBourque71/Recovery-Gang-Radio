@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T10:42:20-04:00",
+ "generated_at": "2026-12-19T10:46:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-19 10:42:17"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-19 10:46:16"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-19 10:42:17"
+  },
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-19 10:38:57"
@@ -21,10 +25,6 @@
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-19 10:29:04"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-19 10:26:03"
   }
  ]
 }
