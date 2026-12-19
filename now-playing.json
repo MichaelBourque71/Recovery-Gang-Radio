@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T07:42:49-04:00",
+ "generated_at": "2026-12-19T07:48:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-19 07:42:48"
+  "title": "There's Still Hope",
+  "started": "2026-12-19 07:48:02"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-19 07:42:48"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-19 07:39:42"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-19 07:27:18"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-19 07:23:59"
   }
  ]
 }
