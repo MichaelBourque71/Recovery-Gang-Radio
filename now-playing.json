@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T05:52:03-04:00",
+ "generated_at": "2026-12-19T05:54:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-19 05:51:59"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-19 05:54:13"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-19 05:51:59"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-19 05:48:22"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-19 05:36:08"
-  },
-  {
-   "title": "It Was Time",
-   "started": "2026-12-19 05:31:50"
   }
  ]
 }
