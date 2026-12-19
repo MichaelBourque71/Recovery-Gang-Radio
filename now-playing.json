@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T00:46:14-04:00",
+ "generated_at": "2026-12-19T00:50:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand Up And Shout",
-  "started": "2026-12-19 00:46:12"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-19 00:50:22"
  },
  "previous": [
+  {
+   "title": "Stand Up And Shout",
+   "started": "2026-12-19 00:46:12"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-19 00:42:53"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-19 00:31:37"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-19 00:27:56"
   }
  ]
 }
