@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T19:03:18-04:00",
+ "generated_at": "2026-12-19T19:06:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Here’s a Stack",
-  "started": "2026-12-19 19:03:15"
+  "title": "Out There",
+  "started": "2026-12-19 19:06:41"
  },
  "previous": [
+  {
+   "title": "Here’s a Stack",
+   "started": "2026-12-19 19:03:15"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-19 18:59:28"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-19 18:46:48"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-19 18:42:23"
   }
  ]
 }
