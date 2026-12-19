@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T12:01:02-04:00",
+ "generated_at": "2026-12-19T12:04:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Like The Strains That Give Me The Giggles",
-  "started": "2026-12-19 12:00:59"
+  "title": "Upgraded",
+  "started": "2026-12-19 12:04:26"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-19 12:00:59"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-19 11:56:39"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-19 11:43:52"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-12-19 11:41:25"
   }
  ]
 }
