@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T11:43:54-04:00",
+ "generated_at": "2026-12-19T11:47:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-19 11:43:52"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-19 11:47:33"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-19 11:43:52"
+  },
   {
    "title": "What They Want…",
    "started": "2026-12-19 11:41:25"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-19 11:30:23"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-19 11:27:56"
   }
  ]
 }
