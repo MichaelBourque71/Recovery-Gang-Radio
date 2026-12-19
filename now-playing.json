@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T02:09:13-04:00",
+ "generated_at": "2026-12-19T02:14:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-19 02:09:12"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-19 02:14:45"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-19 02:09:12"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-19 02:06:28"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-19 01:53:20"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-19 01:49:33"
   }
  ]
 }
