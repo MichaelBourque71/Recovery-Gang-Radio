@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T22:10:40-04:00",
+ "generated_at": "2026-12-18T22:14:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "LGBTQ",
-  "started": "2026-12-18 22:10:39"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-18 22:14:51"
  },
  "previous": [
+  {
+   "title": "LGBTQ",
+   "started": "2026-12-18 22:10:39"
+  },
   {
    "title": "Hark! The Herald Angels Sing",
    "started": "2026-12-18 22:08:36"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-18 21:59:42"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-18 21:56:07"
   }
  ]
 }
