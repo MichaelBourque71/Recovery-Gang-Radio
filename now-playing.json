@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T03:23:13-04:00",
+ "generated_at": "2026-12-19T03:26:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-19 03:23:10"
+  "title": "Breath Of Policy",
+  "started": "2026-12-19 03:26:56"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-19 03:23:10"
+  },
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-19 03:19:30"
@@ -21,10 +25,6 @@
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-19 03:07:47"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-12-19 03:03:36"
   }
  ]
 }
