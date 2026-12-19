@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T16:59:26-04:00",
+ "generated_at": "2026-12-19T17:03:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-19 16:59:21"
+  "title": "It Was Time",
+  "started": "2026-12-19 17:03:55"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-19 16:59:21"
+  },
   {
    "title": "Joy to the World",
    "started": "2026-12-19 16:58:06"
@@ -21,10 +25,6 @@
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-19 16:49:51"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-19 16:45:06"
   }
  ]
 }
