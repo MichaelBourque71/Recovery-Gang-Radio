@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T17:03:56-04:00",
+ "generated_at": "2026-12-19T17:08:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-19 17:03:55"
+  "title": "Hark! The Herald Angels Sing",
+  "started": "2026-12-19 17:08:20"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-19 17:03:55"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-19 16:59:21"
@@ -21,10 +25,6 @@
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-19 16:53:48"
-  },
-  {
-   "title": "Two Wings and a Rudder",
-   "started": "2026-12-19 16:49:51"
   }
  ]
 }
