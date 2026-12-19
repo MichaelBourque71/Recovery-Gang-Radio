@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T07:06:53-04:00",
+ "generated_at": "2026-12-19T07:12:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-19 07:06:50"
+  "title": "Greedy Bitch",
+  "started": "2026-12-19 07:12:21"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-19 07:06:50"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-19 07:01:14"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-19 06:51:28"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-19 06:46:54"
   }
  ]
 }
