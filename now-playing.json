@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T21:38:00-04:00",
+ "generated_at": "2026-12-18T21:43:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Land, Free People",
-  "started": "2026-12-18 21:37:55"
+  "title": "Fuck Winter",
+  "started": "2026-12-18 21:43:00"
  },
  "previous": [
+  {
+   "title": "Hard Land, Free People",
+   "started": "2026-12-18 21:37:55"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-18 21:35:40"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-18 21:23:34"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-18 21:19:09"
   }
  ]
 }
