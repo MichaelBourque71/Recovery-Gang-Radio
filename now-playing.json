@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T18:18:51-04:00",
+ "generated_at": "2026-12-19T18:20:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-19 18:18:48"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-19 18:20:39"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-19 18:18:48"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-19 18:14:51"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-19 17:59:54"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-19 17:56:17"
   }
  ]
 }
