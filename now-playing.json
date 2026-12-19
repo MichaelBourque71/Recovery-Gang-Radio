@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T22:14:56-04:00",
+ "generated_at": "2026-12-18T22:18:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-18 22:14:51"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-18 22:18:16"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-18 22:14:51"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-18 22:10:39"
@@ -21,10 +25,6 @@
   {
    "title": "Silent Night",
    "started": "2026-12-18 22:03:07"
-  },
-  {
-   "title": "If You Have To Hide Your Identity",
-   "started": "2026-12-18 21:59:42"
   }
  ]
 }
