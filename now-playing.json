@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T18:25:34-04:00",
+ "generated_at": "2026-12-19T18:28:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-19 18:25:32"
+  "title": "Stolen Democracy",
+  "started": "2026-12-19 18:28:36"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-19 18:25:32"
+  },
   {
    "title": "SKY ON FIRE",
    "started": "2026-12-19 18:20:39"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-19 18:09:25"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-19 18:03:34"
   }
  ]
 }
