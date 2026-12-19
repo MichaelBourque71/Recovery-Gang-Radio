@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T10:06:35-04:00",
+ "generated_at": "2026-12-19T10:11:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-19 10:06:35"
+  "title": "Feeling Froggy",
+  "started": "2026-12-19 10:11:37"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-19 10:06:35"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-19 10:02:35"
@@ -21,10 +25,6 @@
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-19 09:53:48"
-  },
-  {
-   "title": "Unstoppable Force",
-   "started": "2026-12-19 09:50:22"
   }
  ]
 }
