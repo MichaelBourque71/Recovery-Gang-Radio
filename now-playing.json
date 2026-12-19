@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T12:49:50-04:00",
+ "generated_at": "2026-12-19T12:53:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It's Not Happy Holidays, It's Merry Christmas",
-  "started": "2026-12-19 12:49:46"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-19 12:53:31"
  },
  "previous": [
+  {
+   "title": "It's Not Happy Holidays, It's Merry Christmas",
+   "started": "2026-12-19 12:49:46"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-19 12:45:14"
@@ -21,10 +25,6 @@
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-19 12:34:30"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-19 12:31:19"
   }
  ]
 }
