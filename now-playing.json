@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T14:31:48-04:00",
+ "generated_at": "2026-12-19T14:35:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-19 14:31:48"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-19 14:35:46"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-19 14:31:48"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-19 14:26:15"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-19 14:12:33"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-19 14:07:57"
   }
  ]
 }
