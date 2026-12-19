@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T16:12:45-04:00",
+ "generated_at": "2026-12-19T16:17:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-19 16:12:44"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-19 16:17:20"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-19 16:12:44"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-19 16:09:34"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-19 15:58:05"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-12-19 15:54:51"
   }
  ]
 }
