@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T21:19:12-04:00",
+ "generated_at": "2026-12-18T21:23:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-18 21:19:09"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-18 21:23:34"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-18 21:19:09"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-18 21:14:02"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-18 21:03:35"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-12-18 21:00:33"
   }
  ]
 }
