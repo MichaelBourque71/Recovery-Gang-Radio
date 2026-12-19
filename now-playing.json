@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T04:48:24-04:00",
+ "generated_at": "2026-12-19T04:52:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-19 04:48:20"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-19 04:52:29"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-19 04:48:20"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-19 04:43:38"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-19 04:33:44"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-19 04:30:10"
   }
  ]
 }
