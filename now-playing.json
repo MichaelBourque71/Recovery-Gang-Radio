@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T16:45:08-04:00",
+ "generated_at": "2026-12-19T16:49:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-12-19 16:45:06"
+  "title": "Two Wings and a Rudder",
+  "started": "2026-12-19 16:49:51"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-12-19 16:45:06"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-19 16:41:03"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-19 16:30:51"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks",
-   "started": "2026-12-19 16:27:35"
   }
  ]
 }
