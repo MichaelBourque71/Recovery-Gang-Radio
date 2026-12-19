@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T22:51:25-04:00",
+ "generated_at": "2026-12-18T22:55:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Man With the Backbone",
-  "started": "2026-12-18 22:51:22"
+  "title": "So Take a Chance",
+  "started": "2026-12-18 22:55:55"
  },
  "previous": [
+  {
+   "title": "Man With the Backbone",
+   "started": "2026-12-18 22:51:22"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-18 22:47:18"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-18 22:33:43"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-12-18 22:30:45"
   }
  ]
 }
