@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T08:57:05-04:00",
+ "generated_at": "2026-12-19T09:00:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-19 08:57:03"
+  "title": "There Was A Time",
+  "started": "2026-12-19 09:00:45"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-19 08:57:03"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-19 08:52:25"
@@ -21,10 +25,6 @@
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-19 08:39:49"
-  },
-  {
-   "title": "I Don’t Care Who You Love",
-   "started": "2026-12-19 08:34:59"
   }
  ]
 }
