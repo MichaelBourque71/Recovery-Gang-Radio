@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T11:47:34-04:00",
+ "generated_at": "2026-12-19T11:51:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-12-19 11:47:33"
+  "title": "Wrong Hole, Wrong Goal (Reggae version)",
+  "started": "2026-12-19 11:51:43"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-12-19 11:47:33"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-19 11:43:52"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-19 11:34:39"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-19 11:30:23"
   }
  ]
 }
