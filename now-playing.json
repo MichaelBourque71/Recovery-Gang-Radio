@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T05:20:55-04:00",
+ "generated_at": "2026-12-19T05:24:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-19 05:20:54"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-19 05:24:43"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-19 05:20:54"
+  },
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-19 05:17:09"
@@ -21,10 +25,6 @@
   {
    "title": "It Came Upon a Midnight Clear",
    "started": "2026-12-19 05:07:12"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-19 05:02:16"
   }
  ]
 }
