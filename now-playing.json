@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T08:45:11-04:00",
+ "generated_at": "2026-12-19T08:48:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-19 08:45:08"
+  "title": "Blurred Meridian Lines",
+  "started": "2026-12-19 08:48:27"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-19 08:45:08"
+  },
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-19 08:39:49"
@@ -21,10 +25,6 @@
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-19 08:27:38"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-19 08:23:07"
   }
  ]
 }
