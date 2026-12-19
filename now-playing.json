@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T09:04:58-04:00",
+ "generated_at": "2026-12-19T09:09:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-19 09:04:58"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-19 09:09:46"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-19 09:04:58"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-19 09:00:45"
@@ -21,10 +25,6 @@
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-19 08:48:27"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-19 08:45:08"
   }
  ]
 }
