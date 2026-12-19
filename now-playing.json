@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T09:35:26-04:00",
+ "generated_at": "2026-12-19T09:36:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-19 09:29:36"
+  "title": "Shoulder To Shoulder",
+  "started": "2026-12-19 09:36:08"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-19 09:29:36"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-19 09:26:31"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-19 09:14:15"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-19 09:09:46"
   }
  ]
 }
