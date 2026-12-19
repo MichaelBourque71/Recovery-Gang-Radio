@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T11:37:28-04:00",
+ "generated_at": "2026-12-19T11:41:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-19 11:37:27"
+  "title": "What They Want…",
+  "started": "2026-12-19 11:41:25"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-19 11:37:27"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-19 11:34:39"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-19 11:25:14"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-19 11:21:39"
   }
  ]
 }
