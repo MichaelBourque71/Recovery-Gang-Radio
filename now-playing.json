@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T21:29:50-04:00",
+ "generated_at": "2026-12-18T21:35:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-18 21:29:45"
+  "title": "The Left Lies",
+  "started": "2026-12-18 21:35:40"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-18 21:29:45"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-18 21:26:08"
@@ -21,10 +25,6 @@
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-18 21:14:02"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-18 21:10:34"
   }
  ]
 }
