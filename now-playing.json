@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T09:09:49-04:00",
+ "generated_at": "2026-12-19T09:14:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-19 09:09:46"
+  "title": "I Have Something to Say",
+  "started": "2026-12-19 09:14:15"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-19 09:09:46"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-19 09:04:58"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-19 08:52:25"
-  },
-  {
-   "title": "Blurred Meridian Lines",
-   "started": "2026-12-19 08:48:27"
   }
  ]
 }
