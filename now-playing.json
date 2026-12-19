@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T01:07:01-04:00",
+ "generated_at": "2026-12-19T01:10:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-19 01:06:57"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-19 01:10:07"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-19 01:06:57"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-19 01:02:54"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-19 00:50:22"
-  },
-  {
-   "title": "Stand Up And Shout",
-   "started": "2026-12-19 00:46:12"
   }
  ]
 }
