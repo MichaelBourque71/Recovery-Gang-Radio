@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T19:18:54-04:00",
+ "generated_at": "2026-12-19T19:24:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-19 19:18:48"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-19 19:24:21"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-19 19:18:48"
+  },
   {
    "title": "Some People",
    "started": "2026-12-19 19:15:47"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-19 19:03:15"
-  },
-  {
-   "title": "Feeling Froggy",
-   "started": "2026-12-19 18:59:28"
   }
  ]
 }
