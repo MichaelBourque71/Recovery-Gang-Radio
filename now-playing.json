@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T19:36:32-04:00",
+ "generated_at": "2026-12-19T19:40:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-19 19:36:30"
+  "title": "Greedy Bitch",
+  "started": "2026-12-19 19:40:20"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-19 19:36:30"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-19 19:33:02"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-19 19:18:48"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-19 19:15:47"
   }
  ]
 }
