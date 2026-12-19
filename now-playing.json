@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T00:40:02-04:00",
+ "generated_at": "2026-12-19T00:42:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-19 00:40:01"
+  "title": "Clown In A Crown",
+  "started": "2026-12-19 00:42:53"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-19 00:40:01"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-19 00:36:42"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-19 00:24:29"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-19 00:20:37"
   }
  ]
 }
