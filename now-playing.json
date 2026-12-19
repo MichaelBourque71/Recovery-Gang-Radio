@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T15:54:56-04:00",
+ "generated_at": "2026-12-19T15:58:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-19 15:54:51"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-19 15:58:05"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-19 15:54:51"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-19 15:48:04"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-19 15:34:40"
-  },
-  {
-   "title": "Monopoly Mark",
-   "started": "2026-12-19 15:31:23"
   }
  ]
 }
