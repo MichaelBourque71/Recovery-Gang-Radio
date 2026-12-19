@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T06:00:19-04:00",
+ "generated_at": "2026-12-19T06:05:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-19 06:00:18"
+  "title": "Vibrators And Spatulas",
+  "started": "2026-12-19 06:05:11"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-19 06:00:18"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-19 05:56:50"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-19 05:48:22"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-19 05:44:17"
   }
  ]
 }
