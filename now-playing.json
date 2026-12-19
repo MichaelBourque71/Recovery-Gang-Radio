@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T07:21:01-04:00",
+ "generated_at": "2026-12-19T07:23:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Not Enough Hours",
-  "started": "2026-12-19 07:21:00"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-19 07:23:59"
  },
  "previous": [
+  {
+   "title": "Not Enough Hours",
+   "started": "2026-12-19 07:21:00"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-19 07:16:55"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-19 07:01:14"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-19 06:57:06"
   }
  ]
 }
