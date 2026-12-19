@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T23:00:32-04:00",
+ "generated_at": "2026-12-18T23:04:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m Done Pretending ",
-  "started": "2026-12-18 23:00:27"
+  "title": "Mean Francine",
+  "started": "2026-12-18 23:04:24"
  },
  "previous": [
+  {
+   "title": "I’m Done Pretending ",
+   "started": "2026-12-18 23:00:27"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-18 22:55:55"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-18 22:41:43"
-  },
-  {
-   "title": "Hip-hop Saved My Life",
-   "started": "2026-12-18 22:39:06"
   }
  ]
 }
