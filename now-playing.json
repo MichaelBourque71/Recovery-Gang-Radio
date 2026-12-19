@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T18:51:01-04:00",
+ "generated_at": "2026-12-19T18:54:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Have To Hide Your Identity",
-  "started": "2026-12-19 18:51:01"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-19 18:54:39"
  },
  "previous": [
+  {
+   "title": "If You Have To Hide Your Identity",
+   "started": "2026-12-19 18:51:01"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-19 18:46:48"
@@ -21,10 +25,6 @@
   {
    "title": "You",
    "started": "2026-12-19 18:35:58"
-  },
-  {
-   "title": "Man With the Backbone",
-   "started": "2026-12-19 18:31:35"
   }
  ]
 }
