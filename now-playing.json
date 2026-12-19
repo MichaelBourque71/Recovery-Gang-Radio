@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T21:00:35-04:00",
+ "generated_at": "2026-12-18T21:03:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sweetleaf Reminiscence",
-  "started": "2026-12-18 21:00:33"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-12-18 21:03:35"
  },
  "previous": [
+  {
+   "title": "Sweetleaf Reminiscence",
+   "started": "2026-12-18 21:00:33"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-18 20:56:24"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-18 20:47:10"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-12-18 20:42:32"
   }
  ]
 }
