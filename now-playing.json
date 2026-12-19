@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T22:08:39-04:00",
+ "generated_at": "2026-12-18T22:10:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hark! The Herald Angels Sing",
-  "started": "2026-12-18 22:08:36"
+  "title": "LGBTQ",
+  "started": "2026-12-18 22:10:39"
  },
  "previous": [
+  {
+   "title": "Hark! The Herald Angels Sing",
+   "started": "2026-12-18 22:08:36"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-18 22:05:03"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-18 21:56:07"
-  },
-  {
-   "title": "SKY ON FIRE",
-   "started": "2026-12-18 21:51:34"
   }
  ]
 }
