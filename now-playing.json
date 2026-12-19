@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T08:30:22-04:00",
+ "generated_at": "2026-12-19T08:35:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-19 08:30:22"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-19 08:34:59"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-19 08:30:22"
+  },
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-19 08:27:38"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-19 08:14:16"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-19 08:09:30"
   }
  ]
 }
