@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T12:27:31-04:00",
+ "generated_at": "2026-12-19T12:31:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Vibrators And Spatulas",
-  "started": "2026-12-19 12:27:28"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-19 12:31:19"
  },
  "previous": [
+  {
+   "title": "Vibrators And Spatulas",
+   "started": "2026-12-19 12:27:28"
+  },
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-19 12:23:14"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-19 12:13:49"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-19 12:08:00"
   }
  ]
 }
