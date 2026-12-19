@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T16:38:52-04:00",
+ "generated_at": "2026-12-19T16:41:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-19 16:38:51"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-19 16:41:03"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-19 16:38:51"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-19 16:34:49"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-19 16:22:30"
-  },
-  {
-   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-   "started": "2026-12-19 16:17:20"
   }
  ]
 }
