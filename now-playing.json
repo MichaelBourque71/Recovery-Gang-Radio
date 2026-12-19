@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T17:46:43-04:00",
+ "generated_at": "2026-12-19T17:51:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-19 17:46:42"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-19 17:51:32"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-19 17:46:42"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-19 17:42:28"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-19 17:27:27"
-  },
-  {
-   "title": "Low-End Disorder",
-   "started": "2026-12-19 17:23:23"
   }
  ]
 }
