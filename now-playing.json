@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T00:15:01-04:00",
+ "generated_at": "2026-12-19T00:20:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-19 00:15:00"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-19 00:20:37"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-19 00:15:00"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-19 00:12:26"
@@ -21,10 +25,6 @@
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-19 00:03:11"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-18 23:59:59"
   }
  ]
 }
