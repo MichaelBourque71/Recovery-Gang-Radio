@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T12:37:25-04:00",
+ "generated_at": "2026-12-19T12:41:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-19 12:37:21"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-19 12:41:21"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-19 12:37:21"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-19 12:34:30"
@@ -21,10 +25,6 @@
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-19 12:23:14"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-19 12:20:42"
   }
  ]
 }
