@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T23:38:03-04:00",
+ "generated_at": "2026-12-18T23:42:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Cougar-Beaver Hunter",
-  "started": "2026-12-18 23:37:59"
+  "title": "Sweetleaf Reminiscence",
+  "started": "2026-12-18 23:42:53"
  },
  "previous": [
+  {
+   "title": "I’m A Cougar-Beaver Hunter",
+   "started": "2026-12-18 23:37:59"
+  },
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-18 23:33:41"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-18 23:23:15"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks",
-   "started": "2026-12-18 23:20:14"
   }
  ]
 }
