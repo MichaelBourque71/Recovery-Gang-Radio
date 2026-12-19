@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T22:41:48-04:00",
+ "generated_at": "2026-12-18T22:47:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-18 22:41:43"
+  "title": "Burn It Slow",
+  "started": "2026-12-18 22:47:18"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-18 22:41:43"
+  },
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-18 22:39:06"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-18 22:27:22"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-18 22:22:57"
   }
  ]
 }
