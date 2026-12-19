@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T10:59:32-04:00",
+ "generated_at": "2026-12-19T11:03:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-19 10:59:30"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-19 11:03:50"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-19 10:59:30"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-19 10:53:58"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-19 10:42:17"
-  },
-  {
-   "title": "The Its And Or Thems",
-   "started": "2026-12-19 10:38:57"
   }
  ]
 }
