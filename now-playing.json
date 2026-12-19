@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T07:39:46-04:00",
+ "generated_at": "2026-12-19T07:42:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-19 07:39:42"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-19 07:42:48"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-19 07:39:42"
+  },
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-19 07:34:43"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-19 07:23:59"
-  },
-  {
-   "title": "Not Enough Hours",
-   "started": "2026-12-19 07:21:00"
   }
  ]
 }
