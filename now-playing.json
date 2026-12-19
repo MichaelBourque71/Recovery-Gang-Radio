@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T20:20:34-04:00",
+ "generated_at": "2026-12-18T20:24:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-18 20:20:31"
+  "title": "Built To Love",
+  "started": "2026-12-18 20:24:53"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-18 20:20:31"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-18 20:16:32"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-18 20:04:29"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-18 20:01:14"
   }
  ]
 }
