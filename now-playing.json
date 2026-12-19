@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T10:02:35-04:00",
+ "generated_at": "2026-12-19T10:06:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-19 10:02:35"
+  "title": "Heavy Denim",
+  "started": "2026-12-19 10:06:35"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-19 10:02:35"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-19 09:59:45"
@@ -21,10 +25,6 @@
   {
    "title": "Unstoppable Force",
    "started": "2026-12-19 09:50:22"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-19 09:46:12"
   }
  ]
 }
