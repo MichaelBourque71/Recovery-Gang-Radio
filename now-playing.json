@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T10:26:04-04:00",
+ "generated_at": "2026-12-19T10:29:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-19 10:26:03"
+  "title": "I Saw Three Ships - O Come All Ye Faithful",
+  "started": "2026-12-19 10:29:04"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-19 10:26:03"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-19 10:21:06"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-19 10:06:35"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-19 10:02:35"
   }
  ]
 }
