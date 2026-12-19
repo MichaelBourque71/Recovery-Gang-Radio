@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T12:23:16-04:00",
+ "generated_at": "2026-12-19T12:27:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Wings and a Rudder",
-  "started": "2026-12-19 12:23:14"
+  "title": "Vibrators And Spatulas",
+  "started": "2026-12-19 12:27:28"
  },
  "previous": [
+  {
+   "title": "Two Wings and a Rudder",
+   "started": "2026-12-19 12:23:14"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-19 12:20:42"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-19 12:08:00"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-19 12:04:26"
   }
  ]
 }
