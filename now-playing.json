@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T13:02:13-04:00",
+ "generated_at": "2026-12-19T13:07:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Shoulder To Shoulder",
-  "started": "2026-12-19 13:02:10"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-19 13:07:05"
  },
  "previous": [
+  {
+   "title": "Shoulder To Shoulder",
+   "started": "2026-12-19 13:02:10"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-19 12:57:49"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-19 12:45:14"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-19 12:41:21"
   }
  ]
 }
