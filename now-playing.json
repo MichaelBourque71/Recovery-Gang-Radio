@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T05:24:46-04:00",
+ "generated_at": "2026-12-19T05:28:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-19 05:24:43"
+  "title": "Dead Ideology ",
+  "started": "2026-12-19 05:28:23"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-19 05:24:43"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-19 05:20:54"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-19 05:09:01"
-  },
-  {
-   "title": "It Came Upon a Midnight Clear",
-   "started": "2026-12-19 05:07:12"
   }
  ]
 }
