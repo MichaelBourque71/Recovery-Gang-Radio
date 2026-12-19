@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T14:45:07-04:00",
+ "generated_at": "2026-12-19T14:47:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hip-hop Saved My Life",
-  "started": "2026-12-19 14:45:07"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-19 14:47:54"
  },
  "previous": [
+  {
+   "title": "Hip-hop Saved My Life",
+   "started": "2026-12-19 14:45:07"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-19 14:40:00"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-19 14:26:15"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-19 14:21:58"
   }
  ]
 }
