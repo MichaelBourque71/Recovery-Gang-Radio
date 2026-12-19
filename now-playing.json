@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-18T21:51:37-04:00",
+ "generated_at": "2026-12-18T21:56:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-18 21:51:34"
+  "title": "One More Night",
+  "started": "2026-12-18 21:56:07"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-18 21:51:34"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-18 21:48:10"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-18 21:35:40"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-18 21:29:45"
   }
  ]
 }
