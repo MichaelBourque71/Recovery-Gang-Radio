@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T17:56:20-04:00",
+ "generated_at": "2026-12-19T17:59:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-19 17:56:17"
+  "title": "Disobey Authority",
+  "started": "2026-12-19 17:59:54"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-19 17:56:17"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-19 17:51:32"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-19 17:37:06"
-  },
-  {
-   "title": "Breath Of Policy",
-   "started": "2026-12-19 17:32:01"
   }
  ]
 }
