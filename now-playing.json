@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T20:23:19-04:00",
+ "generated_at": "2026-12-19T20:26:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Youth In Asia",
-  "started": "2026-12-19 20:23:17"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-19 20:26:31"
  },
  "previous": [
+  {
+   "title": "Youth In Asia",
+   "started": "2026-12-19 20:23:17"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-19 20:18:47"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-19 20:07:18"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-19 20:03:20"
   }
  ]
 }
