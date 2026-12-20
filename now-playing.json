@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T22:50:52-04:00",
+ "generated_at": "2026-12-19T22:54:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslight Halo",
-  "started": "2026-12-19 22:50:49"
+  "title": "Killdozer Army",
+  "started": "2026-12-19 22:54:54"
  },
  "previous": [
+  {
+   "title": "Gaslight Halo",
+   "started": "2026-12-19 22:50:49"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-19 22:47:39"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-19 22:33:47"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-19 22:29:50"
   }
  ]
 }
