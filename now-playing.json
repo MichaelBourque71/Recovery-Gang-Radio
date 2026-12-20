@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T00:05:29-04:00",
+ "generated_at": "2026-12-20T00:09:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Wings and a Rudder",
-  "started": "2026-12-20 00:05:28"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-12-20 00:09:44"
  },
  "previous": [
+  {
+   "title": "Two Wings and a Rudder",
+   "started": "2026-12-20 00:05:28"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-20 00:02:14"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-19 23:51:26"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-19 23:48:45"
   }
  ]
 }
