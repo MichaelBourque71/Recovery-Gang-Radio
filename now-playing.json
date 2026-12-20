@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T11:16:27-04:00",
+ "generated_at": "2026-12-20T11:21:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-20 11:16:23"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-20 11:21:19"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-20 11:16:23"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-12-20 11:12:24"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-20 11:01:25"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-20 10:57:07"
   }
  ]
 }
