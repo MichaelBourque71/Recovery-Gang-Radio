@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T19:59:45-04:00",
+ "generated_at": "2026-12-19T20:03:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-19 19:59:40"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-19 20:03:20"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-19 19:59:40"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-19 19:56:03"
@@ -21,10 +25,6 @@
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-19 19:44:46"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-19 19:40:20"
   }
  ]
 }
