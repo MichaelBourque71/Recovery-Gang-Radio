@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T05:23:27-04:00",
+ "generated_at": "2026-12-20T05:29:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-20 05:23:26"
+  "title": "Feel Alright",
+  "started": "2026-12-20 05:29:17"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-20 05:23:26"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-20 05:19:35"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-20 05:09:43"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-20 05:07:20"
   }
  ]
 }
