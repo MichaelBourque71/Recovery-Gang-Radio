@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T13:05:51-04:00",
+ "generated_at": "2026-12-20T13:09:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-20 13:05:49"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-12-20 13:09:47"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-20 13:05:49"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-20 13:02:39"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-20 12:51:55"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-20 12:48:52"
   }
  ]
 }
