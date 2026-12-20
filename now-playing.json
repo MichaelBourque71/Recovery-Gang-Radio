@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T07:09:27-04:00",
+ "generated_at": "2026-12-20T07:12:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-20 07:09:26"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-20 07:12:49"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-20 07:09:26"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-20 07:06:27"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-20 06:53:35"
-  },
-  {
-   "title": "Unstoppable Force",
-   "started": "2026-12-20 06:49:43"
   }
  ]
 }
