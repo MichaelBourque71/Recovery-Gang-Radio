@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T04:59:13-04:00",
+ "generated_at": "2026-12-20T05:04:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-20 04:59:10"
+  "title": "Freedom Wave",
+  "started": "2026-12-20 05:03:59"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-20 04:59:10"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-20 04:55:33"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-20 04:45:12"
-  },
-  {
-   "title": "Youth In Asia",
-   "started": "2026-12-20 04:41:55"
   }
  ]
 }
