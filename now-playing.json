@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T19:48:04-04:00",
+ "generated_at": "2026-12-20T19:50:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-20 19:48:00"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-20 19:50:52"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-20 19:48:00"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-20 19:44:10"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-20 19:37:07"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-20 19:31:45"
   }
  ]
 }
