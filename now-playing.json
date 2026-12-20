@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T19:00:47-04:00",
+ "generated_at": "2026-12-20T19:06:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-20 19:00:42"
+  "title": "Stolen Democracy",
+  "started": "2026-12-20 19:06:01"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-20 19:00:42"
+  },
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-20 18:56:09"
@@ -21,10 +25,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-20 18:45:00"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-20 18:42:19"
   }
  ]
 }
