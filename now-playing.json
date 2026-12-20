@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T13:16:14-04:00",
+ "generated_at": "2026-12-20T13:20:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-20 13:16:09"
+  "title": "Invisible String",
+  "started": "2026-12-20 13:19:59"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-20 13:16:09"
+  },
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-20 13:12:30"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-20 13:02:39"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-20 12:59:28"
   }
  ]
 }
