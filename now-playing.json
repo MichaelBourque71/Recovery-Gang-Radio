@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T08:14:07-04:00",
+ "generated_at": "2026-12-20T08:17:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-20 08:14:03"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-20 08:17:48"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-20 08:14:03"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-20 08:11:15"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-20 07:57:48"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-20 07:52:57"
   }
  ]
 }
