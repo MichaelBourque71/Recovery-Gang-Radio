@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T16:49:35-04:00",
+ "generated_at": "2026-12-20T16:53:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-12-20 16:49:33"
+  "title": "Two Wings and a Rudder",
+  "started": "2026-12-20 16:53:41"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-12-20 16:49:33"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-20 16:45:20"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-20 16:34:02"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-20 16:30:35"
   }
  ]
 }
