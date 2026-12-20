@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T17:03:01-04:00",
+ "generated_at": "2026-12-20T17:07:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "LGBTQ",
-  "started": "2026-12-20 17:02:58"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-20 17:07:18"
  },
  "previous": [
+  {
+   "title": "LGBTQ",
+   "started": "2026-12-20 17:02:58"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-20 16:57:32"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-20 16:45:20"
-  },
-  {
-   "title": "Hard Land, Free People",
-   "started": "2026-12-20 16:40:14"
   }
  ]
 }
