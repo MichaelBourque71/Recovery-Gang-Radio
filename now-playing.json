@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T18:02:15-04:00",
+ "generated_at": "2026-12-20T18:06:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-20 18:02:12"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-20 18:06:42"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-20 18:02:12"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-20 17:58:48"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-20 17:46:48"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-20 17:42:39"
   }
  ]
 }
