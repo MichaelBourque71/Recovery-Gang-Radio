@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T14:22:30-04:00",
+ "generated_at": "2026-12-20T14:25:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-20 14:22:25"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-12-20 14:25:42"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-20 14:22:25"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-20 14:18:10"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-20 14:07:01"
-  },
-  {
-   "title": "Monopoly Mark",
-   "started": "2026-12-20 14:04:03"
   }
  ]
 }
