@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T18:38:43-04:00",
+ "generated_at": "2026-12-20T18:42:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-20 18:38:39"
+  "title": "Cognitively Deceased",
+  "started": "2026-12-20 18:42:19"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-20 18:38:39"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-20 18:35:21"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-20 18:24:12"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-20 18:19:12"
   }
  ]
 }
