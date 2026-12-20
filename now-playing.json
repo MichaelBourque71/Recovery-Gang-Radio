@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T12:09:21-04:00",
+ "generated_at": "2026-12-20T12:12:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand Up And Shout",
-  "started": "2026-12-20 12:09:17"
+  "title": "Feel Alright",
+  "started": "2026-12-20 12:12:49"
  },
  "previous": [
+  {
+   "title": "Stand Up And Shout",
+   "started": "2026-12-20 12:09:17"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-20 12:05:54"
@@ -21,10 +25,6 @@
   {
    "title": "Keep On Complyin'",
    "started": "2026-12-20 11:55:30"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-20 11:52:10"
   }
  ]
 }
