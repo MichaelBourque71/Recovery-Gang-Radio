@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T15:55:55-04:00",
+ "generated_at": "2026-12-20T15:59:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-20 15:55:50"
+  "title": "Doughnut Doug",
+  "started": "2026-12-20 15:59:43"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-20 15:55:50"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-20 15:51:17"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-20 15:36:09"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-20 15:30:18"
   }
  ]
 }
