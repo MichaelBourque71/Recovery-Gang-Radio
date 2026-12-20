@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T12:12:54-04:00",
+ "generated_at": "2026-12-20T12:18:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-20 12:12:49"
+  "title": "Shoulder To Shoulder",
+  "started": "2026-12-20 12:18:36"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-20 12:12:49"
+  },
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-20 12:09:17"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-12-20 11:59:16"
-  },
-  {
-   "title": "Keep On Complyin'",
-   "started": "2026-12-20 11:55:30"
   }
  ]
 }
