@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T19:54:07-04:00",
+ "generated_at": "2026-12-20T19:57:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-20 19:54:04"
+  "title": "Duck On The Dash",
+  "started": "2026-12-20 19:57:49"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-20 19:54:04"
+  },
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-20 19:50:52"
@@ -21,10 +25,6 @@
   {
    "title": "Joy to the World",
    "started": "2026-12-20 19:42:55"
-  },
-  {
-   "title": "Silent Night",
-   "started": "2026-12-20 19:40:59"
   }
  ]
 }
