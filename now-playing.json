@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T08:46:54-04:00",
+ "generated_at": "2026-12-20T08:50:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-20 08:46:54"
+  "title": "Breath Of Policy",
+  "started": "2026-12-20 08:50:05"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-20 08:46:54"
+  },
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-20 08:44:03"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-20 08:32:44"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-20 08:27:51"
   }
  ]
 }
