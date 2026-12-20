@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T20:07:20-04:00",
+ "generated_at": "2026-12-19T20:11:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-12-19 20:07:18"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-19 20:11:48"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-12-19 20:07:18"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-19 20:03:20"
@@ -21,10 +25,6 @@
   {
    "title": "420 Twice A Day",
    "started": "2026-12-19 19:54:09"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-19 19:48:48"
   }
  ]
 }
