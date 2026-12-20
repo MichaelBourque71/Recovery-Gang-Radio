@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T10:57:11-04:00",
+ "generated_at": "2026-12-20T11:01:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-20 10:57:07"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-20 11:01:25"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-20 10:57:07"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-20 10:53:33"
@@ -21,10 +25,6 @@
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-20 10:43:19"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-20 10:39:21"
   }
  ]
 }
