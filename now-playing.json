@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T07:57:52-04:00",
+ "generated_at": "2026-12-20T08:01:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-20 07:57:48"
+  "title": "Glaze On The Meat",
+  "started": "2026-12-20 08:01:21"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-20 07:57:48"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-20 07:52:57"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-20 07:41:44"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-20 07:37:17"
   }
  ]
 }
