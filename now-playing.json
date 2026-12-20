@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T20:11:53-04:00",
+ "generated_at": "2026-12-19T20:15:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-19 20:11:48"
+  "title": "How Many Times Can You Patch A Road",
+  "started": "2026-12-19 20:15:22"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-19 20:11:48"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-19 20:07:18"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-19 19:56:03"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-19 19:54:09"
   }
  ]
 }
