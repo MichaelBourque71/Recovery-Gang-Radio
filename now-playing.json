@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T00:13:23-04:00",
+ "generated_at": "2026-12-20T00:18:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Shoulder To Shoulder",
-  "started": "2026-12-20 00:13:19"
+  "title": "Space Cadet",
+  "started": "2026-12-20 00:18:02"
  },
  "previous": [
+  {
+   "title": "Shoulder To Shoulder",
+   "started": "2026-12-20 00:13:19"
+  },
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-20 00:09:44"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-19 23:58:40"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-19 23:55:04"
   }
  ]
 }
