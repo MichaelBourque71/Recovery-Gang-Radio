@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T23:07:37-04:00",
+ "generated_at": "2026-12-19T23:10:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Woke Baby Sissy Dance 😂",
-  "started": "2026-12-19 23:07:36"
+  "title": "Silent Night",
+  "started": "2026-12-19 23:10:37"
  },
  "previous": [
+  {
+   "title": "The Woke Baby Sissy Dance 😂",
+   "started": "2026-12-19 23:07:36"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-19 23:03:33"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-19 22:50:49"
-  },
-  {
-   "title": "History Collects",
-   "started": "2026-12-19 22:47:39"
   }
  ]
 }
