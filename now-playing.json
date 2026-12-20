@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T12:41:44-04:00",
+ "generated_at": "2026-12-20T12:45:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-20 12:41:41"
+  "title": "Freedom Wave",
+  "started": "2026-12-20 12:45:27"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-20 12:41:41"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-20 12:37:20"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-20 12:29:03"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-20 12:25:57"
   }
  ]
 }
