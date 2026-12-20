@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T06:15:08-04:00",
+ "generated_at": "2026-12-20T06:19:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-20 06:15:06"
+  "title": "There's Still Hope",
+  "started": "2026-12-20 06:18:58"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-20 06:15:06"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-20 06:08:00"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-20 05:55:25"
-  },
-  {
-   "title": "Delaware Sniff",
-   "started": "2026-12-20 05:50:52"
   }
  ]
 }
