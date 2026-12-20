@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T15:30:20-04:00",
+ "generated_at": "2026-12-20T15:36:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-20 15:30:18"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-20 15:36:09"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-20 15:30:18"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-20 15:28:03"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-20 15:16:20"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-20 15:11:40"
   }
  ]
 }
