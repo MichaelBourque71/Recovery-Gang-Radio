@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T22:03:25-04:00",
+ "generated_at": "2026-12-19T22:07:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-  "started": "2026-12-19 22:03:24"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-19 22:07:19"
  },
  "previous": [
+  {
+   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+   "started": "2026-12-19 22:03:24"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-19 21:59:47"
@@ -21,10 +25,6 @@
   {
    "title": "It Came Upon a Midnight Clear",
    "started": "2026-12-19 21:47:58"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-19 21:43:15"
   }
  ]
 }
