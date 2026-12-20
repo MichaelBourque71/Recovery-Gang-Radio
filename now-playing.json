@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T00:37:22-04:00",
+ "generated_at": "2026-12-20T00:40:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Saw Three Ships - O Come All Ye Faithful",
-  "started": "2026-12-20 00:37:20"
+  "title": "Running With Scissors",
+  "started": "2026-12-20 00:40:43"
  },
  "previous": [
+  {
+   "title": "I Saw Three Ships - O Come All Ye Faithful",
+   "started": "2026-12-20 00:37:20"
+  },
   {
    "title": "Keep On Complyin'",
    "started": "2026-12-20 00:33:14"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-20 00:22:12"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-20 00:18:02"
   }
  ]
 }
