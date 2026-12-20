@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T12:45:31-04:00",
+ "generated_at": "2026-12-20T12:48:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-20 12:45:27"
+  "title": "Some People",
+  "started": "2026-12-20 12:48:52"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-20 12:45:27"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-20 12:41:41"
@@ -21,10 +25,6 @@
   {
    "title": "O Little Town of Bethlehem",
    "started": "2026-12-20 12:34:21"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-20 12:29:03"
   }
  ]
 }
