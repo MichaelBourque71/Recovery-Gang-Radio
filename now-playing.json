@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T21:30:57-04:00",
+ "generated_at": "2026-12-19T21:35:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-19 21:30:52"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-19 21:35:03"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-19 21:30:52"
+  },
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-19 21:27:32"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-19 21:18:22"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-19 21:12:35"
   }
  ]
 }
