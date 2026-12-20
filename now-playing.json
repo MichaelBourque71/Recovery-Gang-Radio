@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T12:34:24-04:00",
+ "generated_at": "2026-12-20T12:35:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "O Little Town of Bethlehem",
-  "started": "2026-12-20 12:34:21"
+  "title": "It Came Upon a Midnight Clear",
+  "started": "2026-12-20 12:35:31"
  },
  "previous": [
+  {
+   "title": "O Little Town of Bethlehem",
+   "started": "2026-12-20 12:34:21"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-20 12:29:03"
@@ -21,10 +25,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-20 12:18:36"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-20 12:12:49"
   }
  ]
 }
