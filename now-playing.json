@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T02:27:33-04:00",
+ "generated_at": "2026-12-20T02:31:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-  "started": "2026-12-20 02:27:33"
+  "title": "My Duty Is To My Heart",
+  "started": "2026-12-20 02:31:28"
  },
  "previous": [
+  {
+   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+   "started": "2026-12-20 02:27:33"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-20 02:24:33"
@@ -21,10 +25,6 @@
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-20 02:14:47"
-  },
-  {
-   "title": "Southbound 737",
-   "started": "2026-12-20 02:11:29"
   }
  ]
 }
