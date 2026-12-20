@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T19:44:14-04:00",
+ "generated_at": "2026-12-20T19:48:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Think My Ex Rides A Broom",
-  "started": "2026-12-20 19:44:10"
+  "title": "Take Your Laws",
+  "started": "2026-12-20 19:48:00"
  },
  "previous": [
+  {
+   "title": "I Think My Ex Rides A Broom",
+   "started": "2026-12-20 19:44:10"
+  },
   {
    "title": "Joy to the World",
    "started": "2026-12-20 19:42:55"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-20 19:31:45"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-20 19:27:58"
   }
  ]
 }
