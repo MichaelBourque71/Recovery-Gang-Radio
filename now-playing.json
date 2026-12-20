@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T10:53:37-04:00",
+ "generated_at": "2026-12-20T10:57:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-20 10:53:33"
+  "title": "Balls Intact",
+  "started": "2026-12-20 10:57:07"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-20 10:53:33"
+  },
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-20 10:49:09"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-20 10:39:21"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-20 10:34:22"
   }
  ]
 }
