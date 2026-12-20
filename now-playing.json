@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T16:45:25-04:00",
+ "generated_at": "2026-12-20T16:49:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-20 16:45:20"
+  "title": "Invisible String",
+  "started": "2026-12-20 16:49:33"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-20 16:45:20"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-20 16:40:14"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-20 16:30:35"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-20 16:25:12"
   }
  ]
 }
