@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T01:53:30-04:00",
+ "generated_at": "2026-12-20T01:59:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-20 01:53:30"
+  "title": "Joy to the World",
+  "started": "2026-12-20 01:59:24"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-20 01:53:30"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-20 01:50:06"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-20 01:36:06"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-20 01:32:01"
   }
  ]
 }
