@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T23:35:53-04:00",
+ "generated_at": "2026-12-19T23:39:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-19 23:35:52"
+  "title": "Keyboard Courage",
+  "started": "2026-12-19 23:39:35"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-19 23:35:52"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-19 23:30:28"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-19 23:17:01"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-19 23:12:33"
   }
  ]
 }
