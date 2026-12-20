@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T00:40:46-04:00",
+ "generated_at": "2026-12-20T00:43:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-20 00:40:43"
+  "title": "Slow Down, Rider",
+  "started": "2026-12-20 00:43:35"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-20 00:40:43"
+  },
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-20 00:37:20"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-20 00:25:22"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-20 00:22:12"
   }
  ]
 }
