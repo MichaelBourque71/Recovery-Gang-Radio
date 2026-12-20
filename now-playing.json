@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T01:32:06-04:00",
+ "generated_at": "2026-12-20T01:36:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Roadside Puddles",
-  "started": "2026-12-20 01:32:01"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-20 01:36:06"
  },
  "previous": [
+  {
+   "title": "Roadside Puddles",
+   "started": "2026-12-20 01:32:01"
+  },
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-20 01:29:13"
@@ -21,10 +25,6 @@
   {
    "title": "O Little Town of Bethlehem",
    "started": "2026-12-20 01:17:01"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-20 01:13:40"
   }
  ]
 }
