@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T16:53:45-04:00",
+ "generated_at": "2026-12-20T16:57:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Wings and a Rudder",
-  "started": "2026-12-20 16:53:41"
+  "title": "The Storm Rolls In",
+  "started": "2026-12-20 16:57:32"
  },
  "previous": [
+  {
+   "title": "Two Wings and a Rudder",
+   "started": "2026-12-20 16:53:41"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-20 16:49:33"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-20 16:36:47"
-  },
-  {
-   "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
-   "started": "2026-12-20 16:34:02"
   }
  ]
 }
