@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T23:55:07-04:00",
+ "generated_at": "2026-12-19T23:58:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-19 23:55:04"
+  "title": "Living For Peace",
+  "started": "2026-12-19 23:58:40"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-19 23:55:04"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-19 23:51:26"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-12-19 23:39:35"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-19 23:35:52"
   }
  ]
 }
