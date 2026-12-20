@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T10:46:04-04:00",
+ "generated_at": "2026-12-20T10:49:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-20 10:46:03"
+  "title": "Blurred Meridian Lines",
+  "started": "2026-12-20 10:49:09"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-20 10:46:03"
+  },
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-20 10:43:19"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-20 10:30:28"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-20 10:26:06"
   }
  ]
 }
