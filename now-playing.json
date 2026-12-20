@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T18:19:14-04:00",
+ "generated_at": "2026-12-20T18:24:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-20 18:19:12"
+  "title": "    Can We Still Save It?",
+  "started": "2026-12-20 18:24:12"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-20 18:19:12"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-20 18:13:40"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-20 18:02:12"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-20 17:58:48"
   }
  ]
 }
