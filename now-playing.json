@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T06:53:37-04:00",
+ "generated_at": "2026-12-20T06:57:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-20 06:53:35"
+  "title": "Mystical Journey",
+  "started": "2026-12-20 06:57:46"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-20 06:53:35"
+  },
   {
    "title": "Unstoppable Force",
    "started": "2026-12-20 06:49:43"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-20 06:34:54"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-20 06:31:08"
   }
  ]
 }
