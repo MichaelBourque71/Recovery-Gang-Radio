@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T09:36:38-04:00",
+ "generated_at": "2026-12-20T09:42:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-20 09:36:37"
+  "title": "Died For Lies",
+  "started": "2026-12-20 09:42:01"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-20 09:36:37"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-20 09:32:33"
@@ -21,10 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-20 09:18:43"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-20 09:11:58"
   }
  ]
 }
