@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T20:30:54-04:00",
+ "generated_at": "2026-12-19T20:34:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand Up And Shout",
-  "started": "2026-12-19 20:30:49"
+  "title": "Dead Ideology ",
+  "started": "2026-12-19 20:34:47"
  },
  "previous": [
+  {
+   "title": "Stand Up And Shout",
+   "started": "2026-12-19 20:30:49"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-19 20:26:31"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-19 20:15:22"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-19 20:11:48"
   }
  ]
 }
