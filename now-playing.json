@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T03:49:58-04:00",
+ "generated_at": "2026-12-20T03:54:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-20 03:49:57"
+  "title": "Fuck It—Never Mind",
+  "started": "2026-12-20 03:54:08"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-20 03:49:57"
+  },
   {
    "title": "The Left Lies",
    "started": "2026-12-20 03:47:43"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-20 03:35:07"
-  },
-  {
-   "title": "It's Not Happy Holidays, It's Merry Christmas",
-   "started": "2026-12-20 03:30:49"
   }
  ]
 }
