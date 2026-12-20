@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T10:26:07-04:00",
+ "generated_at": "2026-12-20T10:30:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-20 10:26:06"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-20 10:30:28"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-20 10:26:06"
+  },
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-20 10:22:20"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-20 10:10:16"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-20 10:08:16"
   }
  ]
 }
