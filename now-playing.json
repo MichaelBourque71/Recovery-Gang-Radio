@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T05:19:38-04:00",
+ "generated_at": "2026-12-20T05:23:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-20 05:19:35"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-20 05:23:26"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-20 05:19:35"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-20 05:16:15"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-12-20 05:07:20"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-20 05:03:59"
   }
  ]
 }
