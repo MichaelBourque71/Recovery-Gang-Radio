@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T23:10:41-04:00",
+ "generated_at": "2026-12-19T23:12:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-19 23:10:37"
+  "title": "Weed Coughs",
+  "started": "2026-12-19 23:12:33"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-19 23:10:37"
+  },
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-19 23:07:36"
@@ -21,10 +25,6 @@
   {
    "title": "Killdozer Army",
    "started": "2026-12-19 22:54:54"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-19 22:50:49"
   }
  ]
 }
