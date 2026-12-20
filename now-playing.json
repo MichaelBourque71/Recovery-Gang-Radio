@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T22:29:52-04:00",
+ "generated_at": "2026-12-19T22:33:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK YOUR DIGITAL ID",
-  "started": "2026-12-19 22:29:50"
+  "title": "Not Enough Hours",
+  "started": "2026-12-19 22:33:47"
  },
  "previous": [
+  {
+   "title": "FUCK YOUR DIGITAL ID",
+   "started": "2026-12-19 22:29:50"
+  },
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-19 22:26:57"
@@ -21,10 +25,6 @@
   {
    "title": "Died For Lies",
    "started": "2026-12-19 22:16:41"
-  },
-  {
-   "title": "I Ain't No Saint (But I Love Jesus)",
-   "started": "2026-12-19 22:11:17"
   }
  ]
 }
