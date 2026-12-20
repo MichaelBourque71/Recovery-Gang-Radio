@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T00:25:27-04:00",
+ "generated_at": "2026-12-20T00:29:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-20 00:25:22"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-20 00:29:20"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-20 00:25:22"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-12-20 00:22:12"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-20 00:09:44"
-  },
-  {
-   "title": "Two Wings and a Rudder",
-   "started": "2026-12-20 00:05:28"
   }
  ]
 }
