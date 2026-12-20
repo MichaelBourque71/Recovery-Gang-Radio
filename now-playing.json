@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T06:26:02-04:00",
+ "generated_at": "2026-12-20T06:31:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-20 06:25:58"
+  "title": "I'm Ready For This",
+  "started": "2026-12-20 06:31:08"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-20 06:25:58"
+  },
   {
    "title": "There's Still Hope",
    "started": "2026-12-20 06:18:58"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-20 06:03:12"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-20 05:59:18"
   }
  ]
 }
