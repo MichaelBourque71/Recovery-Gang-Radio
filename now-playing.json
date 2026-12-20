@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T05:16:19-04:00",
+ "generated_at": "2026-12-20T05:19:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-20 05:16:15"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-12-20 05:19:35"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-20 05:16:15"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-20 05:12:37"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-20 05:03:59"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-20 04:59:10"
   }
  ]
 }
