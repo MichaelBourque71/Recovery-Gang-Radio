@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T20:26:33-04:00",
+ "generated_at": "2026-12-19T20:30:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-19 20:26:31"
+  "title": "Stand Up And Shout",
+  "started": "2026-12-19 20:30:49"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-19 20:26:31"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-19 20:23:17"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-19 20:11:48"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-19 20:07:18"
   }
  ]
 }
