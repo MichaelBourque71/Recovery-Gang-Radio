@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T19:28:00-04:00",
+ "generated_at": "2026-12-20T19:31:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-20 19:27:58"
+  "title": "My Harley Waits",
+  "started": "2026-12-20 19:31:45"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-20 19:27:58"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-20 19:23:40"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-20 19:12:52"
-  },
-  {
-   "title": "Vibrators And Spatulas",
-   "started": "2026-12-20 19:09:01"
   }
  ]
 }
