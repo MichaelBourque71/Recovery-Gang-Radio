@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T04:07:32-04:00",
+ "generated_at": "2026-12-20T04:13:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-20 04:07:28"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-20 04:13:48"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-20 04:07:28"
+  },
   {
    "title": "Silent Night",
    "started": "2026-12-20 04:05:32"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-20 03:54:08"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-20 03:49:57"
   }
  ]
 }
