@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T14:15:07-04:00",
+ "generated_at": "2026-12-20T14:18:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-20 14:15:05"
+  "title": "Burn It Slow",
+  "started": "2026-12-20 14:18:10"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-20 14:15:05"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-20 14:10:52"
@@ -21,10 +25,6 @@
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-20 14:02:02"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-20 13:58:48"
   }
  ]
 }
