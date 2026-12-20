@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T14:04:05-04:00",
+ "generated_at": "2026-12-20T14:07:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-20 14:04:03"
+  "title": "Here’s a Stack",
+  "started": "2026-12-20 14:07:01"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-20 14:04:03"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-20 14:02:02"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-20 13:49:33"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-20 13:45:22"
   }
  ]
 }
