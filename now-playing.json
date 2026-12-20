@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T16:01:32-04:00",
+ "generated_at": "2026-12-20T16:05:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Low-End Disorder",
-  "started": "2026-12-20 16:01:31"
+  "title": "What They Want…",
+  "started": "2026-12-20 16:05:25"
  },
  "previous": [
+  {
+   "title": "Low-End Disorder",
+   "started": "2026-12-20 16:01:31"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-12-20 15:59:43"
@@ -21,10 +25,6 @@
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-20 15:45:50"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-20 15:40:17"
   }
  ]
 }
