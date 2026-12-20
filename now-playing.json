@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T07:12:52-04:00",
+ "generated_at": "2026-12-20T07:17:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-20 07:12:49"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-20 07:17:16"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-20 07:12:49"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-20 07:09:26"
@@ -21,10 +25,6 @@
   {
    "title": "Mystical Journey",
    "started": "2026-12-20 06:57:46"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-20 06:53:35"
   }
  ]
 }
