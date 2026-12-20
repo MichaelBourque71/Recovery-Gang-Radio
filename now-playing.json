@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T05:55:28-04:00",
+ "generated_at": "2026-12-20T05:59:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-20 05:55:25"
+  "title": "Neurotic Kitty",
+  "started": "2026-12-20 05:59:18"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-20 05:55:25"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-20 05:50:52"
@@ -21,10 +25,6 @@
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-20 05:38:57"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-20 05:34:40"
   }
  ]
 }
