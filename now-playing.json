@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T22:54:57-04:00",
+ "generated_at": "2026-12-19T22:59:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-19 22:54:54"
+  "title": "You’ll Have To Kill Me To Shut Me Up",
+  "started": "2026-12-19 22:59:46"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-19 22:54:54"
+  },
   {
    "title": "Gaslight Halo",
    "started": "2026-12-19 22:50:49"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-19 22:36:45"
-  },
-  {
-   "title": "Not Enough Hours",
-   "started": "2026-12-19 22:33:47"
   }
  ]
 }
