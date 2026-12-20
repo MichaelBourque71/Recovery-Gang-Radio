@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T16:12:23-04:00",
+ "generated_at": "2026-12-20T16:16:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m Done Pretending ",
-  "started": "2026-12-20 16:12:18"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-20 16:16:15"
  },
  "previous": [
+  {
+   "title": "I’m Done Pretending ",
+   "started": "2026-12-20 16:12:18"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-20 16:08:19"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-20 15:59:43"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-20 15:55:50"
   }
  ]
 }
