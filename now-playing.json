@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T23:30:31-04:00",
+ "generated_at": "2026-12-19T23:35:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-19 23:30:28"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-19 23:35:52"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-19 23:30:28"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-19 23:26:04"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-19 23:12:33"
-  },
-  {
-   "title": "Silent Night",
-   "started": "2026-12-19 23:10:37"
   }
  ]
 }
