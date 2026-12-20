@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T15:36:13-04:00",
+ "generated_at": "2026-12-20T15:40:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-20 15:36:09"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-20 15:40:17"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-20 15:36:09"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-20 15:30:18"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-20 15:19:01"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-20 15:16:20"
   }
  ]
 }
