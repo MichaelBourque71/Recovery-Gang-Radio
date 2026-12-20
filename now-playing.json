@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T05:12:37-04:00",
+ "generated_at": "2026-12-20T05:16:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-20 05:12:37"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-20 05:16:15"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-20 05:12:37"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-20 05:09:43"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-20 04:59:10"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-20 04:55:33"
   }
  ]
 }
