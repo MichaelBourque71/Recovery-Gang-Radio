@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T03:29:59-04:00",
+ "generated_at": "2026-12-20T03:30:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Angels We Have Heard on High",
-  "started": "2026-12-20 03:29:54"
+  "title": "It's Not Happy Holidays, It's Merry Christmas",
+  "started": "2026-12-20 03:30:49"
  },
  "previous": [
+  {
+   "title": "Angels We Have Heard on High",
+   "started": "2026-12-20 03:29:54"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-20 03:25:20"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-20 03:14:28"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-20 03:10:28"
   }
  ]
 }
