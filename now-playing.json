@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T08:01:22-04:00",
+ "generated_at": "2026-12-20T08:05:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-20 08:01:21"
+  "title": "Nature Is Talking",
+  "started": "2026-12-20 08:04:57"
  },
  "previous": [
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-20 08:01:21"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-20 07:57:48"
@@ -21,10 +25,6 @@
   {
    "title": "Mailer Demon",
    "started": "2026-12-20 07:45:57"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-20 07:41:44"
   }
  ]
 }
