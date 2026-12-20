@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T05:59:22-04:00",
+ "generated_at": "2026-12-20T06:03:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Neurotic Kitty",
-  "started": "2026-12-20 05:59:18"
+  "title": "Heavy Denim",
+  "started": "2026-12-20 06:03:12"
  },
  "previous": [
+  {
+   "title": "Neurotic Kitty",
+   "started": "2026-12-20 05:59:18"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-20 05:55:25"
@@ -21,10 +25,6 @@
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-20 05:44:09"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-20 05:38:57"
   }
  ]
 }
