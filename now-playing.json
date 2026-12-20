@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T15:40:19-04:00",
+ "generated_at": "2026-12-20T15:45:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-20 15:40:17"
+  "title": "The Last of the Highwaymen",
+  "started": "2026-12-20 15:45:50"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-20 15:40:17"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-20 15:36:09"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-20 15:23:07"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-20 15:19:01"
   }
  ]
 }
