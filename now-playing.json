@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T07:52:59-04:00",
+ "generated_at": "2026-12-20T07:57:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-20 07:52:57"
+  "title": "History Collects",
+  "started": "2026-12-20 07:57:48"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-20 07:52:57"
+  },
   {
    "title": "Feeling Froggy",
    "started": "2026-12-20 07:49:21"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-20 07:37:17"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-20 07:31:15"
   }
  ]
 }
