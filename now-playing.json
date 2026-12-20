@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T02:41:12-04:00",
+ "generated_at": "2026-12-20T02:45:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-20 02:41:07"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-20 02:45:42"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-20 02:41:07"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-20 02:35:01"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-20 02:24:33"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-20 02:20:09"
   }
  ]
 }
