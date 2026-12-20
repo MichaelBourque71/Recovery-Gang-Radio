@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T14:55:22-04:00",
+ "generated_at": "2026-12-20T14:57:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Save A Motorcycle, Ride A Biker",
-  "started": "2026-12-20 14:55:20"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-20 14:57:48"
  },
  "previous": [
+  {
+   "title": "Save A Motorcycle, Ride A Biker",
+   "started": "2026-12-20 14:55:20"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-20 14:50:09"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-20 14:37:11"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-20 14:33:37"
   }
  ]
 }
