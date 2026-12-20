@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T08:05:00-04:00",
+ "generated_at": "2026-12-20T08:11:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-20 08:04:57"
+  "title": "I Think My Ex Rides A Broom",
+  "started": "2026-12-20 08:11:15"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-20 08:04:57"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-20 08:01:21"
@@ -21,10 +25,6 @@
   {
    "title": "Feeling Froggy",
    "started": "2026-12-20 07:49:21"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-20 07:45:57"
   }
  ]
 }
