@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T03:47:47-04:00",
+ "generated_at": "2026-12-20T03:49:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-20 03:47:43"
+  "title": "Painted Signals",
+  "started": "2026-12-20 03:49:57"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-20 03:47:43"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-20 03:42:28"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-20 03:30:49"
-  },
-  {
-   "title": "Angels We Have Heard on High",
-   "started": "2026-12-20 03:29:54"
   }
  ]
 }
