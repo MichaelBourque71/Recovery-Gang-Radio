@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T20:38:18-04:00",
+ "generated_at": "2026-12-19T20:43:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-19 20:38:14"
+  "title": "I Saw Three Ships - O Come All Ye Faithful",
+  "started": "2026-12-19 20:43:49"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-19 20:38:14"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-19 20:34:47"
@@ -21,10 +25,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-19 20:23:17"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-19 20:18:47"
   }
  ]
 }
