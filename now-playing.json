@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T11:55:30-04:00",
+ "generated_at": "2026-12-20T11:59:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Keep On Complyin'",
-  "started": "2026-12-20 11:55:30"
+  "title": "Greatest Hits",
+  "started": "2026-12-20 11:59:16"
  },
  "previous": [
+  {
+   "title": "Keep On Complyin'",
+   "started": "2026-12-20 11:55:30"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-20 11:52:10"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-20 11:43:25"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-20 11:39:05"
   }
  ]
 }
