@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T10:22:23-04:00",
+ "generated_at": "2026-12-20T10:26:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-20 10:22:20"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-20 10:26:06"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-20 10:22:20"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-20 10:18:17"
@@ -21,10 +25,6 @@
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-20 10:08:16"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-20 10:04:08"
   }
  ]
 }
