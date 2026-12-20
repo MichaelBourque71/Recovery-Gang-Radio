@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T04:45:13-04:00",
+ "generated_at": "2026-12-20T04:49:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-20 04:45:12"
+  "title": "Doughnut Doug",
+  "started": "2026-12-20 04:49:42"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-20 04:45:12"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-20 04:41:55"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-20 04:27:38"
-  },
-  {
-   "title": "Honourable, My Ass!! (silentH)",
-   "started": "2026-12-20 04:23:08"
   }
  ]
 }
