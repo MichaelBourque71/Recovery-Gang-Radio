@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T08:39:44-04:00",
+ "generated_at": "2026-12-20T08:44:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-20 08:39:43"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-20 08:44:03"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-20 08:39:43"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-20 08:36:43"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-20 08:23:23"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-20 08:17:48"
   }
  ]
 }
