@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T16:16:18-04:00",
+ "generated_at": "2026-12-20T16:19:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-20 16:16:15"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-20 16:19:34"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-20 16:16:15"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-20 16:12:18"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-20 16:01:31"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-20 15:59:43"
   }
  ]
 }
