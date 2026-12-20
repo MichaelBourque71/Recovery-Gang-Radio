@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T13:49:34-04:00",
+ "generated_at": "2026-12-20T13:53:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-20 13:49:33"
+  "title": "Hard Way",
+  "started": "2026-12-20 13:53:15"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-20 13:49:33"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-20 13:45:22"
@@ -21,10 +25,6 @@
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-20 13:34:24"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-20 13:28:34"
   }
  ]
 }
