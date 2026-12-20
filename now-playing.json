@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T22:59:50-04:00",
+ "generated_at": "2026-12-19T23:03:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-19 22:59:46"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-19 23:03:33"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-19 22:59:46"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-19 22:54:54"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-19 22:41:47"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-19 22:36:45"
   }
  ]
 }
