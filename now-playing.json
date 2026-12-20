@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T11:01:26-04:00",
+ "generated_at": "2026-12-20T11:05:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-20 11:01:25"
+  "title": "Cognitively Deceased",
+  "started": "2026-12-20 11:05:07"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-20 11:01:25"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-20 10:57:07"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-20 10:46:03"
-  },
-  {
-   "title": "Hip-hop Saved My Life",
-   "started": "2026-12-20 10:43:19"
   }
  ]
 }
