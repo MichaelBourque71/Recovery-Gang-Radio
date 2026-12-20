@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-20T11:08:14-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-20 11:08:09"
- },
+ "generated_at": "2026-12-20T11:12:24-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-20 11:08:09"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-20 11:05:07"
@@ -21,10 +22,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-20 10:53:33"
-  },
-  {
-   "title": "Blurred Meridian Lines",
-   "started": "2026-12-20 10:49:09"
   }
  ]
 }
