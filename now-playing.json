@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T03:35:07-04:00",
+ "generated_at": "2026-12-20T03:39:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-20 03:35:07"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-20 03:39:17"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-20 03:35:07"
+  },
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-20 03:30:49"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-20 03:20:53"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-20 03:18:19"
   }
  ]
 }
