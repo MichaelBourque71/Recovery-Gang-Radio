@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T05:07:22-04:00",
+ "generated_at": "2026-12-20T05:09:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-20 05:07:20"
+  "title": "Lines In Stone",
+  "started": "2026-12-20 05:09:43"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-20 05:07:20"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-12-20 05:03:59"
@@ -21,10 +25,6 @@
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-20 04:51:30"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-20 04:49:42"
   }
  ]
 }
