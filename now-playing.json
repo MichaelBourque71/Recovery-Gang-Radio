@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T21:20:52-04:00",
+ "generated_at": "2026-12-19T21:24:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-12-19 21:20:49"
+  "title": "You Don’t Own Me",
+  "started": "2026-12-19 21:24:52"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-12-19 21:20:49"
+  },
   {
    "title": "What They Want…",
    "started": "2026-12-19 21:18:22"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-19 21:04:52"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-19 21:01:21"
   }
  ]
 }
