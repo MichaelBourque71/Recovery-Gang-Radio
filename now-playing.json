@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T05:50:57-04:00",
+ "generated_at": "2026-12-20T05:55:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-20 05:50:52"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-20 05:55:25"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-20 05:50:52"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-20 05:48:00"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-20 05:34:40"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-20 05:29:17"
   }
  ]
 }
