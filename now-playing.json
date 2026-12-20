@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T11:39:09-04:00",
+ "generated_at": "2026-12-20T11:43:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-20 11:39:05"
+  "title": "One Brain Cell",
+  "started": "2026-12-20 11:43:25"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-20 11:39:05"
+  },
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-20 11:35:41"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-20 11:21:19"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-12-20 11:16:23"
   }
  ]
 }
