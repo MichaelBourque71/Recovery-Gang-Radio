@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T05:34:42-04:00",
+ "generated_at": "2026-12-20T05:39:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-20 05:34:40"
+  "title": "Puma-Beaver On The Prowl",
+  "started": "2026-12-20 05:38:57"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-20 05:34:40"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-20 05:29:17"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-20 05:16:15"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-20 05:12:37"
   }
  ]
 }
