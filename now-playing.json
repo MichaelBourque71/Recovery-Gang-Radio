@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T14:10:57-04:00",
+ "generated_at": "2026-12-20T14:15:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-20 14:10:52"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-20 14:15:05"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-20 14:10:52"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-20 14:07:01"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-20 13:58:48"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-20 13:53:15"
   }
  ]
 }
