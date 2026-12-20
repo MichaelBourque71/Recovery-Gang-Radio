@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T09:56:24-04:00",
+ "generated_at": "2026-12-20T10:00:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-20 09:56:21"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-20 10:00:20"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-20 09:56:21"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-20 09:52:24"
@@ -21,10 +25,6 @@
   {
    "title": "Died For Lies",
    "started": "2026-12-20 09:42:01"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-20 09:36:37"
   }
  ]
 }
