@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T09:42:06-04:00",
+ "generated_at": "2026-12-20T09:45:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-20 09:42:01"
+  "title": "Space Cadet",
+  "started": "2026-12-20 09:45:31"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-20 09:42:01"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-20 09:36:37"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-20 09:22:06"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-20 09:18:43"
   }
  ]
 }
