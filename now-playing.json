@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T06:19:02-04:00",
+ "generated_at": "2026-12-20T06:26:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There's Still Hope",
-  "started": "2026-12-20 06:18:58"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-20 06:25:58"
  },
  "previous": [
+  {
+   "title": "There's Still Hope",
+   "started": "2026-12-20 06:18:58"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-20 06:15:06"
@@ -21,10 +25,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-20 05:59:18"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-20 05:55:25"
   }
  ]
 }
