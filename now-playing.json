@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T00:22:17-04:00",
+ "generated_at": "2026-12-20T00:25:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-20 00:22:12"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-20 00:25:22"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-20 00:22:12"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-20 00:18:02"
@@ -21,10 +25,6 @@
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-20 00:05:28"
-  },
-  {
-   "title": "Go Go, Gadget Wiener",
-   "started": "2026-12-20 00:02:14"
   }
  ]
 }
