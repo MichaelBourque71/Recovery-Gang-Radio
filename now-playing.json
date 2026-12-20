@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T22:47:42-04:00",
+ "generated_at": "2026-12-19T22:50:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-19 22:47:39"
+  "title": "Gaslight Halo",
+  "started": "2026-12-19 22:50:49"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-19 22:47:39"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-19 22:41:47"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-19 22:29:50"
-  },
-  {
-   "title": "The Magic Of Christmas",
-   "started": "2026-12-19 22:26:57"
   }
  ]
 }
