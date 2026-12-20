@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T07:41:48-04:00",
+ "generated_at": "2026-12-20T07:45:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-20 07:41:44"
+  "title": "Mailer Demon",
+  "started": "2026-12-20 07:45:57"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-20 07:41:44"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-20 07:37:17"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-20 07:23:39"
-  },
-  {
-   "title": "It Came Upon a Midnight Clear",
-   "started": "2026-12-20 07:21:51"
   }
  ]
 }
