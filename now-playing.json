@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T13:45:26-04:00",
+ "generated_at": "2026-12-20T13:49:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-20 13:45:22"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-20 13:49:33"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-20 13:45:22"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-20 13:40:31"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-20 13:28:34"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-20 13:24:02"
   }
  ]
 }
