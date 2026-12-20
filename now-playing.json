@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T10:30:32-04:00",
+ "generated_at": "2026-12-20T10:34:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-20 10:30:28"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-20 10:34:22"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-20 10:30:28"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-20 10:26:06"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-20 10:13:36"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-20 10:10:16"
   }
  ]
 }
