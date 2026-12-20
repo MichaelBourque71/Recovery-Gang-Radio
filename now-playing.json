@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T17:07:22-04:00",
+ "generated_at": "2026-12-20T17:10:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-20 17:07:18"
+  "title": "Her Beaver Is Full of Ticks",
+  "started": "2026-12-20 17:10:30"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-20 17:07:18"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-20 17:02:58"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-20 16:49:33"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-20 16:45:20"
   }
  ]
 }
