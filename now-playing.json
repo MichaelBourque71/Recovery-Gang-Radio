@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T15:28:03-04:00",
+ "generated_at": "2026-12-20T15:30:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-20 15:28:03"
+  "title": "Built To Love",
+  "started": "2026-12-20 15:30:18"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-20 15:28:03"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-20 15:23:07"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-20 15:11:40"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-20 15:06:41"
   }
  ]
 }
