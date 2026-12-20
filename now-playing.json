@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T09:45:36-04:00",
+ "generated_at": "2026-12-20T09:49:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Space Cadet",
-  "started": "2026-12-20 09:45:31"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-20 09:49:20"
  },
  "previous": [
+  {
+   "title": "Space Cadet",
+   "started": "2026-12-20 09:45:31"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-20 09:42:01"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-20 09:27:48"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-20 09:22:06"
   }
  ]
 }
