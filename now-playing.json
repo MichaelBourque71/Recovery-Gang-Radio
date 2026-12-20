@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T13:58:52-04:00",
+ "generated_at": "2026-12-20T14:02:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-20 13:58:48"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-12-20 14:02:02"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-20 13:58:48"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-20 13:53:15"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-20 13:40:31"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-20 13:37:04"
   }
  ]
 }
