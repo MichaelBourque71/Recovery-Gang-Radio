@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T00:59:13-04:00",
+ "generated_at": "2026-12-20T01:03:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Vibrators And Spatulas",
-  "started": "2026-12-20 00:59:11"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-20 01:03:17"
  },
  "previous": [
+  {
+   "title": "Vibrators And Spatulas",
+   "started": "2026-12-20 00:59:11"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-20 00:54:41"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-20 00:43:35"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-20 00:40:43"
   }
  ]
 }
