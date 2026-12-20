@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T19:41:01-04:00",
+ "generated_at": "2026-12-20T19:42:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-20 19:40:59"
+  "title": "Joy to the World",
+  "started": "2026-12-20 19:42:55"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-20 19:40:59"
+  },
   {
    "title": "Two Joints To Fly Right (Reggae version)",
    "started": "2026-12-20 19:37:07"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-20 19:23:40"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-20 19:18:42"
   }
  ]
 }
