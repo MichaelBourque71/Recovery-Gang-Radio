@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T21:18:24-04:00",
+ "generated_at": "2026-12-19T21:20:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-19 21:18:22"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-19 21:20:49"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-19 21:18:22"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-19 21:12:35"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-19 21:01:21"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-19 20:57:15"
   }
  ]
 }
