@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T11:49:30-04:00",
+ "generated_at": "2026-12-20T11:52:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-20 11:49:26"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-20 11:52:10"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-20 11:49:26"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-20 11:46:15"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-20 11:35:41"
-  },
-  {
-   "title": "I Saw Three Ships - O Come All Ye Faithful",
-   "started": "2026-12-20 11:31:54"
   }
  ]
 }
