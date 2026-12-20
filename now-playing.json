@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T16:40:19-04:00",
+ "generated_at": "2026-12-20T16:45:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Land, Free People",
-  "started": "2026-12-20 16:40:14"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-20 16:45:20"
  },
  "previous": [
+  {
+   "title": "Hard Land, Free People",
+   "started": "2026-12-20 16:40:14"
+  },
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-20 16:36:47"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-20 16:25:12"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-20 16:19:34"
   }
  ]
 }
