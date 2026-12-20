@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-19T20:15:23-04:00",
+ "generated_at": "2026-12-19T20:18:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "How Many Times Can You Patch A Road",
-  "started": "2026-12-19 20:15:22"
+  "title": "I Do What I Want",
+  "started": "2026-12-19 20:18:47"
  },
  "previous": [
+  {
+   "title": "How Many Times Can You Patch A Road",
+   "started": "2026-12-19 20:15:22"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-19 20:11:48"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-19 19:59:40"
-  },
-  {
-   "title": "Glaze On The Meat",
-   "started": "2026-12-19 19:56:03"
   }
  ]
 }
