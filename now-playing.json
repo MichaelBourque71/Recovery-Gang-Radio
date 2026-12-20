@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T06:57:47-04:00",
+ "generated_at": "2026-12-20T07:03:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-20 06:57:46"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-12-20 07:03:19"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-20 06:57:46"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-20 06:53:35"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-20 06:40:36"
-  },
-  {
-   "title": "Wrong Hole, Wrong Goal (Reggae version)",
-   "started": "2026-12-20 06:34:54"
   }
  ]
 }
