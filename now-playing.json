@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T03:57:08-04:00",
+ "generated_at": "2026-12-21T04:01:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-21 03:57:06"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-21 04:01:00"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-21 03:57:06"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-21 03:51:19"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-21 03:39:39"
-  },
-  {
-   "title": "Hark! The Herald Angels Sing",
-   "started": "2026-12-21 03:37:47"
   }
  ]
 }
