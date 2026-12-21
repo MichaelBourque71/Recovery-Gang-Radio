@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T14:03:46-04:00",
+ "generated_at": "2026-12-21T14:05:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Joy to the World",
-  "started": "2026-12-21 14:03:46"
+  "title": "I Think My Ex Rides A Broom",
+  "started": "2026-12-21 14:05:00"
  },
  "previous": [
+  {
+   "title": "Joy to the World",
+   "started": "2026-12-21 14:03:46"
+  },
   {
    "title": "Low-End Disorder",
    "started": "2026-12-21 13:59:52"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-21 13:46:30"
-  },
-  {
-   "title": "There Was A Time",
-   "started": "2026-12-21 13:41:46"
   }
  ]
 }
