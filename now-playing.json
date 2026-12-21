@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T17:42:01-04:00",
+ "generated_at": "2026-12-21T17:46:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-21 17:42:01"
+  "title": "Follow The Trail",
+  "started": "2026-12-21 17:46:11"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-21 17:42:01"
+  },
   {
    "title": "Fuck It—Never Mind",
    "started": "2026-12-21 17:38:42"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-21 17:25:45"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-21 17:21:16"
   }
  ]
 }
