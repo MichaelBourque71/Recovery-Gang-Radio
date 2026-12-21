@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T15:56:07-04:00",
+ "generated_at": "2026-12-21T16:00:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-21 15:56:06"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-21 16:00:53"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-21 15:56:06"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-21 15:53:05"
@@ -21,10 +25,6 @@
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-21 15:40:00"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-21 15:35:33"
   }
  ]
 }
