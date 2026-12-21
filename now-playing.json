@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T20:59:25-04:00",
+ "generated_at": "2026-12-20T21:04:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-20 20:59:22"
+  "title": "Mailer Demon",
+  "started": "2026-12-20 21:03:59"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-20 20:59:22"
+  },
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-20 20:56:09"
@@ -21,10 +25,6 @@
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-20 20:45:27"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-20 20:42:02"
   }
  ]
 }
