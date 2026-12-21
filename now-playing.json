@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T12:24:43-04:00",
+ "generated_at": "2026-12-21T12:28:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-21 12:24:38"
+  "title": "Duck On The Dash",
+  "started": "2026-12-21 12:28:12"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-21 12:24:38"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-21 12:21:39"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-21 12:11:41"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-21 12:07:28"
   }
  ]
 }
