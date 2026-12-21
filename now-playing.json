@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T07:43:16-04:00",
+ "generated_at": "2026-12-21T07:46:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-21 07:43:15"
+  "title": "I Do What I Want",
+  "started": "2026-12-21 07:46:55"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-21 07:43:15"
+  },
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-21 07:39:51"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-21 07:27:30"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-21 07:24:08"
   }
  ]
 }
