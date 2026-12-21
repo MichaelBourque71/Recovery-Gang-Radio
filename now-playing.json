@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T16:35:05-04:00",
+ "generated_at": "2026-12-21T16:38:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-21 16:35:00"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-21 16:38:35"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-21 16:35:00"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-21 16:31:33"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-21 16:16:43"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-21 16:11:34"
   }
  ]
 }
