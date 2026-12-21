@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T18:03:20-04:00",
+ "generated_at": "2026-12-21T18:08:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-21 18:03:19"
+  "title": "The Inmates Are Running The Asylum",
+  "started": "2026-12-21 18:08:34"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-21 18:03:19"
+  },
   {
    "title": "Low-End Disorder",
    "started": "2026-12-21 17:58:40"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-21 17:46:11"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-21 17:42:01"
   }
  ]
 }
