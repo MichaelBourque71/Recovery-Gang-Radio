@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T23:49:38-04:00",
+ "generated_at": "2026-12-20T23:52:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-12-20 23:49:35"
+  "title": "The Its And Or Thems",
+  "started": "2026-12-20 23:52:50"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-12-20 23:49:35"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-12-20 23:44:39"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-20 23:30:00"
-  },
-  {
-   "title": "Mystical Journey",
-   "started": "2026-12-20 23:24:28"
   }
  ]
 }
