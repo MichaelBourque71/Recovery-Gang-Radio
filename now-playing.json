@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T04:07:48-04:00",
+ "generated_at": "2026-12-21T04:11:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Orange Rage (TDS)",
-  "started": "2026-12-21 04:07:47"
+  "title": "Mushroom Parade",
+  "started": "2026-12-21 04:10:58"
  },
  "previous": [
+  {
+   "title": "Orange Rage (TDS)",
+   "started": "2026-12-21 04:07:47"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-21 04:01:00"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-21 03:47:47"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-21 03:45:14"
   }
  ]
 }
