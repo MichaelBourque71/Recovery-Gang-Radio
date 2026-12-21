@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T09:07:14-04:00",
+ "generated_at": "2026-12-21T09:08:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Angels We Have Heard on High",
-  "started": "2026-12-21 09:07:12"
+  "title": "Day And Night",
+  "started": "2026-12-21 09:07:55"
  },
  "previous": [
+  {
+   "title": "Angels We Have Heard on High",
+   "started": "2026-12-21 09:07:12"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-21 09:03:22"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-21 08:51:57"
-  },
-  {
-   "title": "Glazed Meat (alternate)",
-   "started": "2026-12-21 08:48:37"
   }
  ]
 }
