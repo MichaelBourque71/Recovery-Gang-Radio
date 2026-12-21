@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T00:52:39-04:00",
+ "generated_at": "2026-12-21T00:56:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-21 00:52:34"
+  "title": "Stand for Freedom",
+  "started": "2026-12-21 00:56:50"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-21 00:52:34"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-21 00:49:34"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-21 00:38:55"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-21 00:35:16"
   }
  ]
 }
