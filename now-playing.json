@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T08:41:54-04:00",
+ "generated_at": "2026-12-21T08:45:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-21 08:41:51"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-21 08:45:10"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-21 08:41:51"
+  },
   {
    "title": "Painted Signals",
    "started": "2026-12-21 08:37:34"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-21 08:25:27"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-21 08:21:41"
   }
  ]
 }
