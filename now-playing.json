@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T04:43:18-04:00",
+ "generated_at": "2026-12-21T04:47:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-21 04:43:17"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-21 04:47:20"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-21 04:43:17"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-21 04:39:19"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-21 04:26:57"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-21 04:22:39"
   }
  ]
 }
