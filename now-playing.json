@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T23:56:11-04:00",
+ "generated_at": "2026-12-20T23:59:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sometimes It Takes A Breakdown",
-  "started": "2026-12-20 23:56:10"
+  "title": "Money & Fame",
+  "started": "2026-12-20 23:59:37"
  },
  "previous": [
+  {
+   "title": "Sometimes It Takes A Breakdown",
+   "started": "2026-12-20 23:56:10"
+  },
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-20 23:52:50"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-20 23:39:51"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-20 23:35:25"
   }
  ]
 }
