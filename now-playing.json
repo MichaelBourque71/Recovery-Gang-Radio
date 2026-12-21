@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T09:55:52-04:00",
+ "generated_at": "2026-12-21T10:00:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-21 09:55:50"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-21 10:00:18"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-21 09:55:50"
+  },
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-21 09:53:00"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-21 09:40:36"
-  },
-  {
-   "title": "My Duty Is To My Heart",
-   "started": "2026-12-21 09:37:03"
   }
  ]
 }
