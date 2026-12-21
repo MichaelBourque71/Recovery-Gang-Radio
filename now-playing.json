@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T23:35:27-04:00",
+ "generated_at": "2026-12-20T23:39:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-20 23:35:25"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-20 23:39:51"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-20 23:35:25"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-20 23:30:00"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-20 23:15:35"
-  },
-  {
-   "title": "Roadside Puddles",
-   "started": "2026-12-20 23:11:29"
   }
  ]
 }
