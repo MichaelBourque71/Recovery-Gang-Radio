@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T12:45:54-04:00",
+ "generated_at": "2026-12-21T12:49:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-21 12:45:50"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-21 12:49:08"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-21 12:45:50"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-21 12:41:12"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-21 12:28:12"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-21 12:24:38"
   }
  ]
 }
