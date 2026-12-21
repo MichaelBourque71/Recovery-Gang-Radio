@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T08:19:56-04:00",
+ "generated_at": "2026-12-21T08:21:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-21 08:19:54"
+  "title": "GUMMERS",
+  "started": "2026-12-21 08:21:41"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-21 08:19:54"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-21 08:15:21"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-21 08:00:22"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-21 07:55:28"
   }
  ]
 }
