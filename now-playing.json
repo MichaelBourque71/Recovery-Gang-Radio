@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T18:53:12-04:00",
+ "generated_at": "2026-12-21T18:56:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-21 18:53:09"
+  "title": "Take Our Country Back",
+  "started": "2026-12-21 18:56:08"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-21 18:53:09"
+  },
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-21 18:50:06"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-21 18:36:47"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-21 18:32:27"
   }
  ]
 }
