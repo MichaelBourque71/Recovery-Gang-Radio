@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T04:58:35-04:00",
+ "generated_at": "2026-12-21T05:03:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-21 04:58:32"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-21 05:03:06"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-21 04:58:32"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-12-21 04:55:19"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-21 04:43:17"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-21 04:39:19"
   }
  ]
 }
