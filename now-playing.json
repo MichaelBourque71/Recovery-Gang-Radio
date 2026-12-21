@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T00:17:42-04:00",
+ "generated_at": "2026-12-21T00:22:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-21 00:17:39"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-21 00:22:02"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-21 00:17:39"
+  },
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-21 00:14:15"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-20 23:59:37"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-20 23:56:10"
   }
  ]
 }
