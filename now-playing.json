@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T14:11:33-04:00",
+ "generated_at": "2026-12-21T14:14:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-21 14:11:28"
+  "title": "Vibrators And Spatulas",
+  "started": "2026-12-21 14:13:56"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-21 14:11:28"
+  },
   {
    "title": "Mailer Demon",
    "started": "2026-12-21 14:08:00"
@@ -21,10 +25,6 @@
   {
    "title": "Low-End Disorder",
    "started": "2026-12-21 13:59:52"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-21 13:56:03"
   }
  ]
 }
