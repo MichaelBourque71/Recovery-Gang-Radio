@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T05:23:14-04:00",
+ "generated_at": "2026-12-21T05:26:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hack It Or Slash It",
-  "started": "2026-12-21 05:23:10"
+  "title": "Her Beaver Is Full of Ticks (Funk Version)",
+  "started": "2026-12-21 05:26:43"
  },
  "previous": [
+  {
+   "title": "Hack It Or Slash It",
+   "started": "2026-12-21 05:23:10"
+  },
   {
    "title": "Monopoly Mark",
    "started": "2026-12-21 05:20:01"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-21 05:06:37"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-21 05:03:06"
   }
  ]
 }
