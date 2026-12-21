@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T09:45:22-04:00",
+ "generated_at": "2026-12-21T09:48:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-21 09:45:21"
+  "title": "Mainstream Media",
+  "started": "2026-12-21 09:48:34"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-21 09:45:21"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-21 09:40:36"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-21 09:26:45"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-21 09:22:23"
   }
  ]
 }
