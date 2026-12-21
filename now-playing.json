@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T16:52:25-04:00",
+ "generated_at": "2026-12-21T16:56:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-21 16:52:22"
+  "title": "When the Wind Shifts",
+  "started": "2026-12-21 16:56:49"
  },
  "previous": [
+  {
+   "title": "TDS Ruined The Entertainment World",
+   "started": "2026-12-21 16:52:22"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-21 16:50:22"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-21 16:38:35"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-21 16:35:00"
   }
  ]
 }
