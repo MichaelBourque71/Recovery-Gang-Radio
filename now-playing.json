@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T00:47:02-04:00",
+ "generated_at": "2026-12-21T00:49:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hip-hop Saved My Life",
-  "started": "2026-12-21 00:46:57"
+  "title": "Stolen Democracy",
+  "started": "2026-12-21 00:49:34"
  },
  "previous": [
+  {
+   "title": "Hip-hop Saved My Life",
+   "started": "2026-12-21 00:46:57"
+  },
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-21 00:41:09"
@@ -21,10 +25,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-21 00:30:10"
-  },
-  {
-   "title": "Two Wings and a Rudder",
-   "started": "2026-12-21 00:26:19"
   }
  ]
 }
