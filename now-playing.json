@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T06:55:22-04:00",
+ "generated_at": "2026-12-21T06:58:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Have To Hide Your Identity",
-  "started": "2026-12-21 06:55:22"
+  "title": "Killdozer Army",
+  "started": "2026-12-21 06:58:42"
  },
  "previous": [
+  {
+   "title": "If You Have To Hide Your Identity",
+   "started": "2026-12-21 06:55:22"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-21 06:50:18"
@@ -21,10 +25,6 @@
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-21 06:35:03"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-21 06:29:25"
   }
  ]
 }
