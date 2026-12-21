@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T02:50:49-04:00",
+ "generated_at": "2026-12-21T02:55:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-12-21 02:50:49"
+  "title": "Lines In Stone",
+  "started": "2026-12-21 02:55:15"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-12-21 02:50:49"
+  },
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-21 02:45:19"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-21 02:29:10"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-21 02:24:18"
   }
  ]
 }
