@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T17:06:55-04:00",
+ "generated_at": "2026-12-21T17:11:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-21 17:06:50"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-21 17:11:20"
  },
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-21 17:06:50"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-21 17:04:06"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-21 16:52:22"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-21 16:50:22"
   }
  ]
 }
