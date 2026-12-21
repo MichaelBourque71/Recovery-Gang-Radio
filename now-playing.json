@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T21:36:50-04:00",
+ "generated_at": "2026-12-20T21:40:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-20 21:36:45"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-20 21:40:30"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-20 21:36:45"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-20 21:33:23"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-20 21:18:23"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-20 21:15:04"
   }
  ]
 }
