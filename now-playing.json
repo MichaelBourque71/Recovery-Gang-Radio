@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T15:25:08-04:00",
+ "generated_at": "2026-12-21T15:28:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Wings and a Rudder",
-  "started": "2026-12-21 15:25:07"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-21 15:28:58"
  },
  "previous": [
+  {
+   "title": "Two Wings and a Rudder",
+   "started": "2026-12-21 15:25:07"
+  },
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-21 15:21:32"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-21 15:10:03"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-21 15:06:50"
   }
  ]
 }
