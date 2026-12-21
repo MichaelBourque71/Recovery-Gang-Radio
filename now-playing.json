@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T20:22:58-04:00",
+ "generated_at": "2026-12-20T20:27:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-20 20:22:54"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-20 20:27:25"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-20 20:22:54"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-20 20:18:39"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-20 20:05:42"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-20 20:01:31"
   }
  ]
 }
