@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T19:27:20-04:00",
+ "generated_at": "2026-12-21T19:33:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-21 19:27:17"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-21 19:33:06"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-21 19:27:17"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-21 19:23:27"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-21 19:10:12"
-  },
-  {
-   "title": "I Do What I Want",
-   "started": "2026-12-21 19:05:42"
   }
  ]
 }
