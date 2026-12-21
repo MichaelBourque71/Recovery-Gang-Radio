@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T07:02:50-04:00",
+ "generated_at": "2026-12-21T07:07:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-12-21 07:02:46"
+  "title": "Burn It Slow",
+  "started": "2026-12-21 07:07:22"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-12-21 07:02:46"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-21 06:58:42"
@@ -21,10 +25,6 @@
   {
    "title": "Nature Is Talking",
    "started": "2026-12-21 06:44:01"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-21 06:38:09"
   }
  ]
 }
