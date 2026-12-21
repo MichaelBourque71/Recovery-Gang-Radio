@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T01:39:52-04:00",
+ "generated_at": "2026-12-21T01:45:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-21 01:39:50"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-21 01:45:57"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-21 01:39:50"
+  },
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-21 01:36:18"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-21 01:23:17"
-  },
-  {
-   "title": "Keep On Complyin'",
-   "started": "2026-12-21 01:19:31"
   }
  ]
 }
