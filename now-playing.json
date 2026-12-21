@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T14:56:16-04:00",
+ "generated_at": "2026-12-21T14:58:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-12-21 14:56:13"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-21 14:58:49"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-12-21 14:56:13"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-21 14:52:24"
@@ -21,10 +25,6 @@
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-21 14:42:44"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-21 14:37:09"
   }
  ]
 }
