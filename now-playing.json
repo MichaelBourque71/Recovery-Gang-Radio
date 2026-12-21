@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T21:58:25-04:00",
+ "generated_at": "2026-12-20T22:02:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "FUCK CARNEY!!",
-  "started": "2026-12-20 21:58:22"
+  "title": "Two Wings and a Rudder",
+  "started": "2026-12-20 22:02:52"
  },
  "previous": [
+  {
+   "title": "FUCK CARNEY!!",
+   "started": "2026-12-20 21:58:22"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-20 21:54:09"
@@ -21,10 +25,6 @@
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-20 21:44:05"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-20 21:40:30"
   }
  ]
 }
