@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T02:04:52-04:00",
+ "generated_at": "2026-12-21T02:10:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-21 02:04:52"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-21 02:10:33"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-21 02:04:52"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-21 02:00:23"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-21 01:45:57"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-21 01:39:50"
   }
  ]
 }
