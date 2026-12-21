@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T15:32:14-04:00",
+ "generated_at": "2026-12-21T15:35:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-21 15:32:14"
+  "title": "Written By The Victors",
+  "started": "2026-12-21 15:35:33"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-21 15:32:14"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-21 15:28:58"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-21 15:17:34"
-  },
-  {
-   "title": "The Delaware Sniff (Part 2)",
-   "started": "2026-12-21 15:13:01"
   }
  ]
 }
