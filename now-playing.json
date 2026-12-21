@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T16:38:36-04:00",
+ "generated_at": "2026-12-21T16:43:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Everybody’s Twitchin’",
-  "started": "2026-12-21 16:38:35"
+  "title": "Putz in a Suit",
+  "started": "2026-12-21 16:43:04"
  },
  "previous": [
+  {
+   "title": "Everybody’s Twitchin’",
+   "started": "2026-12-21 16:38:35"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-21 16:35:00"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-21 16:22:35"
-  },
-  {
-   "title": "I Have Something to Say",
-   "started": "2026-12-21 16:16:43"
   }
  ]
 }
