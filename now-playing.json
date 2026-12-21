@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T08:03:45-04:00",
+ "generated_at": "2026-12-21T08:09:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-21 08:03:41"
+  "title": "Wrong Hole, Wrong Goal (Reggae version)",
+  "started": "2026-12-21 08:09:41"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-21 08:03:41"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-21 08:00:22"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-21 07:46:55"
-  },
-  {
-   "title": "Died For Lies",
-   "started": "2026-12-21 07:43:15"
   }
  ]
 }
