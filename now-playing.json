@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T09:53:01-04:00",
+ "generated_at": "2026-12-21T09:55:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hip-hop Saved My Life",
-  "started": "2026-12-21 09:53:00"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-21 09:55:50"
  },
  "previous": [
+  {
+   "title": "Hip-hop Saved My Life",
+   "started": "2026-12-21 09:53:00"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-21 09:48:34"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-21 09:37:03"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-21 09:31:26"
   }
  ]
 }
