@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T06:38:13-04:00",
+ "generated_at": "2026-12-21T06:44:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (Metal Version)",
-  "started": "2026-12-21 06:38:09"
+  "title": "Nature Is Talking",
+  "started": "2026-12-21 06:44:01"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (Metal Version)",
+   "started": "2026-12-21 06:38:09"
+  },
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-21 06:35:03"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-21 06:24:51"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-21 06:20:17"
   }
  ]
 }
