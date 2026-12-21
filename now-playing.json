@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T08:37:37-04:00",
+ "generated_at": "2026-12-21T08:41:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-21 08:37:34"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-21 08:41:51"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-21 08:37:34"
+  },
   {
    "title": "You",
    "started": "2026-12-21 08:34:17"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-21 08:21:41"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-21 08:19:54"
   }
  ]
 }
