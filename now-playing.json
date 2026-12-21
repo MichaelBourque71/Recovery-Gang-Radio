@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T18:27:38-04:00",
+ "generated_at": "2026-12-21T18:29:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-21 18:27:34"
+  "title": "Nobody Wants To See Your Gut ",
+  "started": "2026-12-21 18:29:22"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-21 18:27:34"
+  },
   {
    "title": "Keep On Complyin'",
    "started": "2026-12-21 18:23:48"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-21 18:12:32"
-  },
-  {
-   "title": "The Inmates Are Running The Asylum",
-   "started": "2026-12-21 18:08:34"
   }
  ]
 }
