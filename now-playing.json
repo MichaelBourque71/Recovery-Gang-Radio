@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T23:15:40-04:00",
+ "generated_at": "2026-12-20T23:20:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Care Who You Love",
-  "started": "2026-12-20 23:15:35"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-20 23:20:15"
  },
  "previous": [
+  {
+   "title": "I Don’t Care Who You Love",
+   "started": "2026-12-20 23:15:35"
+  },
   {
    "title": "Roadside Puddles",
    "started": "2026-12-20 23:11:29"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-20 22:59:10"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-20 22:54:29"
   }
  ]
 }
