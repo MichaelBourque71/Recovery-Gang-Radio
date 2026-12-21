@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T08:21:44-04:00",
+ "generated_at": "2026-12-21T08:25:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-21 08:21:41"
+  "title": "Start Living Again",
+  "started": "2026-12-21 08:25:27"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-21 08:21:41"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-12-21 08:19:54"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-21 08:03:41"
-  },
-  {
-   "title": "Clown In A Crown",
-   "started": "2026-12-21 08:00:22"
   }
  ]
 }
