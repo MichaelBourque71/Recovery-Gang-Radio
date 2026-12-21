@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T20:51:22-04:00",
+ "generated_at": "2026-12-20T20:56:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-20 20:51:17"
+  "title": "I Saw Three Ships - O Come All Ye Faithful",
+  "started": "2026-12-20 20:56:09"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-20 20:51:17"
+  },
   {
    "title": "Southbound 737",
    "started": "2026-12-20 20:47:59"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-20 20:37:48"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-20 20:32:39"
   }
  ]
 }
