@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T00:35:19-04:00",
+ "generated_at": "2026-12-21T00:38:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Yes",
-  "started": "2026-12-21 00:35:16"
+  "title": "The Left Lies",
+  "started": "2026-12-21 00:38:55"
  },
  "previous": [
+  {
+   "title": "Yes",
+   "started": "2026-12-21 00:35:16"
+  },
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-21 00:30:10"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-21 00:17:39"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-21 00:14:15"
   }
  ]
 }
