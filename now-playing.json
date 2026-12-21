@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T13:59:52-04:00",
+ "generated_at": "2026-12-21T14:03:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Low-End Disorder",
-  "started": "2026-12-21 13:59:52"
+  "title": "Joy to the World",
+  "started": "2026-12-21 14:03:46"
  },
  "previous": [
+  {
+   "title": "Low-End Disorder",
+   "started": "2026-12-21 13:59:52"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-21 13:56:03"
@@ -21,10 +25,6 @@
   {
    "title": "There Was A Time",
    "started": "2026-12-21 13:41:46"
-  },
-  {
-   "title": "Not Enough Hours",
-   "started": "2026-12-21 13:38:48"
   }
  ]
 }
