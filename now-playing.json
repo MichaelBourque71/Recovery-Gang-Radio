@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T00:38:58-04:00",
+ "generated_at": "2026-12-21T00:41:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-21 00:38:55"
+  "title": "The Last of the Highwaymen",
+  "started": "2026-12-21 00:41:09"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-21 00:38:55"
+  },
   {
    "title": "Yes",
    "started": "2026-12-21 00:35:16"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-21 00:22:02"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-21 00:17:39"
   }
  ]
 }
