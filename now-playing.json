@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T02:18:23-04:00",
+ "generated_at": "2026-12-21T02:24:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Out There",
-  "started": "2026-12-21 02:18:18"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-21 02:24:18"
  },
  "previous": [
+  {
+   "title": "Out There",
+   "started": "2026-12-21 02:18:18"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-21 02:14:32"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-21 02:00:23"
-  },
-  {
-   "title": "It Was Time",
-   "started": "2026-12-21 01:56:05"
   }
  ]
 }
