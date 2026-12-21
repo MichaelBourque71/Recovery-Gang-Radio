@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T20:42:05-04:00",
+ "generated_at": "2026-12-20T20:45:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-20 20:42:02"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-20 20:45:27"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-20 20:42:02"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-20 20:37:48"
@@ -21,10 +25,6 @@
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-20 20:22:54"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-20 20:18:39"
   }
  ]
 }
