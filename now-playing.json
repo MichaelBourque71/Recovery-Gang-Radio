@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T22:19:20-04:00",
+ "generated_at": "2026-12-20T22:22:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-12-20 22:19:19"
+  "title": "Running With Scissors",
+  "started": "2026-12-20 22:22:53"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-12-20 22:19:19"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-20 22:15:21"
@@ -21,10 +25,6 @@
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-20 22:02:52"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-20 21:58:22"
   }
  ]
 }
