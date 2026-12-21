@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T00:26:23-04:00",
+ "generated_at": "2026-12-21T00:30:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Wings and a Rudder",
-  "started": "2026-12-21 00:26:19"
+  "title": "Shoulder To Shoulder",
+  "started": "2026-12-21 00:30:10"
  },
  "previous": [
+  {
+   "title": "Two Wings and a Rudder",
+   "started": "2026-12-21 00:26:19"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-21 00:22:02"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-21 00:09:54"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-21 00:06:20"
   }
  ]
 }
