@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T14:08:04-04:00",
+ "generated_at": "2026-12-21T14:11:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mailer Demon",
-  "started": "2026-12-21 14:08:00"
+  "title": "What They Want…",
+  "started": "2026-12-21 14:11:28"
  },
  "previous": [
+  {
+   "title": "Mailer Demon",
+   "started": "2026-12-21 14:08:00"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-21 14:05:00"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-21 13:56:03"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-21 13:50:39"
   }
  ]
 }
