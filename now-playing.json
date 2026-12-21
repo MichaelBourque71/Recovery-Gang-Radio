@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T04:26:53-04:00",
+ "generated_at": "2026-12-21T04:27:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-21 04:22:39"
+  "title": "You Don’t Own Me",
+  "started": "2026-12-21 04:26:57"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-21 04:22:39"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-21 04:17:13"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-21 04:07:47"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-21 04:01:00"
   }
  ]
 }
