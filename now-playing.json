@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T10:37:19-04:00",
+ "generated_at": "2026-12-21T10:41:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-21 10:37:14"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-12-21 10:41:37"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-21 10:37:14"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-21 10:34:52"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-21 10:21:30"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-21 10:16:59"
   }
  ]
 }
