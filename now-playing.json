@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T10:05:46-04:00",
+ "generated_at": "2026-12-21T10:08:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-21 10:05:40"
+  "title": "Upgraded",
+  "started": "2026-12-21 10:08:44"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-21 10:05:40"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-21 10:00:18"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-21 09:48:34"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-21 09:45:21"
   }
  ]
 }
