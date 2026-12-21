@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T20:32:45-04:00",
+ "generated_at": "2026-12-20T20:37:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-20 20:32:39"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-20 20:37:48"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-20 20:32:39"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-20 20:27:25"
@@ -21,10 +25,6 @@
   {
    "title": "Painted Signals",
    "started": "2026-12-20 20:14:37"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-20 20:10:41"
   }
  ]
 }
