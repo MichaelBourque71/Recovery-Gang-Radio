@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T19:10:15-04:00",
+ "generated_at": "2026-12-21T19:13:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-21 19:10:12"
+  "title": "There Were Three Beards In The Band",
+  "started": "2026-12-21 19:13:48"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-21 19:10:12"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-21 19:05:42"
@@ -21,10 +25,6 @@
   {
    "title": "Died For Lies",
    "started": "2026-12-21 18:53:09"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-12-21 18:50:06"
   }
  ]
 }
