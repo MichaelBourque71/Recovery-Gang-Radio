@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T13:10:54-04:00",
+ "generated_at": "2026-12-21T13:14:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-21 13:10:54"
+  "title": "Puma-Beaver On The Prowl",
+  "started": "2026-12-21 13:14:13"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-21 13:10:54"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-21 13:08:14"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-21 12:58:14"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-21 12:53:46"
   }
  ]
 }
