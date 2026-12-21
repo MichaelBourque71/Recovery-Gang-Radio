@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T00:14:17-04:00",
+ "generated_at": "2026-12-21T00:17:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right",
-  "started": "2026-12-21 00:14:15"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-21 00:17:39"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right",
+   "started": "2026-12-21 00:14:15"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-21 00:09:54"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-20 23:56:10"
-  },
-  {
-   "title": "The Its And Or Thems",
-   "started": "2026-12-20 23:52:50"
   }
  ]
 }
