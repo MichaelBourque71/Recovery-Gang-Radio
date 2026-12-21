@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T03:47:51-04:00",
+ "generated_at": "2026-12-21T03:51:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-21 03:47:47"
+  "title": "Feel Alright",
+  "started": "2026-12-21 03:51:19"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-21 03:47:47"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-21 03:45:14"
@@ -21,10 +25,6 @@
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-21 03:33:52"
-  },
-  {
-   "title": "Day And Night",
-   "started": "2026-12-21 03:29:17"
   }
  ]
 }
