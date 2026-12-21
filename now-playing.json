@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T07:11:26-04:00",
+ "generated_at": "2026-12-21T07:16:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-21 07:11:25"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-21 07:16:15"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-21 07:11:25"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-21 07:07:22"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-21 06:55:22"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-21 06:50:18"
   }
  ]
 }
