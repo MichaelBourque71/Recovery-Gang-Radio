@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T11:13:35-04:00",
+ "generated_at": "2026-12-21T11:17:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-21 11:13:30"
+  "title": "Mushroom Parade",
+  "started": "2026-12-21 11:17:48"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-21 11:13:30"
+  },
   {
    "title": "SKY ON FIRE",
    "started": "2026-12-21 11:08:49"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-21 10:54:04"
-  },
-  {
-   "title": "Carney Is Great At Creating Jobs (In The USA)",
-   "started": "2026-12-21 10:48:51"
   }
  ]
 }
