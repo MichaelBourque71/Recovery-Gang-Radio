@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T17:25:50-04:00",
+ "generated_at": "2026-12-21T17:31:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-21 17:25:45"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-21 17:31:52"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-21 17:25:45"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-21 17:21:16"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-21 17:06:50"
-  },
-  {
-   "title": "City of Fading Shadows",
-   "started": "2026-12-21 17:04:06"
   }
  ]
 }
