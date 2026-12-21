@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T09:01:31-04:00",
+ "generated_at": "2026-12-21T09:03:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-21 09:01:28"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-21 09:03:22"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-21 09:01:28"
+  },
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-21 08:55:22"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-21 08:45:10"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-21 08:41:51"
   }
  ]
 }
