@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T06:29:28-04:00",
+ "generated_at": "2026-12-21T06:35:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-21 06:29:25"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-21 06:35:03"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-21 06:29:25"
+  },
   {
    "title": "O Little Town of Bethlehem",
    "started": "2026-12-21 06:28:02"
@@ -21,10 +25,6 @@
   {
    "title": "Stranger Danger",
    "started": "2026-12-21 06:16:19"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-12-21 06:13:13"
   }
  ]
 }
