@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T01:29:33-04:00",
+ "generated_at": "2026-12-21T01:33:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It's Not Happy Holidays, It's Merry Christmas",
-  "started": "2026-12-21 01:29:29"
+  "title": "One Brain Cell",
+  "started": "2026-12-21 01:33:15"
  },
  "previous": [
+  {
+   "title": "It's Not Happy Holidays, It's Merry Christmas",
+   "started": "2026-12-21 01:29:29"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-21 01:23:17"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-21 01:11:41"
-  },
-  {
-   "title": "It Came Upon a Midnight Clear",
-   "started": "2026-12-21 01:09:43"
   }
  ]
 }
