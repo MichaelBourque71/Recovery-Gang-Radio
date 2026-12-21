@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T21:44:08-04:00",
+ "generated_at": "2026-12-20T21:47:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Neurotic Kitty",
-  "started": "2026-12-20 21:44:05"
+  "title": "Freedom Wave",
+  "started": "2026-12-20 21:47:50"
  },
  "previous": [
+  {
+   "title": "Neurotic Kitty",
+   "started": "2026-12-20 21:44:05"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-20 21:40:30"
@@ -21,10 +25,6 @@
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-20 21:28:38"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-20 21:24:27"
   }
  ]
 }
