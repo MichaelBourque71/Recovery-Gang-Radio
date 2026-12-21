@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T17:11:20-04:00",
+ "generated_at": "2026-12-21T17:16:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-21 17:11:20"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-21 17:16:27"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-21 17:11:20"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-21 17:06:50"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-21 16:56:49"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-21 16:52:22"
   }
  ]
 }
