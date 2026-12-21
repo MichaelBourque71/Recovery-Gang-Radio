@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-20T22:42:01-04:00",
+ "generated_at": "2026-12-20T22:46:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can",
-  "started": "2026-12-20 22:41:59"
+  "title": "Written By The Victors",
+  "started": "2026-12-20 22:46:55"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can",
+   "started": "2026-12-20 22:41:59"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-20 22:38:31"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-20 22:25:45"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-20 22:22:53"
   }
  ]
 }
