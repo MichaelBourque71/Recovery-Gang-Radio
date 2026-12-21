@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T15:40:00-04:00",
+ "generated_at": "2026-12-21T15:43:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-21 15:40:00"
+  "title": "Greedy Bitch",
+  "started": "2026-12-21 15:43:17"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-21 15:40:00"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-21 15:35:33"
@@ -21,10 +25,6 @@
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-21 15:25:07"
-  },
-  {
-   "title": "Neurotic Kitty",
-   "started": "2026-12-21 15:21:32"
   }
  ]
 }
