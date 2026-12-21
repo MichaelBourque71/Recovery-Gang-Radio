@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T15:28:59-04:00",
+ "generated_at": "2026-12-21T15:32:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-21 15:28:58"
+  "title": "Southbound 737",
+  "started": "2026-12-21 15:32:14"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-21 15:28:58"
+  },
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-21 15:25:07"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-21 15:13:01"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-21 15:10:03"
   }
  ]
 }
