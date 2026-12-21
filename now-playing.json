@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T13:02:07-04:00",
+ "generated_at": "2026-12-21T13:04:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-21 13:02:06"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-21 13:04:07"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-21 13:02:06"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-21 12:58:14"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-21 12:45:50"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-21 12:41:12"
   }
  ]
 }
