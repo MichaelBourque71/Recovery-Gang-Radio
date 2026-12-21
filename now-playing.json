@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T12:11:45-04:00",
+ "generated_at": "2026-12-21T12:15:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-21 12:11:41"
+  "title": "Won't Stop Being Me",
+  "started": "2026-12-21 12:15:51"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-21 12:11:41"
+  },
   {
    "title": "FUCK CARNEY!!",
    "started": "2026-12-21 12:07:28"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-21 11:54:28"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-21 11:51:01"
   }
  ]
 }
