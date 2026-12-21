@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T05:32:04-04:00",
+ "generated_at": "2026-12-21T05:37:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-21 05:32:03"
+  "title": "Unstoppable Force",
+  "started": "2026-12-21 05:37:01"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-21 05:32:03"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-21 05:26:43"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-21 05:14:36"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-21 05:10:16"
   }
  ]
 }
