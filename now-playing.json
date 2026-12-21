@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T05:20:01-04:00",
+ "generated_at": "2026-12-21T05:23:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-21 05:20:01"
+  "title": "Hack It Or Slash It",
+  "started": "2026-12-21 05:23:10"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-21 05:20:01"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-21 05:14:36"
@@ -21,10 +25,6 @@
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-21 05:03:06"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-21 04:58:32"
   }
  ]
 }
