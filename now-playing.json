@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T03:09:39-04:00",
+ "generated_at": "2026-12-21T03:12:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-21 03:09:36"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-21 03:12:51"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-21 03:09:36"
+  },
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-21 03:05:38"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-21 02:55:15"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-21 02:50:49"
   }
  ]
 }
