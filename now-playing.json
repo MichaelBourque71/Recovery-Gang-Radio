@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T01:41:17-04:00",
+ "generated_at": "2026-12-22T01:45:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand Up And Shout",
-  "started": "2026-12-22 01:41:14"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-22 01:45:13"
  },
  "previous": [
+  {
+   "title": "Stand Up And Shout",
+   "started": "2026-12-22 01:41:14"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-22 01:36:56"
@@ -21,10 +25,6 @@
   {
    "title": "Acid Freak",
    "started": "2026-12-22 01:26:11"
-  },
-  {
-   "title": "It Was Time",
-   "started": "2026-12-22 01:21:53"
   }
  ]
 }
