@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T07:41:17-04:00",
+ "generated_at": "2026-12-22T07:45:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-22 07:41:13"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-22 07:45:09"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-22 07:41:13"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-22 07:38:53"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-22 07:28:29"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-22 07:24:09"
   }
  ]
 }
