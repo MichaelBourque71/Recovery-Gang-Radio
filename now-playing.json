@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T14:12:05-04:00",
+ "generated_at": "2026-12-22T14:16:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-22 14:12:05"
+  "title": "Feel Alright",
+  "started": "2026-12-22 14:16:53"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-22 14:12:05"
+  },
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-22 14:09:28"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-22 13:56:14"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-22 13:51:59"
   }
  ]
 }
