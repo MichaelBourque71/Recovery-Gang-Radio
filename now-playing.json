@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:30:58-04:00",
+ "generated_at": "2026-12-22T03:34:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-22 03:30:55"
+  "title": "City of Fading Shadows",
+  "started": "2026-12-22 03:33:59"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-22 03:30:55"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-22 03:27:22"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-22 03:16:07"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-22 03:12:21"
   }
  ]
 }
