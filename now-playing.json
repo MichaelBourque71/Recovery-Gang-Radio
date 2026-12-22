@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T15:14:49-04:00",
+ "generated_at": "2026-12-22T15:19:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Roadside Puddles",
-  "started": "2026-12-22 15:14:49"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-22 15:19:16"
  },
  "previous": [
+  {
+   "title": "Roadside Puddles",
+   "started": "2026-12-22 15:14:49"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-22 15:11:09"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-22 15:00:43"
-  },
-  {
-   "title": "Canada, Rise Up!!",
-   "started": "2026-12-22 14:56:20"
   }
  ]
 }
