@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T20:52:41-04:00",
+ "generated_at": "2026-12-21T20:58:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-21 20:52:41"
+  "title": "Her Beaver Is Full of Ticks",
+  "started": "2026-12-21 20:58:14"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-21 20:52:41"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-21 20:49:23"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-21 20:36:56"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-21 20:33:21"
   }
  ]
 }
