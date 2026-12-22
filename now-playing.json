@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T02:47:33-04:00",
+ "generated_at": "2026-12-22T02:52:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-22 02:47:33"
+  "title": "Dead Ideology ",
+  "started": "2026-12-22 02:52:31"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-22 02:47:33"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-22 02:42:26"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-22 02:31:18"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-22 02:27:47"
   }
  ]
 }
