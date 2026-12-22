@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T09:01:10-04:00",
+ "generated_at": "2026-12-22T09:06:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Storm Rolls In",
-  "started": "2026-12-22 09:01:06"
+  "title": "Gaslight Halo",
+  "started": "2026-12-22 09:06:28"
  },
  "previous": [
+  {
+   "title": "The Storm Rolls In",
+   "started": "2026-12-22 09:01:06"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-22 08:56:23"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-22 08:44:52"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-22 08:40:46"
   }
  ]
 }
