@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T13:52:02-04:00",
+ "generated_at": "2026-12-22T13:56:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Our Footprint On Your Ass",
-  "started": "2026-12-22 13:51:59"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-22 13:56:14"
  },
  "previous": [
+  {
+   "title": "Our Footprint On Your Ass",
+   "started": "2026-12-22 13:51:59"
+  },
   {
    "title": "Unstoppable Force",
    "started": "2026-12-22 13:48:33"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-22 13:38:46"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-22 13:36:46"
   }
  ]
 }
