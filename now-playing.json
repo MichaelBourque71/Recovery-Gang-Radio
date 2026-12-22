@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T08:04:43-04:00",
+ "generated_at": "2026-12-22T08:08:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-22 08:04:39"
+  "title": "Mainstream Media",
+  "started": "2026-12-22 08:08:05"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-22 08:04:39"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-22 08:00:10"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-22 07:49:22"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-22 07:45:09"
   }
  ]
 }
