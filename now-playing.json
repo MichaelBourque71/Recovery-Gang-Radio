@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T18:07:34-04:00",
+ "generated_at": "2026-12-22T18:09:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-22 18:07:31"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-22 18:09:55"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-22 18:07:31"
+  },
   {
    "title": "Some People",
    "started": "2026-12-22 18:04:18"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-22 17:49:38"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-12-22 17:46:33"
   }
  ]
 }
