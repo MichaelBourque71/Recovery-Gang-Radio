@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T08:08:07-04:00",
+ "generated_at": "2026-12-22T08:12:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-12-22 08:08:05"
+  "title": "Man With the Backbone",
+  "started": "2026-12-22 08:12:39"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-12-22 08:08:05"
+  },
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-22 08:04:39"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-22 07:52:59"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-22 07:49:22"
   }
  ]
 }
