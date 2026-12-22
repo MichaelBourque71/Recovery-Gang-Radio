@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T00:41:40-04:00",
+ "generated_at": "2026-12-22T00:44:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-22 00:41:38"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-22 00:44:20"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-22 00:41:38"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-22 00:37:30"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-22 00:23:48"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-22 00:18:59"
   }
  ]
 }
