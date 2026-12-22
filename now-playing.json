@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T20:36:59-04:00",
+ "generated_at": "2026-12-21T20:40:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-21 20:36:56"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-21 20:40:50"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-21 20:36:56"
+  },
   {
    "title": "Greatest Hits",
    "started": "2026-12-21 20:33:21"
@@ -21,10 +25,6 @@
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-21 20:21:26"
-  },
-  {
-   "title": "Hark! The Herald Angels Sing",
-   "started": "2026-12-21 20:19:34"
   }
  ]
 }
