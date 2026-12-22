@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T06:32:48-04:00",
+ "generated_at": "2026-12-22T06:36:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m A Vagitarian",
-  "started": "2026-12-22 06:32:47"
+  "title": "I'm Ready For This",
+  "started": "2026-12-22 06:36:42"
  },
  "previous": [
+  {
+   "title": "I’m A Vagitarian",
+   "started": "2026-12-22 06:32:47"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-22 06:29:27"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-22 06:16:57"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-22 06:13:20"
   }
  ]
 }
