@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T08:40:48-04:00",
+ "generated_at": "2026-12-22T08:44:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-22 08:40:46"
+  "title": "Slow Down, Rider",
+  "started": "2026-12-22 08:44:52"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-22 08:40:46"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-22 08:35:24"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-22 08:23:06"
-  },
-  {
-   "title": "The Magic Of Christmas",
-   "started": "2026-12-22 08:20:33"
   }
  ]
 }
