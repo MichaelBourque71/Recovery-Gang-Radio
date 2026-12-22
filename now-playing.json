@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T07:03:26-04:00",
+ "generated_at": "2026-12-22T07:08:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-22 07:03:23"
+  "title": "Balls Intact",
+  "started": "2026-12-22 07:07:59"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-22 07:03:23"
+  },
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-22 07:00:42"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-22 06:46:34"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-22 06:41:38"
   }
  ]
 }
