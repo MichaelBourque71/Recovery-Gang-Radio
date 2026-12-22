@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:37:05-04:00",
+ "generated_at": "2026-12-22T03:42:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-22 03:37:01"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-22 03:41:57"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-22 03:37:01"
+  },
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-22 03:33:59"
@@ -21,10 +25,6 @@
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-22 03:24:35"
-  },
-  {
-   "title": "Two Wings and a Rudder",
-   "started": "2026-12-22 03:20:24"
   }
  ]
 }
