@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T11:07:22-04:00",
+ "generated_at": "2026-12-22T11:10:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-22 11:07:21"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-22 11:10:04"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-22 11:07:21"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-22 11:03:21"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-22 10:53:38"
-  },
-  {
-   "title": "Joy to the World",
-   "started": "2026-12-22 10:52:16"
   }
  ]
 }
