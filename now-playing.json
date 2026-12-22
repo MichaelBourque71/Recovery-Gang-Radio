@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:27:25-04:00",
+ "generated_at": "2026-12-22T03:30:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-22 03:27:22"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-22 03:30:55"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-22 03:27:22"
+  },
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-22 03:24:35"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-22 03:12:21"
-  },
-  {
-   "title": "Duck On The Dash",
-   "started": "2026-12-22 03:08:57"
   }
  ]
 }
