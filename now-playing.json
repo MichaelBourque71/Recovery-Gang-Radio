@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-22T14:16:57-04:00",
+ "generated_at": "2026-12-22T14:26:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-22 14:16:53"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-22 14:26:36"
  },
  "previous": [
+  {
+   "title": "Keep On Complyin'",
+   "started": "2026-12-22 14:22:50"
+  },
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-22 14:16:53"
+  },
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-22 14:12:05"
@@ -17,14 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-22 14:04:49"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-22 14:01:38"
-  },
-  {
-   "title": "NOT YOUR THRONE",
-   "started": "2026-12-22 13:56:14"
   }
  ]
 }
