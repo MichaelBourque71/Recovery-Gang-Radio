@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T21:09:37-04:00",
+ "generated_at": "2026-12-21T21:13:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-21 21:09:36"
+  "title": "420 Twice A Day",
+  "started": "2026-12-21 21:13:10"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-21 21:09:36"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-21 21:05:10"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-21 20:52:41"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-21 20:49:23"
   }
  ]
 }
