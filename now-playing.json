@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T09:53:39-04:00",
+ "generated_at": "2026-12-22T09:56:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-22 09:53:36"
+  "title": "Freedom Wave",
+  "started": "2026-12-22 09:56:08"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-22 09:53:36"
+  },
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-22 09:48:58"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-22 09:36:15"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-22 09:32:42"
   }
  ]
 }
