@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T00:15:00-04:00",
+ "generated_at": "2026-12-22T00:19:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-22 00:15:00"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-22 00:18:59"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-22 00:15:00"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-22 00:11:15"
@@ -21,10 +25,6 @@
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-22 00:01:29"
-  },
-  {
-   "title": "Angels We Have Heard on High",
-   "started": "2026-12-22 00:00:46"
   }
  ]
 }
