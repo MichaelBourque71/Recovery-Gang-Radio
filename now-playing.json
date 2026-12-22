@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T23:21:13-04:00",
+ "generated_at": "2026-12-21T23:25:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-21 23:21:11"
+  "title": "Freedom Wave",
+  "started": "2026-12-21 23:24:59"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-21 23:21:11"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-21 23:16:43"
@@ -21,10 +25,6 @@
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-21 23:01:24"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-21 22:57:38"
   }
  ]
 }
