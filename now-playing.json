@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T16:49:41-04:00",
+ "generated_at": "2026-12-22T16:50:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Joy to the World",
-  "started": "2026-12-22 16:49:40"
+  "title": "I Have Something to Say",
+  "started": "2026-12-22 16:50:55"
  },
  "previous": [
+  {
+   "title": "Joy to the World",
+   "started": "2026-12-22 16:49:40"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-22 16:46:20"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-22 16:35:59"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-22 16:32:43"
   }
  ]
 }
