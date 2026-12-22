@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T11:54:03-04:00",
+ "generated_at": "2026-12-22T11:57:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-22 11:54:01"
+  "title": "No Parade for the Broken",
+  "started": "2026-12-22 11:57:19"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-22 11:54:01"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-22 11:48:55"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-22 11:35:22"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-22 11:29:12"
   }
  ]
 }
