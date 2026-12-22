@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T23:01:26-04:00",
+ "generated_at": "2026-12-21T23:05:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-21 23:01:24"
+  "title": "Nature Is Talking",
+  "started": "2026-12-21 23:05:27"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-21 23:01:24"
+  },
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-21 22:57:38"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-21 22:43:09"
-  },
-  {
-   "title": "O Little Town of Bethlehem",
-   "started": "2026-12-21 22:41:58"
   }
  ]
 }
