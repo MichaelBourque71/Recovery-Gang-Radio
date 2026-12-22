@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T02:38:00-04:00",
+ "generated_at": "2026-12-22T02:42:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-22 02:37:55"
+  "title": "The Storm Rolls In",
+  "started": "2026-12-22 02:42:26"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-22 02:37:55"
+  },
   {
    "title": "Keep On Complyin'",
    "started": "2026-12-22 02:33:46"
@@ -21,10 +25,6 @@
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-22 02:23:22"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-22 02:19:46"
   }
  ]
 }
