@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T11:03:22-04:00",
+ "generated_at": "2026-12-22T11:07:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Don’t Bow To Tyrants",
-  "started": "2026-12-22 11:03:21"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-22 11:07:21"
  },
  "previous": [
+  {
+   "title": "I Don’t Bow To Tyrants",
+   "started": "2026-12-22 11:03:21"
+  },
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-22 11:00:01"
@@ -21,10 +25,6 @@
   {
    "title": "Joy to the World",
    "started": "2026-12-22 10:52:16"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-22 10:46:54"
   }
  ]
 }
