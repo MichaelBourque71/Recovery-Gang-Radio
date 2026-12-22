@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T12:55:16-04:00",
+ "generated_at": "2026-12-22T12:58:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-22 12:55:11"
+  "title": "Her Beaver Is Full of Ticks",
+  "started": "2026-12-22 12:58:57"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-22 12:55:11"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-22 12:51:14"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-22 12:38:44"
-  },
-  {
-   "title": "Feeling Froggy",
-   "started": "2026-12-22 12:35:08"
   }
  ]
 }
