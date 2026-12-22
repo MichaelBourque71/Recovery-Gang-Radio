@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T23:16:47-04:00",
+ "generated_at": "2026-12-21T23:21:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-21 23:16:43"
+  "title": "Just Be Who You Are",
+  "started": "2026-12-21 23:21:11"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-21 23:16:43"
+  },
   {
    "title": "SKY ON FIRE",
    "started": "2026-12-21 23:11:45"
@@ -21,10 +25,6 @@
   {
    "title": "Two Joints To Fly Right",
    "started": "2026-12-21 22:57:38"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-21 22:51:37"
   }
  ]
 }
