@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T00:58:37-04:00",
+ "generated_at": "2026-12-22T01:03:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Carney Is Great At Creating Jobs (In The USA)",
-  "started": "2026-12-22 00:58:36"
+  "title": "The Left Lies",
+  "started": "2026-12-22 01:03:55"
  },
  "previous": [
+  {
+   "title": "Carney Is Great At Creating Jobs (In The USA)",
+   "started": "2026-12-22 00:58:36"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-22 00:54:25"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-22 00:41:38"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-22 00:37:30"
   }
  ]
 }
