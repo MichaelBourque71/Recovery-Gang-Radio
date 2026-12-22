@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T07:24:12-04:00",
+ "generated_at": "2026-12-22T07:28:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-22 07:24:09"
+  "title": "I Like The Strains That Give Me The Giggles",
+  "started": "2026-12-22 07:28:29"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-22 07:24:09"
+  },
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-22 07:21:21"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-22 07:07:59"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-22 07:03:23"
   }
  ]
 }
