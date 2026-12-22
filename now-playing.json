@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T23:57:05-04:00",
+ "generated_at": "2026-12-22T00:00:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-21 23:57:01"
+  "title": "Angels We Have Heard on High",
+  "started": "2026-12-22 00:00:46"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-21 23:57:01"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-21 23:52:28"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-21 23:41:26"
-  },
-  {
-   "title": "I Ain't No Saint (But I Love Jesus)",
-   "started": "2026-12-21 23:36:04"
   }
  ]
 }
