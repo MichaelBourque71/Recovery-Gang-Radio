@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:34:01-04:00",
+ "generated_at": "2026-12-22T03:37:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-12-22 03:33:59"
+  "title": "Fuck Winter",
+  "started": "2026-12-22 03:37:01"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-12-22 03:33:59"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-22 03:30:55"
@@ -21,10 +25,6 @@
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-22 03:20:24"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-22 03:16:07"
   }
  ]
 }
