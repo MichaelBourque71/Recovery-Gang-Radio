@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T23:11:50-04:00",
+ "generated_at": "2026-12-21T23:16:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-21 23:11:45"
+  "title": "Weed Coughs",
+  "started": "2026-12-21 23:16:43"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-21 23:11:45"
+  },
   {
    "title": "Nature Is Talking",
    "started": "2026-12-21 23:05:27"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-21 22:51:37"
-  },
-  {
-   "title": "It's Not Happy Holidays, It's Merry Christmas",
-   "started": "2026-12-21 22:47:51"
   }
  ]
 }
