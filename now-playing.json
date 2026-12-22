@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T22:51:40-04:00",
+ "generated_at": "2026-12-21T22:57:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-21 22:51:37"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-12-21 22:57:38"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-21 22:51:37"
+  },
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-21 22:47:51"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-21 22:38:09"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-21 22:34:50"
   }
  ]
 }
