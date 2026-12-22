@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:20:27-04:00",
+ "generated_at": "2026-12-22T03:24:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Wings and a Rudder",
-  "started": "2026-12-22 03:20:24"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-22 03:24:35"
  },
  "previous": [
+  {
+   "title": "Two Wings and a Rudder",
+   "started": "2026-12-22 03:20:24"
+  },
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-22 03:16:07"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-22 03:05:50"
-  },
-  {
-   "title": "Day And Night",
-   "started": "2026-12-22 03:01:04"
   }
  ]
 }
