@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T16:36:01-04:00",
+ "generated_at": "2026-12-22T16:39:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-22 16:35:59"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-22 16:39:15"
  },
  "previous": [
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-22 16:35:59"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-22 16:32:43"
@@ -21,10 +25,6 @@
   {
    "title": "Killdozer Army",
    "started": "2026-12-22 16:21:58"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-22 16:17:46"
   }
  ]
 }
