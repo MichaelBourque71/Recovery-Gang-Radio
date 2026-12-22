@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T07:31:21-04:00",
+ "generated_at": "2026-12-22T07:34:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hip-hop Saved My Life",
-  "started": "2026-12-22 07:31:20"
+  "title": "Mean Francine",
+  "started": "2026-12-22 07:34:39"
  },
  "previous": [
+  {
+   "title": "Hip-hop Saved My Life",
+   "started": "2026-12-22 07:31:20"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-22 07:28:29"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-22 07:16:53"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-22 07:12:28"
   }
  ]
 }
