@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T23:52:33-04:00",
+ "generated_at": "2026-12-21T23:57:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-21 23:52:28"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-21 23:57:01"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-21 23:52:28"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-21 23:49:34"
@@ -21,10 +25,6 @@
   {
    "title": "I Ain't No Saint (But I Love Jesus)",
    "started": "2026-12-21 23:36:04"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-21 23:33:00"
   }
  ]
 }
