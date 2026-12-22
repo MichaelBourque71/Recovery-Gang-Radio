@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T13:36:50-04:00",
+ "generated_at": "2026-12-22T13:38:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If You Keep on Complyin’",
-  "started": "2026-12-22 13:36:46"
+  "title": "Time For Talking",
+  "started": "2026-12-22 13:38:46"
  },
  "previous": [
+  {
+   "title": "If You Keep on Complyin’",
+   "started": "2026-12-22 13:36:46"
+  },
   {
    "title": "Here’s a Stack",
    "started": "2026-12-22 13:33:46"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-22 13:22:31"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-22 13:17:08"
   }
  ]
 }
