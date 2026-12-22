@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T09:19:05-04:00",
+ "generated_at": "2026-12-22T09:22:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-22 09:19:00"
+  "title": "Hark! The Herald Angels Sing",
+  "started": "2026-12-22 09:22:41"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-22 09:19:00"
+  },
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-22 09:13:51"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-22 09:01:06"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-22 08:56:23"
   }
  ]
 }
