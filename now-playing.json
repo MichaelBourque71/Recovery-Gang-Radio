@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:09:02-04:00",
+ "generated_at": "2026-12-22T03:12:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-22 03:08:57"
+  "title": "GUMMERS",
+  "started": "2026-12-22 03:12:21"
  },
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-22 03:08:57"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-22 03:05:50"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-22 02:52:31"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-22 02:47:33"
   }
  ]
 }
