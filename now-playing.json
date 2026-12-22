@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T00:37:35-04:00",
+ "generated_at": "2026-12-22T00:41:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gear Jammin’ Road Hammer",
-  "started": "2026-12-22 00:37:30"
+  "title": "You Don’t Own Me",
+  "started": "2026-12-22 00:41:38"
  },
  "previous": [
+  {
+   "title": "Gear Jammin’ Road Hammer",
+   "started": "2026-12-22 00:37:30"
+  },
   {
    "title": "Show The World My Beaver",
    "started": "2026-12-22 00:33:51"
@@ -21,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-22 00:18:59"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-22 00:15:00"
   }
  ]
 }
