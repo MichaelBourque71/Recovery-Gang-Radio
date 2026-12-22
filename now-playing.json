@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T00:33:55-04:00",
+ "generated_at": "2026-12-22T00:37:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-22 00:33:51"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-22 00:37:30"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-22 00:33:51"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-22 00:29:23"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-22 00:15:00"
-  },
-  {
-   "title": "Muscle Cars & Motorcycles",
-   "started": "2026-12-22 00:11:15"
   }
  ]
 }
