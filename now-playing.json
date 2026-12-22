@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T14:44:29-04:00",
+ "generated_at": "2026-12-22T14:47:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-22 14:44:25"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-12-22 14:47:30"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-22 14:44:25"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-22 14:39:56"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-22 14:29:51"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-22 14:26:36"
   }
  ]
 }
