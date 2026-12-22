@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T10:08:40-04:00",
+ "generated_at": "2026-12-22T10:14:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Last of the Highwaymen",
-  "started": "2026-12-22 10:08:38"
+  "title": "Silent Night",
+  "started": "2026-12-22 10:14:20"
  },
  "previous": [
+  {
+   "title": "The Last of the Highwaymen",
+   "started": "2026-12-22 10:08:38"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-22 10:04:48"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-22 09:53:36"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-12-22 09:48:58"
   }
  ]
 }
