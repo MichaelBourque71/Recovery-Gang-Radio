@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T22:41:59-04:00",
+ "generated_at": "2026-12-21T22:43:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "O Little Town of Bethlehem",
-  "started": "2026-12-21 22:41:58"
+  "title": "Alignment",
+  "started": "2026-12-21 22:43:09"
  },
  "previous": [
+  {
+   "title": "O Little Town of Bethlehem",
+   "started": "2026-12-21 22:41:58"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-21 22:38:09"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-21 22:24:14"
-  },
-  {
-   "title": "Stand Up And Shout",
-   "started": "2026-12-21 22:20:42"
   }
  ]
 }
