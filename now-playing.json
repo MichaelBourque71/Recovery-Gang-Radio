@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T02:52:32-04:00",
+ "generated_at": "2026-12-22T02:56:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-22 02:52:31"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-22 02:56:22"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-22 02:52:31"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-22 02:47:33"
@@ -21,10 +25,6 @@
   {
    "title": "Keep On Complyin'",
    "started": "2026-12-22 02:33:46"
-  },
-  {
-   "title": "What They Want…",
-   "started": "2026-12-22 02:31:18"
   }
  ]
 }
