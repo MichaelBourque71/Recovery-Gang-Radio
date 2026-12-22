@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T23:44:51-04:00",
+ "generated_at": "2026-12-21T23:49:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-21 23:44:46"
+  "title": "Lines In Stone",
+  "started": "2026-12-21 23:49:34"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-21 23:44:46"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-21 23:41:26"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-21 23:28:32"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-21 23:24:59"
   }
  ]
 }
