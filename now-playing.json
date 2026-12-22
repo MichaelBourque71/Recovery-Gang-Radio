@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T08:30:56-04:00",
+ "generated_at": "2026-12-22T08:35:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-22 08:30:55"
+  "title": "My Harley Waits",
+  "started": "2026-12-22 08:35:24"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-22 08:30:55"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-22 08:25:55"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-22 08:17:35"
-  },
-  {
-   "title": "Man With the Backbone",
-   "started": "2026-12-22 08:12:39"
   }
  ]
 }
