@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T21:33:56-04:00",
+ "generated_at": "2026-12-21T21:38:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-21 21:33:54"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-21 21:38:57"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-21 21:33:54"
+  },
   {
    "title": "Unstoppable Force",
    "started": "2026-12-21 21:30:28"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-21 21:15:15"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-21 21:13:10"
   }
  ]
 }
