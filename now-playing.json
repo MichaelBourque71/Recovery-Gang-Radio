@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T11:35:25-04:00",
+ "generated_at": "2026-12-22T11:42:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-22 11:35:22"
+  "title": "Monopoly Mark",
+  "started": "2026-12-22 11:41:58"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-22 11:35:22"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-22 11:29:12"
@@ -21,10 +25,6 @@
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-22 11:14:32"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-22 11:10:04"
   }
  ]
 }
