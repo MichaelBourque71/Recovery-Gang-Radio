@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T23:05:31-04:00",
+ "generated_at": "2026-12-21T23:11:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nature Is Talking",
-  "started": "2026-12-21 23:05:27"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-21 23:11:45"
  },
  "previous": [
+  {
+   "title": "Nature Is Talking",
+   "started": "2026-12-21 23:05:27"
+  },
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-21 23:01:24"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-21 22:47:51"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-21 22:43:09"
   }
  ]
 }
