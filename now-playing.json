@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T16:32:48-04:00",
+ "generated_at": "2026-12-22T16:36:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-22 16:32:43"
+  "title": "Lines In Stone",
+  "started": "2026-12-22 16:35:59"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-22 16:32:43"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-22 16:29:23"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-22 16:17:46"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-22 16:15:18"
   }
  ]
 }
