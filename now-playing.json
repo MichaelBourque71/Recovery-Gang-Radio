@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T04:28:45-04:00",
+ "generated_at": "2026-12-22T04:30:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Came Upon a Midnight Clear",
-  "started": "2026-12-22 04:28:44"
+  "title": "Hack It Or Slash It",
+  "started": "2026-12-22 04:30:33"
  },
  "previous": [
+  {
+   "title": "It Came Upon a Midnight Clear",
+   "started": "2026-12-22 04:28:44"
+  },
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-22 04:25:32"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-22 04:09:08"
-  },
-  {
-   "title": "I’m A Cougar-Beaver Hunter",
-   "started": "2026-12-22 04:04:35"
   }
  ]
 }
