@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:12:22-04:00",
+ "generated_at": "2026-12-22T03:16:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-22 03:12:21"
+  "title": "Back Down While You Still Can (Alt version)",
+  "started": "2026-12-22 03:16:07"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-22 03:12:21"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-22 03:08:57"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-22 02:56:22"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-22 02:52:31"
   }
  ]
 }
