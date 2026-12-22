@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:45:45-04:00",
+ "generated_at": "2026-12-22T03:51:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-22 03:45:40"
+  "title": "Delaware Sniff",
+  "started": "2026-12-22 03:51:42"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-22 03:45:40"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-22 03:41:57"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-22 03:30:55"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-22 03:27:22"
   }
  ]
 }
