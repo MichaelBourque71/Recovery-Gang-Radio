@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T06:08:54-04:00",
+ "generated_at": "2026-12-22T06:13:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It's Not Happy Holidays, It's Merry Christmas",
-  "started": "2026-12-22 06:08:54"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-22 06:13:20"
  },
  "previous": [
+  {
+   "title": "It's Not Happy Holidays, It's Merry Christmas",
+   "started": "2026-12-22 06:08:54"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-22 06:05:54"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-22 05:50:43"
-  },
-  {
-   "title": "My Harley Waits",
-   "started": "2026-12-22 05:45:21"
   }
  ]
 }
