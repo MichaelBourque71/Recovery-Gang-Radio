@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T18:35:40-04:00",
+ "generated_at": "2026-12-22T18:40:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-22 18:35:39"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-12-22 18:40:54"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-22 18:35:39"
+  },
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-22 18:31:41"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-22 18:21:14"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-22 18:18:15"
   }
  ]
 }
