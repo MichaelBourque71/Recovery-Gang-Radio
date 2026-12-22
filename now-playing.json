@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T11:57:21-04:00",
+ "generated_at": "2026-12-22T12:01:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-22 11:57:19"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-22 12:01:56"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-22 11:57:19"
+  },
   {
    "title": "You",
    "started": "2026-12-22 11:54:01"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-22 11:41:58"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-22 11:35:22"
   }
  ]
 }
