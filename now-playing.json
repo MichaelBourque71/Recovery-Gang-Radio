@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T09:49:02-04:00",
+ "generated_at": "2026-12-22T09:53:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-22 09:48:58"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-22 09:53:36"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-22 09:48:58"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-22 09:44:45"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-22 09:32:42"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-22 09:28:38"
   }
  ]
 }
