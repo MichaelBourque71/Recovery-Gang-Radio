@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T01:32:29-04:00",
+ "generated_at": "2026-12-22T01:36:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Man With the Backbone",
-  "started": "2026-12-22 01:32:24"
+  "title": "Hard Truth, No Cheers",
+  "started": "2026-12-22 01:36:56"
  },
  "previous": [
+  {
+   "title": "Man With the Backbone",
+   "started": "2026-12-22 01:32:24"
+  },
   {
    "title": "One More Night",
    "started": "2026-12-22 01:28:33"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-22 01:19:33"
-  },
-  {
-   "title": "I’m Done Pretending ",
-   "started": "2026-12-22 01:15:12"
   }
  ]
 }
