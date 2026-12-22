@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T00:19:01-04:00",
+ "generated_at": "2026-12-22T00:23:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-22 00:18:59"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-22 00:23:48"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-22 00:18:59"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-22 00:15:00"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-22 00:05:37"
-  },
-  {
-   "title": "Straight Ahead Jed",
-   "started": "2026-12-22 00:01:29"
   }
  ]
 }
