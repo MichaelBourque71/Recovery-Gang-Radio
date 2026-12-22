@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T01:21:56-04:00",
+ "generated_at": "2026-12-22T01:26:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-22 01:21:53"
+  "title": "Acid Freak",
+  "started": "2026-12-22 01:26:11"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-22 01:21:53"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-22 01:19:33"
@@ -21,10 +25,6 @@
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-22 01:06:10"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-22 01:03:55"
   }
  ]
 }
