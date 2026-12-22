@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T14:53:03-04:00",
+ "generated_at": "2026-12-22T14:56:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-22 14:53:01"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-22 14:56:20"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-22 14:53:01"
+  },
   {
    "title": "Hark! The Herald Angels Sing",
    "started": "2026-12-22 14:51:10"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-22 14:39:56"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-22 14:38:08"
   }
  ]
 }
