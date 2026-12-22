@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T07:00:42-04:00",
+ "generated_at": "2026-12-22T07:03:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Woke Baby Sissy Dance 😂",
-  "started": "2026-12-22 07:00:42"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-22 07:03:23"
  },
  "previous": [
+  {
+   "title": "The Woke Baby Sissy Dance 😂",
+   "started": "2026-12-22 07:00:42"
+  },
   {
    "title": "Yes",
    "started": "2026-12-22 06:57:14"
@@ -21,10 +25,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-22 06:41:38"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-22 06:36:42"
   }
  ]
 }
