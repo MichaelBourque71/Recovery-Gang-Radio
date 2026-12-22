@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T17:00:48-04:00",
+ "generated_at": "2026-12-22T17:04:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-22 17:00:47"
+  "title": "Clown In A Crown",
+  "started": "2026-12-22 17:04:49"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-22 17:00:47"
+  },
   {
    "title": "Taste Your Honey",
    "started": "2026-12-22 16:56:38"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-22 16:46:20"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-22 16:42:31"
   }
  ]
 }
