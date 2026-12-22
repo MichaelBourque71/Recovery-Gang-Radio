@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T16:26:29-04:00",
+ "generated_at": "2026-12-22T16:29:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-22 16:26:24"
+  "title": "Glazed Meat (alternate)",
+  "started": "2026-12-22 16:29:23"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-22 16:26:24"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-22 16:21:58"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-22 16:09:18"
-  },
-  {
-   "title": "Parliament Hill Stinks",
-   "started": "2026-12-22 16:06:03"
   }
  ]
 }
