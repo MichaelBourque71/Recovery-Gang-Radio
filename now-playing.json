@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:51:45-04:00",
+ "generated_at": "2026-12-22T03:55:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-22 03:51:42"
+  "title": "Stand for Freedom",
+  "started": "2026-12-22 03:55:50"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-22 03:51:42"
+  },
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-22 03:45:40"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-22 03:33:59"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-22 03:30:55"
   }
  ]
 }
