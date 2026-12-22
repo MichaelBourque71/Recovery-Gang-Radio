@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T19:30:21-04:00",
+ "generated_at": "2026-12-22T19:35:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-22 19:30:20"
+  "title": "Gear Jammin’ Road Hammer",
+  "started": "2026-12-22 19:34:58"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-22 19:30:20"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-22 19:26:46"
@@ -21,10 +25,6 @@
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-22 19:17:19"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-22 19:11:55"
   }
  ]
 }
