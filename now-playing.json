@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T18:21:17-04:00",
+ "generated_at": "2026-12-22T18:24:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-22 18:21:14"
+  "title": "Day And Night",
+  "started": "2026-12-22 18:24:26"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-22 18:21:14"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-22 18:18:15"
@@ -21,10 +25,6 @@
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-22 18:07:31"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-22 18:04:18"
   }
  ]
 }
