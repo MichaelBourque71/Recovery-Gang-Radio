@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T16:46:23-04:00",
+ "generated_at": "2026-12-22T16:49:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-22 16:46:20"
+  "title": "Joy to the World",
+  "started": "2026-12-22 16:49:40"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-22 16:46:20"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-22 16:42:31"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-22 16:32:43"
-  },
-  {
-   "title": "Glazed Meat (alternate)",
-   "started": "2026-12-22 16:29:23"
   }
  ]
 }
