@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T11:45:00-04:00",
+ "generated_at": "2026-12-22T11:48:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-22 11:44:56"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-22 11:48:55"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-22 11:44:56"
+  },
   {
    "title": "Monopoly Mark",
    "started": "2026-12-22 11:41:58"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-22 11:25:40"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-22 11:18:27"
   }
  ]
 }
