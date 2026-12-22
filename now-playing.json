@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T06:29:29-04:00",
+ "generated_at": "2026-12-22T06:32:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-22 06:29:27"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-22 06:32:47"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-22 06:29:27"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-22 06:26:14"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-22 06:13:20"
-  },
-  {
-   "title": "It's Not Happy Holidays, It's Merry Christmas",
-   "started": "2026-12-22 06:08:54"
   }
  ]
 }
