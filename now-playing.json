@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:42:01-04:00",
+ "generated_at": "2026-12-22T03:45:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-22 03:41:57"
+  "title": "Will The World Ever Be Decent Again",
+  "started": "2026-12-22 03:45:40"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-22 03:41:57"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-22 03:37:01"
@@ -21,10 +25,6 @@
   {
    "title": "Upgraded",
    "started": "2026-12-22 03:27:22"
-  },
-  {
-   "title": "The Magic Of Christmas",
-   "started": "2026-12-22 03:24:35"
   }
  ]
 }
