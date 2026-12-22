@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T03:24:36-04:00",
+ "generated_at": "2026-12-22T03:27:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Magic Of Christmas",
-  "started": "2026-12-22 03:24:35"
+  "title": "Upgraded",
+  "started": "2026-12-22 03:27:22"
  },
  "previous": [
+  {
+   "title": "The Magic Of Christmas",
+   "started": "2026-12-22 03:24:35"
+  },
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-22 03:20:24"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-22 03:08:57"
-  },
-  {
-   "title": "One Brain Cell",
-   "started": "2026-12-22 03:05:50"
   }
  ]
 }
