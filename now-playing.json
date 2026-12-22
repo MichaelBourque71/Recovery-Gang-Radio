@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T02:16:24-04:00",
+ "generated_at": "2026-12-22T02:19:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-22 02:16:22"
+  "title": "Painted Signals",
+  "started": "2026-12-22 02:19:46"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-22 02:16:22"
+  },
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-22 02:12:33"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-22 02:01:23"
-  },
-  {
-   "title": "Orange Rage (TDS)",
-   "started": "2026-12-22 01:57:40"
   }
  ]
 }
