@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T22:31:27-04:00",
+ "generated_at": "2026-12-21T22:34:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "How Many Times Can You Patch A Road",
-  "started": "2026-12-21 22:31:26"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-21 22:34:50"
  },
  "previous": [
+  {
+   "title": "How Many Times Can You Patch A Road",
+   "started": "2026-12-21 22:31:26"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-21 22:24:14"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-21 22:10:35"
-  },
-  {
-   "title": "Burn It Slow",
-   "started": "2026-12-21 22:06:20"
   }
  ]
 }
