@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T10:14:24-04:00",
+ "generated_at": "2026-12-22T10:16:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-22 10:14:20"
+  "title": "Doughnut Doug",
+  "started": "2026-12-22 10:16:16"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-22 10:14:20"
+  },
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-22 10:08:38"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-22 09:56:08"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-22 09:53:36"
   }
  ]
 }
