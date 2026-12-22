@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T05:08:36-04:00",
+ "generated_at": "2026-12-22T05:11:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Its And Or Thems",
-  "started": "2026-12-22 05:08:34"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-22 05:11:54"
  },
  "previous": [
+  {
+   "title": "The Its And Or Thems",
+   "started": "2026-12-22 05:08:34"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-12-22 05:05:42"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-22 04:53:52"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-22 04:49:21"
   }
  ]
 }
