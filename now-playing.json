@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T11:42:01-04:00",
+ "generated_at": "2026-12-22T11:45:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-22 11:41:58"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-22 11:44:56"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-22 11:41:58"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-22 11:35:22"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-22 11:18:27"
-  },
-  {
-   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-   "started": "2026-12-22 11:14:32"
   }
  ]
 }
