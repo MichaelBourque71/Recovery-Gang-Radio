@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T09:40:47-04:00",
+ "generated_at": "2026-12-22T09:44:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greatest Hits",
-  "started": "2026-12-22 09:40:44"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-22 09:44:45"
  },
  "previous": [
+  {
+   "title": "Greatest Hits",
+   "started": "2026-12-22 09:40:44"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-22 09:36:15"
@@ -21,10 +25,6 @@
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-22 09:24:43"
-  },
-  {
-   "title": "Hark! The Herald Angels Sing",
-   "started": "2026-12-22 09:22:41"
   }
  ]
 }
