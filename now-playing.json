@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T23:36:07-04:00",
+ "generated_at": "2026-12-21T23:41:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Ain't No Saint (But I Love Jesus)",
-  "started": "2026-12-21 23:36:04"
+  "title": "Clown In A Crown",
+  "started": "2026-12-21 23:41:26"
  },
  "previous": [
+  {
+   "title": "I Ain't No Saint (But I Love Jesus)",
+   "started": "2026-12-21 23:36:04"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-21 23:33:00"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-21 23:21:11"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-21 23:16:43"
   }
  ]
 }
