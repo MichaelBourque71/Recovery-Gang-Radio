@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-21T22:43:09-04:00",
+ "generated_at": "2026-12-21T22:47:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-12-21 22:43:09"
+  "title": "It's Not Happy Holidays, It's Merry Christmas",
+  "started": "2026-12-21 22:47:51"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-12-21 22:43:09"
+  },
   {
    "title": "O Little Town of Bethlehem",
    "started": "2026-12-21 22:41:58"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-21 22:31:26"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-21 22:24:14"
   }
  ]
 }
