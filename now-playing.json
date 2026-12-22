@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T11:00:03-04:00",
+ "generated_at": "2026-12-22T11:03:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-22 11:00:01"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-22 11:03:21"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-22 11:00:01"
+  },
   {
    "title": "Neurotic Kitty",
    "started": "2026-12-22 10:56:51"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-22 10:46:54"
-  },
-  {
-   "title": "Died For Lies",
-   "started": "2026-12-22 10:43:56"
   }
  ]
 }
