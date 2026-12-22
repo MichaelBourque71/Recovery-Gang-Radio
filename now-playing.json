@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T04:34:48-04:00",
+ "generated_at": "2026-12-22T04:38:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-22 04:34:47"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-22 04:38:38"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-22 04:34:47"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-22 04:30:33"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-22 04:21:06"
-  },
-  {
-   "title": "Hard Land, Free People",
-   "started": "2026-12-22 04:15:34"
   }
  ]
 }
