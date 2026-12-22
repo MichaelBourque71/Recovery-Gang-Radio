@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T07:08:02-04:00",
+ "generated_at": "2026-12-22T07:12:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-22 07:07:59"
+  "title": "Peoplekind Gunperson",
+  "started": "2026-12-22 07:12:28"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-22 07:07:59"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-22 07:03:23"
@@ -21,10 +25,6 @@
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-22 06:52:29"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-22 06:46:34"
   }
  ]
 }
