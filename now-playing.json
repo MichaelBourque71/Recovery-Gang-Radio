@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T12:30:44-04:00",
+ "generated_at": "2026-12-22T12:35:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Low-End Disorder",
-  "started": "2026-12-22 12:30:39"
+  "title": "Feeling Froggy",
+  "started": "2026-12-22 12:35:08"
  },
  "previous": [
+  {
+   "title": "Low-End Disorder",
+   "started": "2026-12-22 12:30:39"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-22 12:25:31"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-22 12:11:44"
-  },
-  {
-   "title": "Take Our Country Back",
-   "started": "2026-12-22 12:06:17"
   }
  ]
 }
