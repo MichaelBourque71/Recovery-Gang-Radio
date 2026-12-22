@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T14:09:33-04:00",
+ "generated_at": "2026-12-22T14:12:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-22 14:09:28"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-22 14:12:05"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-22 14:09:28"
+  },
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-22 14:04:49"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-22 13:51:59"
-  },
-  {
-   "title": "Unstoppable Force",
-   "started": "2026-12-22 13:48:33"
   }
  ]
 }
