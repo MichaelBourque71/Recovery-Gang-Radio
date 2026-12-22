@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T11:29:13-04:00",
+ "generated_at": "2026-12-22T11:35:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-22 11:29:12"
+  "title": "Money & Fame",
+  "started": "2026-12-22 11:35:22"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-22 11:29:12"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-22 11:25:40"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-22 11:10:04"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-22 11:07:21"
   }
  ]
 }
