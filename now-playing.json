@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T07:45:13-04:00",
+ "generated_at": "2026-12-22T07:49:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-22 07:45:09"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-22 07:49:22"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-22 07:45:09"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-22 07:41:13"
@@ -21,10 +25,6 @@
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-22 07:31:20"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-22 07:28:29"
   }
  ]
 }
