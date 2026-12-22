@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T13:11:09-04:00",
+ "generated_at": "2026-12-22T13:17:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-22 13:11:05"
+  "title": "My Harley Waits",
+  "started": "2026-12-22 13:17:08"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-22 13:11:05"
+  },
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-22 13:06:23"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-22 12:55:11"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-22 12:51:14"
   }
  ]
 }
