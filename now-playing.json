@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T02:42:35-04:00",
+ "generated_at": "2026-12-23T02:45:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-23 02:42:30"
+  "title": "Mainstream Media",
+  "started": "2026-12-23 02:45:22"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-23 02:42:30"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-23 02:37:54"
@@ -21,10 +25,6 @@
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-23 02:26:26"
-  },
-  {
-   "title": "I Like The Strains That Give Me The Giggles",
-   "started": "2026-12-23 02:23:16"
   }
  ]
 }
