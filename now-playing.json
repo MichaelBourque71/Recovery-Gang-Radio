@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T20:15:35-04:00",
+ "generated_at": "2026-12-22T20:19:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-22 20:15:30"
+  "title": "Dead Ideology ",
+  "started": "2026-12-22 20:19:50"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-22 20:15:30"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-22 20:12:31"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-22 20:01:05"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-12-22 19:57:15"
   }
  ]
 }
