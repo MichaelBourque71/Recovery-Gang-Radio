@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T05:43:52-04:00",
+ "generated_at": "2026-12-23T05:46:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck It—Never Mind",
-  "started": "2026-12-23 05:43:51"
+  "title": "Gaslight Halo",
+  "started": "2026-12-23 05:46:47"
  },
  "previous": [
+  {
+   "title": "Fuck It—Never Mind",
+   "started": "2026-12-23 05:43:51"
+  },
   {
    "title": "Yes",
    "started": "2026-12-23 05:39:43"
@@ -21,10 +25,6 @@
   {
    "title": "Balls Intact",
    "started": "2026-12-23 05:23:32"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-23 05:18:22"
   }
  ]
 }
