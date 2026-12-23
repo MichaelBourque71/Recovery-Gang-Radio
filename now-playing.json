@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T10:40:30-04:00",
+ "generated_at": "2026-12-23T10:42:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-23 10:40:30"
+  "title": "Mean Francine",
+  "started": "2026-12-23 10:42:35"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-23 10:40:30"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-23 10:35:20"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-23 10:24:48"
-  },
-  {
-   "title": "Hack It Or Slash It",
-   "started": "2026-12-23 10:20:51"
   }
  ]
 }
