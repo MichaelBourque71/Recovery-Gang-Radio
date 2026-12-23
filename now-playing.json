@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T05:13:36-04:00",
+ "generated_at": "2026-12-23T05:18:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Honourable, My Ass!! (silentH)",
-  "started": "2026-12-23 05:13:34"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-23 05:18:22"
  },
  "previous": [
+  {
+   "title": "Honourable, My Ass!! (silentH)",
+   "started": "2026-12-23 05:13:34"
+  },
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-23 05:08:50"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-23 04:58:13"
-  },
-  {
-   "title": "Joy to the World",
-   "started": "2026-12-23 04:56:58"
   }
  ]
 }
