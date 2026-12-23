@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T08:43:51-04:00",
+ "generated_at": "2026-12-23T08:48:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-23 08:43:50"
+  "title": "Dead Ideology ",
+  "started": "2026-12-23 08:48:36"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-23 08:43:50"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-23 08:39:01"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-23 08:25:59"
-  },
-  {
-   "title": "LGBTQ",
-   "started": "2026-12-23 08:21:47"
   }
  ]
 }
