@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T12:35:24-04:00",
+ "generated_at": "2026-12-23T12:39:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Vibrators And Spatulas",
-  "started": "2026-12-23 12:35:23"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-23 12:39:38"
  },
  "previous": [
+  {
+   "title": "Vibrators And Spatulas",
+   "started": "2026-12-23 12:35:23"
+  },
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-23 12:31:04"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-23 12:19:57"
-  },
-  {
-   "title": "Keyboard Courage",
-   "started": "2026-12-23 12:15:23"
   }
  ]
 }
