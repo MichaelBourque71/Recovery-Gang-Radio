@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T12:06:22-04:00",
+ "generated_at": "2026-12-23T12:10:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Wings and a Rudder",
-  "started": "2026-12-23 12:06:22"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-23 12:10:13"
  },
  "previous": [
+  {
+   "title": "Two Wings and a Rudder",
+   "started": "2026-12-23 12:06:22"
+  },
   {
    "title": "SKY ON FIRE",
    "started": "2026-12-23 12:00:45"
@@ -21,10 +25,6 @@
   {
    "title": "Taste Your Honey",
    "started": "2026-12-23 11:49:33"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-23 11:46:58"
   }
  ]
 }
