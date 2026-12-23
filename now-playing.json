@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T13:56:10-04:00",
+ "generated_at": "2026-12-23T14:01:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-23 13:56:08"
+  "title": "Weaponized Children",
+  "started": "2026-12-23 14:01:44"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-23 13:56:08"
+  },
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-23 13:52:21"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-23 13:39:15"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-23 13:35:50"
   }
  ]
 }
