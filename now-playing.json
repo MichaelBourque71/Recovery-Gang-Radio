@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T15:11:11-04:00",
+ "generated_at": "2026-12-23T15:13:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-23 15:11:09"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-23 15:13:52"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-23 15:11:09"
+  },
   {
    "title": "Not Enough Hours",
    "started": "2026-12-23 15:08:10"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-23 14:54:28"
-  },
-  {
-   "title": "Died For Lies",
-   "started": "2026-12-23 14:51:21"
   }
  ]
 }
