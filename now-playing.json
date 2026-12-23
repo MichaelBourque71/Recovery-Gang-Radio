@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T03:36:21-04:00",
+ "generated_at": "2026-12-23T03:40:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-23 03:35:53"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-23 03:39:25"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-23 03:35:53"
+  },
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-23 03:32:30"
@@ -21,10 +25,6 @@
   {
    "title": "Keep On Complyin'",
    "started": "2026-12-23 03:18:41"
-  },
-  {
-   "title": "Won't Stop Being Me",
-   "started": "2026-12-23 03:15:19"
   }
  ]
 }
