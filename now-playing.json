@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T01:34:41-04:00",
+ "generated_at": "2026-12-23T01:37:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Magic Of Christmas",
-  "started": "2026-12-23 01:34:38"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-23 01:37:21"
  },
  "previous": [
+  {
+   "title": "The Magic Of Christmas",
+   "started": "2026-12-23 01:34:38"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-23 01:30:13"
@@ -21,10 +25,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-23 01:13:04"
-  },
-  {
-   "title": "History Collects",
-   "started": "2026-12-23 01:09:54"
   }
  ]
 }
