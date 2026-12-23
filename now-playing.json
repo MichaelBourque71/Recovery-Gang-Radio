@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T22:56:47-04:00",
+ "generated_at": "2026-12-22T23:00:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Singin’ Through The Fear",
-  "started": "2026-12-22 22:56:45"
+  "title": "Sweetleaf Reminiscence",
+  "started": "2026-12-22 22:59:56"
  },
  "previous": [
+  {
+   "title": "Singin’ Through The Fear",
+   "started": "2026-12-22 22:56:45"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-22 22:53:46"
@@ -21,10 +25,6 @@
   {
    "title": "Mushroom Parade",
    "started": "2026-12-22 22:40:36"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-22 22:35:00"
   }
  ]
 }
