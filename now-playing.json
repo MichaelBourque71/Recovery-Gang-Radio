@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T23:56:42-04:00",
+ "generated_at": "2026-12-23T00:00:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-22 23:56:40"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-22 23:59:58"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-22 23:56:40"
+  },
   {
    "title": "O Little Town of Bethlehem",
    "started": "2026-12-22 23:55:29"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-22 23:43:45"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-22 23:40:40"
   }
  ]
 }
