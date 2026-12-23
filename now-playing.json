@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T17:38:43-04:00",
+ "generated_at": "2026-12-23T17:43:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-23 17:38:39"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-23 17:43:05"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-23 17:38:39"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-23 17:34:19"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-23 17:21:44"
-  },
-  {
-   "title": "Two Wings and a Rudder",
-   "started": "2026-12-23 17:17:53"
   }
  ]
 }
