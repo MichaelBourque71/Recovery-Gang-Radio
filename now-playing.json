@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T18:53:08-04:00",
+ "generated_at": "2026-12-23T18:56:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Time For Talking",
-  "started": "2026-12-23 18:53:06"
+  "title": "Burn It Slow",
+  "started": "2026-12-23 18:56:28"
  },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-23 18:53:06"
+  },
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-23 18:48:37"
@@ -21,10 +25,6 @@
   {
    "title": "Painted Signals",
    "started": "2026-12-23 18:36:55"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-23 18:33:05"
   }
  ]
 }
