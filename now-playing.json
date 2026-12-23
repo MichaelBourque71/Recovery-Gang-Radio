@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-23T03:07:05-04:00",
+ "generated_at": "2026-12-23T03:12:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-23 03:03:10"
+  "title": "Stolen Democracy",
+  "started": "2026-12-23 03:12:19"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-23 03:07:21"
+  },
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-23 03:03:10"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-23 02:58:17"
@@ -17,14 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-23 02:49:49"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-23 02:45:22"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-23 02:42:30"
   }
  ]
 }
