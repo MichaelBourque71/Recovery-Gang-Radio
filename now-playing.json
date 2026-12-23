@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T17:24:57-04:00",
+ "generated_at": "2026-12-23T17:30:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-23 17:24:54"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-23 17:30:35"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-23 17:24:54"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-23 17:21:44"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-23 17:10:30"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-23 17:07:16"
   }
  ]
 }
