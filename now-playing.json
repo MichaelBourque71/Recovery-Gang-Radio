@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T17:55:35-04:00",
+ "generated_at": "2026-12-23T17:59:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-23 17:55:31"
+  "title": "Two Joints To Fly Right (Reggae version)",
+  "started": "2026-12-23 17:59:02"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-23 17:55:31"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-23 17:51:00"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-23 17:38:39"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-23 17:34:19"
   }
  ]
 }
