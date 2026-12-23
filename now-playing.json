@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T07:52:55-04:00",
+ "generated_at": "2026-12-23T07:56:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Unstoppable Force",
-  "started": "2026-12-23 07:52:50"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-23 07:56:26"
  },
  "previous": [
+  {
+   "title": "Unstoppable Force",
+   "started": "2026-12-23 07:52:50"
+  },
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-23 07:47:31"
@@ -21,10 +25,6 @@
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-23 07:36:06"
-  },
-  {
-   "title": "Blurred Meridian Lines",
-   "started": "2026-12-23 07:31:20"
   }
  ]
 }
