@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T14:42:46-04:00",
+ "generated_at": "2026-12-23T14:47:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-23 14:42:42"
+  "title": "Invisible String",
+  "started": "2026-12-23 14:47:00"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-23 14:42:42"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-23 14:37:00"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-23 14:23:55"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-23 14:19:28"
   }
  ]
 }
