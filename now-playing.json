@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T20:12:33-04:00",
+ "generated_at": "2026-12-22T20:15:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-22 20:12:31"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-22 20:15:30"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-22 20:12:31"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-22 20:08:44"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-22 19:57:15"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-22 19:53:55"
   }
  ]
 }
