@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T22:29:18-04:00",
+ "generated_at": "2026-12-22T22:31:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Came Upon a Midnight Clear",
-  "started": "2026-12-22 22:29:17"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-22 22:31:05"
  },
  "previous": [
+  {
+   "title": "It Came Upon a Midnight Clear",
+   "started": "2026-12-22 22:29:17"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-22 22:25:08"
@@ -21,10 +25,6 @@
   {
    "title": "Keyboard Courage",
    "started": "2026-12-22 22:11:41"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-22 22:07:33"
   }
  ]
 }
