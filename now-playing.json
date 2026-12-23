@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T14:51:24-04:00",
+ "generated_at": "2026-12-23T14:54:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-23 14:51:21"
+  "title": "Allah Abracadabra",
+  "started": "2026-12-23 14:54:28"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-23 14:51:21"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-23 14:47:00"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-23 14:32:43"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-23 14:27:20"
   }
  ]
 }
