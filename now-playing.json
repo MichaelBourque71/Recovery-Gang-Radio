@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T21:27:58-04:00",
+ "generated_at": "2026-12-22T21:32:00-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Wings and a Rudder",
-  "started": "2026-12-22 21:27:57"
+  "title": "Stand Up And Shout",
+  "started": "2026-12-22 21:31:59"
  },
  "previous": [
+  {
+   "title": "Two Wings and a Rudder",
+   "started": "2026-12-22 21:27:57"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-22 21:24:58"
@@ -21,10 +25,6 @@
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-22 21:12:07"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-22 21:09:04"
   }
  ]
 }
