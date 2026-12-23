@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T13:30:30-04:00",
+ "generated_at": "2026-12-23T13:35:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Were Three Beards In The Band",
-  "started": "2026-12-23 13:30:26"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-23 13:35:50"
  },
  "previous": [
+  {
+   "title": "There Were Three Beards In The Band",
+   "started": "2026-12-23 13:30:26"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-23 13:26:03"
@@ -21,10 +25,6 @@
   {
    "title": "Disobey Authority",
    "started": "2026-12-23 13:17:43"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-23 13:13:19"
   }
  ]
 }
