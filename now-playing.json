@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T20:30:35-04:00",
+ "generated_at": "2026-12-22T20:33:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-22 20:30:34"
+  "title": "Faded Fire Still Burns Bright",
+  "started": "2026-12-22 20:33:44"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-22 20:30:34"
+  },
   {
    "title": "Living For Peace",
    "started": "2026-12-22 20:26:37"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-22 20:15:30"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-22 20:12:31"
   }
  ]
 }
