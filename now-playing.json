@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T14:54:30-04:00",
+ "generated_at": "2026-12-23T14:58:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Allah Abracadabra",
-  "started": "2026-12-23 14:54:28"
+  "title": "Breath Of Policy",
+  "started": "2026-12-23 14:58:55"
  },
  "previous": [
+  {
+   "title": "Allah Abracadabra",
+   "started": "2026-12-23 14:54:28"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-23 14:51:21"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-23 14:37:00"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-23 14:32:43"
   }
  ]
 }
