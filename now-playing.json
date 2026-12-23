@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T18:48:41-04:00",
+ "generated_at": "2026-12-23T18:53:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Liberals Are A Dime A Dozen",
-  "started": "2026-12-23 18:48:37"
+  "title": "Time For Talking",
+  "started": "2026-12-23 18:53:06"
  },
  "previous": [
+  {
+   "title": "Liberals Are A Dime A Dozen",
+   "started": "2026-12-23 18:48:37"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-23 18:44:50"
@@ -21,10 +25,6 @@
   {
    "title": "Dead Ideology ",
    "started": "2026-12-23 18:33:05"
-  },
-  {
-   "title": "Orange Rage (TDS)",
-   "started": "2026-12-23 18:29:54"
   }
  ]
 }
