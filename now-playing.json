@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T19:28:04-04:00",
+ "generated_at": "2026-12-23T19:31:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-23 19:27:59"
+  "title": "Feel Alright",
+  "started": "2026-12-23 19:31:44"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-23 19:27:59"
+  },
   {
    "title": "Keep On Complyin'",
    "started": "2026-12-23 19:24:14"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-23 19:09:54"
-  },
-  {
-   "title": "Start Living Again",
-   "started": "2026-12-23 19:05:44"
   }
  ]
 }
