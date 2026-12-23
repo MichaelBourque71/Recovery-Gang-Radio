@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T19:31:44-04:00",
+ "generated_at": "2026-12-23T19:37:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-23 19:31:44"
+  "title": "I Think My Ex Rides A Broom",
+  "started": "2026-12-23 19:37:06"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-23 19:31:44"
+  },
   {
    "title": "Southbound 737",
    "started": "2026-12-23 19:27:59"
@@ -21,10 +25,6 @@
   {
    "title": "When the Wind Shifts",
    "started": "2026-12-23 19:15:45"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-23 19:09:54"
   }
  ]
 }
