@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T13:20:45-04:00",
+ "generated_at": "2026-12-23T13:25:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-23 13:20:42"
+  "title": "Angels We Have Heard on High",
+  "started": "2026-12-23 13:25:20"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-23 13:20:42"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-23 13:17:43"
@@ -21,10 +25,6 @@
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-23 13:05:55"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-23 13:02:06"
   }
  ]
 }
