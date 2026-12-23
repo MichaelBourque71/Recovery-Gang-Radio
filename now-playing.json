@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T19:15:49-04:00",
+ "generated_at": "2026-12-23T19:19:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-23 19:15:45"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-23 19:19:33"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-23 19:15:45"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-23 19:09:54"
@@ -21,10 +25,6 @@
   {
    "title": "Burn It Slow",
    "started": "2026-12-23 18:56:28"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-23 18:53:06"
   }
  ]
 }
