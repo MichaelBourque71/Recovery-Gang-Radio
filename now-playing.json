@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T08:30:29-04:00",
+ "generated_at": "2026-12-23T08:34:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-23 08:30:26"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-23 08:34:46"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-23 08:30:26"
+  },
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-23 08:25:59"
@@ -21,10 +25,6 @@
   {
    "title": "Doughnut Doug",
    "started": "2026-12-23 08:14:34"
-  },
-  {
-   "title": "I Saw Three Ships - O Come All Ye Faithful",
-   "started": "2026-12-23 08:10:44"
   }
  ]
 }
