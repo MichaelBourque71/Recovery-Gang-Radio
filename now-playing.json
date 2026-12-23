@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T14:58:59-04:00",
+ "generated_at": "2026-12-23T15:04:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Breath Of Policy",
-  "started": "2026-12-23 14:58:55"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-23 15:04:17"
  },
  "previous": [
+  {
+   "title": "Breath Of Policy",
+   "started": "2026-12-23 14:58:55"
+  },
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-23 14:54:28"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-23 14:42:42"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-23 14:37:00"
   }
  ]
 }
