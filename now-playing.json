@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T08:56:31-04:00",
+ "generated_at": "2026-12-23T09:00:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You’ll Have To Kill Me To Shut Me Up",
-  "started": "2026-12-23 08:56:30"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-23 09:00:17"
  },
  "previous": [
+  {
+   "title": "You’ll Have To Kill Me To Shut Me Up",
+   "started": "2026-12-23 08:56:30"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-23 08:52:03"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-23 08:39:01"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-23 08:34:46"
   }
  ]
 }
