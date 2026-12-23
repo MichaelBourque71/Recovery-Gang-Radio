@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T08:39:04-04:00",
+ "generated_at": "2026-12-23T08:43:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-23 08:39:01"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-23 08:43:50"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-23 08:39:01"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-23 08:34:46"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-23 08:21:47"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-23 08:16:33"
   }
  ]
 }
