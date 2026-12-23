@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T02:11:27-04:00",
+ "generated_at": "2026-12-23T02:16:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-23 02:11:26"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-23 02:16:52"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-23 02:11:26"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-23 02:08:21"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-23 01:56:33"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-23 01:53:52"
   }
  ]
 }
