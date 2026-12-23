@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T22:48:44-04:00",
+ "generated_at": "2026-12-22T22:53:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Breath Of Policy",
-  "started": "2026-12-22 22:48:42"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-22 22:53:46"
  },
  "previous": [
+  {
+   "title": "Breath Of Policy",
+   "started": "2026-12-22 22:48:42"
+  },
   {
    "title": "Get Off Your Knees",
    "started": "2026-12-22 22:43:47"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-22 22:31:05"
-  },
-  {
-   "title": "It Came Upon a Midnight Clear",
-   "started": "2026-12-22 22:29:17"
   }
  ]
 }
