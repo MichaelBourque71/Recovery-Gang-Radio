@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T02:37:57-04:00",
+ "generated_at": "2026-12-23T02:42:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "So Take a Chance",
-  "started": "2026-12-23 02:37:54"
+  "title": "Running With Scissors",
+  "started": "2026-12-23 02:42:30"
  },
  "previous": [
+  {
+   "title": "So Take a Chance",
+   "started": "2026-12-23 02:37:54"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-23 02:35:02"
@@ -21,10 +25,6 @@
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-23 02:23:16"
-  },
-  {
-   "title": "It Came Upon a Midnight Clear",
-   "started": "2026-12-23 02:21:28"
   }
  ]
 }
