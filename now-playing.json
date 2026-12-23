@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T01:53:53-04:00",
+ "generated_at": "2026-12-23T01:56:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-23 01:53:52"
+  "title": "I'm Ready For This",
+  "started": "2026-12-23 01:56:33"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-23 01:53:52"
+  },
   {
    "title": "Day And Night",
    "started": "2026-12-23 01:49:17"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-23 01:37:21"
-  },
-  {
-   "title": "The Magic Of Christmas",
-   "started": "2026-12-23 01:34:38"
   }
  ]
 }
