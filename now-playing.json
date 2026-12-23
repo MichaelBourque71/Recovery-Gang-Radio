@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T08:16:33-04:00",
+ "generated_at": "2026-12-23T08:21:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-23 08:16:33"
+  "title": "LGBTQ",
+  "started": "2026-12-23 08:21:47"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-23 08:16:33"
+  },
   {
    "title": "Doughnut Doug",
    "started": "2026-12-23 08:14:34"
@@ -21,10 +25,6 @@
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-23 08:06:23"
-  },
-  {
-   "title": "Leftists Can Go Fuck Themselves",
-   "started": "2026-12-23 08:01:57"
   }
  ]
 }
