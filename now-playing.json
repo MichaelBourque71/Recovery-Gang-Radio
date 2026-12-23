@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T22:16:39-04:00",
+ "generated_at": "2026-12-22T22:18:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-22 22:16:38"
+  "title": "Money & Fame",
+  "started": "2026-12-22 22:18:34"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-22 22:16:38"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-22 22:11:41"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-22 21:58:06"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-22 21:53:52"
   }
  ]
 }
