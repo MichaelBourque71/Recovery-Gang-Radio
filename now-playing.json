@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T14:19:29-04:00",
+ "generated_at": "2026-12-23T14:23:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Beaver!🦫 ",
-  "started": "2026-12-23 14:19:28"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-23 14:23:55"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Beaver!🦫 ",
+   "started": "2026-12-23 14:19:28"
+  },
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-23 14:15:52"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-23 14:01:44"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-23 13:56:08"
   }
  ]
 }
