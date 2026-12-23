@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T13:13:21-04:00",
+ "generated_at": "2026-12-23T13:17:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-23 13:13:19"
+  "title": "Disobey Authority",
+  "started": "2026-12-23 13:17:43"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-23 13:13:19"
+  },
   {
    "title": "Greatest Hits",
    "started": "2026-12-23 13:09:30"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-23 12:57:59"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-23 12:55:18"
   }
  ]
 }
