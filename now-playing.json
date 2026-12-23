@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-23T10:54:23-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-23T10:54:43-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-23 10:54:41"
+ },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-23 10:49:39"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-23 10:46:49"
@@ -18,10 +25,6 @@
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-23 10:35:20"
-  },
-  {
-   "title": "Time For Talking",
-   "started": "2026-12-23 10:32:08"
   }
  ]
 }
