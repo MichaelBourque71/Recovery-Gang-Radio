@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T03:40:51-04:00",
+ "generated_at": "2026-12-23T03:43:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-23 03:39:25"
+  "title": "Delaware Sniff",
+  "started": "2026-12-23 03:43:04"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-23 03:39:25"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-23 03:35:53"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-23 03:23:33"
-  },
-  {
-   "title": "Keep On Complyin'",
-   "started": "2026-12-23 03:18:41"
   }
  ]
 }
