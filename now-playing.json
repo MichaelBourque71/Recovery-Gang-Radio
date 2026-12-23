@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T14:32:48-04:00",
+ "generated_at": "2026-12-23T14:37:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Alignment",
-  "started": "2026-12-23 14:32:43"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-23 14:37:00"
  },
  "previous": [
+  {
+   "title": "Alignment",
+   "started": "2026-12-23 14:32:43"
+  },
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-23 14:27:20"
@@ -21,10 +25,6 @@
   {
    "title": "Glaze On The Meat",
    "started": "2026-12-23 14:15:52"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-23 14:09:04"
   }
  ]
 }
