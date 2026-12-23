@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T03:52:50-04:00",
+ "generated_at": "2026-12-23T03:57:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Show The World My Beaver",
-  "started": "2026-12-23 03:52:49"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-23 03:56:40"
  },
  "previous": [
+  {
+   "title": "Show The World My Beaver",
+   "started": "2026-12-23 03:52:49"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-23 03:49:37"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-23 03:39:25"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-23 03:35:53"
   }
  ]
 }
