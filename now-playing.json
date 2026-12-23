@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T08:48:40-04:00",
+ "generated_at": "2026-12-23T08:52:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Dead Ideology ",
-  "started": "2026-12-23 08:48:36"
+  "title": "Weed Coughs",
+  "started": "2026-12-23 08:52:03"
  },
  "previous": [
+  {
+   "title": "Dead Ideology ",
+   "started": "2026-12-23 08:48:36"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-23 08:43:50"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-23 08:30:26"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-23 08:25:59"
   }
  ]
 }
