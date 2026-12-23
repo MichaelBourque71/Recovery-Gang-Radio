@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T12:45:40-04:00",
+ "generated_at": "2026-12-23T12:49:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-23 12:45:38"
+  "title": "Hard Way",
+  "started": "2026-12-23 12:49:50"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-23 12:45:38"
+  },
   {
    "title": "Lines In Stone",
    "started": "2026-12-23 12:42:44"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-23 12:31:04"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-23 12:27:04"
   }
  ]
 }
