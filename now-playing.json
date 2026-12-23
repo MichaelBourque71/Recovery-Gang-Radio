@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T17:59:06-04:00",
+ "generated_at": "2026-12-23T18:03:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Joints To Fly Right (Reggae version)",
-  "started": "2026-12-23 17:59:02"
+  "title": "The Its And Or Thems",
+  "started": "2026-12-23 18:03:26"
  },
  "previous": [
+  {
+   "title": "Two Joints To Fly Right (Reggae version)",
+   "started": "2026-12-23 17:59:02"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-23 17:55:31"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-23 17:43:05"
-  },
-  {
-   "title": "So Take a Chance",
-   "started": "2026-12-23 17:38:39"
   }
  ]
 }
