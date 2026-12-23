@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-23T10:32:08-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-23T10:35:24-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-23 10:35:20"
+ },
  "previous": [
+  {
+   "title": "Time For Talking",
+   "started": "2026-12-23 10:32:08"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-23 10:28:08"
@@ -18,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-23 10:16:58"
-  },
-  {
-   "title": "    Can We Still Save It?",
-   "started": "2026-12-23 10:11:22"
   }
  ]
 }
