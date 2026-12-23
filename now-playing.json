@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T12:55:23-04:00",
+ "generated_at": "2026-12-23T12:57:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-23 12:55:18"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-23 12:57:59"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-23 12:55:18"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-23 12:49:50"
@@ -21,10 +25,6 @@
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-23 12:39:38"
-  },
-  {
-   "title": "Vibrators And Spatulas",
-   "started": "2026-12-23 12:35:23"
   }
  ]
 }
