@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T03:33:57-04:00",
+ "generated_at": "2026-12-23T03:36:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When the Wind Shifts",
-  "started": "2026-12-23 03:32:30"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-23 03:35:53"
  },
  "previous": [
+  {
+   "title": "When the Wind Shifts",
+   "started": "2026-12-23 03:32:30"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-23 03:27:04"
@@ -21,10 +25,6 @@
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-23 03:15:19"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-23 03:12:19"
   }
  ]
 }
