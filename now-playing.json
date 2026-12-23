@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T10:01:58-04:00",
+ "generated_at": "2026-12-23T10:05:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-  "started": "2026-12-23 10:01:55"
+  "title": "Gavin Newsom, But Not Much",
+  "started": "2026-12-23 10:05:50"
  },
  "previous": [
+  {
+   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+   "started": "2026-12-23 10:01:55"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-23 09:56:42"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-23 09:43:35"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-23 09:39:34"
   }
  ]
 }
