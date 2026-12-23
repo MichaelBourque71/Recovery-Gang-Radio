@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T11:29:34-04:00",
+ "generated_at": "2026-12-23T11:34:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-23 11:29:32"
+  "title": "Follow The Trail",
+  "started": "2026-12-23 11:34:37"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-23 11:29:32"
+  },
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-23 11:25:09"
@@ -21,10 +25,6 @@
   {
    "title": "Freedom Wave",
    "started": "2026-12-23 11:14:40"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-23 11:11:20"
   }
  ]
 }
