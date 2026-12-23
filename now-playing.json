@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T08:14:39-04:00",
+ "generated_at": "2026-12-23T08:16:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-23 08:14:34"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-23 08:16:33"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-23 08:14:34"
+  },
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-23 08:10:44"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-23 08:01:57"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-23 07:56:26"
   }
  ]
 }
