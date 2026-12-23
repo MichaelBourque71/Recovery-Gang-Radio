@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T04:15:47-04:00",
+ "generated_at": "2026-12-23T04:20:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-23 04:15:30"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-23 04:19:48"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-23 04:15:30"
+  },
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-23 04:10:37"
@@ -21,10 +25,6 @@
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-23 03:56:40"
-  },
-  {
-   "title": "Show The World My Beaver",
-   "started": "2026-12-23 03:52:49"
   }
  ]
 }
