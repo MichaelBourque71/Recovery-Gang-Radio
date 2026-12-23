@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T17:34:22-04:00",
+ "generated_at": "2026-12-23T17:38:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Fuck-Knuckle Shuffle",
-  "started": "2026-12-23 17:34:19"
+  "title": "So Take a Chance",
+  "started": "2026-12-23 17:38:39"
  },
  "previous": [
+  {
+   "title": "The Fuck-Knuckle Shuffle",
+   "started": "2026-12-23 17:34:19"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-23 17:30:35"
@@ -21,10 +25,6 @@
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-23 17:17:53"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-23 17:13:11"
   }
  ]
 }
