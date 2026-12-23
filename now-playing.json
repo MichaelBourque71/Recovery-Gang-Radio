@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T15:13:54-04:00",
+ "generated_at": "2026-12-23T15:19:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-23 15:13:52"
+  "title": "Slow Down, Rider",
+  "started": "2026-12-23 15:19:19"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-23 15:13:52"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-23 15:11:09"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-23 14:58:55"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-23 14:54:28"
   }
  ]
 }
