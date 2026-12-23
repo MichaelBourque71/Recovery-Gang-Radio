@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T01:18:15-04:00",
+ "generated_at": "2026-12-23T01:23:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-23 01:18:11"
+  "title": "There's Still Hope",
+  "started": "2026-12-23 01:23:07"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-23 01:18:11"
+  },
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-23 01:13:04"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-23 01:02:32"
-  },
-  {
-   "title": "Clown In A Crown",
-   "started": "2026-12-23 00:58:50"
   }
  ]
 }
