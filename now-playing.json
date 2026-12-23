@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T18:06:50-04:00",
+ "generated_at": "2026-12-23T18:12:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-23 18:06:46"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-23 18:12:33"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-23 18:06:46"
+  },
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-23 18:03:26"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-23 17:51:00"
-  },
-  {
-   "title": "Thin Skull Recruit",
-   "started": "2026-12-23 17:48:15"
   }
  ]
 }
