@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T05:23:34-04:00",
+ "generated_at": "2026-12-23T05:28:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Balls Intact",
-  "started": "2026-12-23 05:23:32"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-23 05:28:01"
  },
  "previous": [
+  {
+   "title": "Balls Intact",
+   "started": "2026-12-23 05:23:32"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-23 05:18:22"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-23 05:05:10"
-  },
-  {
-   "title": "Orange Rage (TDS)",
-   "started": "2026-12-23 05:02:18"
   }
  ]
 }
