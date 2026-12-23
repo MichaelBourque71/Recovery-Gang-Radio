@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T01:56:34-04:00",
+ "generated_at": "2026-12-23T02:01:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I'm Ready For This",
-  "started": "2026-12-23 01:56:33"
+  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+  "started": "2026-12-23 02:01:15"
  },
  "previous": [
+  {
+   "title": "I'm Ready For This",
+   "started": "2026-12-23 01:56:33"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-23 01:53:52"
@@ -21,10 +25,6 @@
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-23 01:39:41"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-23 01:37:21"
   }
  ]
 }
