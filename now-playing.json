@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T19:05:46-04:00",
+ "generated_at": "2026-12-23T19:09:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-23 19:05:44"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-23 19:09:54"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-23 19:05:44"
+  },
   {
    "title": "Back Down While You Still Can",
    "started": "2026-12-23 19:00:31"
@@ -21,10 +25,6 @@
   {
    "title": "Liberals Are A Dime A Dozen",
    "started": "2026-12-23 18:48:37"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-23 18:44:50"
   }
  ]
 }
