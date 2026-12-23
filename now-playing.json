@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T09:20:09-04:00",
+ "generated_at": "2026-12-23T09:24:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-23 09:20:04"
+  "title": "Neurotic Kitty",
+  "started": "2026-12-23 09:24:15"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-23 09:20:04"
+  },
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-23 09:16:32"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-23 09:00:17"
-  },
-  {
-   "title": "You’ll Have To Kill Me To Shut Me Up",
-   "started": "2026-12-23 08:56:30"
   }
  ]
 }
