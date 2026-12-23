@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-23T11:21:59-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Youth In Asia",
-  "started": "2026-12-23 11:21:55"
- },
+ "generated_at": "2026-12-23T11:25:09-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Youth In Asia",
+   "started": "2026-12-23 11:21:55"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-23 11:18:09"
@@ -21,10 +22,6 @@
   {
    "title": "Mushroom Parade",
    "started": "2026-12-23 11:08:30"
-  },
-  {
-   "title": "Hark! The Herald Angels Sing",
-   "started": "2026-12-23 11:06:39"
   }
  ]
 }
