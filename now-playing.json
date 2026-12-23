@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T05:18:26-04:00",
+ "generated_at": "2026-12-23T05:23:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-23 05:18:22"
+  "title": "Balls Intact",
+  "started": "2026-12-23 05:23:32"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-23 05:18:22"
+  },
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-23 05:13:34"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-23 05:02:18"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-23 04:58:13"
   }
  ]
 }
