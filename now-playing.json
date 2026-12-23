@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T12:39:41-04:00",
+ "generated_at": "2026-12-23T12:42:46-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There’s Some Truth To The Lies",
-  "started": "2026-12-23 12:39:38"
+  "title": "Lines In Stone",
+  "started": "2026-12-23 12:42:44"
  },
  "previous": [
+  {
+   "title": "There’s Some Truth To The Lies",
+   "started": "2026-12-23 12:39:38"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-23 12:35:23"
@@ -21,10 +25,6 @@
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-23 12:23:18"
-  },
-  {
-   "title": "Glazed Meat (alternate)",
-   "started": "2026-12-23 12:19:57"
   }
  ]
 }
