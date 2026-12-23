@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T09:36:55-04:00",
+ "generated_at": "2026-12-23T09:39:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Woke Baby Sissy Dance 😂",
-  "started": "2026-12-23 09:36:53"
+  "title": "Living For Peace",
+  "started": "2026-12-23 09:39:34"
  },
  "previous": [
+  {
+   "title": "The Woke Baby Sissy Dance 😂",
+   "started": "2026-12-23 09:36:53"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-23 09:32:10"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-23 09:20:04"
-  },
-  {
-   "title": "Stand Up And Shout",
-   "started": "2026-12-23 09:16:32"
   }
  ]
 }
