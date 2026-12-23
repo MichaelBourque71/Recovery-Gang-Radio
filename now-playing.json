@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T17:02:23-04:00",
+ "generated_at": "2026-12-23T17:07:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Get Off Your Knees",
-  "started": "2026-12-23 17:02:19"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-23 17:07:16"
  },
  "previous": [
+  {
+   "title": "Get Off Your Knees",
+   "started": "2026-12-23 17:02:19"
+  },
   {
    "title": "Nature Is Talking",
    "started": "2026-12-23 16:55:55"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-23 16:42:36"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-23 16:37:23"
   }
  ]
 }
