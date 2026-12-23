@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T10:05:54-04:00",
+ "generated_at": "2026-12-23T10:07:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-23 10:05:50"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-12-23 10:07:51"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-23 10:05:50"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-23 10:01:55"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-23 09:49:58"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-23 09:43:35"
   }
  ]
 }
