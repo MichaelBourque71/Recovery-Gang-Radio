@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T00:31:01-04:00",
+ "generated_at": "2026-12-23T00:33:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-23 00:30:57"
+  "title": "Burn It Slow",
+  "started": "2026-12-23 00:33:30"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-23 00:30:57"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-23 00:27:20"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-12-23 00:15:55"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-23 00:11:42"
   }
  ]
 }
