@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T05:28:01-04:00",
+ "generated_at": "2026-12-23T05:34:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-23 05:28:01"
+  "title": "Hard Land, Free People",
+  "started": "2026-12-23 05:34:38"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-23 05:28:01"
+  },
   {
    "title": "Balls Intact",
    "started": "2026-12-23 05:23:32"
@@ -21,10 +25,6 @@
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-23 05:08:50"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-23 05:05:10"
   }
  ]
 }
