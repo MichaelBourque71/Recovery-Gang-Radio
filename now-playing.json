@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T22:07:36-04:00",
+ "generated_at": "2026-12-22T22:11:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-22 22:07:33"
+  "title": "Keyboard Courage",
+  "started": "2026-12-22 22:11:41"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-22 22:07:33"
+  },
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-22 22:03:36"
@@ -21,10 +25,6 @@
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-22 21:48:33"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-22 21:45:17"
   }
  ]
 }
