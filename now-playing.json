@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-23T04:53:20-04:00",
+ "generated_at": "2026-12-23T04:59:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-23 04:51:21"
+  "title": "One More Night",
+  "started": "2026-12-23 04:58:13"
  },
  "previous": [
+  {
+   "title": "Joy to the World",
+   "started": "2026-12-23 04:56:58"
+  },
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-23 04:51:21"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-23 04:47:57"
@@ -17,14 +25,6 @@
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-23 04:41:59"
-  },
-  {
-   "title": "Hell Didn’t Keep Her",
-   "started": "2026-12-23 04:37:01"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-23 04:33:04"
   }
  ]
 }
