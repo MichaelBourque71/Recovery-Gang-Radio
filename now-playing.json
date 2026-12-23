@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T07:19:33-04:00",
+ "generated_at": "2026-12-23T07:22:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You",
-  "started": "2026-12-23 07:19:29"
+  "title": "Two Joints To Fly Right",
+  "started": "2026-12-23 07:22:46"
  },
  "previous": [
+  {
+   "title": "You",
+   "started": "2026-12-23 07:19:29"
+  },
   {
    "title": "It's Not Happy Holidays, It's Merry Christmas",
    "started": "2026-12-23 07:14:59"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-23 07:03:40"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-12-23 07:00:38"
   }
  ]
 }
