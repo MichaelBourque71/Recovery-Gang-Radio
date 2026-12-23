@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T03:22:22-04:00",
+ "generated_at": "2026-12-23T03:24:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Keep On Complyin'",
-  "started": "2026-12-23 03:18:41"
+  "title": "Liberals Are A Dime A Dozen",
+  "started": "2026-12-23 03:23:33"
  },
  "previous": [
+  {
+   "title": "Keep On Complyin'",
+   "started": "2026-12-23 03:18:41"
+  },
   {
    "title": "Won't Stop Being Me",
    "started": "2026-12-23 03:15:19"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-23 03:03:10"
-  },
-  {
-   "title": "Torches And Pitchforks",
-   "started": "2026-12-23 02:58:17"
   }
  ]
 }
