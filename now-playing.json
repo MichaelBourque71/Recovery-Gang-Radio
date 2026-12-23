@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T14:09:09-04:00",
+ "generated_at": "2026-12-23T14:15:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Prayer In The Noise",
-  "started": "2026-12-23 14:09:04"
+  "title": "Glaze On The Meat",
+  "started": "2026-12-23 14:15:52"
  },
  "previous": [
+  {
+   "title": "The Prayer In The Noise",
+   "started": "2026-12-23 14:09:04"
+  },
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-23 14:04:56"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-23 13:52:21"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-23 13:48:44"
   }
  ]
 }
