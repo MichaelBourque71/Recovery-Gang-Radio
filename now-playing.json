@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T21:09:08-04:00",
+ "generated_at": "2026-12-22T21:12:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-22 21:09:04"
+  "title": "It's Not Happy Holidays, It's Merry Christmas",
+  "started": "2026-12-22 21:12:07"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-22 21:09:04"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-22 21:05:06"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-22 20:50:11"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-22 20:43:37"
   }
  ]
 }
