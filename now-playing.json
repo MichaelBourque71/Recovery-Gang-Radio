@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T03:49:51-04:00",
+ "generated_at": "2026-12-23T03:52:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-23 03:49:37"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-23 03:52:49"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-23 03:49:37"
+  },
   {
    "title": "What They Want…",
    "started": "2026-12-23 03:47:10"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-23 03:35:53"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-23 03:32:30"
   }
  ]
 }
