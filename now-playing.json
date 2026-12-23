@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T19:24:16-04:00",
+ "generated_at": "2026-12-23T19:28:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Keep On Complyin'",
-  "started": "2026-12-23 19:24:14"
+  "title": "Southbound 737",
+  "started": "2026-12-23 19:27:59"
  },
  "previous": [
+  {
+   "title": "Keep On Complyin'",
+   "started": "2026-12-23 19:24:14"
+  },
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-23 19:19:33"
@@ -21,10 +25,6 @@
   {
    "title": "Start Living Again",
    "started": "2026-12-23 19:05:44"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-23 19:00:31"
   }
  ]
 }
