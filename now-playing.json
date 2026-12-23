@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T22:25:11-04:00",
+ "generated_at": "2026-12-22T22:29:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Muscle Cars & Motorcycles",
-  "started": "2026-12-22 22:25:08"
+  "title": "It Came Upon a Midnight Clear",
+  "started": "2026-12-22 22:29:17"
  },
  "previous": [
+  {
+   "title": "Muscle Cars & Motorcycles",
+   "started": "2026-12-22 22:25:08"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-22 22:18:34"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-22 22:07:33"
-  },
-  {
-   "title": "I’m Done Pretending ",
-   "started": "2026-12-22 22:03:36"
   }
  ]
 }
