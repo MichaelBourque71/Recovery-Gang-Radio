@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T03:43:12-04:00",
+ "generated_at": "2026-12-23T03:47:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-23 03:43:04"
+  "title": "What They Want…",
+  "started": "2026-12-23 03:47:10"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-23 03:43:04"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-23 03:39:25"
@@ -21,10 +25,6 @@
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-23 03:27:04"
-  },
-  {
-   "title": "Liberals Are A Dime A Dozen",
-   "started": "2026-12-23 03:23:33"
   }
  ]
 }
