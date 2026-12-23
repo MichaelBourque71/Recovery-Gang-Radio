@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T00:43:03-04:00",
+ "generated_at": "2026-12-23T00:48:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-23 00:42:58"
+  "title": "Peck of Pickled Peppers",
+  "started": "2026-12-23 00:48:19"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-23 00:42:58"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-23 00:37:34"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-23 00:27:20"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-23 00:23:39"
   }
  ]
 }
