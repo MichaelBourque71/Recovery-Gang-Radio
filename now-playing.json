@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T13:39:17-04:00",
+ "generated_at": "2026-12-23T13:45:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Built To Love",
-  "started": "2026-12-23 13:39:15"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-23 13:45:23"
  },
  "previous": [
+  {
+   "title": "Built To Love",
+   "started": "2026-12-23 13:39:15"
+  },
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-23 13:35:50"
@@ -21,10 +25,6 @@
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-23 13:25:20"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-12-23 13:20:42"
   }
  ]
 }
