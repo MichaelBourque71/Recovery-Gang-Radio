@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T16:08:47-04:00",
+ "generated_at": "2026-12-23T16:12:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks",
-  "started": "2026-12-23 16:08:45"
+  "title": "One Brain Cell",
+  "started": "2026-12-23 16:12:39"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks",
+   "started": "2026-12-23 16:08:45"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-23 16:05:19"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-23 15:54:25"
-  },
-  {
-   "title": "FUCK CARNEY!!",
-   "started": "2026-12-23 15:50:12"
   }
  ]
 }
