@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T13:17:46-04:00",
+ "generated_at": "2026-12-23T13:20:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Disobey Authority",
-  "started": "2026-12-23 13:17:43"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-23 13:20:42"
  },
  "previous": [
+  {
+   "title": "Disobey Authority",
+   "started": "2026-12-23 13:17:43"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-23 13:13:19"
@@ -21,10 +25,6 @@
   {
    "title": "Space Cadet",
    "started": "2026-12-23 13:02:06"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-23 12:57:59"
   }
  ]
 }
