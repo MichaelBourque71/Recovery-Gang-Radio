@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T21:32:00-04:00",
+ "generated_at": "2026-12-22T21:35:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand Up And Shout",
-  "started": "2026-12-22 21:31:59"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-22 21:35:48"
  },
  "previous": [
+  {
+   "title": "Stand Up And Shout",
+   "started": "2026-12-22 21:31:59"
+  },
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-22 21:27:57"
@@ -21,10 +25,6 @@
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-22 21:15:52"
-  },
-  {
-   "title": "It's Not Happy Holidays, It's Merry Christmas",
-   "started": "2026-12-22 21:12:07"
   }
  ]
 }
