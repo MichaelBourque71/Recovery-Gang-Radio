@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T13:45:26-04:00",
+ "generated_at": "2026-12-23T13:48:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-23 13:45:23"
+  "title": "Painted Signals",
+  "started": "2026-12-23 13:48:44"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-23 13:45:23"
+  },
   {
    "title": "Built To Love",
    "started": "2026-12-23 13:39:15"
@@ -21,10 +25,6 @@
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-23 13:26:03"
-  },
-  {
-   "title": "Angels We Have Heard on High",
-   "started": "2026-12-23 13:25:20"
   }
  ]
 }
