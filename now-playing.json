@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T10:58:39-04:00",
+ "generated_at": "2026-12-23T11:01:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-23 10:58:37"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-23 11:01:43"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-23 10:58:37"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-23 10:54:41"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-23 10:42:35"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-23 10:40:30"
   }
  ]
 }
