@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T14:27:24-04:00",
+ "generated_at": "2026-12-23T14:32:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Half Truths, Whole Lies",
-  "started": "2026-12-23 14:27:20"
+  "title": "Alignment",
+  "started": "2026-12-23 14:32:43"
  },
  "previous": [
+  {
+   "title": "Half Truths, Whole Lies",
+   "started": "2026-12-23 14:27:20"
+  },
   {
    "title": "Go Go, Gadget Wiener",
    "started": "2026-12-23 14:23:55"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-23 14:09:04"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-23 14:04:56"
   }
  ]
 }
