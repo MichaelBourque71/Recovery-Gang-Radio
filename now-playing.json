@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T21:24:59-04:00",
+ "generated_at": "2026-12-22T21:27:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-22 21:24:58"
+  "title": "Two Wings and a Rudder",
+  "started": "2026-12-22 21:27:57"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-22 21:24:58"
+  },
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-22 21:19:24"
@@ -21,10 +25,6 @@
   {
    "title": "Stolen Democracy",
    "started": "2026-12-22 21:09:04"
-  },
-  {
-   "title": "Upgraded",
-   "started": "2026-12-22 21:05:06"
   }
  ]
 }
