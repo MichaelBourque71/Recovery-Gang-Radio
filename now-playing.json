@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T11:01:48-04:00",
+ "generated_at": "2026-12-23T11:06:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-23 11:01:43"
+  "title": "Hark! The Herald Angels Sing",
+  "started": "2026-12-23 11:06:39"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-23 11:01:43"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-23 10:58:37"
@@ -21,10 +25,6 @@
   {
    "title": "One Brain Cell",
    "started": "2026-12-23 10:46:49"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-23 10:42:35"
   }
  ]
 }
