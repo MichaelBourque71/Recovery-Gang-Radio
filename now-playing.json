@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T04:20:41-04:00",
+ "generated_at": "2026-12-23T04:23:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-23 04:19:48"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-23 04:22:26"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-23 04:19:48"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-23 04:15:30"
@@ -21,10 +25,6 @@
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-23 04:00:37"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-23 03:56:40"
   }
  ]
 }
