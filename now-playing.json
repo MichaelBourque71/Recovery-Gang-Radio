@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T10:11:26-04:00",
+ "generated_at": "2026-12-23T10:16:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-23 10:11:22"
+  "title": "GUMMERS",
+  "started": "2026-12-23 10:16:58"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-23 10:11:22"
+  },
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-23 10:07:51"
@@ -21,10 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-23 09:56:42"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-23 09:53:04"
   }
  ]
 }
