@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T16:37:27-04:00",
+ "generated_at": "2026-12-23T16:42:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Shoulder To Shoulder",
-  "started": "2026-12-23 16:37:23"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-23 16:42:36"
  },
  "previous": [
+  {
+   "title": "Shoulder To Shoulder",
+   "started": "2026-12-23 16:37:23"
+  },
   {
    "title": "Muscle Cars & Motorcycles",
    "started": "2026-12-23 16:33:30"
@@ -21,10 +25,6 @@
   {
    "title": "Here’s a Stack",
    "started": "2026-12-23 16:23:02"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-23 16:18:36"
   }
  ]
 }
