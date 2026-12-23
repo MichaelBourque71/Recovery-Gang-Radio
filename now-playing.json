@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T23:15:01-04:00",
+ "generated_at": "2026-12-22T23:19:16-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-22 23:14:58"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-22 23:19:13"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-22 23:14:58"
+  },
   {
    "title": "Low-End Disorder",
    "started": "2026-12-22 23:11:04"
@@ -21,10 +25,6 @@
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-22 22:59:56"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-22 22:56:45"
   }
  ]
 }
