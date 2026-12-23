@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T21:19:27-04:00",
+ "generated_at": "2026-12-22T21:24:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-22 21:19:24"
+  "title": "Died For Lies",
+  "started": "2026-12-22 21:24:58"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-22 21:19:24"
+  },
   {
    "title": "My Duty Is To My Heart",
    "started": "2026-12-22 21:15:52"
@@ -21,10 +25,6 @@
   {
    "title": "Upgraded",
    "started": "2026-12-22 21:05:06"
-  },
-  {
-   "title": "The Fuck-Knuckle Shuffle",
-   "started": "2026-12-22 21:00:46"
   }
  ]
 }
