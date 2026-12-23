@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-23T10:28:12-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-23 10:28:08"
- },
+ "generated_at": "2026-12-23T10:32:08-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-23 10:28:08"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-23 10:24:48"
@@ -21,10 +22,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-23 10:11:22"
-  },
-  {
-   "title": "If You Have To Hide Your Identity",
-   "started": "2026-12-23 10:07:51"
   }
  ]
 }
