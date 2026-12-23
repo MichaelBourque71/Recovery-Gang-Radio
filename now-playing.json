@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-22T22:53:51-04:00",
+ "generated_at": "2026-12-22T22:56:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Bigfoot Hangs Out With A Duck",
-  "started": "2026-12-22 22:53:46"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-22 22:56:45"
  },
  "previous": [
+  {
+   "title": "Bigfoot Hangs Out With A Duck",
+   "started": "2026-12-22 22:53:46"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-12-22 22:48:42"
@@ -21,10 +25,6 @@
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-22 22:35:00"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-22 22:31:05"
   }
  ]
 }
