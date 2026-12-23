@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T19:37:10-04:00",
+ "generated_at": "2026-12-23T19:39:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Think My Ex Rides A Broom",
-  "started": "2026-12-23 19:37:06"
+  "title": "We Are Done Being Silent",
+  "started": "2026-12-23 19:39:55"
  },
  "previous": [
+  {
+   "title": "I Think My Ex Rides A Broom",
+   "started": "2026-12-23 19:37:06"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-23 19:31:44"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-23 19:19:33"
-  },
-  {
-   "title": "When the Wind Shifts",
-   "started": "2026-12-23 19:15:45"
   }
  ]
 }
