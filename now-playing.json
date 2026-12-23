@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T04:28:04-04:00",
+ "generated_at": "2026-12-23T04:33:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-23 04:27:33"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-23 04:33:04"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-23 04:27:33"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-23 04:22:26"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-23 04:10:37"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-23 04:04:46"
   }
  ]
 }
