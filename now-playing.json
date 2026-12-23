@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T08:34:48-04:00",
+ "generated_at": "2026-12-23T08:39:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-23 08:34:46"
+  "title": "Start Living Again",
+  "started": "2026-12-23 08:39:01"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-23 08:34:46"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-23 08:30:26"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-23 08:16:33"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-23 08:14:34"
   }
  ]
 }
