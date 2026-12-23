@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T18:36:56-04:00",
+ "generated_at": "2026-12-23T18:40:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Painted Signals",
-  "started": "2026-12-23 18:36:55"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-23 18:40:32"
  },
  "previous": [
+  {
+   "title": "Painted Signals",
+   "started": "2026-12-23 18:36:55"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-23 18:33:05"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-23 18:24:46"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-23 18:20:20"
   }
  ]
 }
