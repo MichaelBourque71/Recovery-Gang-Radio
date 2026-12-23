@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T17:43:10-04:00",
+ "generated_at": "2026-12-23T17:48:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-23 17:43:05"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-23 17:48:15"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-23 17:43:05"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-23 17:38:39"
@@ -21,10 +25,6 @@
   {
    "title": "My Harley Waits",
    "started": "2026-12-23 17:24:54"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-23 17:21:44"
   }
  ]
 }
