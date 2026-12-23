@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T12:27:04-04:00",
+ "generated_at": "2026-12-23T12:31:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-23 12:27:04"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-23 12:31:04"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-23 12:27:04"
+  },
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-23 12:23:18"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-23 12:10:13"
-  },
-  {
-   "title": "Two Wings and a Rudder",
-   "started": "2026-12-23 12:06:22"
   }
  ]
 }
