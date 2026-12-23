@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T14:23:59-04:00",
+ "generated_at": "2026-12-23T14:27:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener",
-  "started": "2026-12-23 14:23:55"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-23 14:27:20"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener",
+   "started": "2026-12-23 14:23:55"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-23 14:19:28"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-23 14:04:56"
-  },
-  {
-   "title": "Weaponized Children",
-   "started": "2026-12-23 14:01:44"
   }
  ]
 }
