@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T10:46:52-04:00",
+ "generated_at": "2026-12-23T10:49:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-23 10:46:49"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-23 10:49:39"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-23 10:46:49"
+  },
   {
    "title": "Mean Francine",
    "started": "2026-12-23 10:42:35"
@@ -21,10 +25,6 @@
   {
    "title": "Time For Talking",
    "started": "2026-12-23 10:32:08"
-  },
-  {
-   "title": "Written By The Victors",
-   "started": "2026-12-23 10:28:08"
   }
  ]
 }
