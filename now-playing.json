@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T11:34:41-04:00",
+ "generated_at": "2026-12-23T11:37:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-23 11:34:37"
+  "title": "Some People",
+  "started": "2026-12-23 11:37:27"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-23 11:34:37"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-12-23 11:29:32"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-23 11:18:09"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-23 11:14:40"
   }
  ]
 }
