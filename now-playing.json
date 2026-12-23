@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T04:33:30-04:00",
+ "generated_at": "2026-12-23T04:39:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-23 04:33:04"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-23 04:37:01"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-23 04:33:04"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-23 04:27:33"
@@ -21,10 +25,6 @@
   {
    "title": "It Was Time",
    "started": "2026-12-23 04:15:30"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-23 04:10:37"
   }
  ]
 }
