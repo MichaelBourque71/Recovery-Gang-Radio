@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T11:11:23-04:00",
+ "generated_at": "2026-12-23T11:14:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fecal Matter Ejector Ring",
-  "started": "2026-12-23 11:11:20"
+  "title": "Freedom Wave",
+  "started": "2026-12-23 11:14:40"
  },
  "previous": [
+  {
+   "title": "Fecal Matter Ejector Ring",
+   "started": "2026-12-23 11:11:20"
+  },
   {
    "title": "Mushroom Parade",
    "started": "2026-12-23 11:08:30"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-23 10:58:37"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-23 10:54:41"
   }
  ]
 }
