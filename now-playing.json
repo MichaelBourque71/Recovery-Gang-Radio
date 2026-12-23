@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T10:42:38-04:00",
+ "generated_at": "2026-12-23T10:46:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-23 10:42:35"
+  "title": "One Brain Cell",
+  "started": "2026-12-23 10:46:49"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-23 10:42:35"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-23 10:40:30"
@@ -21,10 +25,6 @@
   {
    "title": "Written By The Victors",
    "started": "2026-12-23 10:28:08"
-  },
-  {
-   "title": "Putz in a Suit",
-   "started": "2026-12-23 10:24:48"
   }
  ]
 }
