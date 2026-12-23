@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T13:25:24-04:00",
+ "generated_at": "2026-12-23T13:26:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Angels We Have Heard on High",
-  "started": "2026-12-23 13:25:20"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-23 13:26:03"
  },
  "previous": [
+  {
+   "title": "Angels We Have Heard on High",
+   "started": "2026-12-23 13:25:20"
+  },
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-23 13:20:42"
@@ -21,10 +25,6 @@
   {
    "title": "Greatest Hits",
    "started": "2026-12-23 13:09:30"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-23 13:05:55"
   }
  ]
 }
