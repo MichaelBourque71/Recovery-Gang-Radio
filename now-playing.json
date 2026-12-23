@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T00:48:21-04:00",
+ "generated_at": "2026-12-23T00:51:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peck of Pickled Peppers",
-  "started": "2026-12-23 00:48:19"
+  "title": "Low-End Disorder",
+  "started": "2026-12-23 00:51:52"
  },
  "previous": [
+  {
+   "title": "Peck of Pickled Peppers",
+   "started": "2026-12-23 00:48:19"
+  },
   {
    "title": "Fuck Winter",
    "started": "2026-12-23 00:42:58"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-23 00:30:57"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-23 00:27:20"
   }
  ]
 }
