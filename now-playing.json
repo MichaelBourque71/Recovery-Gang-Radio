@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T09:50:00-04:00",
+ "generated_at": "2026-12-23T09:53:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-23 09:49:58"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-23 09:53:04"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-23 09:49:58"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-23 09:43:35"
@@ -21,10 +25,6 @@
   {
    "title": "I Do What I Want",
    "started": "2026-12-23 09:32:10"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-23 09:27:25"
   }
  ]
 }
