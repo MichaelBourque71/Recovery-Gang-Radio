@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T09:11:50-04:00",
+ "generated_at": "2026-12-23T09:16:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Back Down While You Still Can (Alt version)",
-  "started": "2026-12-23 09:11:50"
+  "title": "Stand Up And Shout",
+  "started": "2026-12-23 09:16:32"
  },
  "previous": [
+  {
+   "title": "Back Down While You Still Can (Alt version)",
+   "started": "2026-12-23 09:11:50"
+  },
   {
    "title": "Nature Is Talking",
    "started": "2026-12-23 09:05:22"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-23 08:52:03"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-23 08:48:36"
   }
  ]
 }
