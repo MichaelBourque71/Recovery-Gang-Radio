@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T11:14:43-04:00",
+ "generated_at": "2026-12-23T11:18:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-23 11:14:40"
+  "title": "I Don’t Bow To Tyrants",
+  "started": "2026-12-23 11:18:09"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-23 11:14:40"
+  },
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-23 11:11:20"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-23 11:01:43"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-23 10:58:37"
   }
  ]
 }
