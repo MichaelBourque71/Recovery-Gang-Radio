@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T16:33:32-04:00",
+ "generated_at": "2026-12-23T16:37:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Muscle Cars & Motorcycles",
-  "started": "2026-12-23 16:33:30"
+  "title": "Shoulder To Shoulder",
+  "started": "2026-12-23 16:37:23"
  },
  "previous": [
+  {
+   "title": "Muscle Cars & Motorcycles",
+   "started": "2026-12-23 16:33:30"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-23 16:29:59"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-23 16:18:36"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-23 16:15:29"
   }
  ]
 }
