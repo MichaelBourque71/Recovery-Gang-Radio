@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T16:48:05-04:00",
+ "generated_at": "2026-12-23T16:52:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-23 16:48:03"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-23 16:52:32"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-23 16:48:03"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-23 16:42:36"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-23 16:29:59"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-23 16:26:21"
   }
  ]
 }
