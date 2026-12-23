@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T04:59:18-04:00",
+ "generated_at": "2026-12-23T05:02:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-23 04:58:13"
+  "title": "Orange Rage (TDS)",
+  "started": "2026-12-23 05:02:18"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-23 04:58:13"
+  },
   {
    "title": "Joy to the World",
    "started": "2026-12-23 04:56:58"
@@ -21,10 +25,6 @@
   {
    "title": "Silent Night",
    "started": "2026-12-23 04:45:23"
-  },
-  {
-   "title": "The Its And Or Thems",
-   "started": "2026-12-23 04:41:59"
   }
  ]
 }
