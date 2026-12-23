@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T18:20:23-04:00",
+ "generated_at": "2026-12-23T18:24:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-23 18:20:20"
+  "title": "Clown In A Crown",
+  "started": "2026-12-23 18:24:46"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-23 18:20:20"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-23 18:15:14"
@@ -21,10 +25,6 @@
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-23 18:03:26"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-23 17:59:02"
   }
  ]
 }
