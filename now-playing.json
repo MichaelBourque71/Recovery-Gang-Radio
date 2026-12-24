@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T18:21:34-04:00",
+ "generated_at": "2026-12-24T18:27:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-24 18:21:30"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-24 18:27:18"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-24 18:21:30"
+  },
   {
    "title": "Her Beaver Is Full of Ticks",
    "started": "2026-12-24 18:18:29"
@@ -21,10 +25,6 @@
   {
    "title": "Roadside Puddles",
    "started": "2026-12-24 18:05:57"
-  },
-  {
-   "title": "Fuck It—Never Mind",
-   "started": "2026-12-24 18:03:00"
   }
  ]
 }
