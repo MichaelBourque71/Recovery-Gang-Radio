@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T21:45:39-04:00",
+ "generated_at": "2026-12-23T21:51:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-23 21:45:37"
+  "title": "Low-End Disorder",
+  "started": "2026-12-23 21:51:02"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-23 21:45:37"
+  },
   {
    "title": "Greatest Hits",
    "started": "2026-12-23 21:42:02"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-23 21:30:25"
-  },
-  {
-   "title": "I Don’t Bow To Tyrants",
-   "started": "2026-12-23 21:26:50"
   }
  ]
 }
