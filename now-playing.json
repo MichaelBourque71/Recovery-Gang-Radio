@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T07:12:17-04:00",
+ "generated_at": "2026-12-24T07:16:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Two Wings and a Rudder",
-  "started": "2026-12-24 07:12:13"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-24 07:16:04"
  },
  "previous": [
+  {
+   "title": "Two Wings and a Rudder",
+   "started": "2026-12-24 07:12:13"
+  },
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-24 07:08:48"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-24 06:58:28"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-24 06:54:05"
   }
  ]
 }
