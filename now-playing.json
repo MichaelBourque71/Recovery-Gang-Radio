@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T04:07:47-04:00",
+ "generated_at": "2026-12-24T04:11:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Jesus Is The Phoenix",
-  "started": "2026-12-24 04:07:43"
+  "title": "Whistle Through The Light Bar",
+  "started": "2026-12-24 04:11:51"
  },
  "previous": [
+  {
+   "title": "Jesus Is The Phoenix",
+   "started": "2026-12-24 04:07:43"
+  },
   {
    "title": "    Can We Still Save It?",
    "started": "2026-12-24 04:01:44"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-24 03:50:24"
-  },
-  {
-   "title": "Save A Motorcycle, Ride A Biker",
-   "started": "2026-12-24 03:48:04"
   }
  ]
 }
