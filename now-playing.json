@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T06:02:59-04:00",
+ "generated_at": "2026-12-24T06:06:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Some People",
-  "started": "2026-12-24 06:02:55"
+  "title": "Whatever You Call ’Em",
+  "started": "2026-12-24 06:06:10"
  },
  "previous": [
+  {
+   "title": "Some People",
+   "started": "2026-12-24 06:02:55"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-24 05:58:28"
@@ -21,10 +25,6 @@
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-24 05:46:52"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-24 05:40:43"
   }
  ]
 }
