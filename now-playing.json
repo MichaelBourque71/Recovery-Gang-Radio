@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T00:50:53-04:00",
+ "generated_at": "2026-12-24T00:53:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Democracy on Life Support",
-  "started": "2026-12-24 00:50:49"
+  "title": "Corrupt Politicians (Belong In Prison)",
+  "started": "2026-12-24 00:53:37"
  },
  "previous": [
+  {
+   "title": "Democracy on Life Support",
+   "started": "2026-12-24 00:50:49"
+  },
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-24 00:45:07"
@@ -21,10 +25,6 @@
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-24 00:33:09"
-  },
-  {
-   "title": "Peoplekind Gunperson",
-   "started": "2026-12-24 00:28:27"
   }
  ]
 }
