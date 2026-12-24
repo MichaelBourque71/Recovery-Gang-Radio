@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-23T22:22:09-04:00",
+ "generated_at": "2026-12-23T22:27:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-23 22:18:08"
+  "title": "Burn Through The Spin",
+  "started": "2026-12-23 22:27:11"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-23 22:22:22"
+  },
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-23 22:18:08"
+  },
   {
    "title": "Duck On The Dash",
    "started": "2026-12-23 22:14:45"
@@ -17,14 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-23 22:06:38"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-23 21:59:59"
-  },
-  {
-   "title": "Make Insane Asylums Great Again",
-   "started": "2026-12-23 21:55:10"
   }
  ]
 }
