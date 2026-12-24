@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T03:09:57-04:00",
+ "generated_at": "2026-12-24T03:11:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-24 03:09:54"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-24 03:11:48"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-24 03:09:54"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-24 03:06:26"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-24 02:50:04"
-  },
-  {
-   "title": "Day And Night",
-   "started": "2026-12-24 02:45:11"
   }
  ]
 }
