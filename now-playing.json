@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T18:42:05-04:00",
+ "generated_at": "2026-12-24T18:46:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Peoplekind Gunperson",
-  "started": "2026-12-24 18:42:03"
+  "title": "Died For Lies",
+  "started": "2026-12-24 18:46:28"
  },
  "previous": [
+  {
+   "title": "Peoplekind Gunperson",
+   "started": "2026-12-24 18:42:03"
+  },
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-24 18:38:35"
@@ -21,10 +25,6 @@
   {
    "title": "Whistle Through The Light Bar",
    "started": "2026-12-24 18:27:18"
-  },
-  {
-   "title": "Feel Alright",
-   "started": "2026-12-24 18:21:30"
   }
  ]
 }
