@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:25:35-04:00",
+ "generated_at": "2026-12-24T16:29:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Southbound 737",
-  "started": "2026-12-24 16:25:34"
+  "title": "Puma-Beaver On The Prowl",
+  "started": "2026-12-24 16:29:11"
  },
  "previous": [
+  {
+   "title": "Southbound 737",
+   "started": "2026-12-24 16:25:34"
+  },
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-24 16:20:45"
@@ -21,10 +25,6 @@
   {
    "title": "Weaponized Children",
    "started": "2026-12-24 16:08:51"
-  },
-  {
-   "title": "Reality vs. Delusion",
-   "started": "2026-12-24 16:06:16"
   }
  ]
 }
