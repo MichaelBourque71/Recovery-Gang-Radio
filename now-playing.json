@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T14:12:42-04:00",
+ "generated_at": "2026-12-24T14:16:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Clown In A Crown",
-  "started": "2026-12-24 14:12:41"
+  "title": "Out There",
+  "started": "2026-12-24 14:16:00"
  },
  "previous": [
+  {
+   "title": "Clown In A Crown",
+   "started": "2026-12-24 14:12:41"
+  },
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-24 14:08:03"
@@ -21,10 +25,6 @@
   {
    "title": "History Collects",
    "started": "2026-12-24 13:56:32"
-  },
-  {
-   "title": "Running With Scissors",
-   "started": "2026-12-24 13:53:40"
   }
  ]
 }
