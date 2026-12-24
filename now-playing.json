@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T00:59:27-04:00",
+ "generated_at": "2026-12-24T01:03:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "LGBTQ",
-  "started": "2026-12-24 00:59:24"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-24 01:03:36"
  },
  "previous": [
+  {
+   "title": "LGBTQ",
+   "started": "2026-12-24 00:59:24"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-24 00:53:37"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-24 00:40:12"
-  },
-  {
-   "title": "The Shitter Smells Better When You Hot-Box It",
-   "started": "2026-12-24 00:36:41"
   }
  ]
 }
