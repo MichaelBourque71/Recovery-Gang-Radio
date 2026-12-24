@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T08:53:33-04:00",
+ "generated_at": "2026-12-24T08:58:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "If Canada Was Still O Canada",
-  "started": "2026-12-24 08:53:33"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-24 08:58:21"
  },
  "previous": [
+  {
+   "title": "If Canada Was Still O Canada",
+   "started": "2026-12-24 08:53:33"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2)",
    "started": "2026-12-24 08:49:23"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-24 08:39:26"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-24 08:36:14"
   }
  ]
 }
