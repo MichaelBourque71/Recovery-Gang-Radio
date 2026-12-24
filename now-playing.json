@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T10:57:54-04:00",
+ "generated_at": "2026-12-24T11:02:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Moldy Cat Puke on the Carpet",
-  "started": "2026-12-24 10:57:51"
+  "title": "I Ain't No Saint (But I Love Jesus)",
+  "started": "2026-12-24 11:02:09"
  },
  "previous": [
+  {
+   "title": "Moldy Cat Puke on the Carpet",
+   "started": "2026-12-24 10:57:51"
+  },
   {
    "title": "I Do What I Want",
    "started": "2026-12-24 10:52:50"
@@ -21,10 +25,6 @@
   {
    "title": "City of Fading Shadows",
    "started": "2026-12-24 10:40:59"
-  },
-  {
-   "title": "I Think My Ex Rides A Broom",
-   "started": "2026-12-24 10:37:44"
   }
  ]
 }
