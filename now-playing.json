@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:20:48-04:00",
+ "generated_at": "2026-12-24T16:25:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Make Insane Asylums Great Again",
-  "started": "2026-12-24 16:20:45"
+  "title": "Southbound 737",
+  "started": "2026-12-24 16:25:34"
  },
  "previous": [
+  {
+   "title": "Make Insane Asylums Great Again",
+   "started": "2026-12-24 16:20:45"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-24 16:16:33"
@@ -21,10 +25,6 @@
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-24 16:06:16"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-24 16:02:39"
   }
  ]
 }
