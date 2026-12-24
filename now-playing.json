@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T00:45:11-04:00",
+ "generated_at": "2026-12-24T00:50:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-24 00:45:07"
+  "title": "Democracy on Life Support",
+  "started": "2026-12-24 00:50:49"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-24 00:45:07"
+  },
   {
    "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
    "started": "2026-12-24 00:40:12"
@@ -21,10 +25,6 @@
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-24 00:28:27"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-24 00:23:06"
   }
  ]
 }
