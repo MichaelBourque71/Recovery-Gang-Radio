@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T00:33:13-04:00",
+ "generated_at": "2026-12-24T00:36:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stand Up And Shout",
-  "started": "2026-12-24 00:33:09"
+  "title": "The Shitter Smells Better When You Hot-Box It",
+  "started": "2026-12-24 00:36:41"
  },
  "previous": [
+  {
+   "title": "Stand Up And Shout",
+   "started": "2026-12-24 00:33:09"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-24 00:28:27"
@@ -21,10 +25,6 @@
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-24 00:15:07"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-24 00:10:58"
   }
  ]
 }
