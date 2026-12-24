@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T09:01:49-04:00",
+ "generated_at": "2026-12-24T09:06:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-24 09:01:47"
+  "title": "So Take a Chance",
+  "started": "2026-12-24 09:06:25"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-24 09:01:47"
+  },
   {
    "title": "Singin’ Through The Fear",
    "started": "2026-12-24 08:58:21"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-24 08:46:08"
-  },
-  {
-   "title": "Nobody Wants To See Your Gut ",
-   "started": "2026-12-24 08:43:03"
   }
  ]
 }
