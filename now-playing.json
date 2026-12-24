@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T05:12:52-04:00",
+ "generated_at": "2026-12-24T05:18:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-24 05:12:48"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-24 05:18:40"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-24 05:12:48"
+  },
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-24 05:10:08"
@@ -21,10 +25,6 @@
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-24 04:55:32"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-24 04:51:13"
   }
  ]
 }
