@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T22:37:57-04:00",
+ "generated_at": "2026-12-23T22:42:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Be Who You Are",
-  "started": "2026-12-23 22:37:54"
+  "title": "Disobey Authority",
+  "started": "2026-12-23 22:41:34"
  },
  "previous": [
+  {
+   "title": "Just Be Who You Are",
+   "started": "2026-12-23 22:37:54"
+  },
   {
    "title": "There’s Some Truth To The Lies",
    "started": "2026-12-23 22:34:35"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-23 22:22:22"
-  },
-  {
-   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-   "started": "2026-12-23 22:18:08"
   }
  ]
 }
