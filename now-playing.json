@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T02:45:12-04:00",
+ "generated_at": "2026-12-24T02:50:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-24 02:45:11"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-24 02:50:04"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-24 02:45:11"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-24 02:40:44"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-24 02:27:31"
-  },
-  {
-   "title": "Hark! The Herald Angels Sing",
-   "started": "2026-12-24 02:25:36"
   }
  ]
 }
