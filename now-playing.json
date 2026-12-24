@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:47:44-04:00",
+ "generated_at": "2026-12-24T16:53:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "My Harley Waits",
-  "started": "2026-12-24 16:47:41"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-24 16:53:09"
  },
  "previous": [
+  {
+   "title": "My Harley Waits",
+   "started": "2026-12-24 16:47:41"
+  },
   {
    "title": "Hack It Or Slash It",
    "started": "2026-12-24 16:43:54"
@@ -21,10 +25,6 @@
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-24 16:29:11"
-  },
-  {
-   "title": "Southbound 737",
-   "started": "2026-12-24 16:25:34"
   }
  ]
 }
