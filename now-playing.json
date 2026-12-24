@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T05:18:40-04:00",
+ "generated_at": "2026-12-24T05:21:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-24 05:18:40"
+  "title": "Living For Peace",
+  "started": "2026-12-24 05:21:47"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-24 05:18:40"
+  },
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-24 05:12:48"
@@ -21,10 +25,6 @@
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-24 05:02:42"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-24 04:55:32"
   }
  ]
 }
