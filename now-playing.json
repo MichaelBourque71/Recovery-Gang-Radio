@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T01:15:27-04:00",
+ "generated_at": "2026-12-24T01:19:21-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-24 01:15:24"
+  "title": "What They Want…",
+  "started": "2026-12-24 01:19:21"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-24 01:15:24"
+  },
   {
    "title": "Feel Alright",
    "started": "2026-12-24 01:09:43"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-24 00:59:24"
-  },
-  {
-   "title": "Corrupt Politicians (Belong In Prison)",
-   "started": "2026-12-24 00:53:37"
   }
  ]
 }
