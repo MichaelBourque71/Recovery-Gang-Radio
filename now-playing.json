@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T09:37:18-04:00",
+ "generated_at": "2026-12-24T09:41:24-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
-  "started": "2026-12-24 09:37:16"
+  "title": "Stolen Democracy",
+  "started": "2026-12-24 09:41:19"
  },
  "previous": [
+  {
+   "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+   "started": "2026-12-24 09:37:16"
+  },
   {
    "title": "One Brain Cell",
    "started": "2026-12-24 09:34:27"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-24 09:20:55"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-24 09:17:26"
   }
  ]
 }
