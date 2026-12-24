@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T00:44:44-04:00",
+ "generated_at": "2026-12-24T00:45:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-  "started": "2026-12-24 00:40:12"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-24 00:45:07"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+   "started": "2026-12-24 00:40:12"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-24 00:36:41"
@@ -21,10 +25,6 @@
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-24 00:23:06"
-  },
-  {
-   "title": "Blurred Meridian Lines",
-   "started": "2026-12-24 00:19:08"
   }
  ]
 }
