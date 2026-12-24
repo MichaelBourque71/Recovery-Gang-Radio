@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T03:20:30-04:00",
+ "generated_at": "2026-12-24T03:24:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SKY ON FIRE",
-  "started": "2026-12-24 03:20:27"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-24 03:24:57"
  },
  "previous": [
+  {
+   "title": "SKY ON FIRE",
+   "started": "2026-12-24 03:20:27"
+  },
   {
    "title": "There Was A Time",
    "started": "2026-12-24 03:16:03"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-24 03:06:26"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-24 03:02:29"
   }
  ]
 }
