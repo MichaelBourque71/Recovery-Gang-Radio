@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T01:09:44-04:00",
+ "generated_at": "2026-12-24T01:15:27-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Feel Alright",
-  "started": "2026-12-24 01:09:43"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-24 01:15:24"
  },
  "previous": [
+  {
+   "title": "Feel Alright",
+   "started": "2026-12-24 01:09:43"
+  },
   {
    "title": "Acid Freak",
    "started": "2026-12-24 01:07:21"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-24 00:53:37"
-  },
-  {
-   "title": "Democracy on Life Support",
-   "started": "2026-12-24 00:50:49"
   }
  ]
 }
