@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T05:53:35-04:00",
+ "generated_at": "2026-12-24T05:58:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-24 05:53:32"
+  "title": "GUMMERS",
+  "started": "2026-12-24 05:58:28"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-24 05:53:32"
+  },
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-24 05:49:33"
@@ -21,10 +25,6 @@
   {
    "title": "Get Off Your Knees",
    "started": "2026-12-24 05:35:50"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-24 05:32:40"
   }
  ]
 }
