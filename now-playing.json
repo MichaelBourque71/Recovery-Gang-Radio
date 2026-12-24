@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T06:58:31-04:00",
+ "generated_at": "2026-12-24T07:02:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-24 06:58:28"
+  "title": "Parliament Hill Stinks",
+  "started": "2026-12-24 07:02:06"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-24 06:58:28"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-24 06:54:05"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-24 06:38:41"
-  },
-  {
-   "title": "Hard Way",
-   "started": "2026-12-24 06:32:30"
   }
  ]
 }
