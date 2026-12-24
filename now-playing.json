@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:53:12-04:00",
+ "generated_at": "2026-12-24T16:55:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Magic Of Christmas",
-  "started": "2026-12-24 16:53:09"
+  "title": "Neurotic Kitty",
+  "started": "2026-12-24 16:55:52"
  },
  "previous": [
+  {
+   "title": "The Magic Of Christmas",
+   "started": "2026-12-24 16:53:09"
+  },
   {
    "title": "My Harley Waits",
    "started": "2026-12-24 16:47:41"
@@ -21,10 +25,6 @@
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-24 16:33:56"
-  },
-  {
-   "title": "Puma-Beaver On The Prowl",
-   "started": "2026-12-24 16:29:11"
   }
  ]
 }
