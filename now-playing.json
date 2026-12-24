@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T19:40:25-04:00",
+ "generated_at": "2026-12-24T19:44:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-24 19:40:24"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-24 19:44:09"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-24 19:40:24"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-24 19:36:39"
@@ -21,10 +25,6 @@
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-24 19:22:38"
-  },
-  {
-   "title": "I'm Ready For This",
-   "started": "2026-12-24 19:18:43"
   }
  ]
 }
