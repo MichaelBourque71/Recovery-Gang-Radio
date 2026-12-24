@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T10:29:33-04:00",
+ "generated_at": "2026-12-24T10:34:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Freedom Bus",
-  "started": "2026-12-24 10:29:28"
+  "title": "Painted Signals",
+  "started": "2026-12-24 10:34:07"
  },
  "previous": [
+  {
+   "title": "The Freedom Bus",
+   "started": "2026-12-24 10:29:28"
+  },
   {
    "title": "I’m A Cougar-Beaver Hunter",
    "started": "2026-12-24 10:24:29"
@@ -21,10 +25,6 @@
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-24 10:13:14"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-24 10:08:28"
   }
  ]
 }
