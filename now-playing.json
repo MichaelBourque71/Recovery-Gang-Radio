@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T15:55:44-04:00",
+ "generated_at": "2026-12-24T16:02:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There's Still Hope",
-  "started": "2026-12-24 15:55:40"
+  "title": "Fight For Your Right To Breathe",
+  "started": "2026-12-24 16:02:39"
  },
  "previous": [
+  {
+   "title": "There's Still Hope",
+   "started": "2026-12-24 15:55:40"
+  },
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-24 15:50:51"
@@ -21,10 +25,6 @@
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-24 15:38:05"
-  },
-  {
-   "title": "Silent Night",
-   "started": "2026-12-24 15:36:09"
   }
  ]
 }
