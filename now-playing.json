@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T23:45:38-04:00",
+ "generated_at": "2026-12-23T23:48:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Won't Stop Being Me",
-  "started": "2026-12-23 23:45:36"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-23 23:48:54"
  },
  "previous": [
+  {
+   "title": "Won't Stop Being Me",
+   "started": "2026-12-23 23:45:36"
+  },
   {
    "title": "Joy to the World",
    "started": "2026-12-23 23:44:21"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-23 23:33:01"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-23 23:29:03"
   }
  ]
 }
