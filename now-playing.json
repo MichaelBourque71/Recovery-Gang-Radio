@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:02:40-04:00",
+ "generated_at": "2026-12-24T16:06:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fight For Your Right To Breathe",
-  "started": "2026-12-24 16:02:39"
+  "title": "Reality vs. Delusion",
+  "started": "2026-12-24 16:06:16"
  },
  "previous": [
+  {
+   "title": "Fight For Your Right To Breathe",
+   "started": "2026-12-24 16:02:39"
+  },
   {
    "title": "There's Still Hope",
    "started": "2026-12-24 15:55:40"
@@ -21,10 +25,6 @@
   {
    "title": "Allah Abracadabra",
    "started": "2026-12-24 15:41:59"
-  },
-  {
-   "title": "I’m A Vagitarian",
-   "started": "2026-12-24 15:38:05"
   }
  ]
 }
