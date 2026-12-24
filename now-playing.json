@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T04:34:51-04:00",
+ "generated_at": "2026-12-24T04:40:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "SELLIN’ HELL",
-  "started": "2026-12-24 04:34:46"
+  "title": "Mailer Demon",
+  "started": "2026-12-24 04:40:50"
  },
  "previous": [
+  {
+   "title": "SELLIN’ HELL",
+   "started": "2026-12-24 04:34:46"
+  },
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-24 04:31:13"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-24 04:15:11"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-24 04:11:51"
   }
  ]
 }
