@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T05:29:52-04:00",
+ "generated_at": "2026-12-24T05:32:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-24 05:29:48"
+  "title": "Freedom Wave",
+  "started": "2026-12-24 05:32:40"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-24 05:29:48"
+  },
   {
    "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
    "started": "2026-12-24 05:25:20"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-24 05:12:48"
-  },
-  {
-   "title": "The Woke Baby Sissy Dance 😂",
-   "started": "2026-12-24 05:10:08"
   }
  ]
 }
