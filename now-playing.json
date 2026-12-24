@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T19:09:28-04:00",
+ "generated_at": "2026-12-24T19:13:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weed Coughs",
-  "started": "2026-12-24 19:09:25"
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-24 19:13:53"
  },
  "previous": [
+  {
+   "title": "Weed Coughs",
+   "started": "2026-12-24 19:09:25"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-24 19:05:36"
@@ -21,10 +25,6 @@
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-24 18:53:48"
-  },
-  {
-   "title": "Intolerant Tolerance",
-   "started": "2026-12-24 18:49:27"
   }
  ]
 }
