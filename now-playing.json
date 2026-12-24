@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T15:14:40-04:00",
+ "generated_at": "2026-12-24T15:17:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn Through The Spin",
-  "started": "2026-12-24 15:14:37"
+  "title": "Gaslight Halo",
+  "started": "2026-12-24 15:17:41"
  },
  "previous": [
+  {
+   "title": "Burn Through The Spin",
+   "started": "2026-12-24 15:14:37"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-24 15:10:57"
@@ -21,10 +25,6 @@
   {
    "title": "Feeling Froggy",
    "started": "2026-12-24 14:58:27"
-  },
-  {
-   "title": "Low-End Disorder",
-   "started": "2026-12-24 14:54:32"
   }
  ]
 }
