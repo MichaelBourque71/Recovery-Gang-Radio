@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T10:00:39-04:00",
+ "generated_at": "2026-12-24T10:03:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Sweetleaf Reminiscence",
-  "started": "2026-12-24 10:00:34"
+  "title": "Medicated Zeal (HEAVY Country Version)",
+  "started": "2026-12-24 10:03:46"
  },
  "previous": [
+  {
+   "title": "Sweetleaf Reminiscence",
+   "started": "2026-12-24 10:00:34"
+  },
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-24 09:55:12"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-24 09:44:46"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-24 09:41:19"
   }
  ]
 }
