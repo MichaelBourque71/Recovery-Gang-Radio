@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T03:24:57-04:00",
+ "generated_at": "2026-12-24T03:27:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Magic Of Christmas",
-  "started": "2026-12-24 03:24:57"
+  "title": "Vibrators And Spatulas",
+  "started": "2026-12-24 03:27:50"
  },
  "previous": [
+  {
+   "title": "The Magic Of Christmas",
+   "started": "2026-12-24 03:24:57"
+  },
   {
    "title": "SKY ON FIRE",
    "started": "2026-12-24 03:20:27"
@@ -21,10 +25,6 @@
   {
    "title": "420 Twice A Day",
    "started": "2026-12-24 03:09:54"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-12-24 03:06:26"
   }
  ]
 }
