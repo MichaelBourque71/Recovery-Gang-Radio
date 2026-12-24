@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T00:19:10-04:00",
+ "generated_at": "2026-12-24T00:23:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-24 00:19:08"
+  "title": "Beer Goggles And Boondoggles",
+  "started": "2026-12-24 00:23:06"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-24 00:19:08"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-24 00:15:07"
@@ -21,10 +25,6 @@
   {
    "title": "Hell Didn’t Keep Her",
    "started": "2026-12-23 23:59:56"
-  },
-  {
-   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-   "started": "2026-12-23 23:56:22"
   }
  ]
 }
