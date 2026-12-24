@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T14:08:05-04:00",
+ "generated_at": "2026-12-24T14:12:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "No Parade for the Broken",
-  "started": "2026-12-24 14:08:03"
+  "title": "Clown In A Crown",
+  "started": "2026-12-24 14:12:41"
  },
  "previous": [
+  {
+   "title": "No Parade for the Broken",
+   "started": "2026-12-24 14:08:03"
+  },
   {
    "title": "Fecal Matter Ejector Ring",
    "started": "2026-12-24 14:04:28"
@@ -21,10 +25,6 @@
   {
    "title": "Running With Scissors",
    "started": "2026-12-24 13:53:40"
-  },
-  {
-   "title": "Two Joints To Fly Right (Reggae version)",
-   "started": "2026-12-24 13:49:59"
   }
  ]
 }
