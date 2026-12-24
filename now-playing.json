@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T15:36:12-04:00",
+ "generated_at": "2026-12-24T15:38:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Silent Night",
-  "started": "2026-12-24 15:36:09"
+  "title": "I’m A Vagitarian",
+  "started": "2026-12-24 15:38:05"
  },
  "previous": [
+  {
+   "title": "Silent Night",
+   "started": "2026-12-24 15:36:09"
+  },
   {
    "title": "Burn It Slow",
    "started": "2026-12-24 15:31:48"
@@ -21,10 +25,6 @@
   {
    "title": "Gaslight Halo",
    "started": "2026-12-24 15:17:41"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-24 15:14:37"
   }
  ]
 }
