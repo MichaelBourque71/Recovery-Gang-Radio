@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T01:03:37-04:00",
+ "generated_at": "2026-12-24T01:07:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Intolerant Tolerance",
-  "started": "2026-12-24 01:03:36"
+  "title": "Acid Freak",
+  "started": "2026-12-24 01:07:21"
  },
  "previous": [
+  {
+   "title": "Intolerant Tolerance",
+   "started": "2026-12-24 01:03:36"
+  },
   {
    "title": "LGBTQ",
    "started": "2026-12-24 00:59:24"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-24 00:45:07"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-24 00:40:12"
   }
  ]
 }
