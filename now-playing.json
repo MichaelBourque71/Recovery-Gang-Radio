@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T23:20:57-04:00",
+ "generated_at": "2026-12-23T23:24:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-23 23:20:51"
+  "title": "Day And Night",
+  "started": "2026-12-23 23:24:27"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-23 23:20:51"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-23 23:15:26"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-23 23:03:34"
-  },
-  {
-   "title": "Freedom Wave",
-   "started": "2026-12-23 23:00:24"
   }
  ]
 }
