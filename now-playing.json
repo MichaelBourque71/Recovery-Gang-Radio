@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T23:33:02-04:00",
+ "generated_at": "2026-12-23T23:35:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Running With Scissors",
-  "started": "2026-12-23 23:33:01"
+  "title": "Puma-Beaver On The Prowl",
+  "started": "2026-12-23 23:35:53"
  },
  "previous": [
+  {
+   "title": "Running With Scissors",
+   "started": "2026-12-23 23:33:01"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-23 23:29:03"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Way",
    "started": "2026-12-23 23:15:26"
-  },
-  {
-   "title": "Hack It Or Slash It",
-   "started": "2026-12-23 23:11:52"
   }
  ]
 }
