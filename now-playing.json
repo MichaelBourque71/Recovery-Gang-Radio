@@ -1,7 +1,10 @@
 {
- "generated_at": "2026-12-24T00:40:13-04:00",
- "on_air": false,
- "now_playing": null,
+ "generated_at": "2026-12-24T00:44:44-04:00",
+ "on_air": true,
+ "now_playing": {
+  "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
+  "started": "2026-12-24 00:40:12"
+ },
  "previous": [
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
