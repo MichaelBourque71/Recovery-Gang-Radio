@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:08:52-04:00",
+ "generated_at": "2026-12-24T16:12:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Weaponized Children",
-  "started": "2026-12-24 16:08:51"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-24 16:12:03"
  },
  "previous": [
+  {
+   "title": "Weaponized Children",
+   "started": "2026-12-24 16:08:51"
+  },
   {
    "title": "Reality vs. Delusion",
    "started": "2026-12-24 16:06:16"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-24 15:50:51"
-  },
-  {
-   "title": "Sometimes It Takes A Breakdown",
-   "started": "2026-12-24 15:46:28"
   }
  ]
 }
