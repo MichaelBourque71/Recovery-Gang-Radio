@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T10:03:48-04:00",
+ "generated_at": "2026-12-24T10:08:28-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Medicated Zeal (HEAVY Country Version)",
-  "started": "2026-12-24 10:03:46"
+  "title": "TDS Ruined The Entertainment World",
+  "started": "2026-12-24 10:08:28"
  },
  "previous": [
+  {
+   "title": "Medicated Zeal (HEAVY Country Version)",
+   "started": "2026-12-24 10:03:46"
+  },
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-24 10:00:34"
@@ -21,10 +25,6 @@
   {
    "title": "Keep On Complyin'",
    "started": "2026-12-24 09:47:52"
-  },
-  {
-   "title": "Gaslit By Retards",
-   "started": "2026-12-24 09:44:46"
   }
  ]
 }
