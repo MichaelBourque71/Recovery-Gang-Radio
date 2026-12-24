@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T18:46:32-04:00",
+ "generated_at": "2026-12-24T18:49:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Died For Lies",
-  "started": "2026-12-24 18:46:28"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-24 18:49:27"
  },
  "previous": [
+  {
+   "title": "Died For Lies",
+   "started": "2026-12-24 18:46:28"
+  },
   {
    "title": "Peoplekind Gunperson",
    "started": "2026-12-24 18:42:03"
@@ -21,10 +25,6 @@
   {
    "title": "Breath Of Policy",
    "started": "2026-12-24 18:30:39"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-24 18:27:18"
   }
  ]
 }
