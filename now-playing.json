@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T09:34:29-04:00",
+ "generated_at": "2026-12-24T09:37:18-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One Brain Cell",
-  "started": "2026-12-24 09:34:27"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-24 09:37:16"
  },
  "previous": [
+  {
+   "title": "One Brain Cell",
+   "started": "2026-12-24 09:34:27"
+  },
   {
    "title": "I Have Something to Say",
    "started": "2026-12-24 09:28:54"
@@ -21,10 +25,6 @@
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-24 09:17:26"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-24 09:10:35"
   }
  ]
 }
