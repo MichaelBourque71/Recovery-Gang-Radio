@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T03:11:50-04:00",
+ "generated_at": "2026-12-24T03:16:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Truth Walks Slow",
-  "started": "2026-12-24 03:11:48"
+  "title": "There Was A Time",
+  "started": "2026-12-24 03:16:03"
  },
  "previous": [
+  {
+   "title": "The Truth Walks Slow",
+   "started": "2026-12-24 03:11:48"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-24 03:09:54"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Land, Free People",
    "started": "2026-12-24 02:56:58"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-24 02:50:04"
   }
  ]
 }
