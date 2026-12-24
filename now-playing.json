@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T14:00:32-04:00",
+ "generated_at": "2026-12-24T14:04:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-24 14:00:28"
+  "title": "Fecal Matter Ejector Ring",
+  "started": "2026-12-24 14:04:28"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-24 14:00:28"
+  },
   {
    "title": "History Collects",
    "started": "2026-12-24 13:56:32"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-24 13:44:25"
-  },
-  {
-   "title": "Mean Francine",
-   "started": "2026-12-24 13:39:51"
   }
  ]
 }
