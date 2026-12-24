@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T22:06:42-04:00",
+ "generated_at": "2026-12-23T22:09:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-12-23 22:06:38"
+  "title": "The Last of the Highwaymen",
+  "started": "2026-12-23 22:09:14"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-12-23 22:06:38"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-23 21:59:59"
@@ -21,10 +25,6 @@
   {
    "title": "Fuck Winter",
    "started": "2026-12-23 21:45:37"
-  },
-  {
-   "title": "Greatest Hits",
-   "started": "2026-12-23 21:42:02"
   }
  ]
 }
