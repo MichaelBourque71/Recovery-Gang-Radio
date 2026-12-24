@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T21:37:59-04:00",
+ "generated_at": "2026-12-23T21:42:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-23 21:36:44"
+  "title": "Greatest Hits",
+  "started": "2026-12-23 21:42:02"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-23 21:36:44"
+  },
   {
    "title": "Putz in a Suit",
    "started": "2026-12-23 21:33:09"
@@ -21,10 +25,6 @@
   {
    "title": "I’m Done Pretending ",
    "started": "2026-12-23 21:22:53"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-23 21:20:20"
   }
  ]
 }
