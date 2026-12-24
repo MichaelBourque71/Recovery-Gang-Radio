@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T09:10:38-04:00",
+ "generated_at": "2026-12-24T09:17:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-24 09:10:35"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-24 09:17:26"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-24 09:10:35"
+  },
   {
    "title": "So Take a Chance",
    "started": "2026-12-24 09:06:25"
@@ -21,10 +25,6 @@
   {
    "title": "If Canada Was Still O Canada",
    "started": "2026-12-24 08:53:33"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-24 08:49:23"
   }
  ]
 }
