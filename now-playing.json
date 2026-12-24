@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-24T00:36:43-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-24 00:36:41"
- },
+ "generated_at": "2026-12-24T00:40:13-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-24 00:36:41"
+  },
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-24 00:33:09"
@@ -21,10 +22,6 @@
   {
    "title": "Blurred Meridian Lines",
    "started": "2026-12-24 00:19:08"
-  },
-  {
-   "title": "Peck of Pickled Peppers",
-   "started": "2026-12-24 00:15:07"
   }
  ]
 }
