@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T23:00:27-04:00",
+ "generated_at": "2026-12-23T23:03:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-23 23:00:24"
+  "title": "Yes",
+  "started": "2026-12-23 23:03:34"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-23 23:00:24"
+  },
   {
    "title": "The Storm Rolls In",
    "started": "2026-12-23 22:54:59"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-23 22:44:58"
-  },
-  {
-   "title": "Disobey Authority",
-   "started": "2026-12-23 22:41:34"
   }
  ]
 }
