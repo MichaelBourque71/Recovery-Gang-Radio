@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T13:39:54-04:00",
+ "generated_at": "2026-12-24T13:44:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mean Francine",
-  "started": "2026-12-24 13:39:51"
+  "title": "Half Truths, Whole Lies",
+  "started": "2026-12-24 13:44:25"
  },
  "previous": [
+  {
+   "title": "Mean Francine",
+   "started": "2026-12-24 13:39:51"
+  },
   {
    "title": "Dead Ideology ",
    "started": "2026-12-24 13:36:24"
@@ -21,10 +25,6 @@
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-24 13:25:51"
-  },
-  {
-   "title": "Here’s a Stack",
-   "started": "2026-12-24 13:22:49"
   }
  ]
 }
