@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T05:35:55-04:00",
+ "generated_at": "2026-12-24T05:40:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Get Off Your Knees",
-  "started": "2026-12-24 05:35:50"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-24 05:40:43"
  },
  "previous": [
+  {
+   "title": "Get Off Your Knees",
+   "started": "2026-12-24 05:35:50"
+  },
   {
    "title": "Freedom Wave",
    "started": "2026-12-24 05:32:40"
@@ -21,10 +25,6 @@
   {
    "title": "Living For Peace",
    "started": "2026-12-24 05:21:47"
-  },
-  {
-   "title": "Frogs In A Pot",
-   "started": "2026-12-24 05:18:40"
   }
  ]
 }
