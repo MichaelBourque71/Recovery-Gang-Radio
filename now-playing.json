@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T20:14:56-04:00",
+ "generated_at": "2026-12-23T20:20:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stop Killing Babies",
-  "started": "2026-12-23 20:14:54"
+  "title": "It Came Upon a Midnight Clear",
+  "started": "2026-12-23 20:20:04"
  },
  "previous": [
+  {
+   "title": "Stop Killing Babies",
+   "started": "2026-12-23 20:14:54"
+  },
   {
    "title": "420 Twice A Day",
    "started": "2026-12-23 20:13:01"
@@ -21,10 +25,6 @@
   {
    "title": "Silent Night",
    "started": "2026-12-23 20:02:50"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-23 19:59:00"
   }
  ]
 }
