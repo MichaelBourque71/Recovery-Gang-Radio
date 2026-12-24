@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T19:52:33-04:00",
+ "generated_at": "2026-12-24T19:56:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-24 19:52:32"
+  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+  "started": "2026-12-24 19:56:27"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-24 19:52:32"
+  },
   {
    "title": "Take Your Laws",
    "started": "2026-12-24 19:49:40"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-24 19:36:39"
-  },
-  {
-   "title": "Our Footprint On Your Ass",
-   "started": "2026-12-24 19:32:49"
   }
  ]
 }
