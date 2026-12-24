@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T20:08:01-04:00",
+ "generated_at": "2026-12-23T20:13:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Her Beaver Is Full of Ticks (Funk Version)",
-  "started": "2026-12-23 20:07:58"
+  "title": "420 Twice A Day",
+  "started": "2026-12-23 20:13:01"
  },
  "previous": [
+  {
+   "title": "Her Beaver Is Full of Ticks (Funk Version)",
+   "started": "2026-12-23 20:07:58"
+  },
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-23 20:04:46"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-23 19:54:07"
-  },
-  {
-   "title": "Feeling Froggy",
-   "started": "2026-12-23 19:50:31"
   }
  ]
 }
