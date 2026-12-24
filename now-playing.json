@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T05:58:29-04:00",
+ "generated_at": "2026-12-24T06:02:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-24 05:58:28"
+  "title": "Some People",
+  "started": "2026-12-24 06:02:55"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-24 05:58:28"
+  },
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-24 05:53:32"
@@ -21,10 +25,6 @@
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-24 05:40:43"
-  },
-  {
-   "title": "Get Off Your Knees",
-   "started": "2026-12-24 05:35:50"
   }
  ]
 }
