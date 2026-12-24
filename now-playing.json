@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T22:42:14-04:00",
+ "generated_at": "2026-12-23T22:44:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Disobey Authority",
-  "started": "2026-12-23 22:41:34"
+  "title": "Save A Motorcycle, Ride A Biker",
+  "started": "2026-12-23 22:44:58"
  },
  "previous": [
+  {
+   "title": "Disobey Authority",
+   "started": "2026-12-23 22:41:34"
+  },
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-23 22:37:54"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-23 22:27:11"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-23 22:22:22"
   }
  ]
 }
