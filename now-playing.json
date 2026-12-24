@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T08:43:05-04:00",
+ "generated_at": "2026-12-24T08:46:13-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Nobody Wants To See Your Gut ",
-  "started": "2026-12-24 08:43:03"
+  "title": "Monopoly Mark",
+  "started": "2026-12-24 08:46:08"
  },
  "previous": [
+  {
+   "title": "Nobody Wants To See Your Gut ",
+   "started": "2026-12-24 08:43:03"
+  },
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-24 08:39:26"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-24 08:28:37"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-24 08:21:54"
   }
  ]
 }
