@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:06:18-04:00",
+ "generated_at": "2026-12-24T16:08:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Reality vs. Delusion",
-  "started": "2026-12-24 16:06:16"
+  "title": "Weaponized Children",
+  "started": "2026-12-24 16:08:51"
  },
  "previous": [
+  {
+   "title": "Reality vs. Delusion",
+   "started": "2026-12-24 16:06:16"
+  },
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-24 16:02:39"
@@ -21,10 +25,6 @@
   {
    "title": "Sometimes It Takes A Breakdown",
    "started": "2026-12-24 15:46:28"
-  },
-  {
-   "title": "Allah Abracadabra",
-   "started": "2026-12-24 15:41:59"
   }
  ]
 }
