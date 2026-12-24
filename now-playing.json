@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T12:44:59-04:00",
+ "generated_at": "2026-12-24T12:47:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Cognitively Deceased",
-  "started": "2026-12-24 12:44:56"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-24 12:47:51"
  },
  "previous": [
+  {
+   "title": "Cognitively Deceased",
+   "started": "2026-12-24 12:44:56"
+  },
   {
    "title": "Alignment",
    "started": "2026-12-24 12:40:36"
@@ -21,10 +25,6 @@
   {
    "title": "Invisible String",
    "started": "2026-12-24 12:27:13"
-  },
-  {
-   "title": "Gavin Newsom, But Not Much",
-   "started": "2026-12-24 12:25:12"
   }
  ]
 }
