@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T12:52:04-04:00",
+ "generated_at": "2026-12-24T12:56:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Truth, No Cheers",
-  "started": "2026-12-24 12:51:59"
+  "title": "Unstoppable Force",
+  "started": "2026-12-24 12:56:17"
  },
  "previous": [
+  {
+   "title": "Hard Truth, No Cheers",
+   "started": "2026-12-24 12:51:59"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-24 12:47:51"
@@ -21,10 +25,6 @@
   {
    "title": "Mainstream Media",
    "started": "2026-12-24 12:35:35"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2)",
-   "started": "2026-12-24 12:31:36"
   }
  ]
 }
