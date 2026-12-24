@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:39:52-04:00",
+ "generated_at": "2026-12-24T16:43:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It's Not Happy Holidays, It's Merry Christmas",
-  "started": "2026-12-24 16:39:48"
+  "title": "Hack It Or Slash It",
+  "started": "2026-12-24 16:43:54"
  },
  "previous": [
+  {
+   "title": "It's Not Happy Holidays, It's Merry Christmas",
+   "started": "2026-12-24 16:39:48"
+  },
   {
    "title": "We Are Done Being Silent",
    "started": "2026-12-24 16:33:56"
@@ -21,10 +25,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-24 16:20:45"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-24 16:16:33"
   }
  ]
 }
