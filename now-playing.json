@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T23:41:00-04:00",
+ "generated_at": "2026-12-23T23:44:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Parliament Hill Stinks",
-  "started": "2026-12-23 23:40:55"
+  "title": "Joy to the World",
+  "started": "2026-12-23 23:44:21"
  },
  "previous": [
+  {
+   "title": "Parliament Hill Stinks",
+   "started": "2026-12-23 23:40:55"
+  },
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-23 23:35:53"
@@ -21,10 +25,6 @@
   {
    "title": "Day And Night",
    "started": "2026-12-23 23:24:27"
-  },
-  {
-   "title": "When Opportunity Knocks",
-   "started": "2026-12-23 23:20:51"
   }
  ]
 }
