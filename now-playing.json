@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T07:22:20-04:00",
+ "generated_at": "2026-12-24T07:23:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Angels We Have Heard on High",
-  "started": "2026-12-24 07:22:16"
+  "title": "Fuck Winter",
+  "started": "2026-12-24 07:23:00"
  },
  "previous": [
+  {
+   "title": "Angels We Have Heard on High",
+   "started": "2026-12-24 07:22:16"
+  },
   {
    "title": "O Little Town of Bethlehem",
    "started": "2026-12-24 07:20:56"
@@ -21,10 +25,6 @@
   {
    "title": "How Many Times Can You Patch A Road",
    "started": "2026-12-24 07:08:48"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-24 07:06:16"
   }
  ]
 }
