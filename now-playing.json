@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T07:23:03-04:00",
+ "generated_at": "2026-12-24T07:28:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Fuck Winter",
-  "started": "2026-12-24 07:23:00"
+  "title": "If You Keep on Complyin’",
+  "started": "2026-12-24 07:27:56"
  },
  "previous": [
+  {
+   "title": "Fuck Winter",
+   "started": "2026-12-24 07:23:00"
+  },
   {
    "title": "Angels We Have Heard on High",
    "started": "2026-12-24 07:22:16"
@@ -21,10 +25,6 @@
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-24 07:12:13"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-24 07:08:48"
   }
  ]
 }
