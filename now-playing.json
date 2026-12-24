@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T19:44:11-04:00",
+ "generated_at": "2026-12-24T19:49:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Beer Goggles And Boondoggles",
-  "started": "2026-12-24 19:44:09"
+  "title": "Take Your Laws",
+  "started": "2026-12-24 19:49:40"
  },
  "previous": [
+  {
+   "title": "Beer Goggles And Boondoggles",
+   "started": "2026-12-24 19:44:09"
+  },
   {
    "title": "Upgraded",
    "started": "2026-12-24 19:40:24"
@@ -21,10 +25,6 @@
   {
    "title": "Will The World Ever Be Decent Again",
    "started": "2026-12-24 19:26:47"
-  },
-  {
-   "title": "Gear Jammin’ Road Hammer",
-   "started": "2026-12-24 19:22:38"
   }
  ]
 }
