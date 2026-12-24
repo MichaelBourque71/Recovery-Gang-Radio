@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T06:18:19-04:00",
+ "generated_at": "2026-12-24T06:25:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mystical Journey",
-  "started": "2026-12-24 06:18:15"
+  "title": "Written By The Victors",
+  "started": "2026-12-24 06:24:59"
  },
  "previous": [
+  {
+   "title": "Mystical Journey",
+   "started": "2026-12-24 06:18:15"
+  },
   {
    "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
    "started": "2026-12-24 06:14:19"
@@ -21,10 +25,6 @@
   {
    "title": "Some People",
    "started": "2026-12-24 06:02:55"
-  },
-  {
-   "title": "GUMMERS",
-   "started": "2026-12-24 05:58:28"
   }
  ]
 }
