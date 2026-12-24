@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T14:25:30-04:00",
+ "generated_at": "2026-12-24T14:29:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-24 14:25:26"
+  "title": "Doughnut Doug",
+  "started": "2026-12-24 14:29:24"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-24 14:25:26"
+  },
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-24 14:21:31"
@@ -21,10 +25,6 @@
   {
    "title": "No Parade for the Broken",
    "started": "2026-12-24 14:08:03"
-  },
-  {
-   "title": "Fecal Matter Ejector Ring",
-   "started": "2026-12-24 14:04:28"
   }
  ]
 }
