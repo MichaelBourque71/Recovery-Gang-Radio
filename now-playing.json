@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T01:07:23-04:00",
+ "generated_at": "2026-12-24T01:09:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Acid Freak",
-  "started": "2026-12-24 01:07:21"
+  "title": "Feel Alright",
+  "started": "2026-12-24 01:09:43"
  },
  "previous": [
+  {
+   "title": "Acid Freak",
+   "started": "2026-12-24 01:07:21"
+  },
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-24 01:03:36"
@@ -21,10 +25,6 @@
   {
    "title": "Democracy on Life Support",
    "started": "2026-12-24 00:50:49"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-24 00:45:07"
   }
  ]
 }
