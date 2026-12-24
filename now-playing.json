@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T07:54:13-04:00",
+ "generated_at": "2026-12-24T07:58:51-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Rubber Duck On The Dash (Part 2)",
-  "started": "2026-12-24 07:54:11"
+  "title": "Canada, Rise Up!!",
+  "started": "2026-12-24 07:58:50"
  },
  "previous": [
+  {
+   "title": "Rubber Duck On The Dash (Part 2)",
+   "started": "2026-12-24 07:54:11"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-24 07:50:35"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-24 07:37:11"
-  },
-  {
-   "title": "Two Joints To Fly Right",
-   "started": "2026-12-24 07:33:38"
   }
  ]
 }
