@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T02:14:37-04:00",
+ "generated_at": "2026-12-24T02:17:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "City of Fading Shadows",
-  "started": "2026-12-24 02:14:36"
+  "title": "Go Go, Gadget Wiener",
+  "started": "2026-12-24 02:17:12"
  },
  "previous": [
+  {
+   "title": "City of Fading Shadows",
+   "started": "2026-12-24 02:14:36"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-24 02:10:06"
@@ -21,10 +25,6 @@
   {
    "title": "The Left Lies",
    "started": "2026-12-24 01:58:19"
-  },
-  {
-   "title": "He Came Home (But He Wasn't The Same)",
-   "started": "2026-12-24 01:54:26"
   }
  ]
 }
