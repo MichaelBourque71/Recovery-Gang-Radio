@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T23:24:28-04:00",
+ "generated_at": "2026-12-23T23:29:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Day And Night",
-  "started": "2026-12-23 23:24:27"
+  "title": "The Wrangler Hotel",
+  "started": "2026-12-23 23:29:03"
  },
  "previous": [
+  {
+   "title": "Day And Night",
+   "started": "2026-12-23 23:24:27"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-23 23:20:51"
@@ -21,10 +25,6 @@
   {
    "title": "Leftists Can Go Fuck Themselves",
    "started": "2026-12-23 23:07:03"
-  },
-  {
-   "title": "Yes",
-   "started": "2026-12-23 23:03:34"
   }
  ]
 }
