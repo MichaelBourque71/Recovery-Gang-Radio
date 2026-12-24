@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T13:11:12-04:00",
+ "generated_at": "2026-12-24T13:14:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Muscle Cars & Motorcycles",
-  "started": "2026-12-24 13:11:07"
+  "title": "Show The World My Beaver",
+  "started": "2026-12-24 13:14:52"
  },
  "previous": [
+  {
+   "title": "Muscle Cars & Motorcycles",
+   "started": "2026-12-24 13:11:07"
+  },
   {
    "title": "Thin Skull Recruit",
    "started": "2026-12-24 13:08:35"
@@ -21,10 +25,6 @@
   {
    "title": "Unstoppable Force",
    "started": "2026-12-24 12:56:17"
-  },
-  {
-   "title": "Hard Truth, No Cheers",
-   "started": "2026-12-24 12:51:59"
   }
  ]
 }
