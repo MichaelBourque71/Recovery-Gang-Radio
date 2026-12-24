@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T14:49:12-04:00",
+ "generated_at": "2026-12-24T14:50:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Came Upon a Midnight Clear",
-  "started": "2026-12-24 14:49:08"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-24 14:50:56"
  },
  "previous": [
+  {
+   "title": "It Came Upon a Midnight Clear",
+   "started": "2026-12-24 14:49:08"
+  },
   {
    "title": "Start Living Again",
    "started": "2026-12-24 14:44:45"
@@ -21,10 +25,6 @@
   {
    "title": "Lines In Stone",
    "started": "2026-12-24 14:34:17"
-  },
-  {
-   "title": "Stand for Freedom",
-   "started": "2026-12-24 14:31:23"
   }
  ]
 }
