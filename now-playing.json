@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T09:44:49-04:00",
+ "generated_at": "2026-12-24T09:47:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-24 09:44:46"
+  "title": "Keep On Complyin'",
+  "started": "2026-12-24 09:47:52"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-24 09:44:46"
+  },
   {
    "title": "Stolen Democracy",
    "started": "2026-12-24 09:41:19"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-24 09:28:54"
-  },
-  {
-   "title": "The Its And Or Thems",
-   "started": "2026-12-24 09:25:04"
   }
  ]
 }
