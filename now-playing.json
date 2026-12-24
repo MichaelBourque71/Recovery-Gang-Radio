@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T17:42:56-04:00",
+ "generated_at": "2026-12-24T17:47:01-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-24 17:42:53"
+  "title": "Yes",
+  "started": "2026-12-24 17:47:00"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-24 17:42:53"
+  },
   {
    "title": "Honourable, My Ass!! (silentH)",
    "started": "2026-12-24 17:38:27"
@@ -21,10 +25,6 @@
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-24 17:24:50"
-  },
-  {
-   "title": "Back Down While You Still Can",
-   "started": "2026-12-24 17:19:43"
   }
  ]
 }
