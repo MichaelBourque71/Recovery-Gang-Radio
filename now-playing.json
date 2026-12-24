@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-23T20:32:39-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "I’m A Cougar-Beaver Hunter",
-  "started": "2026-12-23 20:32:34"
- },
+ "generated_at": "2026-12-23T20:37:07-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "I’m A Cougar-Beaver Hunter",
+   "started": "2026-12-23 20:32:34"
+  },
   {
    "title": "I Like The Strains That Give Me The Giggles",
    "started": "2026-12-23 20:29:52"
@@ -21,10 +22,6 @@
   {
    "title": "It Came Upon a Midnight Clear",
    "started": "2026-12-23 20:20:04"
-  },
-  {
-   "title": "Stop Killing Babies",
-   "started": "2026-12-23 20:14:54"
   }
  ]
 }
