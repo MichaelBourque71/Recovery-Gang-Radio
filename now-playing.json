@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T05:02:43-04:00",
+ "generated_at": "2026-12-24T05:05:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Saw Three Ships - O Come All Ye Faithful",
-  "started": "2026-12-24 05:02:42"
+  "title": "There Was A Time",
+  "started": "2026-12-24 05:05:55"
  },
  "previous": [
+  {
+   "title": "I Saw Three Ships - O Come All Ye Faithful",
+   "started": "2026-12-24 05:02:42"
+  },
   {
    "title": "The Prayer In The Noise",
    "started": "2026-12-24 04:55:32"
@@ -21,10 +25,6 @@
   {
    "title": "Legal Ain’t Right",
    "started": "2026-12-24 04:43:55"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-24 04:40:50"
   }
  ]
 }
