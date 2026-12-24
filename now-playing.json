@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T22:31:11-04:00",
+ "generated_at": "2026-12-23T22:34:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Logan Act Blues",
-  "started": "2026-12-23 22:31:10"
+  "title": "There’s Some Truth To The Lies",
+  "started": "2026-12-23 22:34:35"
  },
  "previous": [
+  {
+   "title": "The Logan Act Blues",
+   "started": "2026-12-23 22:31:10"
+  },
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-23 22:27:11"
@@ -21,10 +25,6 @@
   {
    "title": "Duck On The Dash",
    "started": "2026-12-23 22:14:45"
-  },
-  {
-   "title": "The Last of the Highwaymen",
-   "started": "2026-12-23 22:09:14"
   }
  ]
 }
