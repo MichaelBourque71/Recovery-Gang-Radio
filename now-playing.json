@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T12:31:38-04:00",
+ "generated_at": "2026-12-24T12:35:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-24 12:31:36"
+  "title": "Mainstream Media",
+  "started": "2026-12-24 12:35:35"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-24 12:31:36"
+  },
   {
    "title": "Invisible String",
    "started": "2026-12-24 12:27:13"
@@ -21,10 +25,6 @@
   {
    "title": "Follow The Trail",
    "started": "2026-12-24 12:19:00"
-  },
-  {
-   "title": "Hip-hop Saved My Life",
-   "started": "2026-12-24 12:15:42"
   }
  ]
 }
