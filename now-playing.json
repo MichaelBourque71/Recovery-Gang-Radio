@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T06:25:02-04:00",
+ "generated_at": "2026-12-24T06:29:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-24 06:24:59"
+  "title": "Putz in a Suit",
+  "started": "2026-12-24 06:28:59"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-24 06:24:59"
+  },
   {
    "title": "Mystical Journey",
    "started": "2026-12-24 06:18:15"
@@ -21,10 +25,6 @@
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-24 06:06:10"
-  },
-  {
-   "title": "Some People",
-   "started": "2026-12-24 06:02:55"
   }
  ]
 }
