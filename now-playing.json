@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T02:40:46-04:00",
+ "generated_at": "2026-12-24T02:45:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Greedy Bitch",
-  "started": "2026-12-24 02:40:44"
+  "title": "Day And Night",
+  "started": "2026-12-24 02:45:11"
  },
  "previous": [
+  {
+   "title": "Greedy Bitch",
+   "started": "2026-12-24 02:40:44"
+  },
   {
    "title": "Breath Of Policy",
    "started": "2026-12-24 02:35:40"
@@ -21,10 +25,6 @@
   {
    "title": "Hark! The Herald Angels Sing",
    "started": "2026-12-24 02:25:36"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-24 02:21:08"
   }
  ]
 }
