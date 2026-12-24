@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T08:18:24-04:00",
+ "generated_at": "2026-12-24T08:21:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Upgraded",
-  "started": "2026-12-24 08:18:20"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-24 08:21:54"
  },
  "previous": [
+  {
+   "title": "Upgraded",
+   "started": "2026-12-24 08:18:20"
+  },
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-24 08:11:53"
@@ -21,10 +25,6 @@
   {
    "title": "Canada, Rise Up!!",
    "started": "2026-12-24 07:58:50"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-24 07:54:11"
   }
  ]
 }
