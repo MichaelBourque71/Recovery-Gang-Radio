@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T15:26:48-04:00",
+ "generated_at": "2026-12-24T15:31:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Wrong Hole, Wrong Goal (Reggae version)",
-  "started": "2026-12-24 15:26:43"
+  "title": "Burn It Slow",
+  "started": "2026-12-24 15:31:48"
  },
  "previous": [
+  {
+   "title": "Wrong Hole, Wrong Goal (Reggae version)",
+   "started": "2026-12-24 15:26:43"
+  },
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-24 15:22:02"
@@ -21,10 +25,6 @@
   {
    "title": "Just Be Who You Are",
    "started": "2026-12-24 15:10:57"
-  },
-  {
-   "title": "I Saw Three Ships - O Come All Ye Faithful",
-   "started": "2026-12-24 15:07:34"
   }
  ]
 }
