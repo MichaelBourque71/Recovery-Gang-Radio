@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T13:04:17-04:00",
+ "generated_at": "2026-12-24T13:08:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-24 13:04:15"
+  "title": "Thin Skull Recruit",
+  "started": "2026-12-24 13:08:35"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-24 13:04:15"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-24 12:59:42"
@@ -21,10 +25,6 @@
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-24 12:47:51"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-24 12:44:56"
   }
  ]
 }
