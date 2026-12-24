@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T12:27:15-04:00",
+ "generated_at": "2026-12-24T12:31:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Invisible String",
-  "started": "2026-12-24 12:27:13"
+  "title": "Go Go, Gadget Wiener (Part 2)",
+  "started": "2026-12-24 12:31:36"
  },
  "previous": [
+  {
+   "title": "Invisible String",
+   "started": "2026-12-24 12:27:13"
+  },
   {
    "title": "Gavin Newsom, But Not Much",
    "started": "2026-12-24 12:25:12"
@@ -21,10 +25,6 @@
   {
    "title": "Hip-hop Saved My Life",
    "started": "2026-12-24 12:15:42"
-  },
-  {
-   "title": "Joy to the World",
-   "started": "2026-12-24 12:14:27"
   }
  ]
 }
