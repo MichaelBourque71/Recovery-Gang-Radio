@@ -1,11 +1,12 @@
 {
- "generated_at": "2026-12-23T22:14:47-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "Duck On The Dash",
-  "started": "2026-12-23 22:14:45"
- },
+ "generated_at": "2026-12-23T22:18:08-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
+  {
+   "title": "Duck On The Dash",
+   "started": "2026-12-23 22:14:45"
+  },
   {
    "title": "The Last of the Highwaymen",
    "started": "2026-12-23 22:09:14"
@@ -21,10 +22,6 @@
   {
    "title": "Make Insane Asylums Great Again",
    "started": "2026-12-23 21:55:10"
-  },
-  {
-   "title": "Low-End Disorder",
-   "started": "2026-12-23 21:51:02"
   }
  ]
 }
