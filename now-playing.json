@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T08:07:56-04:00",
+ "generated_at": "2026-12-24T08:11:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Inmates Are Running The Asylum",
-  "started": "2026-12-24 08:07:54"
+  "title": "NOT YOUR THRONE",
+  "started": "2026-12-24 08:11:53"
  },
  "previous": [
+  {
+   "title": "The Inmates Are Running The Asylum",
+   "started": "2026-12-24 08:07:54"
+  },
   {
    "title": "Stranger Danger",
    "started": "2026-12-24 08:03:56"
@@ -21,10 +25,6 @@
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-24 07:50:35"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-24 07:44:47"
   }
  ]
 }
