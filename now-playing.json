@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T21:11:20-04:00",
+ "generated_at": "2026-12-23T21:15:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-23 21:11:16"
+  "title": "I Do What I Want",
+  "started": "2026-12-23 21:15:34"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-23 21:11:16"
+  },
   {
    "title": "I’m A Vagitarian",
    "started": "2026-12-23 21:07:21"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-23 20:49:45"
-  },
-  {
-   "title": "Gaslight Halo",
-   "started": "2026-12-23 20:45:37"
   }
  ]
 }
