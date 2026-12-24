@@ -1,11 +1,19 @@
 {
- "generated_at": "2026-12-23T20:29:30-04:00",
+ "generated_at": "2026-12-23T20:32:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Glaze On The Meat",
-  "started": "2026-12-23 20:25:49"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-23 20:32:34"
  },
  "previous": [
+  {
+   "title": "I Like The Strains That Give Me The Giggles",
+   "started": "2026-12-23 20:29:52"
+  },
+  {
+   "title": "Glaze On The Meat",
+   "started": "2026-12-23 20:25:49"
+  },
   {
    "title": "You",
    "started": "2026-12-23 20:21:54"
@@ -17,14 +25,6 @@
   {
    "title": "Stop Killing Babies",
    "started": "2026-12-23 20:14:54"
-  },
-  {
-   "title": "420 Twice A Day",
-   "started": "2026-12-23 20:13:01"
-  },
-  {
-   "title": "Her Beaver Is Full of Ticks (Funk Version)",
-   "started": "2026-12-23 20:07:58"
   }
  ]
 }
