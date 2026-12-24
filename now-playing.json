@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T05:46:52-04:00",
+ "generated_at": "2026-12-24T05:49:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "You Don’t Own Me",
-  "started": "2026-12-24 05:46:52"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-24 05:49:33"
  },
  "previous": [
+  {
+   "title": "You Don’t Own Me",
+   "started": "2026-12-24 05:46:52"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-24 05:40:43"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-24 05:29:48"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-24 05:25:20"
   }
  ]
 }
