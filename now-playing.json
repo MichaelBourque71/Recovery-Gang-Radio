@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T14:44:50-04:00",
+ "generated_at": "2026-12-24T14:49:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Start Living Again",
-  "started": "2026-12-24 14:44:45"
+  "title": "It Came Upon a Midnight Clear",
+  "started": "2026-12-24 14:49:08"
  },
  "previous": [
+  {
+   "title": "Start Living Again",
+   "started": "2026-12-24 14:44:45"
+  },
   {
    "title": "If You Keep on Complyin’",
    "started": "2026-12-24 14:42:45"
@@ -21,10 +25,6 @@
   {
    "title": "Stand for Freedom",
    "started": "2026-12-24 14:31:23"
-  },
-  {
-   "title": "Doughnut Doug",
-   "started": "2026-12-24 14:29:24"
   }
  ]
 }
