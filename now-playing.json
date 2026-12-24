@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T10:52:50-04:00",
+ "generated_at": "2026-12-24T10:57:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Do What I Want",
-  "started": "2026-12-24 10:52:50"
+  "title": "Moldy Cat Puke on the Carpet",
+  "started": "2026-12-24 10:57:51"
  },
  "previous": [
+  {
+   "title": "I Do What I Want",
+   "started": "2026-12-24 10:52:50"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-24 10:48:46"
@@ -21,10 +25,6 @@
   {
    "title": "I Think My Ex Rides A Broom",
    "started": "2026-12-24 10:37:44"
-  },
-  {
-   "title": "Painted Signals",
-   "started": "2026-12-24 10:34:07"
   }
  ]
 }
