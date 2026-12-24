@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T23:44:26-04:00",
+ "generated_at": "2026-12-23T23:45:38-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Joy to the World",
-  "started": "2026-12-23 23:44:21"
+  "title": "Won't Stop Being Me",
+  "started": "2026-12-23 23:45:36"
  },
  "previous": [
+  {
+   "title": "Joy to the World",
+   "started": "2026-12-23 23:44:21"
+  },
   {
    "title": "Parliament Hill Stinks",
    "started": "2026-12-23 23:40:55"
@@ -21,10 +25,6 @@
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-23 23:29:03"
-  },
-  {
-   "title": "Day And Night",
-   "started": "2026-12-23 23:24:27"
   }
  ]
 }
