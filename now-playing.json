@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T06:29:04-04:00",
+ "generated_at": "2026-12-24T06:32:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-24 06:28:59"
+  "title": "Hard Way",
+  "started": "2026-12-24 06:32:30"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-24 06:28:59"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-24 06:24:59"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-24 06:10:34"
-  },
-  {
-   "title": "Whatever You Call ’Em",
-   "started": "2026-12-24 06:06:10"
   }
  ]
 }
