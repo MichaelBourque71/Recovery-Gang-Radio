@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T14:29:25-04:00",
+ "generated_at": "2026-12-24T14:31:26-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Doughnut Doug",
-  "started": "2026-12-24 14:29:24"
+  "title": "Stand for Freedom",
+  "started": "2026-12-24 14:31:23"
  },
  "previous": [
+  {
+   "title": "Doughnut Doug",
+   "started": "2026-12-24 14:29:24"
+  },
   {
    "title": "The Inmates Are Running The Asylum",
    "started": "2026-12-24 14:25:26"
@@ -21,10 +25,6 @@
   {
    "title": "Clown In A Crown",
    "started": "2026-12-24 14:12:41"
-  },
-  {
-   "title": "No Parade for the Broken",
-   "started": "2026-12-24 14:08:03"
   }
  ]
 }
