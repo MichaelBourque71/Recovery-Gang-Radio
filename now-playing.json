@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T15:31:49-04:00",
+ "generated_at": "2026-12-24T15:36:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Burn It Slow",
-  "started": "2026-12-24 15:31:48"
+  "title": "Silent Night",
+  "started": "2026-12-24 15:36:09"
  },
  "previous": [
+  {
+   "title": "Burn It Slow",
+   "started": "2026-12-24 15:31:48"
+  },
   {
    "title": "Wrong Hole, Wrong Goal (Reggae version)",
    "started": "2026-12-24 15:26:43"
@@ -21,10 +25,6 @@
   {
    "title": "Burn Through The Spin",
    "started": "2026-12-24 15:14:37"
-  },
-  {
-   "title": "Just Be Who You Are",
-   "started": "2026-12-24 15:10:57"
   }
  ]
 }
