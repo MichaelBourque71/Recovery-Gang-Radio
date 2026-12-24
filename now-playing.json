@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T12:25:12-04:00",
+ "generated_at": "2026-12-24T12:27:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gavin Newsom, But Not Much",
-  "started": "2026-12-24 12:25:12"
+  "title": "Invisible String",
+  "started": "2026-12-24 12:27:13"
  },
  "previous": [
+  {
+   "title": "Gavin Newsom, But Not Much",
+   "started": "2026-12-24 12:25:12"
+  },
   {
    "title": "Time For Talking",
    "started": "2026-12-24 12:22:01"
@@ -21,10 +25,6 @@
   {
    "title": "Joy to the World",
    "started": "2026-12-24 12:14:27"
-  },
-  {
-   "title": "The Logan Act Blues",
-   "started": "2026-12-24 12:11:01"
   }
  ]
 }
