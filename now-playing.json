@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T03:50:26-04:00",
+ "generated_at": "2026-12-24T03:54:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-24 03:50:24"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-24 03:54:17"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-24 03:50:24"
+  },
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-24 03:48:04"
@@ -21,10 +25,6 @@
   {
    "title": "Man With the Backbone",
    "started": "2026-12-24 03:36:53"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-24 03:31:41"
   }
  ]
 }
