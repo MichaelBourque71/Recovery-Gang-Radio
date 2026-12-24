@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:16:34-04:00",
+ "generated_at": "2026-12-24T16:20:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Morganna (The Kissing Bandit)",
-  "started": "2026-12-24 16:16:33"
+  "title": "Make Insane Asylums Great Again",
+  "started": "2026-12-24 16:20:45"
  },
  "previous": [
+  {
+   "title": "Morganna (The Kissing Bandit)",
+   "started": "2026-12-24 16:16:33"
+  },
   {
    "title": "The Wrangler Hotel",
    "started": "2026-12-24 16:12:03"
@@ -21,10 +25,6 @@
   {
    "title": "Fight For Your Right To Breathe",
    "started": "2026-12-24 16:02:39"
-  },
-  {
-   "title": "There's Still Hope",
-   "started": "2026-12-24 15:55:40"
   }
  ]
 }
