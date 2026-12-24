@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T06:06:14-04:00",
+ "generated_at": "2026-12-24T06:10:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whatever You Call ’Em",
-  "started": "2026-12-24 06:06:10"
+  "title": "Real Stupidity Versus Artificial Intelligence ",
+  "started": "2026-12-24 06:10:34"
  },
  "previous": [
+  {
+   "title": "Whatever You Call ’Em",
+   "started": "2026-12-24 06:06:10"
+  },
   {
    "title": "Some People",
    "started": "2026-12-24 06:02:55"
@@ -21,10 +25,6 @@
   {
    "title": "Straight Ahead Jed",
    "started": "2026-12-24 05:49:33"
-  },
-  {
-   "title": "You Don’t Own Me",
-   "started": "2026-12-24 05:46:52"
   }
  ]
 }
