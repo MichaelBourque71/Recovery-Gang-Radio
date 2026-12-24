@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T19:36:40-04:00",
+ "generated_at": "2026-12-24T19:40:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-24 19:36:39"
+  "title": "Upgraded",
+  "started": "2026-12-24 19:40:24"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-24 19:36:39"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-24 19:32:49"
@@ -21,10 +25,6 @@
   {
    "title": "I'm Ready For This",
    "started": "2026-12-24 19:18:43"
-  },
-  {
-   "title": "Go Go, Gadget Wiener (Part 2) (Hard Rock Version)",
-   "started": "2026-12-24 19:13:53"
   }
  ]
 }
