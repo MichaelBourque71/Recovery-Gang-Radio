@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T13:08:38-04:00",
+ "generated_at": "2026-12-24T13:11:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Thin Skull Recruit",
-  "started": "2026-12-24 13:08:35"
+  "title": "Muscle Cars & Motorcycles",
+  "started": "2026-12-24 13:11:07"
  },
  "previous": [
+  {
+   "title": "Thin Skull Recruit",
+   "started": "2026-12-24 13:08:35"
+  },
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-24 13:04:15"
@@ -21,10 +25,6 @@
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-24 12:51:59"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-24 12:47:51"
   }
  ]
 }
