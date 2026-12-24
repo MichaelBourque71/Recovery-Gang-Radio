@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T08:49:27-04:00",
+ "generated_at": "2026-12-24T08:53:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go, Gadget Wiener (Part 2)",
-  "started": "2026-12-24 08:49:23"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-24 08:53:33"
  },
  "previous": [
+  {
+   "title": "Go Go, Gadget Wiener (Part 2)",
+   "started": "2026-12-24 08:49:23"
+  },
   {
    "title": "Monopoly Mark",
    "started": "2026-12-24 08:46:08"
@@ -21,10 +25,6 @@
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-24 08:36:14"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-24 08:31:56"
   }
  ]
 }
