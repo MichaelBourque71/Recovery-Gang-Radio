@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:12:06-04:00",
+ "generated_at": "2026-12-24T16:16:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Wrangler Hotel",
-  "started": "2026-12-24 16:12:03"
+  "title": "Morganna (The Kissing Bandit)",
+  "started": "2026-12-24 16:16:33"
  },
  "previous": [
+  {
+   "title": "The Wrangler Hotel",
+   "started": "2026-12-24 16:12:03"
+  },
   {
    "title": "Weaponized Children",
    "started": "2026-12-24 16:08:51"
@@ -21,10 +25,6 @@
   {
    "title": "There's Still Hope",
    "started": "2026-12-24 15:55:40"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-12-24 15:50:51"
   }
  ]
 }
