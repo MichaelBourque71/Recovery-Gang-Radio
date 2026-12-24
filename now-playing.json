@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T09:25:07-04:00",
+ "generated_at": "2026-12-24T09:28:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Its And Or Thems",
-  "started": "2026-12-24 09:25:04"
+  "title": "I Have Something to Say",
+  "started": "2026-12-24 09:28:54"
  },
  "previous": [
+  {
+   "title": "The Its And Or Thems",
+   "started": "2026-12-24 09:25:04"
+  },
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-24 09:20:55"
@@ -21,10 +25,6 @@
   {
    "title": "So Take a Chance",
    "started": "2026-12-24 09:06:25"
-  },
-  {
-   "title": "People Think I’m Crazy",
-   "started": "2026-12-24 09:01:47"
   }
  ]
 }
