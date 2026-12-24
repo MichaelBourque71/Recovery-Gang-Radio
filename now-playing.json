@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T12:56:20-04:00",
+ "generated_at": "2026-12-24T12:59:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Unstoppable Force",
-  "started": "2026-12-24 12:56:17"
+  "title": "It Was Time",
+  "started": "2026-12-24 12:59:42"
  },
  "previous": [
+  {
+   "title": "Unstoppable Force",
+   "started": "2026-12-24 12:56:17"
+  },
   {
    "title": "Hard Truth, No Cheers",
    "started": "2026-12-24 12:51:59"
@@ -21,10 +25,6 @@
   {
    "title": "Alignment",
    "started": "2026-12-24 12:40:36"
-  },
-  {
-   "title": "Mainstream Media",
-   "started": "2026-12-24 12:35:35"
   }
  ]
 }
