@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T05:05:57-04:00",
+ "generated_at": "2026-12-24T05:10:08-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-24 05:05:55"
+  "title": "The Woke Baby Sissy Dance 😂",
+  "started": "2026-12-24 05:10:08"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-24 05:05:55"
+  },
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-24 05:02:42"
@@ -21,10 +25,6 @@
   {
    "title": "Youth In Asia",
    "started": "2026-12-24 04:47:59"
-  },
-  {
-   "title": "Legal Ain’t Right",
-   "started": "2026-12-24 04:43:55"
   }
  ]
 }
