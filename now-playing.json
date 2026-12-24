@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T20:13:05-04:00",
+ "generated_at": "2026-12-23T20:14:56-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-23 20:13:01"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-23 20:14:54"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-23 20:13:01"
+  },
   {
    "title": "Her Beaver Is Full of Ticks (Funk Version)",
    "started": "2026-12-23 20:07:58"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-23 19:59:00"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-23 19:54:07"
   }
  ]
 }
