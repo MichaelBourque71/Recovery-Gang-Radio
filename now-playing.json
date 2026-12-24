@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T07:44:49-04:00",
+ "generated_at": "2026-12-24T07:50:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Your Feet on Steady Ground",
-  "started": "2026-12-24 07:44:47"
+  "title": "Go Go, Gadget Beaver!🦫 ",
+  "started": "2026-12-24 07:50:35"
  },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-24 07:44:47"
+  },
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-24 07:40:57"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-24 07:29:56"
-  },
-  {
-   "title": "If You Keep on Complyin’",
-   "started": "2026-12-24 07:27:56"
   }
  ]
 }
