@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T10:13:19-04:00",
+ "generated_at": "2026-12-24T10:17:10-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Every Room’s a Lie",
-  "started": "2026-12-24 10:13:14"
+  "title": "I'm Ready For This",
+  "started": "2026-12-24 10:17:09"
  },
  "previous": [
+  {
+   "title": "Every Room’s a Lie",
+   "started": "2026-12-24 10:13:14"
+  },
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-24 10:08:28"
@@ -21,10 +25,6 @@
   {
    "title": "Carney Is Great At Creating Jobs (In The USA)",
    "started": "2026-12-24 09:55:12"
-  },
-  {
-   "title": "Hack It Or Slash It",
-   "started": "2026-12-24 09:51:38"
   }
  ]
 }
