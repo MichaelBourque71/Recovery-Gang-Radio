@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T04:11:54-04:00",
+ "generated_at": "2026-12-24T04:15:15-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-24 04:11:51"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-24 04:15:11"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-24 04:11:51"
+  },
   {
    "title": "Jesus Is The Phoenix",
    "started": "2026-12-24 04:07:43"
@@ -21,10 +25,6 @@
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-24 03:54:17"
-  },
-  {
-   "title": "One More Night",
-   "started": "2026-12-24 03:50:24"
   }
  ]
 }
