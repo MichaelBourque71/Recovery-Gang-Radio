@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T19:26:50-04:00",
+ "generated_at": "2026-12-24T19:32:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Will The World Ever Be Decent Again",
-  "started": "2026-12-24 19:26:47"
+  "title": "Our Footprint On Your Ass",
+  "started": "2026-12-24 19:32:49"
  },
  "previous": [
+  {
+   "title": "Will The World Ever Be Decent Again",
+   "started": "2026-12-24 19:26:47"
+  },
   {
    "title": "Gear Jammin’ Road Hammer",
    "started": "2026-12-24 19:22:38"
@@ -21,10 +25,6 @@
   {
    "title": "Weed Coughs",
    "started": "2026-12-24 19:09:25"
-  },
-  {
-   "title": "Space Cadet",
-   "started": "2026-12-24 19:05:36"
   }
  ]
 }
