@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T05:21:49-04:00",
+ "generated_at": "2026-12-24T05:25:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Living For Peace",
-  "started": "2026-12-24 05:21:47"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-24 05:25:20"
  },
  "previous": [
+  {
+   "title": "Living For Peace",
+   "started": "2026-12-24 05:21:47"
+  },
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-24 05:18:40"
@@ -21,10 +25,6 @@
   {
    "title": "There Was A Time",
    "started": "2026-12-24 05:05:55"
-  },
-  {
-   "title": "I Saw Three Ships - O Come All Ye Faithful",
-   "started": "2026-12-24 05:02:42"
   }
  ]
 }
