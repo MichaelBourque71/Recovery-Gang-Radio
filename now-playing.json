@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T04:51:14-04:00",
+ "generated_at": "2026-12-24T04:55:36-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-24 04:51:13"
+  "title": "The Prayer In The Noise",
+  "started": "2026-12-24 04:55:32"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-24 04:51:13"
+  },
   {
    "title": "Youth In Asia",
    "started": "2026-12-24 04:47:59"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-24 04:34:46"
-  },
-  {
-   "title": "Stand Up And Shout",
-   "started": "2026-12-24 04:31:13"
   }
  ]
 }
