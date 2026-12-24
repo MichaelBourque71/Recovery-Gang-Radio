@@ -1,10 +1,7 @@
 {
- "generated_at": "2026-12-24T10:08:28-04:00",
- "on_air": true,
- "now_playing": {
-  "title": "TDS Ruined The Entertainment World",
-  "started": "2026-12-24 10:08:28"
- },
+ "generated_at": "2026-12-24T10:12:55-04:00",
+ "on_air": false,
+ "now_playing": null,
  "previous": [
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
