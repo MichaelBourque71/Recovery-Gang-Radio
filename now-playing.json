@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-23T22:44:59-04:00",
+ "generated_at": "2026-12-23T22:47:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Save A Motorcycle, Ride A Biker",
-  "started": "2026-12-23 22:44:58"
+  "title": "Out There",
+  "started": "2026-12-23 22:47:17"
  },
  "previous": [
+  {
+   "title": "Save A Motorcycle, Ride A Biker",
+   "started": "2026-12-23 22:44:58"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-23 22:41:34"
@@ -21,10 +25,6 @@
   {
    "title": "The Logan Act Blues",
    "started": "2026-12-23 22:31:10"
-  },
-  {
-   "title": "Burn Through The Spin",
-   "started": "2026-12-23 22:27:11"
   }
  ]
 }
