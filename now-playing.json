@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T06:14:24-04:00",
+ "generated_at": "2026-12-24T06:18:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-24 06:14:19"
+  "title": "Mystical Journey",
+  "started": "2026-12-24 06:18:15"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-24 06:14:19"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-24 06:10:34"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-24 05:58:28"
-  },
-  {
-   "title": "Morganna (The Kissing Bandit)",
-   "started": "2026-12-24 05:53:32"
   }
  ]
 }
