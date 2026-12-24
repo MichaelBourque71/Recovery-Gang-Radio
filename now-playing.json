@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T19:49:40-04:00",
+ "generated_at": "2026-12-24T19:52:33-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Take Your Laws",
-  "started": "2026-12-24 19:49:40"
+  "title": "Every Room’s a Lie",
+  "started": "2026-12-24 19:52:32"
  },
  "previous": [
+  {
+   "title": "Take Your Laws",
+   "started": "2026-12-24 19:49:40"
+  },
   {
    "title": "Beer Goggles And Boondoggles",
    "started": "2026-12-24 19:44:09"
@@ -21,10 +25,6 @@
   {
    "title": "Our Footprint On Your Ass",
    "started": "2026-12-24 19:32:49"
-  },
-  {
-   "title": "Will The World Ever Be Decent Again",
-   "started": "2026-12-24 19:26:47"
   }
  ]
 }
