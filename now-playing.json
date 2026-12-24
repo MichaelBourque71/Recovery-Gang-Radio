@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T09:41:24-04:00",
+ "generated_at": "2026-12-24T09:44:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-24 09:41:19"
+  "title": "Gaslit By Retards",
+  "started": "2026-12-24 09:44:46"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-24 09:41:19"
+  },
   {
    "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
    "started": "2026-12-24 09:37:16"
@@ -21,10 +25,6 @@
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-24 09:25:04"
-  },
-  {
-   "title": "Faded Fire Still Burns Bright",
-   "started": "2026-12-24 09:20:55"
   }
  ]
 }
