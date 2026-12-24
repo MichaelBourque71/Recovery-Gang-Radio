@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T14:34:20-04:00",
+ "generated_at": "2026-12-24T14:37:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Lines In Stone",
-  "started": "2026-12-24 14:34:17"
+  "title": "Stop Killing Babies",
+  "started": "2026-12-24 14:37:11"
  },
  "previous": [
+  {
+   "title": "Lines In Stone",
+   "started": "2026-12-24 14:34:17"
+  },
   {
    "title": "Stand for Freedom",
    "started": "2026-12-24 14:31:23"
@@ -21,10 +25,6 @@
   {
    "title": "I Don’t Bow To Tyrants",
    "started": "2026-12-24 14:21:31"
-  },
-  {
-   "title": "Out There",
-   "started": "2026-12-24 14:16:00"
   }
  ]
 }
