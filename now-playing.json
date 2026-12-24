@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T09:20:56-04:00",
+ "generated_at": "2026-12-24T09:25:07-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Faded Fire Still Burns Bright",
-  "started": "2026-12-24 09:20:55"
+  "title": "The Its And Or Thems",
+  "started": "2026-12-24 09:25:04"
  },
  "previous": [
+  {
+   "title": "Faded Fire Still Burns Bright",
+   "started": "2026-12-24 09:20:55"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-24 09:17:26"
@@ -21,10 +25,6 @@
   {
    "title": "People Think I’m Crazy",
    "started": "2026-12-24 09:01:47"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-24 08:58:21"
   }
  ]
 }
