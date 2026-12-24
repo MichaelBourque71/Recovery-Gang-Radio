@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T10:21:01-04:00",
+ "generated_at": "2026-12-24T10:24:29-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mushroom Parade",
-  "started": "2026-12-24 10:20:56"
+  "title": "I’m A Cougar-Beaver Hunter",
+  "started": "2026-12-24 10:24:29"
  },
  "previous": [
+  {
+   "title": "Mushroom Parade",
+   "started": "2026-12-24 10:20:56"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-24 10:17:09"
@@ -21,10 +25,6 @@
   {
    "title": "Medicated Zeal (HEAVY Country Version)",
    "started": "2026-12-24 10:03:46"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-12-24 10:00:34"
   }
  ]
 }
