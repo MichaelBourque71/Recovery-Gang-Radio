@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T12:59:45-04:00",
+ "generated_at": "2026-12-24T13:04:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-24 12:59:42"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-24 13:04:15"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-24 12:59:42"
+  },
   {
    "title": "Unstoppable Force",
    "started": "2026-12-24 12:56:17"
@@ -21,10 +25,6 @@
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-24 12:44:56"
-  },
-  {
-   "title": "Alignment",
-   "started": "2026-12-24 12:40:36"
   }
  ]
 }
