@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T13:56:35-04:00",
+ "generated_at": "2026-12-24T14:00:32-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "History Collects",
-  "started": "2026-12-24 13:56:32"
+  "title": "Written By The Victors",
+  "started": "2026-12-24 14:00:28"
  },
  "previous": [
+  {
+   "title": "History Collects",
+   "started": "2026-12-24 13:56:32"
+  },
   {
    "title": "Running With Scissors",
    "started": "2026-12-24 13:53:40"
@@ -21,10 +25,6 @@
   {
    "title": "Mean Francine",
    "started": "2026-12-24 13:39:51"
-  },
-  {
-   "title": "Dead Ideology ",
-   "started": "2026-12-24 13:36:24"
   }
  ]
 }
