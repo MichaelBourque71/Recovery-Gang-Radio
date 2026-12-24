@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T12:08:04-04:00",
+ "generated_at": "2026-12-24T12:11:03-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Disobey Authority",
-  "started": "2026-12-24 12:08:03"
+  "title": "The Logan Act Blues",
+  "started": "2026-12-24 12:11:01"
  },
  "previous": [
+  {
+   "title": "Disobey Authority",
+   "started": "2026-12-24 12:08:03"
+  },
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-24 12:04:29"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-24 11:51:45"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-24 11:46:33"
   }
  ]
 }
