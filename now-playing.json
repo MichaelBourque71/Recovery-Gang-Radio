@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T16:33:58-04:00",
+ "generated_at": "2026-12-24T16:39:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "We Are Done Being Silent",
-  "started": "2026-12-24 16:33:56"
+  "title": "It's Not Happy Holidays, It's Merry Christmas",
+  "started": "2026-12-24 16:39:48"
  },
  "previous": [
+  {
+   "title": "We Are Done Being Silent",
+   "started": "2026-12-24 16:33:56"
+  },
   {
    "title": "Puma-Beaver On The Prowl",
    "started": "2026-12-24 16:29:11"
@@ -21,10 +25,6 @@
   {
    "title": "Morganna (The Kissing Bandit)",
    "started": "2026-12-24 16:16:33"
-  },
-  {
-   "title": "The Wrangler Hotel",
-   "started": "2026-12-24 16:12:03"
   }
  ]
 }
