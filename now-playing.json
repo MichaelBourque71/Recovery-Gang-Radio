@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T04:01:47-04:00",
+ "generated_at": "2026-12-24T04:07:47-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "    Can We Still Save It?",
-  "started": "2026-12-24 04:01:44"
+  "title": "Jesus Is The Phoenix",
+  "started": "2026-12-24 04:07:43"
  },
  "previous": [
+  {
+   "title": "    Can We Still Save It?",
+   "started": "2026-12-24 04:01:44"
+  },
   {
    "title": "Died For Lies",
    "started": "2026-12-24 03:58:34"
@@ -21,10 +25,6 @@
   {
    "title": "Save A Motorcycle, Ride A Biker",
    "started": "2026-12-24 03:48:04"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-24 03:45:14"
   }
  ]
 }
