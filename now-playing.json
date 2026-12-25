@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T01:29:47-04:00",
+ "generated_at": "2026-12-25T01:34:19-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "There Was A Time",
-  "started": "2026-12-25 01:29:45"
+  "title": "SELLIN’ HELL",
+  "started": "2026-12-25 01:34:15"
  },
  "previous": [
+  {
+   "title": "There Was A Time",
+   "started": "2026-12-25 01:29:45"
+  },
   {
    "title": "Space Cadet",
    "started": "2026-12-25 01:25:45"
@@ -21,10 +25,6 @@
   {
    "title": "He Came Home (But He Wasn't The Same)",
    "started": "2026-12-25 01:13:40"
-  },
-  {
-   "title": "Cognitively Deceased",
-   "started": "2026-12-25 01:10:59"
   }
  ]
 }
