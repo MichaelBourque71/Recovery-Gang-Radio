@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T04:54:43-04:00",
+ "generated_at": "2026-12-25T04:58:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "How Many Times Can You Patch A Road",
-  "started": "2026-12-25 04:54:42"
+  "title": "Intolerant Tolerance",
+  "started": "2026-12-25 04:58:06"
  },
  "previous": [
+  {
+   "title": "How Many Times Can You Patch A Road",
+   "started": "2026-12-25 04:54:42"
+  },
   {
    "title": "The Its And Or Thems",
    "started": "2026-12-25 04:51:08"
@@ -21,10 +25,6 @@
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-25 04:39:36"
-  },
-  {
-   "title": "Stars And Stripes Over Maple Leaves",
-   "started": "2026-12-25 04:34:22"
   }
  ]
 }
