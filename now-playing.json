@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T01:11:01-04:00",
+ "generated_at": "2026-12-25T01:13:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Cognitively Deceased",
-  "started": "2026-12-25 01:10:59"
+  "title": "He Came Home (But He Wasn't The Same)",
+  "started": "2026-12-25 01:13:40"
  },
  "previous": [
+  {
+   "title": "Cognitively Deceased",
+   "started": "2026-12-25 01:10:59"
+  },
   {
    "title": "Keep On Complyin'",
    "started": "2026-12-25 01:07:02"
@@ -21,10 +25,6 @@
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-25 00:52:32"
-  },
-  {
-   "title": "Jesus Is The Phoenix",
-   "started": "2026-12-25 00:48:02"
   }
  ]
 }
