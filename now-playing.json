@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T21:32:20-04:00",
+ "generated_at": "2026-12-24T21:35:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Gaslit By Retards",
-  "started": "2026-12-24 21:32:16"
+  "title": "Suicide Bombers And Sleeper Cells",
+  "started": "2026-12-24 21:35:25"
  },
  "previous": [
+  {
+   "title": "Gaslit By Retards",
+   "started": "2026-12-24 21:32:16"
+  },
   {
    "title": "Vibrators And Spatulas",
    "started": "2026-12-24 21:28:25"
@@ -21,10 +25,6 @@
   {
    "title": "Built To Love",
    "started": "2026-12-24 21:14:52"
-  },
-  {
-   "title": "The Left Lies",
-   "started": "2026-12-24 21:12:12"
   }
  ]
 }
