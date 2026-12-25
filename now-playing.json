@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T04:34:25-04:00",
+ "generated_at": "2026-12-25T04:39:40-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stars And Stripes Over Maple Leaves",
-  "started": "2026-12-25 04:34:22"
+  "title": "Vibrators And Spatulas",
+  "started": "2026-12-25 04:39:36"
  },
  "previous": [
+  {
+   "title": "Stars And Stripes Over Maple Leaves",
+   "started": "2026-12-25 04:34:22"
+  },
   {
    "title": "Mainstream Media",
    "started": "2026-12-25 04:29:37"
@@ -21,10 +25,6 @@
   {
    "title": "Your Feet on Steady Ground",
    "started": "2026-12-25 04:17:49"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-25 04:13:47"
   }
  ]
 }
