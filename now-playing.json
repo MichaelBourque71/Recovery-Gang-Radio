@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T01:02:02-04:00",
+ "generated_at": "2026-12-25T01:07:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "People Think I’m Crazy",
-  "started": "2026-12-25 01:01:58"
+  "title": "Keep On Complyin'",
+  "started": "2026-12-25 01:07:02"
  },
  "previous": [
+  {
+   "title": "People Think I’m Crazy",
+   "started": "2026-12-25 01:01:58"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-25 00:56:59"
@@ -21,10 +25,6 @@
   {
    "title": "LGBTQ",
    "started": "2026-12-25 00:43:50"
-  },
-  {
-   "title": "The Magic Of Christmas",
-   "started": "2026-12-25 00:41:08"
   }
  ]
 }
