@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T01:13:42-04:00",
+ "generated_at": "2026-12-25T01:17:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Came Home (But He Wasn't The Same)",
-  "started": "2026-12-25 01:13:40"
+  "title": "Between Cats And Dogs (We Can’t Have Nice Things)",
+  "started": "2026-12-25 01:17:51"
  },
  "previous": [
+  {
+   "title": "He Came Home (But He Wasn't The Same)",
+   "started": "2026-12-25 01:13:40"
+  },
   {
    "title": "Cognitively Deceased",
    "started": "2026-12-25 01:10:59"
@@ -21,10 +25,6 @@
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-25 00:56:59"
-  },
-  {
-   "title": "TDS Ruined The Entertainment World",
-   "started": "2026-12-25 00:52:32"
   }
  ]
 }
