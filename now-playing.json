@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T21:35:30-04:00",
+ "generated_at": "2026-12-24T21:39:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-24 21:35:25"
+  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+  "started": "2026-12-24 21:39:04"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-24 21:35:25"
+  },
   {
    "title": "Gaslit By Retards",
    "started": "2026-12-24 21:32:16"
@@ -21,10 +25,6 @@
   {
    "title": "Taste Your Honey",
    "started": "2026-12-24 21:20:43"
-  },
-  {
-   "title": "Built To Love",
-   "started": "2026-12-24 21:14:52"
   }
  ]
 }
