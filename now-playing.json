@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T23:36:47-04:00",
+ "generated_at": "2026-12-24T23:38:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hark! The Herald Angels Sing",
-  "started": "2026-12-24 23:36:42"
+  "title": "GUMMERS",
+  "started": "2026-12-24 23:38:34"
  },
  "previous": [
+  {
+   "title": "Hark! The Herald Angels Sing",
+   "started": "2026-12-24 23:36:42"
+  },
   {
    "title": "Bigfoot Hangs Out With A Duck",
    "started": "2026-12-24 23:34:00"
@@ -21,10 +25,6 @@
   {
    "title": "Outlaws And Oddballs",
    "started": "2026-12-24 23:20:00"
-  },
-  {
-   "title": "Medicated Zeal (Metal Version)",
-   "started": "2026-12-24 23:14:08"
   }
  ]
 }
