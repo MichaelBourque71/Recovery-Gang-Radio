@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T20:24:15-04:00",
+ "generated_at": "2026-12-24T20:28:42-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Blurred Meridian Lines",
-  "started": "2026-12-24 20:24:15"
+  "title": "If Canada Was Still O Canada",
+  "started": "2026-12-24 20:28:41"
  },
  "previous": [
+  {
+   "title": "Blurred Meridian Lines",
+   "started": "2026-12-24 20:24:15"
+  },
   {
    "title": "Nature Is Talking",
    "started": "2026-12-24 20:17:57"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-24 20:07:07"
-  },
-  {
-   "title": "He Didn’t Need A Knife",
-   "started": "2026-12-24 20:02:09"
   }
  ]
 }
