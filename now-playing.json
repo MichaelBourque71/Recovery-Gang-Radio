@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T00:37:44-04:00",
+ "generated_at": "2026-12-25T00:41:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Go Go (Gadget Wiener)",
-  "started": "2026-12-25 00:37:42"
+  "title": "The Magic Of Christmas",
+  "started": "2026-12-25 00:41:08"
  },
  "previous": [
+  {
+   "title": "Go Go (Gadget Wiener)",
+   "started": "2026-12-25 00:37:42"
+  },
   {
    "title": "The Shitter Smells Better When You Hot-Box It",
    "started": "2026-12-25 00:33:51"
@@ -21,10 +25,6 @@
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-25 00:20:21"
-  },
-  {
-   "title": "There Were Three Beards In The Band",
-   "started": "2026-12-25 00:14:58"
   }
  ]
 }
