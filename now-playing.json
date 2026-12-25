@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T23:29:22-04:00",
+ "generated_at": "2026-12-24T23:34:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Get Off Your Knees",
-  "started": "2026-12-24 23:29:18"
+  "title": "Bigfoot Hangs Out With A Duck",
+  "started": "2026-12-24 23:34:00"
  },
  "previous": [
+  {
+   "title": "Get Off Your Knees",
+   "started": "2026-12-24 23:29:18"
+  },
   {
    "title": "Greedy Bitch",
    "started": "2026-12-24 23:24:27"
@@ -21,10 +25,6 @@
   {
    "title": "One More Night",
    "started": "2026-12-24 23:10:06"
-  },
-  {
-   "title": "Silent Night",
-   "started": "2026-12-24 23:07:57"
   }
  ]
 }
