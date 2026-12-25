@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T02:43:19-04:00",
+ "generated_at": "2026-12-25T02:46:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Monopoly Mark",
-  "started": "2026-12-25 02:43:14"
+  "title": "If You Have To Hide Your Identity",
+  "started": "2026-12-25 02:46:25"
  },
  "previous": [
+  {
+   "title": "Monopoly Mark",
+   "started": "2026-12-25 02:43:14"
+  },
   {
    "title": "The Truth Walks Slow",
    "started": "2026-12-25 02:38:53"
@@ -21,10 +25,6 @@
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-25 02:28:52"
-  },
-  {
-   "title": "The Prayer In The Noise",
-   "started": "2026-12-25 02:21:38"
   }
  ]
 }
