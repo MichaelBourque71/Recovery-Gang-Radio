@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T04:29:39-04:00",
+ "generated_at": "2026-12-25T04:34:25-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Mainstream Media",
-  "started": "2026-12-25 04:29:37"
+  "title": "Stars And Stripes Over Maple Leaves",
+  "started": "2026-12-25 04:34:22"
  },
  "previous": [
+  {
+   "title": "Mainstream Media",
+   "started": "2026-12-25 04:29:37"
+  },
   {
    "title": "I'm Ready For This",
    "started": "2026-12-25 04:25:50"
@@ -21,10 +25,6 @@
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-25 04:13:47"
-  },
-  {
-   "title": "Weed Coughs",
-   "started": "2026-12-25 04:09:19"
   }
  ]
 }
