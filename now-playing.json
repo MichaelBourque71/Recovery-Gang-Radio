@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T21:39:05-04:00",
+ "generated_at": "2026-12-24T21:43:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
-  "started": "2026-12-24 21:39:04"
+  "title": "FUCK CARNEY!!",
+  "started": "2026-12-24 21:43:00"
  },
  "previous": [
+  {
+   "title": "I've Been Through Hell (667 -Leaving 666 Behind)",
+   "started": "2026-12-24 21:39:04"
+  },
   {
    "title": "Suicide Bombers And Sleeper Cells",
    "started": "2026-12-24 21:35:25"
@@ -21,10 +25,6 @@
   {
    "title": "Putz in a Suit",
    "started": "2026-12-24 21:25:05"
-  },
-  {
-   "title": "Taste Your Honey",
-   "started": "2026-12-24 21:20:43"
   }
  ]
 }
