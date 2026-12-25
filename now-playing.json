@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T23:10:08-04:00",
+ "generated_at": "2026-12-24T23:14:09-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "One More Night",
-  "started": "2026-12-24 23:10:06"
+  "title": "Medicated Zeal (Metal Version)",
+  "started": "2026-12-24 23:14:08"
  },
  "previous": [
+  {
+   "title": "One More Night",
+   "started": "2026-12-24 23:10:06"
+  },
   {
    "title": "Silent Night",
    "started": "2026-12-24 23:07:57"
@@ -21,10 +25,6 @@
   {
    "title": "Frogs In A Pot",
    "started": "2026-12-24 22:55:52"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-24 22:51:30"
   }
  ]
 }
