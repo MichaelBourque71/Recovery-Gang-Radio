@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T19:56:30-04:00",
+ "generated_at": "2026-12-24T20:02:11-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
-  "started": "2026-12-24 19:56:27"
+  "title": "He Didn’t Need A Knife",
+  "started": "2026-12-24 20:02:09"
  },
  "previous": [
+  {
+   "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
+   "started": "2026-12-24 19:56:27"
+  },
   {
    "title": "Every Room’s a Lie",
    "started": "2026-12-24 19:52:32"
@@ -21,10 +25,6 @@
   {
    "title": "Upgraded",
    "started": "2026-12-24 19:40:24"
-  },
-  {
-   "title": "Real Stupidity Versus Artificial Intelligence ",
-   "started": "2026-12-24 19:36:39"
   }
  ]
 }
