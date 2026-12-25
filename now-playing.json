@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T03:29:29-04:00",
+ "generated_at": "2026-12-25T03:33:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "It Was Time",
-  "started": "2026-12-25 03:29:29"
+  "title": "Killdozer Army",
+  "started": "2026-12-25 03:33:47"
  },
  "previous": [
+  {
+   "title": "It Was Time",
+   "started": "2026-12-25 03:29:29"
+  },
   {
    "title": "Whatever You Call ’Em",
    "started": "2026-12-25 03:25:57"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-25 03:13:57"
-  },
-  {
-   "title": "Whistle Through The Light Bar",
-   "started": "2026-12-25 03:10:36"
   }
  ]
 }
