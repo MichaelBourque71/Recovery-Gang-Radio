@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T02:56:13-04:00",
+ "generated_at": "2026-12-25T02:59:12-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Not Enough Hours",
-  "started": "2026-12-25 02:56:11"
+  "title": "Man With the Backbone",
+  "started": "2026-12-25 02:59:09"
  },
  "previous": [
+  {
+   "title": "Not Enough Hours",
+   "started": "2026-12-25 02:56:11"
+  },
   {
    "title": "Go Go, Gadget Beaver!🦫 ",
    "started": "2026-12-25 02:52:11"
@@ -21,10 +25,6 @@
   {
    "title": "Monopoly Mark",
    "started": "2026-12-25 02:43:14"
-  },
-  {
-   "title": "The Truth Walks Slow",
-   "started": "2026-12-25 02:38:53"
   }
  ]
 }
