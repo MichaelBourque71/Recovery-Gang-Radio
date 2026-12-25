@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T22:36:22-04:00",
+ "generated_at": "2026-12-24T22:41:06-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Torches And Pitchforks",
-  "started": "2026-12-24 22:36:20"
+  "title": "I Don’t Care Who You Love",
+  "started": "2026-12-24 22:41:02"
  },
  "previous": [
+  {
+   "title": "Torches And Pitchforks",
+   "started": "2026-12-24 22:36:20"
+  },
   {
    "title": "Money & Fame",
    "started": "2026-12-24 22:29:57"
@@ -21,10 +25,6 @@
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-24 22:17:36"
-  },
-  {
-   "title": "Moldy Cat Puke on the Carpet",
-   "started": "2026-12-24 22:12:51"
   }
  ]
 }
