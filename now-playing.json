@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T00:57:01-04:00",
+ "generated_at": "2026-12-25T01:02:02-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "He Didn’t Need A Knife",
-  "started": "2026-12-25 00:56:59"
+  "title": "People Think I’m Crazy",
+  "started": "2026-12-25 01:01:58"
  },
  "previous": [
+  {
+   "title": "He Didn’t Need A Knife",
+   "started": "2026-12-25 00:56:59"
+  },
   {
    "title": "TDS Ruined The Entertainment World",
    "started": "2026-12-25 00:52:32"
@@ -21,10 +25,6 @@
   {
    "title": "The Magic Of Christmas",
    "started": "2026-12-25 00:41:08"
-  },
-  {
-   "title": "Go Go (Gadget Wiener)",
-   "started": "2026-12-25 00:37:42"
   }
  ]
 }
