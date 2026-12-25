@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T05:14:51-04:00",
+ "generated_at": "2026-12-25T05:20:05-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-25 05:14:49"
+  "title": "Rubber Duck On The Dash (Part 2)",
+  "started": "2026-12-25 05:20:02"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-25 05:14:49"
+  },
   {
    "title": "The Fuck-Knuckle Shuffle",
    "started": "2026-12-25 05:10:03"
@@ -21,10 +25,6 @@
   {
    "title": "Intolerant Tolerance",
    "started": "2026-12-25 04:58:06"
-  },
-  {
-   "title": "How Many Times Can You Patch A Road",
-   "started": "2026-12-25 04:54:42"
   }
  ]
 }
