@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T22:55:55-04:00",
+ "generated_at": "2026-12-24T22:59:14-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Frogs In A Pot",
-  "started": "2026-12-24 22:55:52"
+  "title": "Singin’ Through The Fear",
+  "started": "2026-12-24 22:59:14"
  },
  "previous": [
+  {
+   "title": "Frogs In A Pot",
+   "started": "2026-12-24 22:55:52"
+  },
   {
    "title": "Just Go Away, Justin!!",
    "started": "2026-12-24 22:51:30"
@@ -21,10 +25,6 @@
   {
    "title": "Torches And Pitchforks",
    "started": "2026-12-24 22:36:20"
-  },
-  {
-   "title": "Money & Fame",
-   "started": "2026-12-24 22:29:57"
   }
  ]
 }
