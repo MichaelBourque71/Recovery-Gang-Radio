@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T00:25:11-04:00",
+ "generated_at": "2026-12-25T00:30:34-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "NOT YOUR THRONE",
-  "started": "2026-12-25 00:25:07"
+  "title": "Clown In A Crown",
+  "started": "2026-12-25 00:30:31"
  },
  "previous": [
+  {
+   "title": "NOT YOUR THRONE",
+   "started": "2026-12-25 00:25:07"
+  },
   {
    "title": "Back Down While You Still Can (Alt version)",
    "started": "2026-12-25 00:20:21"
@@ -21,10 +25,6 @@
   {
    "title": "I Saw Three Ships - O Come All Ye Faithful",
    "started": "2026-12-25 00:07:01"
-  },
-  {
-   "title": "Follow The Trail",
-   "started": "2026-12-25 00:04:11"
   }
  ]
 }
