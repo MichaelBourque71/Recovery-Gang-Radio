@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T01:53:50-04:00",
+ "generated_at": "2026-12-25T01:57:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Delaware Sniff",
-  "started": "2026-12-25 01:53:50"
+  "title": "Legal Ain’t Right",
+  "started": "2026-12-25 01:57:57"
  },
  "previous": [
+  {
+   "title": "Delaware Sniff",
+   "started": "2026-12-25 01:53:50"
+  },
   {
    "title": "Peck of Pickled Peppers",
    "started": "2026-12-25 01:50:20"
@@ -21,10 +25,6 @@
   {
    "title": "Slow Down, Rider",
    "started": "2026-12-25 01:39:57"
-  },
-  {
-   "title": "SELLIN’ HELL",
-   "started": "2026-12-25 01:34:15"
   }
  ]
 }
