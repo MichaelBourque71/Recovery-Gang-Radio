@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T04:01:29-04:00",
+ "generated_at": "2026-12-25T04:05:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
-  "started": "2026-12-25 04:01:25"
+  "title": "Straight Ahead Jed",
+  "started": "2026-12-25 04:05:20"
  },
  "previous": [
+  {
+   "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
+   "started": "2026-12-25 04:01:25"
+  },
   {
    "title": "Silent Night",
    "started": "2026-12-25 03:59:15"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK ALL OF YOUR WOKE COMMUNIST BULLSHIT",
    "started": "2026-12-25 03:50:13"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-25 03:45:27"
   }
  ]
 }
