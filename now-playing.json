@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T01:57:58-04:00",
+ "generated_at": "2026-12-25T02:02:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Legal Ain’t Right",
-  "started": "2026-12-25 01:57:57"
+  "title": "Carney Is Great At Creating Jobs (In The USA)",
+  "started": "2026-12-25 02:02:16"
  },
  "previous": [
+  {
+   "title": "Legal Ain’t Right",
+   "started": "2026-12-25 01:57:57"
+  },
   {
    "title": "Delaware Sniff",
    "started": "2026-12-25 01:53:50"
@@ -21,10 +25,6 @@
   {
    "title": "Glazed Meat (alternate)",
    "started": "2026-12-25 01:43:25"
-  },
-  {
-   "title": "Slow Down, Rider",
-   "started": "2026-12-25 01:39:57"
   }
  ]
 }
