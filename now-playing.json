@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T05:41:35-04:00",
+ "generated_at": "2026-12-25T05:45:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "When Opportunity Knocks",
-  "started": "2026-12-25 05:41:34"
+  "title": "Hell Didn’t Keep Her",
+  "started": "2026-12-25 05:45:37"
  },
  "previous": [
+  {
+   "title": "When Opportunity Knocks",
+   "started": "2026-12-25 05:41:34"
+  },
   {
    "title": "Heavy Denim",
    "started": "2026-12-25 05:36:44"
@@ -21,10 +25,6 @@
   {
    "title": "Shoulder To Shoulder",
    "started": "2026-12-25 05:24:30"
-  },
-  {
-   "title": "Rubber Duck On The Dash (Part 2)",
-   "started": "2026-12-25 05:20:02"
   }
  ]
 }
