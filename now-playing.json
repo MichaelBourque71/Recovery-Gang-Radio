@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T03:56:00-04:00",
+ "generated_at": "2026-12-25T03:59:20-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Suicide Bombers And Sleeper Cells",
-  "started": "2026-12-25 03:55:56"
+  "title": "Silent Night",
+  "started": "2026-12-25 03:59:15"
  },
  "previous": [
+  {
+   "title": "Suicide Bombers And Sleeper Cells",
+   "started": "2026-12-25 03:55:56"
+  },
   {
    "title": "Disobey Authority",
    "started": "2026-12-25 03:52:58"
@@ -21,10 +25,6 @@
   {
    "title": "Yes",
    "started": "2026-12-25 03:41:48"
-  },
-  {
-   "title": "Stolen Democracy",
-   "started": "2026-12-25 03:38:48"
   }
  ]
 }
