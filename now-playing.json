@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T22:46:06-04:00",
+ "generated_at": "2026-12-24T22:51:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hard Way",
-  "started": "2026-12-24 22:46:01"
+  "title": "Just Go Away, Justin!!",
+  "started": "2026-12-24 22:51:30"
  },
  "previous": [
+  {
+   "title": "Hard Way",
+   "started": "2026-12-24 22:46:01"
+  },
   {
    "title": "I Don’t Care Who You Love",
    "started": "2026-12-24 22:41:02"
@@ -21,10 +25,6 @@
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-24 22:25:39"
-  },
-  {
-   "title": "The Freedom Bus",
-   "started": "2026-12-24 22:21:00"
   }
  ]
 }
