@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T05:36:47-04:00",
+ "generated_at": "2026-12-25T05:41:35-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Heavy Denim",
-  "started": "2026-12-25 05:36:44"
+  "title": "When Opportunity Knocks",
+  "started": "2026-12-25 05:41:34"
  },
  "previous": [
+  {
+   "title": "Heavy Denim",
+   "started": "2026-12-25 05:36:44"
+  },
   {
    "title": "Two Wings and a Rudder",
    "started": "2026-12-25 05:32:53"
@@ -21,10 +25,6 @@
   {
    "title": "Rubber Duck On The Dash (Part 2)",
    "started": "2026-12-25 05:20:02"
-  },
-  {
-   "title": "Just Go Away, Justin!!",
-   "started": "2026-12-25 05:14:49"
   }
  ]
 }
