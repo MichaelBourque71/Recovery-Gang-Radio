@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T23:42:45-04:00",
+ "generated_at": "2026-12-24T23:46:17-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-24 23:42:41"
+  "title": "Stand Up And Shout",
+  "started": "2026-12-24 23:46:16"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-24 23:42:41"
+  },
   {
    "title": "GUMMERS",
    "started": "2026-12-24 23:38:34"
@@ -21,10 +25,6 @@
   {
    "title": "Get Off Your Knees",
    "started": "2026-12-24 23:29:18"
-  },
-  {
-   "title": "Greedy Bitch",
-   "started": "2026-12-24 23:24:27"
   }
  ]
 }
