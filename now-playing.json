@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T22:29:58-04:00",
+ "generated_at": "2026-12-24T22:36:22-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Money & Fame",
-  "started": "2026-12-24 22:29:57"
+  "title": "Torches And Pitchforks",
+  "started": "2026-12-24 22:36:20"
  },
  "previous": [
+  {
+   "title": "Money & Fame",
+   "started": "2026-12-24 22:29:57"
+  },
   {
    "title": "FUCK YOUR DIGITAL ID",
    "started": "2026-12-24 22:25:39"
@@ -21,10 +25,6 @@
   {
    "title": "Moldy Cat Puke on the Carpet",
    "started": "2026-12-24 22:12:51"
-  },
-  {
-   "title": "Acid Freak",
-   "started": "2026-12-24 22:10:28"
   }
  ]
 }
