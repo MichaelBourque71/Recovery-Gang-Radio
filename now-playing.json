@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T03:33:49-04:00",
+ "generated_at": "2026-12-25T03:38:50-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Killdozer Army",
-  "started": "2026-12-25 03:33:47"
+  "title": "Stolen Democracy",
+  "started": "2026-12-25 03:38:48"
  },
  "previous": [
+  {
+   "title": "Killdozer Army",
+   "started": "2026-12-25 03:33:47"
+  },
   {
    "title": "It Was Time",
    "started": "2026-12-25 03:29:29"
@@ -21,10 +25,6 @@
   {
    "title": "Sweetleaf Reminiscence",
    "started": "2026-12-25 03:16:48"
-  },
-  {
-   "title": "Take Your Laws",
-   "started": "2026-12-25 03:13:57"
   }
  ]
 }
