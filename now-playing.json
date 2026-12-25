@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T20:45:49-04:00",
+ "generated_at": "2026-12-24T20:47:41-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "420 Twice A Day",
-  "started": "2026-12-24 20:45:46"
+  "title": "SKY ON FIRE",
+  "started": "2026-12-24 20:47:40"
  },
  "previous": [
+  {
+   "title": "420 Twice A Day",
+   "started": "2026-12-24 20:45:46"
+  },
   {
    "title": "You Don’t Own Me",
    "started": "2026-12-24 20:43:05"
@@ -21,10 +25,6 @@
   {
    "title": "O Little Town of Bethlehem",
    "started": "2026-12-24 20:33:29"
-  },
-  {
-   "title": "If Canada Was Still O Canada",
-   "started": "2026-12-24 20:28:41"
   }
  ]
 }
