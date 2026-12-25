@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T00:41:09-04:00",
+ "generated_at": "2026-12-25T00:43:53-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Magic Of Christmas",
-  "started": "2026-12-25 00:41:08"
+  "title": "LGBTQ",
+  "started": "2026-12-25 00:43:50"
  },
  "previous": [
+  {
+   "title": "The Magic Of Christmas",
+   "started": "2026-12-25 00:41:08"
+  },
   {
    "title": "Go Go (Gadget Wiener)",
    "started": "2026-12-25 00:37:42"
@@ -21,10 +25,6 @@
   {
    "title": "NOT YOUR THRONE",
    "started": "2026-12-25 00:25:07"
-  },
-  {
-   "title": "Back Down While You Still Can (Alt version)",
-   "started": "2026-12-25 00:20:21"
   }
  ]
 }
