@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T00:04:15-04:00",
+ "generated_at": "2026-12-25T00:07:04-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Follow The Trail",
-  "started": "2026-12-25 00:04:11"
+  "title": "I Saw Three Ships - O Come All Ye Faithful",
+  "started": "2026-12-25 00:07:01"
  },
  "previous": [
+  {
+   "title": "Follow The Trail",
+   "started": "2026-12-25 00:04:11"
+  },
   {
    "title": "Everybody’s Twitchin’",
    "started": "2026-12-24 23:59:53"
@@ -21,10 +25,6 @@
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-24 23:46:16"
-  },
-  {
-   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-   "started": "2026-12-24 23:42:41"
   }
  ]
 }
