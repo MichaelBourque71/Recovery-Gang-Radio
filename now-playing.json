@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T02:36:43-04:00",
+ "generated_at": "2026-12-25T02:38:57-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Left Lies",
-  "started": "2026-12-25 02:36:39"
+  "title": "The Truth Walks Slow",
+  "started": "2026-12-25 02:38:53"
  },
  "previous": [
+  {
+   "title": "The Left Lies",
+   "started": "2026-12-25 02:36:39"
+  },
   {
    "title": "Written By The Victors",
    "started": "2026-12-25 02:32:39"
@@ -21,10 +25,6 @@
   {
    "title": "Faded Fire Still Burns Bright",
    "started": "2026-12-25 02:17:20"
-  },
-  {
-   "title": "Half Truths, Whole Lies",
-   "started": "2026-12-25 02:11:29"
   }
  ]
 }
