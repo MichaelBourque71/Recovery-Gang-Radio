@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T23:55:48-04:00",
+ "generated_at": "2026-12-24T23:59:54-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I’m Done Pretending ",
-  "started": "2026-12-24 23:55:48"
+  "title": "Everybody’s Twitchin’",
+  "started": "2026-12-24 23:59:53"
  },
  "previous": [
+  {
+   "title": "I’m Done Pretending ",
+   "started": "2026-12-24 23:55:48"
+  },
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-24 23:49:49"
@@ -21,10 +25,6 @@
   {
    "title": "GUMMERS",
    "started": "2026-12-24 23:38:34"
-  },
-  {
-   "title": "Hark! The Herald Angels Sing",
-   "started": "2026-12-24 23:36:42"
   }
  ]
 }
