@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T22:51:31-04:00",
+ "generated_at": "2026-12-24T22:55:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Just Go Away, Justin!!",
-  "started": "2026-12-24 22:51:30"
+  "title": "Frogs In A Pot",
+  "started": "2026-12-24 22:55:52"
  },
  "previous": [
+  {
+   "title": "Just Go Away, Justin!!",
+   "started": "2026-12-24 22:51:30"
+  },
   {
    "title": "Hard Way",
    "started": "2026-12-24 22:46:01"
@@ -21,10 +25,6 @@
   {
    "title": "Money & Fame",
    "started": "2026-12-24 22:29:57"
-  },
-  {
-   "title": "FUCK YOUR DIGITAL ID",
-   "started": "2026-12-24 22:25:39"
   }
  ]
 }
