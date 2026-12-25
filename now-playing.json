@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T00:07:04-04:00",
+ "generated_at": "2026-12-25T00:10:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "I Saw Three Ships - O Come All Ye Faithful",
-  "started": "2026-12-25 00:07:01"
+  "title": "Balls Intact",
+  "started": "2026-12-25 00:10:40"
  },
  "previous": [
+  {
+   "title": "I Saw Three Ships - O Come All Ye Faithful",
+   "started": "2026-12-25 00:07:01"
+  },
   {
    "title": "Follow The Trail",
    "started": "2026-12-25 00:04:11"
@@ -21,10 +25,6 @@
   {
    "title": "Corrupt Politicians (Belong In Prison)",
    "started": "2026-12-24 23:49:49"
-  },
-  {
-   "title": "Stand Up And Shout",
-   "started": "2026-12-24 23:46:16"
   }
  ]
 }
