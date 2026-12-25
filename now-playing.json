@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T02:32:42-04:00",
+ "generated_at": "2026-12-25T02:36:43-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Written By The Victors",
-  "started": "2026-12-25 02:32:39"
+  "title": "The Left Lies",
+  "started": "2026-12-25 02:36:39"
  },
  "previous": [
+  {
+   "title": "Written By The Victors",
+   "started": "2026-12-25 02:32:39"
+  },
   {
    "title": "You’ll Have To Kill Me To Shut Me Up",
    "started": "2026-12-25 02:28:52"
@@ -21,10 +25,6 @@
   {
    "title": "Half Truths, Whole Lies",
    "started": "2026-12-25 02:11:29"
-  },
-  {
-   "title": "Fight For Your Right To Breathe",
-   "started": "2026-12-25 02:07:52"
   }
  ]
 }
