@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T04:17:49-04:00",
+ "generated_at": "2026-12-25T04:22:55-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Your Feet on Steady Ground",
-  "started": "2026-12-25 04:17:49"
+  "title": "Orange Rage (TDS)",
+  "started": "2026-12-25 04:22:51"
  },
  "previous": [
+  {
+   "title": "Your Feet on Steady Ground",
+   "started": "2026-12-25 04:17:49"
+  },
   {
    "title": "Real Stupidity Versus Artificial Intelligence ",
    "started": "2026-12-25 04:13:47"
@@ -21,10 +25,6 @@
   {
    "title": "Swamp Donkeys, Sawdust Farters & Cobra Chickens",
    "started": "2026-12-25 04:01:25"
-  },
-  {
-   "title": "Silent Night",
-   "started": "2026-12-25 03:59:15"
   }
  ]
 }
