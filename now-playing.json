@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T05:45:41-04:00",
+ "generated_at": "2026-12-25T05:50:37-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Hell Didn’t Keep Her",
-  "started": "2026-12-25 05:45:37"
+  "title": "Corporate Unaccountability ",
+  "started": "2026-12-25 05:50:35"
  },
  "previous": [
+  {
+   "title": "Hell Didn’t Keep Her",
+   "started": "2026-12-25 05:45:37"
+  },
   {
    "title": "When Opportunity Knocks",
    "started": "2026-12-25 05:41:34"
@@ -21,10 +25,6 @@
   {
    "title": "What They Want…",
    "started": "2026-12-25 05:29:14"
-  },
-  {
-   "title": "Shoulder To Shoulder",
-   "started": "2026-12-25 05:24:30"
   }
  ]
 }
