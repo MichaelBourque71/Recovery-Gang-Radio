@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T00:33:54-04:00",
+ "generated_at": "2026-12-25T00:37:44-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Shitter Smells Better When You Hot-Box It",
-  "started": "2026-12-25 00:33:51"
+  "title": "Go Go (Gadget Wiener)",
+  "started": "2026-12-25 00:37:42"
  },
  "previous": [
+  {
+   "title": "The Shitter Smells Better When You Hot-Box It",
+   "started": "2026-12-25 00:33:51"
+  },
   {
    "title": "Clown In A Crown",
    "started": "2026-12-25 00:30:31"
@@ -21,10 +25,6 @@
   {
    "title": "There Were Three Beards In The Band",
    "started": "2026-12-25 00:14:58"
-  },
-  {
-   "title": "Balls Intact",
-   "started": "2026-12-25 00:10:40"
   }
  ]
 }
