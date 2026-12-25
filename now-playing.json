@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T04:39:40-04:00",
+ "generated_at": "2026-12-25T04:43:31-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Vibrators And Spatulas",
-  "started": "2026-12-25 04:39:36"
+  "title": "It Came Upon a Midnight Clear",
+  "started": "2026-12-25 04:43:27"
  },
  "previous": [
+  {
+   "title": "Vibrators And Spatulas",
+   "started": "2026-12-25 04:39:36"
+  },
   {
    "title": "Stars And Stripes Over Maple Leaves",
    "started": "2026-12-25 04:34:22"
@@ -21,10 +25,6 @@
   {
    "title": "Orange Rage (TDS)",
    "started": "2026-12-25 04:22:51"
-  },
-  {
-   "title": "Your Feet on Steady Ground",
-   "started": "2026-12-25 04:17:49"
   }
  ]
 }
