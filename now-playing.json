@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T04:13:48-04:00",
+ "generated_at": "2026-12-25T04:17:49-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Real Stupidity Versus Artificial Intelligence ",
-  "started": "2026-12-25 04:13:47"
+  "title": "Your Feet on Steady Ground",
+  "started": "2026-12-25 04:17:49"
  },
  "previous": [
+  {
+   "title": "Real Stupidity Versus Artificial Intelligence ",
+   "started": "2026-12-25 04:13:47"
+  },
   {
    "title": "Weed Coughs",
    "started": "2026-12-25 04:09:19"
@@ -21,10 +25,6 @@
   {
    "title": "Silent Night",
    "started": "2026-12-25 03:59:15"
-  },
-  {
-   "title": "Suicide Bombers And Sleeper Cells",
-   "started": "2026-12-25 03:55:56"
   }
  ]
 }
