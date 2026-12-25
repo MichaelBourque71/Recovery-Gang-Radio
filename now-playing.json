@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T05:55:46-04:00",
+ "generated_at": "2026-12-25T06:00:23-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
-  "started": "2026-12-25 05:55:42"
+  "title": "Fuck Winter",
+  "started": "2026-12-25 06:00:18"
  },
  "previous": [
+  {
+   "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+   "started": "2026-12-25 05:55:42"
+  },
   {
    "title": "Corporate Unaccountability ",
    "started": "2026-12-25 05:50:35"
@@ -21,10 +25,6 @@
   {
    "title": "Heavy Denim",
    "started": "2026-12-25 05:36:44"
-  },
-  {
-   "title": "Two Wings and a Rudder",
-   "started": "2026-12-25 05:32:53"
   }
  ]
 }
