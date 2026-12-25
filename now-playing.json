@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T23:38:35-04:00",
+ "generated_at": "2026-12-24T23:42:45-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "GUMMERS",
-  "started": "2026-12-24 23:38:34"
+  "title": "G-Strings And Sundresses (Don’t Look Right On A Man)",
+  "started": "2026-12-24 23:42:41"
  },
  "previous": [
+  {
+   "title": "GUMMERS",
+   "started": "2026-12-24 23:38:34"
+  },
   {
    "title": "Hark! The Herald Angels Sing",
    "started": "2026-12-24 23:36:42"
@@ -21,10 +25,6 @@
   {
    "title": "Greedy Bitch",
    "started": "2026-12-24 23:24:27"
-  },
-  {
-   "title": "Outlaws And Oddballs",
-   "started": "2026-12-24 23:20:00"
   }
  ]
 }
