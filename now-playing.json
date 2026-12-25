@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T22:21:04-04:00",
+ "generated_at": "2026-12-24T22:25:39-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "The Freedom Bus",
-  "started": "2026-12-24 22:21:00"
+  "title": "FUCK YOUR DIGITAL ID",
+  "started": "2026-12-24 22:25:39"
  },
  "previous": [
+  {
+   "title": "The Freedom Bus",
+   "started": "2026-12-24 22:21:00"
+  },
   {
    "title": "If You Have To Hide Your Identity",
    "started": "2026-12-24 22:17:36"
@@ -21,10 +25,6 @@
   {
    "title": "Nobody Wants To See Your Gut ",
    "started": "2026-12-24 22:07:23"
-  },
-  {
-   "title": "Living For Peace",
-   "started": "2026-12-24 22:03:49"
   }
  ]
 }
