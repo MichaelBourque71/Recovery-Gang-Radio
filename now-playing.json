@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T23:49:54-04:00",
+ "generated_at": "2026-12-24T23:55:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Corrupt Politicians (Belong In Prison)",
-  "started": "2026-12-24 23:49:49"
+  "title": "I’m Done Pretending ",
+  "started": "2026-12-24 23:55:48"
  },
  "previous": [
+  {
+   "title": "Corrupt Politicians (Belong In Prison)",
+   "started": "2026-12-24 23:49:49"
+  },
   {
    "title": "Stand Up And Shout",
    "started": "2026-12-24 23:46:16"
@@ -21,10 +25,6 @@
   {
    "title": "Hark! The Herald Angels Sing",
    "started": "2026-12-24 23:36:42"
-  },
-  {
-   "title": "Bigfoot Hangs Out With A Duck",
-   "started": "2026-12-24 23:34:00"
   }
  ]
 }
