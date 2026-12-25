@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T21:25:08-04:00",
+ "generated_at": "2026-12-24T21:28:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Putz in a Suit",
-  "started": "2026-12-24 21:25:05"
+  "title": "Vibrators And Spatulas",
+  "started": "2026-12-24 21:28:25"
  },
  "previous": [
+  {
+   "title": "Putz in a Suit",
+   "started": "2026-12-24 21:25:05"
+  },
   {
    "title": "Taste Your Honey",
    "started": "2026-12-24 21:20:43"
@@ -21,10 +25,6 @@
   {
    "title": "The Delaware Sniff (Part 2)",
    "started": "2026-12-24 21:07:14"
-  },
-  {
-   "title": "Mailer Demon",
-   "started": "2026-12-24 21:04:10"
   }
  ]
 }
