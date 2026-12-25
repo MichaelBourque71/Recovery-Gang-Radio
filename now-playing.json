@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T03:38:50-04:00",
+ "generated_at": "2026-12-25T03:41:48-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Stolen Democracy",
-  "started": "2026-12-25 03:38:48"
+  "title": "Yes",
+  "started": "2026-12-25 03:41:48"
  },
  "previous": [
+  {
+   "title": "Stolen Democracy",
+   "started": "2026-12-25 03:38:48"
+  },
   {
    "title": "Killdozer Army",
    "started": "2026-12-25 03:33:47"
@@ -21,10 +25,6 @@
   {
    "title": "SELLIN’ HELL",
    "started": "2026-12-25 03:19:59"
-  },
-  {
-   "title": "Sweetleaf Reminiscence",
-   "started": "2026-12-25 03:16:48"
   }
  ]
 }
