@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-25T03:10:40-04:00",
+ "generated_at": "2026-12-25T03:13:58-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Whistle Through The Light Bar",
-  "started": "2026-12-25 03:10:36"
+  "title": "Take Your Laws",
+  "started": "2026-12-25 03:13:57"
  },
  "previous": [
+  {
+   "title": "Whistle Through The Light Bar",
+   "started": "2026-12-25 03:10:36"
+  },
   {
    "title": "The Woke Baby Sissy Dance 😂",
    "started": "2026-12-25 03:07:56"
@@ -21,10 +25,6 @@
   {
    "title": "Not Enough Hours",
    "started": "2026-12-25 02:56:11"
-  },
-  {
-   "title": "Go Go, Gadget Beaver!🦫 ",
-   "started": "2026-12-25 02:52:11"
   }
  ]
 }
