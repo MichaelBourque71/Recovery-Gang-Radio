@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T20:07:08-04:00",
+ "generated_at": "2026-12-24T20:09:52-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "What They Want…",
-  "started": "2026-12-24 20:07:07"
+  "title": "Keyboard Courage",
+  "started": "2026-12-24 20:09:48"
  },
  "previous": [
+  {
+   "title": "What They Want…",
+   "started": "2026-12-24 20:07:07"
+  },
   {
    "title": "He Didn’t Need A Knife",
    "started": "2026-12-24 20:02:09"
@@ -21,10 +25,6 @@
   {
    "title": "Take Your Laws",
    "started": "2026-12-24 19:49:40"
-  },
-  {
-   "title": "Beer Goggles And Boondoggles",
-   "started": "2026-12-24 19:44:09"
   }
  ]
 }
