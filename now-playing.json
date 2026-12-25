@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T23:20:03-04:00",
+ "generated_at": "2026-12-24T23:24:30-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Outlaws And Oddballs",
-  "started": "2026-12-24 23:20:00"
+  "title": "Greedy Bitch",
+  "started": "2026-12-24 23:24:27"
  },
  "previous": [
+  {
+   "title": "Outlaws And Oddballs",
+   "started": "2026-12-24 23:20:00"
+  },
   {
    "title": "Medicated Zeal (Metal Version)",
    "started": "2026-12-24 23:14:08"
@@ -21,10 +25,6 @@
   {
    "title": "I Have Something to Say",
    "started": "2026-12-24 23:02:25"
-  },
-  {
-   "title": "Singin’ Through The Fear",
-   "started": "2026-12-24 22:59:14"
   }
  ]
 }
