@@ -1,11 +1,15 @@
 {
- "generated_at": "2026-12-24T20:14:51-04:00",
+ "generated_at": "2026-12-24T20:17:59-04:00",
  "on_air": true,
  "now_playing": {
-  "title": "Freedom Wave",
-  "started": "2026-12-24 20:14:47"
+  "title": "Nature Is Talking",
+  "started": "2026-12-24 20:17:57"
  },
  "previous": [
+  {
+   "title": "Freedom Wave",
+   "started": "2026-12-24 20:14:47"
+  },
   {
    "title": "Keyboard Courage",
    "started": "2026-12-24 20:09:48"
@@ -21,10 +25,6 @@
   {
    "title": "Falling In Love (Isn’t Nearly Hard Enough On Cock)",
    "started": "2026-12-24 19:56:27"
-  },
-  {
-   "title": "Every Room’s a Lie",
-   "started": "2026-12-24 19:52:32"
   }
  ]
 }
